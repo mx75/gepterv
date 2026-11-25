@@ -1,0 +1,30 @@
+Name      PLHSTEST;
+Partno    PLHS501-TEST;
+Revision  01;
+Date      11/20/26;
+Designer  TEST;
+Company   HOMEBREW;
+Assembly  PLHS501-CUPL-TEST;
+Location  U1;
+Device    F501;
+
+/* PLHS501 - minimal combinational logic test */
+
+/* Dedicated inputs */
+PIN 41 = A;       /* I0 */
+PIN 42 = B;       /* I1 */
+PIN 43 = C;       /* I2 */
+PIN 44 = D;       /* I3 */
+
+/* Dedicated active-high outputs */
+PIN 19 = Y_AND;   /* O0 */
+PIN 21 = Y_OR;    /* O1 */
+PIN 22 = Y_XOR;   /* O2 */
+PIN 23 = Y_INV;   /* O3 */
+
+/* Logic equations */
+Y_AND = A & B;
+Y_OR  = A # B;
+Y_XOR = A $ B;
+Y_INV = !A;
+

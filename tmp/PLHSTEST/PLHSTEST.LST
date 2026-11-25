@@ -1,0 +1,44 @@
+LISTING FOR LOGIC DESCRIPTION FILE: plhstest.pld.pld                 Page 1
+
+CUPL: Universal Compiler for Programmable Logic
+Version 4.0a Serial# MD-40A-8249
+Copyright (C)  1983,1990 Logical Devices, Inc.
+Created Fri Nov 20 13:45:12 2026
+
+  1:Name      PLHSTEST;
+  2:Partno    PLHS501-TEST;
+  3:Revision  01;
+  4:Date      11/20/26;
+  5:Designer  TEST;
+  6:Company   HOMEBREW;
+  7:Assembly  PLHS501-CUPL-TEST;
+  8:Location  U1;
+  9:Device    F501;
+ 10:
+ 11:/* PLHS501 - minimal combinational logic test */
+ 12:
+ 13:/* Dedicated inputs */
+ 14:PIN 41 = A;       /* I0 */
+ 15:PIN 42 = B;       /* I1 */
+ 16:PIN 43 = C;       /* I2 */
+ 17:PIN 44 = D;       /* I3 */
+ 18:
+ 19:/* Dedicated active-high outputs */
+ 20:PIN 19 = Y_AND;   /* O0 */
+ 21:PIN 21 = Y_OR;    /* O1 */
+ 22:PIN 22 = Y_XOR;   /* O2 */
+ 23:PIN 23 = Y_INV;   /* O3 */
+ 24:
+ 25:/* Logic equations */
+ 26:Y_AND = A & B;
+ 27:Y_OR  = A # B;
+ 28:Y_XOR = A $ B;
+ 29:Y_INV = !A;
+ 30:
+ 31:
+ 32:
+
+
+
+[0006cc] excessive number of product terms:  Y_OR
+[0006cc] excessive number of product terms:  Y_XOR

@@ -1,0 +1,80 @@
+
+*******************************************************************************
+                                   PLHSTEST
+*******************************************************************************
+
+CUPL            4.0a Serial# MD-40A-8249
+Device          f501  Library DLIB-h-26-2
+Created         Fri Nov 20 13:45:12 2026
+Name            PLHSTEST
+Partno          PLHS501-TEST
+Revision        01
+Date            11/20/26
+Designer        TEST
+Company         HOMEBREW
+Assembly        PLHS501-CUPL-TEST
+Location        U1
+
+===============================================================================
+                            Expanded Product Terms
+===============================================================================
+
+Y_AND =>
+    A & B
+
+Y_INV =>
+    !A
+
+Y_OR =>
+    A & !B
+  # A & B
+  # !A & B
+
+Y_XOR =>
+    A & !B
+  # !A & B
+
+Y_AND.oe  =>
+    1 
+
+Y_INV.oe  =>
+    1 
+
+Y_OR.oe  =>
+    1 
+
+Y_XOR.oe  =>
+    1 
+
+
+===============================================================================
+                                 Symbol Table
+===============================================================================
+
+Pin Variable                                    Pterms   Max     Min    
+Pol   Name              Ext     Pin     Type     Used   Pterms  Level   
+--- --------            ---     ---     ----    ------  ------  -----   
+
+    A                           41       V        -       -       -     
+    B                           42       V        -       -       -     
+    C                           43       V        -       -       -     
+    D                           44       V        -       -       -     
+    Y_AND                       19       V        1       1       4     
+    Y_INV                       23       V        1       1       4     
+    Y_OR                        21       V        3       1       4     
+    Y_XOR                       22       V        2       1       4     
+    Y_AND               oe      19       D        1       1       0     
+    Y_INV               oe      23       D        1       1       0     
+    Y_OR                oe      21       D        1       1       0     
+    Y_XOR               oe      22       D        1       1       0     
+
+
+LEGEND    F : field      D : default variable        M : extended node
+          N : node       I : intermediate variable   T : function
+          V : variable   X : extended variable       U : undefined
+
+
+Total product terms merged: 0
+
+Total product terms used by OR Arrays: 0
+
