@@ -94,6 +94,28 @@ been established yet:
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
 
+
+### PAL20RS family ordering-code review
+
+The AMD/MMI 1988 PAL Device Data Book documents the PAL20RS10, PAL20RS8,
+and PAL20RS4 as registered devices with product-term steering (Data Book
+pp. 5-103; product overview pp. 1-13 to 1-14). Historical and distributor
+records show ordering-code examples including PAL20RS4CNS, PAL20RS4CNL,
+PAL20RS4MJS/883B, and PAL20RS8CNS. These records establish that the
+manufacturer family and commercial codes existed, but the reviewed sources
+do not establish an exact JEDEC fuse-map correspondence to CUPL 3.2 rows
+p20rsp4 (64 product terms / 2688 fuses), p20rsp8 (64 / 2696), or their
+28-pin LCC variants. The documented standard family also has no PAL20RS6
+member, so the p20rsp6 row (64 / 2692) must not be assigned a code by name
+similarity. The p20rs10mlcc and p20rs8mlcc rows have different CUPL metadata
+(80 / 3338), and remain unresolved pending a direct fuse-map match. No
+ordering codes were added from this review.
+
+Sources: [AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
+[PALASM 2 July 1987 programmer notes](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf),
+[PAL20RS4 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs4),
+and [PAL20RS8 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs8).
+
 ### Generic PLD9000 target exclusion
 
 The `pld9000` entry in `0.LST` is a generic software target, not a physical
