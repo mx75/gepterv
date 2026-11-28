@@ -400,7 +400,15 @@ LCC targets have the same JEDEC fusemap as the 24-pin targets; no code is
 therefore assigned to the unresolved CUPL rows. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
 supply a complete valid-combinations table for every speed/temperature
-variant. The 1988 AMD/MMI handbook also preserves a concrete MMI application
+variant. The July 1987 MMI PALASM 2 User Documentation independently lists
+PAL20RS4, PAL20RS8, and PAL20RS10 in its supported-products table. Its
+Data I/O programmer appendix assigns family/pin codes 2246 to PAL20RS4
+and 2244 to PAL20RS8 and PAL20RS10. These are programmer interface
+identifiers, not fuse counts or JEDEC QF values. This establishes
+PALASM 2-era assembler/programmer support for the named devices, but
+does not establish CUPL 3.2 support or a matching CUPL fusemap.
+
+The 1988 AMD/MMI handbook also preserves a concrete MMI application
 dated 12 March 1987: the HDB3 decoder design "HDB3DE" targets PAL20RS4.
 It includes the complete 24-pin assignment, logic equations, and
 simulation vectors (handbook pp. 2399-2402). This is direct evidence that
