@@ -284,6 +284,15 @@ programmer-support listings. The example is a logic design, not a printed
 fuse plot or JEDEC file, so it does not establish the 2,688-fuse total or
 the exact fuse-coordinate map.
 
+The 1991 Lattice GAL Data Book cross-reference maps PAL20RS4, PAL20RS8,
+and PAL20RS10 to GAL22V10/B with footnote 1. The same book defines this
+footnote as a possible conversion that is not 100% compatible. Its separate
+pattern-copying discussion says that unsupported GAL emulation features are
+reported as incompatibilities rather than silently converted. This is
+therefore evidence of a qualified conversion path to a GAL22V10/B, not a
+direct replacement, not a proof of native PAL20RS fusemap identity, and not
+CUPL 3.2 device support. It must not be used to fill the CUPL catalogue.
+
 The 1988 AMD/MMI book lists PAL20RS10, PAL20RS8, and PAL20RS4
 explicitly in programmer-reference tables from multiple vendors. Examples
 include Adam's MacDonald Enterprises (software 3.0, pp. 3-91 to 3-92),
