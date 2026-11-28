@@ -986,3 +986,39 @@ remains a lead only, not CUPL 3.2 compatibility proof.
 Sources: [AMD/MMI, 1988 PAL Device Handbook, product overview and PAL22RX8A
 architecture](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf),
 [PAL22RX8ACNS / PAL22RX8ACJS part-number listing](https://www.nacelle.co.jp/mitsukaru/partslist8857.html).
+
+
+### PAL20RS10MLCC / PAL20RS8MLCC: 28-pin ordering leads, CUPL fuse maps still unverified
+
+The CUPL 3.2 library has two later 28-pin targets, `p20rs10mlcc` and
+`p20rs8mlcc`, both Rev. 20 with 80 product terms and 3,338 fuses. The
+older 28-pin targets `p20rs10lcc` and `p20rs8lcc` have the same respective
+80 / 3,338 metadata (Rev. 19). The corresponding 24-pin `p20rs10` and
+`p20rs8` entries also report 80 / 3,338. These matching totals are useful
+cross-checks, but do not prove identical JEDEC fuse coordinates or that the
+later MLCC targets are interchangeable with the older LCC targets.
+
+A concrete commercial 28-LCC code, `PAL20RS10CNL`, is independently
+listed as an AMD part and explicitly classified as 28-LCC (J-lead) / PQCC28.
+The MMI family data sheet and catalog identify PAL20RS10 as a product-term-
+steering registered PAL, distinct from the ordinary PAL20R8 family. This
+supports the physical-device and package lead for the 10-output part, but
+the available manufacturer material located here does not give a QF total
+or complete fuse-coordinate map that can be compared with CUPL's 3,338
+fuses. Consequently `PAL20RS10CNL` is documented as a candidate, not added
+to either `p20rs10lcc` or `p20rs10mlcc`.
+
+For the 8-output part, the manufacturer documentation confirms PAL20RS8
+and the 1985 MMI catalog lists the RS8 family in 24(28)-pin packages, but
+the searches did not establish a reliable exact `PAL20RS8CNL` ordering
+record or a manufacturer valid-combinations entry for that package. The
+ordinary `PAL20R8` 28-pin PLCC/LCC ordering variants are a different
+architecture and must not be copied to PAL20RS8. Neither MLCC row receives
+an ordering code until both the exact package ordering configuration and
+the JEDEC fuse-map correspondence are established.
+
+Sources: [AMD/MMI PAL20RS10 family data-sheet scan and ordering information](https://www.datasheetarchive.com/?q=PAL20RS10),
+[1985 MMI LSI Data Book, 20RS family/package table](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[PAL20RS10CNL 28-LCC product listing](https://www.enrgtech.co.uk/product/plds-programmable-logic-device/ET22704092/PAL20RS10CNL),
+[PAL20RS10CNL PQCC28 classification](https://sxapi.dasenic.com/manufacturers/xilinx-inc/embedded-plds-programmable-logic-device),
+[AMD PAL20R8 family data sheet, showing that ordinary PAL20R8 is a separate family](https://ardent-tool.com/datasheets/AMD_PAL20R8_Family.pdf).
