@@ -642,17 +642,25 @@ polarity device and shows a 28-lead PLCC pin-conversion drawing for its
 seven logic product terms plus a tri-state term per combinatorial output,
 which does not match the CUPL target's 32 total product terms.
 
-The National 1993 ECL PAL data book provides a more exact architectural
-cross-check for the similarly named PAL10/10016P8. Its logic description
-specifies 16 complementary input pairs, 64 product terms and eight
-programmable-polarity outputs. This is not the CUPL p1020p8 architecture
-(24 pins, 32 product terms / 1,352 fuses). The ECL PAL10/10016P4A variants
-have 32 product terms, but only four outputs, so they are not a match for
-the CUPL P8 target either. The manufacturer's logic diagrams omit fuse
-symbols, and the reviewed material does not provide a QF total or
-coordinate map matching 1,352. The PAL10/10016 names and polarity feature
-therefore remain architectural leads only; no order code is assigned to
-either CUPL p1020p8 row.
+The 1988 AMD/MMI PAL Device Data Book identifies the ECL combinatorial
+PAL10H20P8 as a 20-logic-input, eight-output device with programmable
+output polarity and 32 product terms with term sharing. The PALASM 2
+supported-device table also lists PAL10H20P8, and a programmer device list
+identifies the MMI/AMD PAL10H20P8 as a 24-pin DIP. This is a substantially
+closer architectural match for CUPL p1020p8 (24 pins, 32 product terms /
+1,352 fuses) than the previously reviewed PAL10/10016P8 family. The
+corresponding 28-pin CUPL p1020p8lcc row may be a package variant, but no
+manufacturer LCC ordering code or package conversion was established.
+
+The available PAL10H20P8 data-sheet index exposes the ordering string
+PAL10H20P8 NS STD, but the reviewed material does not unambiguously tie
+that exact suffix string to the CUPL target's 1,352-fuse map. Nor was an
+independent QF total or fuse-coordinate map for PAL10H20P8 found. The
+architectural and pin-count evidence is therefore recorded as a strong
+candidate, not as fusemap proof; both CUPL ordering-code fields remain
+blank. The National 1993 ECL PAL10/10016P8 remains a distinct, non-matching
+architecture: its logic description specifies 16 complementary input
+pairs and 64 product terms.
 
 The National Semiconductor 1990 data book documents PAL18L4 as a
 24-pin small PAL and supplies its 28-lead PLCC pin conversion, while its
