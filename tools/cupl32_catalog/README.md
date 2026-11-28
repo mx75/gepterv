@@ -316,3 +316,16 @@ ordering-code evidence for their own fuse maps.
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+### F501 and F502 complementary-array capability
+
+The CUPL User's Guide documents a device-specific `.CA` extension for
+complementary array nodes and explicitly identifies F501 and F502 as devices
+with this capability (User's Guide, §6, p. 85). This is useful architectural
+confirmation that the two CUPL mnemonics describe specialized programmable
+logic devices, but it does not identify their manufacturers, commercial
+ordering codes, package variants, or exact correspondence to the CUPL 3.2
+112-product-term / 15,780-fuse and 144-product-term / 23,464-fuse maps.
+Accordingly, both catalogue ordering-code fields remain blank.
+
+Source: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf).
