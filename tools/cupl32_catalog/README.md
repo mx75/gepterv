@@ -428,6 +428,10 @@ these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
 Sources: [MMI 1986 PAL20RS10 Series data-sheet scan, indexed OCR and 4-page scan listing](https://www.datasheetarchive.com/?q=pal20rs10), [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf), and [MMI PALASM 2 User Documentation, July 1987, sharing-fuse description](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+
+The CUPL 3.2 library also has the distinct targets `p20rsp4`, `p20rsp6`, and `p20rsp8` (64 product terms / 2,688, 2,692, and 2,696 fuses respectively), plus corresponding LCC targets. A nomenclature trap is worth recording: the AMD/MMI 1988 product-overview table enumerates PAL20RS10, PAL20RS8, and PAL20RS4, but no PAL20RS6; the July 1987 PALASM 2 supported-device documentation likewise names PAL20RS4/8/10, not RS6. The 1986 MMI family table also lists the registered-output splits as 4, 8, and 10. This does not prove that no RS6-branded device ever existed, but it means the CUPL mnemonic `p20rsp6` must not be silently expanded into a commercial `PAL20RS6` identity. The 2,692-fuse target remains unresolved, and neither its package counterpart nor any order code is assigned.
+
+Sources: [AMD/MMI 1988 PAL Device Handbook, product overview](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf), [MMI PALASM 2 supported-device and sharing-fuse documentation, July 1987](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87), [MMI 1986 PAL20RS family datasheet index](https://www.datasheetarchive.com/?q=PAL20RS10).
 ### PALASM 2 archival disk-image check
 
 The Bitsavers MMI archive contains a PALASM 2.23 software directory with
