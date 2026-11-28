@@ -665,6 +665,25 @@ establishes only that CUPL uses the same logical map dimensions for the two
 F502 package targets; it does not establish a manufacturer's package
 ordering code or commercial part identity.
 
+A manufacturer-level near-match was found in the 1987 Signetics PLD Data
+Manual: it documents PLHS501 as a 52-pin PML device with a 32 × 72 × 24
+NAND-foldback architecture and 72 internal NAND terms, and PLHS502 as a
+52-pin device with a 32 × 64 × 24 architecture and 64 internal NAND terms.
+These are not direct matches for the CUPL 3.2 targets: CUPL F501 has 112
+product terms, while CUPL F502 has 144 product terms and is listed as 64-pin
+(or 68-pin for F502LCC). The Signetics PLHS502's 52-pin package and 64 NAND
+terms therefore do not match either CUPL F502 package/map entry. A 1991
+Data I/O wall chart also associates the Signetics PLHS501/PLHS502 names with
+programmer device identifiers, but programmer support codes do not establish
+CUPL target equivalence. In particular, matching the F501/F502 strings or a
+package count is insufficient when the architecture and term counts disagree.
+These Signetics parts are documented as useful comparison candidates, not as
+ordering-code assignments for the CUPL rows.
+
+Sources: [Signetics 1987 PLD Data Manual, PLHS501, pp. 3-9–3-13, and PLHS502,
+pp. 3-19–3-21](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf),
+[1991 Data I/O wall chart](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
+
 The CUPL Reference's mnemonic-prefix table makes the identification problem
 more explicit: the prefix F is shared by four distinct device families
 (FPLA, FPGA, FPLS, and FPSG). The F501/F502 names and the documented
