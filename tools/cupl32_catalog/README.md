@@ -182,15 +182,15 @@ records list exact orderable examples such as PAL16RP8ACNL and
 PAL16RP6ACNL.
 
 The manufacturer logic diagrams show a 32-column by 64-row programmable
-matrix for the 16P8A and registered variants. This is consistent with the
-CUPL 3.2 rows p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which has
-64 product terms and 2,072 fuses. The matrix itself accounts for 2,048
-crosspoints; the CUPL total includes 24 further fuse positions. The data
-sheet documents programmable input/output polarity and output-control
-logic, but does not publish a complete fuse-coordinate map or explicitly
-state the 2,072 total. The matrix dimensions and common 2,072 total are
-strong architectural corroboration, but do not alone prove that the
-manufacturer and CUPL fuse numbering/layout are identical.
+matrix. This is consistent with the 64 product terms in the CUPL 3.2 rows
+p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which has 2,072 fuses.
+However, the matrix dimensions alone do not establish the total fuse count
+or fuse-coordinate layout. The independent MAME jedutil reference lists
+the un-suffixed PAL16P8 and PAL16RP4/RP6/RP8 devices as QF2056, while it
+lists the distinct EPL16P8 as QF2072. This 16-fuse difference is material:
+the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
+2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
+MMI's PAL16P8A/RPxA parts by name similarity.
 
 A later CUPL Programmer's Reference Guide contains a sample design using
 device mnemonic p16rp4 and lists PAL16RP4 as an allowable target, but that
@@ -333,6 +333,28 @@ ordering-code evidence for their own fuse maps.
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+
+### F22V8Z, F22V8ZD, F22V8ZS and PC508 unresolved targets
+
+The CUPL 3.2 device list identifies f22v8z and f22v8zd as 24-pin,
+72-product-term / 3,281-fuse targets, and f22v8zs as 24-pin,
+72-product-term / 3,287-fuse. Searches for these exact mnemonics and
+fuse totals did not establish a manufacturer part family or an exact
+JEDEC fusemap. Similar-looking zero-power GAL names (for example
+GAL20V8Z/GAL20V8ZD) are not interchangeable: their architecture and
+fuse-map identity have not been shown to match these 22V8 CUPL targets.
+The ABEL device list's P16V8Z/P20V8Z names are also different device
+mnemonics and do not establish a match.
+
+The CUPL pc508 target is a 28-pin, 8-product-term / 256-fuse device.
+No reliable manufacturer datasheet, order-code table or matching fusemap
+was found for this target. It remains blank rather than being assigned a
+part from a similar-looking identifier.
+
+Sources: [ABEL-6 Version 6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
+[NEC GAL20V8Z/GAL20V8ZD datasheet index](https://www.datasheetarchive.com/?q=gal20v8z+),
+[CUPL 3.2 device list, 0.LST](../../apps_extracted/CUPL/0.LST).
 
 ### F501 and F502 complementary-array capability
 
