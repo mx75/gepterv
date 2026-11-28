@@ -208,6 +208,17 @@ p16rp4v target. It therefore demonstrates the exact danger of transferring
 a fuse count across similar device names; it does not resolve the A-family
 map.
 
+The same PALASM 2 Design Examples Disk index also lists a Memory Handshake
+Logic design for PAL16RP6 and Basic Flip Flops plus a Traffic Signal
+Controller for PAL16RP8 (manual Appendix D, pp. D-2 to D-3). Together with
+the PAL16RP4 counter example, this is direct evidence that PALASM 2's
+published example library exercised all three un-suffixed RP4/RP6/RP8
+variants. Only the PAL16RP4 example is accompanied by a JEDEC listing in
+the manual section reviewed here; the RP6/RP8 entries are design-library
+references, not independent fuse-count or fuse-coordinate evidence. None
+of these examples establishes identity with the programmable-polarity
+PAL16RPxA devices or CUPL's p16rp*v targets.
+
 The independent MAME jedutil reference lists
 the un-suffixed PAL16P8 and PAL16RP4/RP6/RP8 devices as QF2056, while it
 lists the distinct EPL16P8 as QF2072. This 16-fuse difference is material:
