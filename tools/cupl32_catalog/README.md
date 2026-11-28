@@ -63,7 +63,7 @@ CUPL 3.2 mnemonic or ordering suffix.
 The catalogue snapshot currently contains:
 - 324 data rows and 324 unique CUPL mnemonics;
 - 41 rows with an intentionally empty ordering-code field;
-- 1,365 nonempty ordering-code entries and 1,178 distinct strings;
+- 1,368 nonempty ordering-code entries and 1,181 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 89 distinct ordering-code strings shared across more than one mnemonic;
