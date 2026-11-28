@@ -10,7 +10,7 @@ import csv
 import json
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -46,6 +46,7 @@ def main() -> None:
     errors: list[str] = []
     catalog: dict[str, tuple[int, int, str, int]] = {}
     code_entries: list[str] = []
+    code_to_devices: dict[str, list[str]] = defaultdict(list)
 
     for line_no, row in enumerate(rows, start=2):
         if len(row) != 5:
@@ -69,6 +70,9 @@ def main() -> None:
         if len(codes) != len(set(codes)):
             errors.append(f"CSV line {line_no}: repeated order code within {device}")
         code_entries.extend(codes)
+        for code in codes:
+            if code:
+                code_to_devices[code].append(device)
         catalog[device] = (pterms, fuses, arch, line_no)
 
     library: dict[str, tuple[int, int, int]] = {}
@@ -116,6 +120,9 @@ def main() -> None:
         "order_code_entries": len(code_entries),
         "unique_order_codes": len(set(code_entries)),
         "shared_order_codes": len(shared_codes),
+        "shared_order_code_details": {
+            code: code_to_devices[code] for code in shared_codes
+        },
         "duplicate_0_lst_mnemonics": duplicate_source_devices,
         "numeric_mismatches": len(numeric_mismatches),
         "errors": errors,
