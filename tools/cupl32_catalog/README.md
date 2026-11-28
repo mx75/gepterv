@@ -1267,3 +1267,29 @@ Sources: [AMD/MMI, 1988 *PAL Device Handbook*, ECL PAL architecture tables and P
 [Datasheet Archive OCR: PAL10H20P8NSSTD package listing](https://www.datasheetarchive.com/?q=PAL10H20P8NSSTD),
 [programmer/device listing identifying PAL10H20P8 as DIP24](https://device-search.up.railway.app/sa?adapter=SM48DE),
 [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
+
+A nomenclature cross-check against MMI's 1985 *LSI Databook* is important
+here. The book's part-number key defines P as programmable polarity,
+R as registered, and S as product-term sharing. Its product table
+separately lists PAL20RS4, PAL20RS8, and PAL20RS10 as registered
+devices with product-term sharing, in 24(28)-pin packages. It does not list
+a PAL20RSP4 part. The same book's 20RS4 logic-diagram section and sharing
+description therefore support the existence and architecture of the
+ordinary PAL20RS4, but must not be used to fill the distinct CUPL
+p20rsp4 row. In this repository, p20rs4 is a separate CUPL target
+(80 product terms / 3,330 fuses) already associated with the ordinary
+PAL20RS4 family; p20rsp4 is 64 / 2,688. This is another reason not to
+reuse PAL20RS4 ordering codes on p20rsp4 by name similarity.
+
+The MMI book's package legend also identifies L as ceramic leadless chip
+carrier and NL as molded/plastic leadless chip carrier; the generic
+20RS4/8/10 family table lists 24(28)-pin package choices N, J, W,
+(L), and (NL). This confirms that package options existed for the
+ordinary MMI 20RS family, but does not establish a matching 2,688-fuse
+p20rsp4 variant or a PAL20RSP4 orderable device. The CSV remains
+unchanged.
+
+Source: [Monolithic Memories, 1985 *LSI Databook*, Sixth Edition, ordering
+key pp. 1-3–1-4; product-term-sharing description pp. 5-16–5-17; 20RS
+family table p. 5-18; 20RS4 logic diagram p. 5-76](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
