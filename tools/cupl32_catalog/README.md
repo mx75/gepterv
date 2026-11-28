@@ -62,8 +62,8 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 324 data rows and 324 unique CUPL mnemonics;
-- 42 rows with an intentionally empty ordering-code field;
-- 1,365 nonempty ordering-code entries and 1,177 distinct strings;
+- 41 rows with an intentionally empty ordering-code field;
+- 1,365 nonempty ordering-code entries and 1,178 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 89 distinct ordering-code strings shared across more than one mnemonic;
@@ -76,10 +76,10 @@ device and is excluded.
 
 ### Unresolved ordering-code rows
 
-The following 42 rows remain blank because no sufficiently exact code has
+The following 41 rows remain blank because no sufficiently exact code has
 been established yet:
 
-`f529`, `g16z8`, `g16z8s`, `g16z8ma`, `g16z8ms`,
+`f529`, `g16z8s`, `g16z8ma`, `g16z8ms`,
 `p1020p8`, `p14p8`, `p16p6`, `p18p4`, `p20p2`,
 `p20rsp4`, `p20rsp6`, `p20rsp8`, `p16p8v`, `p16rp4v`,
 `p16rp6v`, `p16rp8v`, `f30k12`,
@@ -92,6 +92,17 @@ been established yet:
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+### Lattice ispGAL16Z8 ordering codes
+
+The Lattice 1991 GAL Data Book gives four commercial ordering codes for
+ispGAL16Z8: ispGAL16Z8-20LP, ispGAL16Z8-20LJ, ispGAL16Z8-25LP, and
+ispGAL16Z8-25LJ. Its fuse-map diagrams enumerate 2195 fuses, matching
+CUPL mnemonic g16z8 (64 product terms / 2195 fuses). The same manual lists
+CUPL V2.15 among supported development tools. These four exact ordering
+codes are therefore recorded on g16z8 only. The related CUPL mnemonics
+g16z8s, g16z8ma, and g16z8ms remain blank: the available source does not
+establish that they map to the same manufacturer variant.
 
 ### AMD AmPAL20RP8 A/B variant separation
 
