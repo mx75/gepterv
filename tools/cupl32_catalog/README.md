@@ -1040,15 +1040,26 @@ older 28-pin targets `p20rs10lcc` and `p20rs8lcc` have the same respective
 cross-checks, but do not prove identical JEDEC fuse coordinates or that the
 later MLCC targets are interchangeable with the older LCC targets.
 
-A concrete commercial 28-LCC code, `PAL20RS10CNL`, is independently
-listed as an AMD part and explicitly classified as 28-LCC (J-lead) / PQCC28.
+A concrete commercial 28-pin carrier code, `PAL20RS10CNL`, is
+independently listed as an AMD part. Distributor databases classify it as
+28-LCC (J-lead) / PQCC28. The manufacturer package-designator table in the
+1988 AMD/MMI handbook, however, defines MMI `NL` as a 28-pin PLCC converted
+from a 24-pin DIP with non-JEDEC pinout; `FN` is the JEDEC PLCC option,
+while `L` is the LCC package designator. Thus `CNL` is a plastic-carrier /
+PLCC lead, not proof of a ceramic LCC package. At most it is a package lead
+for the molded-carrier `p20rs10mlcc` target, not for ceramic
+`p20rs10lcc`.
+
 The MMI family data sheet and catalog identify PAL20RS10 as a product-term-
-steering registered PAL, distinct from the ordinary PAL20R8 family. This
-supports the physical-device and package lead for the 10-output part, but
-the available manufacturer material located here does not give a QF total
-or complete fuse-coordinate map that can be compared with CUPL's 3,338
-fuses. Consequently `PAL20RS10CNL` is documented as a candidate, not added
-to either `p20rs10lcc` or `p20rs10mlcc`.
+steering registered PAL, distinct from the ordinary PAL20R8 family. The
+1988 AMD/MMI handbook's registered-device overview explicitly lists
+PAL20RS10, PAL20RS8, and PAL20RS4 as 24-pin devices. The distributor
+listing of `PAL20RS10CNL` therefore does not, by itself, establish a
+manufacturer-valid ordering combination for the CUPL 28-pin target. No
+manufacturer valid-combinations table for the RS family was found, and
+there is no QF total or complete fuse-coordinate map to compare with
+CUPL's 3,338 fuses. Consequently `PAL20RS10CNL` remains a candidate only;
+it is not added to either `p20rs10lcc` or `p20rs10mlcc`.
 
 For the 8-output part, the manufacturer documentation confirms PAL20RS8
 and the 1985 MMI catalog lists the RS8 family in 24(28)-pin packages, but
@@ -1059,6 +1070,10 @@ architecture and must not be copied to PAL20RS8. Neither MLCC row receives
 an ordering code until both the exact package ordering configuration and
 the JEDEC fuse-map correspondence are established.
 
+The 1988 AMD/MMI handbook also explicitly lists PAL20RS10/8/4 in its
+24-pin registered-device table and defines the `NL`, `FN`, and `L`
+package designators separately:
+[1988 AMD/MMI PAL Device Handbook](https://www.scribd.com/document/227303181/1988-AMD-PAL-Device-Handbook).
 Sources: [AMD/MMI PAL20RS10 family data-sheet scan and ordering information](https://www.datasheetarchive.com/?q=PAL20RS10),
 [1985 MMI LSI Data Book, 20RS family/package table](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [PAL20RS10CNL 28-LCC product listing](https://www.enrgtech.co.uk/product/plds-programmable-logic-device/ET22704092/PAL20RS10CNL),
