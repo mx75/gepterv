@@ -320,7 +320,7 @@ PAL,p32r16lcc,128,8466,
 PAL,p64r32pga,256,33316,
 EPLD,v2500lcc,416,71648,
 PAL,p20rs4mlcc,80,3330,PAL20RS4ML/883B
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f502lcc,144,23464,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f502lcc,144,23464,PLHS502A-T
 P-család (altípus nem igazolt),pc220lcc,72,2918,
 PAL,p20rs10mlcc,80,3338,
 PAL,p20rs8mlcc,80,3338,
