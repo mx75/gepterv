@@ -96,6 +96,20 @@ the catalogue look complete.
 
 
 
+
+### ABEL device-list leads: F529, F30K12, P22RX8A, RA5P16 and RA6P16
+
+The Xilinx ABEL-6 Version 6.2 device support list (January 1996) includes
+F30K12, F529, P22RX8A, RA5P16 and RA6P16. This establishes that these
+mnemonics were recognized by that ABEL release, but it does not establish
+CUPL 3.2 support, a manufacturer ordering code, or a fuse-map match to the
+CUPL 3.2 rows. The P22RX8 entry in the CUPL list is specifically
+p22rx8lcc (82 product terms / 3,616 fuses), while the ABEL list names
+P22RX8A; the package and suffix difference must not be assumed equivalent.
+The ABEL list does not contain evidence for the CUPL F22V8Z/F22V8ZD/F22V8ZS
+mnemonics or for PC508. These rows remain blank. Source: [Xilinx ABEL-6
+Version 6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+
 ### P29MA16 and EP1200 architecture cross-check
 
 The Lattice PALCE29MA16H-25 manufacturer datasheet documents 178 total
