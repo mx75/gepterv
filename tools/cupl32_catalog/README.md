@@ -329,3 +329,19 @@ ordering codes, package variants, or exact correspondence to the CUPL 3.2
 Accordingly, both catalogue ordering-code fields remain blank.
 
 Source: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf).
+
+### PC508 identifier ambiguity and ABEL P508 lead
+
+The exact CUPL 3.2 mnemonic `pc508` (8 product terms / 256 fuses) remains
+unresolved. Searches for the bare identifier PC508 are dominated by the
+unrelated Burr-Brown/Texas Instruments MPC508 analog multiplexer and do not
+identify a programmable-logic manufacturer part. The Xilinx ABEL-6 V6.2
+support list contains a distinct entry `P508`, without the leading C; this
+is not sufficient evidence that ABEL P508 and CUPL pc508 refer to the same
+silicon or fuse map. No ordering code is assigned. The same ABEL list
+recognizes RA5P16 and RA6P16, but that is only cross-tool mnemonic evidence;
+it does not supply a manufacturer ordering code or establish JEDEC-map
+compatibility for the CUPL 512- and 1,024-fuse bipolar PROM targets.
+
+Sources: [Xilinx ABEL-6 V6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
+[PC508 search results showing the unrelated MPC508 analog multiplexer](https://www.datasheetarchive.com/?q=pc508).
