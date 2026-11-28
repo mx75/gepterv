@@ -175,7 +175,7 @@ PLD,plx448,98,5116,
 PAL,p22ip6,72,3294,PAL22IP6-25PC;PAL22IP6-25DC
 EPLD,v750,171,14394,
 PAL,p14r21,86,3137,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f100,48,1928,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f100,48,1928,PLS100N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f103,9,297,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f105,48,3553,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f405,64,5410,
