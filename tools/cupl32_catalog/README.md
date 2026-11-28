@@ -816,6 +816,16 @@ that conflicts with the manufacturer's package nomenclature and the
 manufacturer's 24-pin datasheet context; the third-party package label is
 not adopted. No manufacturer-valid PAL10H20P8 FN/NL ordering combination
 or 28-pin LCC version has been established.
+The 1988 AMD/MMI handbook's package legend distinguishes MMI `NL`
+(PLCC converted from a 24-pin DIP), AMD `FN` (PLCC), and `L` (LCC);
+it does not make these interchangeable with the `NS` skinny-DIP code.
+The same handbook's ECL architecture table and programmer reference
+identify PAL10H20P8, while the 1990 AMD device menu lists the ECL
+PAL10H20EG8 and PAL10H20EV8 variants but not PAL10H20P8. This later
+catalog omission is not proof of discontinuation or nonexistence, but it
+provides no support for a 28-pin package variant. The 28-pin
+`p1020p8lcc` target therefore remains without a substantiated physical
+part candidate.
 
 This substantially strengthens the identification of `p1020p8` as a
 PAL10H20P8 candidate, and `PAL10H20P8NSSTD` is the exact 24-pin ordering
