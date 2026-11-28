@@ -257,7 +257,16 @@ and [Super-EX programmer device list, 15 October 1990, AMD PAL16P8A/PAL16RPxA en
 
 The AMD/MMI 1988 PAL Device Data Book documents PAL20RS10, PAL20RS8, and
 PAL20RS4 as registered devices with product-term steering (Data Book
-pp. 5-103; product overview pp. 1-13 to 1-14). The original MMI 20/24-pin
+pp. 5-103; product overview pp. 1-13 to 1-14).
+The manufacturer PAL20RS10-series data sheet separately describes the
+20S10/20RS10/20RS8/20RS4 family, states that product-term steering allows
+up to 16 product terms per output, and identifies programmable polarity as
+a feature. Its family table distinguishes the combinatorial and registered
+output counts (10/0, 0/10, 2/8, and 6/4 respectively) while retaining 20
+array inputs and 10 total outputs. This confirms the functional reason the
+RS parts cannot be treated as ordinary PAL20R8 devices. It still does not
+publish a JEDEC QF total or the complete fuse-coordinate numbering, so it
+cannot validate CUPL's 2,688/2,696/2,692-fuse totals by itself. The original MMI 20/24-pin
 PAL/HAL data book independently lists all three as 24 (28)-pin devices,
 with package options N, J, W, (L), and (NL). Its ordering-information legend
 defines L as Leadless Chip Carrier and NL as Plastic Leadless Chip Carrier.
@@ -374,14 +383,7 @@ PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
-Sources: [1985 MMI LSI Data Book, 6th edition, ordering information and
-20/24-pin PAL/HAL product table, pp. 1-3 to 1-4 and 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
-[MMI 20/24-Pin PAL/HAL data sheet, package and product tables](https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf),
-[AMD/MMI 1988 PAL Device Data Book, PAL20RS product overview and programmer-reference tables, pp. 1-13 to 1-14, 3-93 to 3-95](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
-[PALASM 2 July 1987 programmer notes](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf),
-[PAL20RS4 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs4),
-and [PAL20RS8 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs8).
-
+Sources: [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), and [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
 ### 28-pin LCC/PLCC ordering-code cross-check
 
 The 28-pin package rows were checked against manufacturer ordering conventions
