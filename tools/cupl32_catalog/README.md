@@ -425,3 +425,30 @@ and PAL18L4 PLCC pin conversion, pp. 1-7 and 2-53](https://www.bitsavers.org/com
 [National Semiconductor PAL18L4VM datasheet index, listing PAL18L4VM and
 PAL18L4AVM](https://www.alldatasheet.com/view.jsp?Searchword=PAL18L4VM&sField=4),
 [MAME jedutil device fuse-count reference](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
+
+### Small-PAL LCC targets: package evidence versus fuse-count mismatch
+
+The National Semiconductor 1990 PLD Data Book contains explicit 28-lead
+PCC/PLCC pin-conversion diagrams for PAL12L10, PAL14L8, PAL16L6 and PAL18L4
+(pp. 2-53). Programmer databases independently list PAL12L10, PAL14L8 and
+PAL16L6 in PLCC28 packages; a separate device-list reference also lists
+PAL20L2 in PLCC28. This confirms that these package variants existed, but
+not that every suffix or manufacturer's order code can be transferred to a
+CUPL 3.2 row.
+
+The fuse-count cross-check is especially important. MAME's jedutil device
+reference lists standard small-PAL fuse counts as QF480 (PAL12L10), QF560
+(PAL14L8), QF640 (PAL16L6 and PAL20L2), and QF720 (PAL18L4). CUPL 3.2's
+0.LST gives the LCC targets p12p10lcc = 490, p14p8lcc = 568, p16p6lcc =
+646, and p20p2lcc = 642. These are not exact QF matches; the differences
+(+10, +8, +6, +2) mean that the package diagrams and programmer PLCC entries
+alone cannot certify a direct fusemap match. The PAL18L4 comparison is an
+exact QF720 match, which is why its separately documented National PLCC
+ordering codes were treated differently. No new codes are assigned to the
+four rows in this review.
+
+Sources: [National Semiconductor 1990 PLD Data Book, 24-pin Small PAL
+family PLCC pin conversion, p. 2-53](https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[Minato MODEL 1883 AMD/MMI programmer device list](https://www.minatoat.co.jp/dpexralist/2024/1121/M1883dev/M1883dev/amd_mmi_dev.htm),
+[Quasar Plus programmer device support list](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf),
+[MAME jedutil known device fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
