@@ -205,6 +205,19 @@ the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
 2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
 MMI's PAL16P8A/RPxA parts by name similarity.
 
+The MMI data sheet does, however, provide a plausible architectural
+accounting for the larger 2,072-fuse total: the visible matrix is 32 × 64
+(2,048 crosspoints), while the same family provides user-programmable input
+polarity through complementary input-buffer outputs and programmable
+polarity on each output. Sixteen input-polarity controls plus eight
+output-polarity controls would add 24 configuration fuses:
+2,048 + 16 + 8 = 2,072. This is consistent with the CUPL total and explains
+why the older 2,056-fuse PAL entries need not describe the A-family
+implementation. It remains an architectural fuse-count inference, not a
+published fuse-coordinate map or explicit manufacturer QF declaration;
+the exact placement/order of those 24 controls is still unverified.
+
+
 An independent October 1990 Super-EX programmer device list identifies
 AMD as the maker and lists PAL16P8A, PAL16RP8A, PAL16RP6A, and PAL16RP4A
 with programmer type codes 720014 through 720017. This independently
