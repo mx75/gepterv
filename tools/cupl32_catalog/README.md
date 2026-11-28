@@ -1607,3 +1607,31 @@ Sources: [Xilinx, *ABEL User Guide*, supported-device types appendix,
 F529 row (implied clock pins 19 and 1; BUF/INV output types)](https://manualzilla.com/doc/6865783/xilinx-abel-user-guide),
 [Xilinx ABEL-6 Version 6.2 device support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### F22V8Z family follow-up: similarly named 18V8Z and 22V10Z parts do not match
+
+The unresolved CUPL targets `f22v8z`, `f22v8zd`, and `f22v8zs
+`are 24-pin models with 72 product terms; the first two have 3,281
+fuses and the last has 3,287. A targeted search for the exact `22V8Z`
+identifier did not locate a manufacturer datasheet, orderable part
+number, JEDEC QF declaration, or fuse-coordinate map for that name.
+
+Two tempting near-name matches are demonstrably different devices.
+Philips' primary PLC18V8Z product specification describes a 20-pin
+universal PAL with 74 AND gates/product terms, not a 24-pin, 72-term
+part. AMD's PALCE22V10Z family datasheet describes a 24-pin device with
+22 array inputs and 10 outputs; its device designation and architecture
+are not evidence for a hypothetical 22V8Z. The suffix-like `Z` alone
+cannot establish equivalence, and neither candidate supplies the
+3,281/3,287-fuse mapping required by CUPL.
+
+No order code is assigned to the three F22V8Z CUPL targets. CSV remains
+unchanged; a manufacturer document or exact JEDEC/fusemap match is still
+required.
+
+Sources: [Philips, *PLC18V8Z Zero standby power CMOS versatile PAL
+devices*, product specification (20-pin, 74 product terms)](https://www.alldatasheetde.com/html-pdf/18661/PHILIPS/PLC18V8ZIA/503/2/PLC18V8ZIA.html),
+[AMD, *PALCE22V10Z Family* datasheet (24-pin, 22-input/10-output
+family)](https://www.elektronikjk.com/elementy_czynne/IC/PALCE16V8.pdf),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
