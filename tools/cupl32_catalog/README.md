@@ -962,3 +962,27 @@ nomenclature](https://deramp.com/downloads/mfe_archive/050-Component%20Specifica
 [programmer software readme, PALP4 support list](https://studylib.net/doc/8999394/tup4001-readme01),
 [Philips device-search listing, PLC22V8Z DIP(24)](https://device-search.up.railway.app/ms?mfr=Philips+Semiconductors),
 [HILO ALL-07 device list, Philips PLC22V8Z](https://atari.myftp.org/narzedzia/all_07/devlist_dip32-40-48-v9-23.pdf).
+
+
+### PAL22RX8A / p22rx8lcc: manufacturer device confirmed, LCC mapping unresolved
+
+The 1988 AMD/MMI PAL Device Handbook identifies PAL22RX8A as a 24-pin
+registered PAL with eight configurable I/O macrocells, register bypass,
+dedicated asynchronous reset and preset product terms, and a
+product-term-controlled XOR gate. Its device overview specifies 22 inputs,
+eight outputs, eight flip-flops, and one to eight product terms per output.
+This is a strong architectural match for the CUPL `p22rx8` family name and
+its 82-product-term target, but the handbook's PAL22RX8A datasheet is for a
+24-pin device, whereas CUPL `p22rx8lcc` is a distinct 28-pin target.
+
+The 1988 handbook does not establish a 28-pin PLCC ordering configuration
+or provide a QF/fuse-coordinate declaration that can be compared with the
+CUPL 3.2 target (82 product terms / 3,616 fuses). Distributor-style part
+listings show PAL22RX8ACNS and PAL22RX8ACJS, but that alone does not establish
+which package each suffix denotes or a compatible 28-pin LCC fuse map.
+Therefore no code has been assigned to `p22rx8lcc`; the ABEL P22RX8A lead
+remains a lead only, not CUPL 3.2 compatibility proof.
+
+Sources: [AMD/MMI, 1988 PAL Device Handbook, product overview and PAL22RX8A
+architecture](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf),
+[PAL22RX8ACNS / PAL22RX8ACJS part-number listing](https://www.nacelle.co.jp/mitsukaru/partslist8857.html).
