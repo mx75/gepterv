@@ -652,10 +652,15 @@ closer architectural match for CUPL p1020p8 (24 pins, 32 product terms /
 corresponding 28-pin CUPL p1020p8lcc row may be a package variant, but no
 manufacturer LCC ordering code or package conversion was established.
 
-The available PAL10H20P8 data-sheet index exposes the ordering string
-PAL10H20P8 NS STD, but the reviewed material does not unambiguously tie
-that exact suffix string to the CUPL target's 1,352-fuse map. Nor was an
-independent QF total or fuse-coordinate map for PAL10H20P8 found. The
+The AMD/MMI 1988 PAL Device Data Book identifies PAL10H20P8 as the
+combinatorial ECL PAL architecture (20 logic inputs including feedback,
+eight outputs, no flip-flops, programmable output polarity) and lists it
+as a PALASM 2-supported device. Its ordering-information field gives
+PAL10H20P8 NS STD; the programmer reference guide also lists PAL10H20P8
+for supported programmers. This establishes a concrete manufacturer
+ordering string and software/programmer ecosystem, but the reviewed sources
+do not establish that its fuse map is the CUPL p1020p8 1,352-fuse map.
+No independent QF total or fuse-coordinate map for PAL10H20P8 was found. The
 architectural and pin-count evidence is therefore recorded as a strong
 candidate, not as fusemap proof; both CUPL ordering-code fields remain
 blank. The National 1993 ECL PAL10/10016P8 remains a distinct, non-matching
