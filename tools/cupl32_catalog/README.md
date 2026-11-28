@@ -694,26 +694,36 @@ fusemap evidence remains absent, so all three ordering-code fields stay blank.
 Sources: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf),
 [CUPL Reference, §2.1, p. 74](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
 
-### PC508 identifier ambiguity and ABEL P508 lead
+### PC508 / Intel 85C508 candidate: device identity strengthened, fuse map unresolved
 
-The exact CUPL 3.2 mnemonic `pc508` (8 product terms / 256 fuses) remains
-unresolved. A 1991 Data I/O wall chart identifies Intel 85C508 as an MPLD
-in both 28-pin DIP and PLCC packages and lists the device file P508 with
-ABEL 3.2 support. This is a credible candidate behind the ABEL P508 entry,
-and its 28-pin packaging is compatible with the general scale of the CUPL
-target, but the chart does not provide fuse count or architecture details.
-It therefore cannot establish that Intel 85C508 is the CUPL pc508 target or
-that its JEDEC map is the same. Searches for the bare identifier PC508 are dominated by the
-unrelated Burr-Brown/Texas Instruments MPC508 analog multiplexer and do not
-identify a programmable-logic manufacturer part. The Xilinx ABEL-6 V6.2
-support list contains a distinct entry `P508`, without the leading C; this
-is not sufficient evidence that ABEL P508 and CUPL pc508 refer to the same
-silicon or fuse map. No ordering code is assigned. The same ABEL list
-recognizes RA5P16 and RA6P16, but that is only cross-tool mnemonic evidence;
-it does not supply a manufacturer ordering code or establish JEDEC-map
-compatibility for the CUPL 512- and 1,024-fuse bipolar PROM targets.
+The CUPL 3.2 mnemonic `pc508` is listed as an 8-product-term / 256-fuse,
+28-pin target. The Intel 1989 *Microcomputer Programmable Logic Handbook*
+contains a primary Intel data-sheet entry titled “85C508, Fast 1-Micron
+CHMOS EPLD” (section 3-38), establishing that 85C508 is a real Intel
+programmable-logic product rather than an unrelated analog part. The same
+handbook places it in the advanced-architecture EPLD chapter. A contemporary
+Data I/O wall chart independently identifies Intel 85C508 as an MPLD in
+both 28-pin DIP and PLCC packages and lists the device file P508 with
+ABEL 3.2 support. These sources make Intel 85C508 the strongest identified
+candidate behind the CUPL `pc508` mnemonic.
 
-Sources: [Xilinx ABEL-6 V6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
+A datasheet-index transcription describes the 85C508 as a programmable
+address decoder/latch with 16 dedicated inputs, eight latched outputs and
+one global latch-enable input. That architecture is suggestive but does not
+match the CUPL library's terse “8 product terms” field in any demonstrated
+way; the handbook's searchable text does not expose a QF declaration or
+the fuse-coordinate map. Therefore the matching device identity and JEDEC
+map are not yet proven, and no Intel ordering code is assigned. The bare
+identifier PC508 also collides with the unrelated Burr-Brown/Texas
+Instruments MPC508 analog multiplexer; that part is excluded. The Xilinx
+ABEL-6 V6.2 support list's distinct `P508` entry, without the leading C,
+is consistent with the Data I/O P508 device-file name but is not independent
+proof of CUPL JEDEC compatibility.
+
+Sources: [Intel 1989 Microcomputer Programmable Logic Handbook, 85C508 data-sheet entry](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf),
+[1991 Data I/O wall chart, Intel 85C508 / P508 programmer support](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf),
+[85C508 datasheet index and architectural summary](https://www.datasheetarchive.com/?q=intel+85c508),
+[Xilinx ABEL-6 V6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
 [PC508 search results showing the unrelated MPC508 analog multiplexer](https://www.datasheetarchive.com/?q=pc508).
 
 ### PAL22RX8 and PALCE29MA16 LCC cross-check
