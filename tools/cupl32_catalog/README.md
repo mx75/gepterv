@@ -1588,3 +1588,22 @@ Sources: [Intel, 1989 *Microcomputer Programmable Logic Handbook*,
 contents and alphanumeric index, section 3-38](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf),
 [Datasheet Archive Intel 85C508 index transcription](https://www.datasheetarchive.com/?q=intel+85c508),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### F529 follow-up: ABEL User Guide exposes implied clocks and output types, not silicon identity
+
+A direct cross-check of the Xilinx ABEL User Guide's supported-device
+appendix confirms that F529 is not merely a name in the 1996 device kit:
+the language reference assigns it implied clock pins 19 and 1 and lists
+BUF and INV as supported output ISTYPEs. This is additional evidence that
+F529 was a defined ABEL device model with pin-sensitive sequential/output
+semantics. It still supplies no manufacturer attribution, package/pinout
+drawing, QP/QF JEDEC declaration, or fuse-coordinate map. In particular,
+the two implied clock pins cannot by themselves be used to infer the
+physical package or equate the model to CUPL's 20-pin / 8-product-term /
+128-fuse `f529` target. No order code is assigned; CSV remains unchanged.
+
+Sources: [Xilinx, *ABEL User Guide*, supported-device types appendix,
+F529 row (implied clock pins 19 and 1; BUF/INV output types)](https://manualzilla.com/doc/6865783/xilinx-abel-user-guide),
+[Xilinx ABEL-6 Version 6.2 device support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
