@@ -184,15 +184,23 @@ separate 188 / 10,460 map and remains unresolved.
 
 The Altera EP1200 is a closer architectural lead: the 1986 Altera patent
 specifies 236 product terms, 28 sum terms, 28 flip-flops, and 56 feedback
-lines, matching the CUPL ep1200 row's 236 product terms. A commercial
-EP1200-ES code is documented by a secondary surplus listing, and third-party
-programmer lists also recognize EP1200. However, the reviewed sources do
-not provide an EP1200 manufacturer ordering table or a direct match to the
-CUPL row's 15,146-fuse map. Therefore no EP1200 ordering code is entered
-until that fusemap and exact ordering suffix are verified.
+lines, matching the CUPL ep1200 row's 236 product terms. A contemporaneous
+1985 article by Altera's director of applications describes the EP1200 as a
+CMOS EPROM-based EPLD, with an erasable EPROM array, local and global
+feedback, buried registers, and programmable clocks. This is an important
+terminology distinction: the CUPL 0.LST field called "Fuses" is a compiler
+map-size count here, not evidence that the physical EP1200 array uses
+fusible links. Neither source establishes a direct match to the CUPL row's
+15,146-bit map. A commercial EP1200-ES code is documented by a secondary
+surplus listing, and third-party programmer lists also recognize EP1200.
+However, the reviewed sources do not provide an EP1200 manufacturer
+ordering table or a direct match to the CUPL map. Therefore no EP1200
+ordering code is entered until that map and exact ordering suffix are
+verified.
 
 Sources: [Lattice PALCE29MA16H-25 datasheet, pp. 2-349–2-351](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
 [Altera EP1200 patent US4609986A](https://patents.google.com/patent/US4609986A/en),
+[Altera applications article, "Erasable Programmable Logic Devices Simplify Logic Design", Digital Design, August 1985, pp. 45–50](https://bitsavers.trailing-edge.com/magazines/Digital_Design/Digital_Design_V15_N08_198508.pdf),
 [EP1200-ES commercial listing](https://www.electronicsurplus.com/altera-ep1200-es-programmable-logic-device-pulls-clean).
 
 ### PAL16P8A / PAL16RPxA programmable-polarity family review
