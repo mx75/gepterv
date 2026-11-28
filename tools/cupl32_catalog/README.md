@@ -205,6 +205,17 @@ the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
 2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
 MMI's PAL16P8A/RPxA parts by name similarity.
 
+The January 1988 manufacturer sheet is more explicit about the added
+programmability than the abbreviated logic diagram: it states that the
+input buffers provide complementary outputs for user-programmable input
+signal polarity, that each output has programmable polarity, and that each
+output has a programmable three-state control. It also explicitly calls out
+a polarity fuse and a security fuse. For combinatorial outputs, a product
+term controls the three-state buffer. These statements confirm that the A
+family contains programmable functions beyond the bare 32 × 64 matrix, but
+they still do not enumerate the corresponding JEDEC fuse positions or
+establish whether the security fuse is counted in QF.
+
 The MMI data sheet provides a plausible architectural explanation for
 why the A-family may have a larger fuse count: it documents a 32 × 64
 (2,048-crosspoint) matrix, user-programmable input polarity through
