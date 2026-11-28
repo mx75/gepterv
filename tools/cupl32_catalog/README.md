@@ -290,7 +290,16 @@ software 3.5 (p. 3-94), Stag ZL30/ZM2200 (p. 3-95), and Structured Design
 SD20/24 (p. 3-95). This is broad, explicit contemporary support across
 independent programmer vendors, not merely generic compatibility. These
 tables give programmer/software support information, not JEDEC QF totals
-or fuse coordinates. The MAME `jedutil` reference's known-device
+or fuse coordinates. Do not transfer fuse counts or package combinations from the similarly named
+standard PAL20R family to PAL20RS. For example, the AMD/MMI PAL20R8 data
+sheet gives a separate valid-combinations table for PAL20R8 (including
+CNS/CFN/CJS variants), while the PALASM 2 documentation explicitly treats
+PAL20RS4/8/10 as product-term-sharing devices with two additional sharing
+fuse columns. MAME's known-device table lists standard PAL20R8 as QF2560
+but has no PAL20RS entry; that QF2560 value is therefore not evidence for
+any PAL20RS variant.
+
+The MAME `jedutil` reference's known-device
 list includes several related PAL families but no PAL20RS entry. That
 omission is only a limit of this secondary reference, not proof that no
 PAL20RS fusemap exists. In the reviewed primary material, no JEDEC QF total
