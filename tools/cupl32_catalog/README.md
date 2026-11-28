@@ -41,7 +41,7 @@ The validator checks:
 - unique CUPL mnemonics;
 - integer `pterms` and `fuses` values;
 - exact coverage of physical mnemonics in `0.LST` (excluding its
-  `VIRTUAL` pseudo-device);
+  `VIRTUAL` and `pld9000` pseudo-targets);
 - exact `pterms`/`fuses` agreement with `0.LST`;
 - empty or repeated entries within a semicolon-separated code list.
 
@@ -61,18 +61,18 @@ CUPL 3.2 mnemonic or ordering suffix.
 ## Audit snapshot — 2026-11-28
 
 The catalogue snapshot currently contains:
-- 324 data rows and 324 unique CUPL mnemonics;
-- 34 rows with an intentionally empty ordering-code field;
+- 323 data rows and 323 unique physical CUPL mnemonics;
+- 33 rows with an intentionally empty ordering-code field;
 - 1,384 nonempty ordering-code entries and 1,185 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 93 distinct ordering-code strings shared across more than one mnemonic;
 - 0 shared-code strings span different pterms/fuses pairs.
 
-The bundled `0.LST` contains 325 physical device records but 324 unique
-mnemonics because `p1016et6` occurs twice with identical metadata. The
-catalogue contains that mnemonic once. The `VIRTUAL` entry is not a physical
-device and is excluded.
+The bundled `0.LST` contains 325 device records, including the duplicate `p1016et6` entry and two
+nonphysical generic targets (`VIRTUAL` and `pld9000`). After excluding those
+two pseudo-targets, 323 unique physical mnemonics remain. The catalogue
+contains each physical mnemonic once.
 
 ### Unresolved ordering-code rows
 
@@ -84,7 +84,7 @@ been established yet:
 `p20rsp4`, `p20rsp6`, `p20rsp8`, `p16p8v`, `p16rp4v`,
 `p16rp6v`, `p16rp8v`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
-`f502`, `ep1200`, `pld9000`, `ra5p16`, `ra6p16`,
+`f502`, `ep1200`, `ra5p16`, `ra6p16`,
 `p1020p8lcc`, `p12p10lcc`, `p14p8lcc`, `p16p6lcc`,
 `p18p4lcc`, `p20p2lcc`, `p20rsp4lcc`, `p20rsp6lcc`,
 `p20rsp8lcc`, `p22rx8lcc`, `p29ma16lcc`, `p18l4mlcc`,
@@ -92,6 +92,15 @@ been established yet:
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+### Generic PLD9000 target exclusion
+
+The `pld9000` entry in `0.LST` is a generic software target, not a physical
+programmable-logic part with a manufacturer ordering code. A 1997 historical
+CUPL discussion describes PLD9000 as the name used by an early CUPL version
+for its generic virtual target, later called `VIRTUAL`. It is therefore
+excluded from this physical-device catalogue alongside `VIRTUAL`. Source:
+[comp.arch.fpga, 27 March 1997](https://www.fpga-faq.org/archives/05925.html).
 
 ### TI IMPACT polarity-select PAL ordering codes
 
