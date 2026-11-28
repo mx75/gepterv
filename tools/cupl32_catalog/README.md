@@ -198,7 +198,17 @@ The manufacturer logic diagrams show a 32-column by 64-row programmable
 matrix. This is consistent with the 64 product terms in the CUPL 3.2 rows
 p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which has 2,072 fuses.
 However, the matrix dimensions alone do not establish the total fuse count
-or fuse-coordinate layout. The independent MAME jedutil reference lists
+or fuse-coordinate layout. The 1987 MMI PALASM 2 User Documentation provides a concrete JEDEC
+example for the un-suffixed PAL16RP4. Its final data record begins at
+address 2048 and contains eight fuse bits, establishing a 2,056-position
+JEDEC stream for that particular PAL16RP4 example. This agrees with the
+independent MAME jedutil QF2056 entry for un-suffixed PAL16RP4. Crucially,
+the PALASM example is named PAL16RP4, not PAL16RP4A, and is not the CUPL
+p16rp4v target. It therefore demonstrates the exact danger of transferring
+a fuse count across similar device names; it does not resolve the A-family
+map.
+
+The independent MAME jedutil reference lists
 the un-suffixed PAL16P8 and PAL16RP4/RP6/RP8 devices as QF2056, while it
 lists the distinct EPL16P8 as QF2072. This 16-fuse difference is material:
 the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
@@ -249,7 +259,7 @@ the exact correspondence to the CUPL 3.2 maps.
 
 Sources: [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
-[CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
+[MMI PALASM 2 User Documentation, July 1987, PAL16RP4 fuseplot and JEDEC example, pp. 4-12–4-22](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87), [CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
 [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
 and [Super-EX programmer device list, 15 October 1990, AMD PAL16P8A/PAL16RPxA entries](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf).
 
