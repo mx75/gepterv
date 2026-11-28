@@ -363,7 +363,7 @@ found to verify the assumed 40-column array, the exact control allocation,
 or the output-control interpretation. It is not sufficient by itself to
 assign ordering codes or declare a fusemap match.
 
- The sixth-edition MMI LSI Data Book (1985, pp. 5-16 to 5-17)
+The sixth-edition MMI LSI Data Book (1985, pp. 5-16 to 5-17)
 describes the sharing mechanism in more detail. Its basic configuration
 is sixteen product terms shared between a pair of output cells. Sharing
 is exclusive: each term can be routed to either member of the pair, but
@@ -383,7 +383,7 @@ PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
-Sources: [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), and [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+Sources: [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf), and [MMI PALASM 2 User Documentation, July 1987, sharing-fuse description](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
 ### 28-pin LCC/PLCC ordering-code cross-check
 
 The 28-pin package rows were checked against manufacturer ordering conventions
