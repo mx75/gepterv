@@ -216,6 +216,19 @@ family contains programmable functions beyond the bare 32 × 64 matrix, but
 they still do not enumerate the corresponding JEDEC fuse positions or
 establish whether the security fuse is counted in QF.
 
+The manufacturer's January 1988 PAL16RP8A-series sheet provides a more
+precise feature breakdown (pp. 5-17–5-25). It explicitly states that every
+output has programmable polarity, the input buffers provide complementary
+signals for programmable input polarity, and every output has a programmable
+three-state control. The combinatorial output's three-state control is
+implemented by a product term. The logic diagrams show a 32-column ×
+64-row array and eight output sections. These facts make the 2,048
+crosspoints and the additional polarity controls visible in the actual
+manufacturer diagrams, but the sheet still does not number or total the
+extra fuse positions. In particular, its mention of a security fuse means
+that a simple arithmetic sum must not silently assume which controls are
+included in QF.
+
 The MMI data sheet provides a plausible architectural explanation for
 why the A-family may have a larger fuse count: it documents a 32 × 64
 (2,048-crosspoint) matrix, user-programmable input polarity through
@@ -247,7 +260,7 @@ rows yet. The missing direct evidence is a manufacturer fuse-coordinate
 map (or an independently verified total-fuse specification) establishing
 the exact correspondence to the CUPL 3.2 maps.
 
-Sources: [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+Sources: [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
 [CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
 [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
@@ -266,7 +279,18 @@ output counts (10/0, 0/10, 2/8, and 6/4 respectively) while retaining 20
 array inputs and 10 total outputs. This confirms the functional reason the
 RS parts cannot be treated as ordinary PAL20R8 devices. It still does not
 publish a JEDEC QF total or the complete fuse-coordinate numbering, so it
-cannot validate CUPL's 2,688/2,696/2,692-fuse totals by itself. The original MMI 20/24-pin
+cannot validate CUPL's 2,688/2,696/2,692-fuse totals by itself.
+The 1986 MMI data-sheet scan indexed by Datasheet Archive independently
+repeats the 20S10/20RS10/20RS8/20RS4 output split and specifies 0–16 terms
+per output. CUPL's library, however, reports 64 pterms for each of p20rsp4,
+p20rsp6, and p20rsp8. The fact that all three CUPL targets retain 64 while
+the registered-output counts differ means that the handbook's per-output
+maximum cannot simply be multiplied by the number of outputs to infer the
+CUPL pterm field. The 1985 MMI handbook's pairwise steering description
+also needs to be reconciled with this total-64 CUPL representation. This is
+an additional architecture-to-library question, not evidence that the CUPL
+metadata is wrong; it reinforces the decision not to assign codes without
+a matching fuse-coordinate map. The original MMI 20/24-pin
 PAL/HAL data book independently lists all three as 24 (28)-pin devices,
 with package options N, J, W, (L), and (NL). Its ordering-information legend
 defines L as Leadless Chip Carrier and NL as Plastic Leadless Chip Carrier.
@@ -383,7 +407,7 @@ PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
-Sources: [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf), and [MMI PALASM 2 User Documentation, July 1987, sharing-fuse description](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+Sources: [MMI 1986 PAL20RS10 Series data-sheet scan, indexed OCR and 4-page scan listing](https://www.datasheetarchive.com/?q=pal20rs10), [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf), and [MMI PALASM 2 User Documentation, July 1987, sharing-fuse description](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
 ### 28-pin LCC/PLCC ordering-code cross-check
 
 The 28-pin package rows were checked against manufacturer ordering conventions
