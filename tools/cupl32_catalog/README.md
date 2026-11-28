@@ -369,3 +369,39 @@ Sources: [AMD/MMI 1988 PAL Device Handbook, product overview and PAL22RX8
 architecture tables](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf),
 [Lattice PALCE29MA16H datasheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
 [programmer-device listing showing PALCE29MA16 LCC-28](https://static.chipdip.ru/lib/030/DOC001030204.pdf).
+
+### P1020P8 and PAL18L4M LCC leads
+
+The CUPL 3.2 targets p1020p8 (24 pins, 32 product terms / 1,352 fuses)
+and p1020p8lcc (28 pins, the same product-term and fuse counts) remain
+unassigned. A National Semiconductor 1990 data book documents a 24-pin
+PAL20P8 polarity device and shows a 28-lead PLCC pin-conversion drawing for
+its 24-pin PAL family. However, the PAL20P8 functional description provides
+seven logic product terms plus a tri-state term per combinatorial output,
+which does not match the CUPL target's 32 total product terms. The same book
+also lists an ECL PAL10/10016P8 family with 32 product terms as a separate
+architecture. Neither name similarity nor the 28-lead package drawing proves
+that either National device has the CUPL 1,352-fuse map. No order code is
+assigned to either CUPL row.
+
+The 1997 Cypress product-line cross-reference confirms that PAL18L4M was a
+commercial MMI/AMD base model and maps it to Cypress PLDC20G10-40M. That
+cross-reference is not a direct CUPL fusemap or package match: CUPL's
+p18l4mlcc target is a 28-pin LCC row (20 product terms / 720 fuses), while
+the legacy PAL18L4 is documented as a 24-pin small PAL. The Cypress PLDC20G10
+is a later replacement/cross-reference device, not proof of the old PAL's
+28-pin LCC ordering variant. Therefore no code is assigned to p18l4mlcc.
+
+The same 1988 AMD/MMI handbook confirms PAL20RS10/8/4 as 24-pin registered
+product-term-steering devices and lists programmer support for all three.
+This supports the family identification but does not establish that the
+CUPL 28-pin LCC targets or the 80-product-term / 3,338-fuse mlcc targets use
+the same commercial fuse maps. Programmer device codes are not fuse counts;
+all these CUPL order-code fields remain blank pending direct fusemap evidence.
+
+Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book
+and Design Guide, pp. 1-16, 2-95–2-101 and ECL PAL data sheets](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[AMD/MMI 1988 PAL Device Data Book, PAL20RS family, pp. 5-103 and programmer
+reference tables](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
+[Cypress 1997 Programmable Logic Data Book, MMI/AMD to Cypress cross-reference,
+p. 1-49](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf).
