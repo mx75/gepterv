@@ -97,6 +97,26 @@ the catalogue look complete.
 
 
 
+
+### CUPL mnemonic semantics and bipolar PROM dimensions
+
+The CUPL Programmer's Reference Guide explains that device mnemonics use a
+family prefix plus an industry-standard part-number suffix. It defines RA
+as bipolar PROM and gives RA10P8 as the example for a 1024 x 8 array (10
+address inputs, 8 data outputs). Applying that documented naming convention
+to the two remaining RA rows, RA5P16 denotes a 32 x 16 array and RA6P16 a
+64 x 16 array; their CUPL fuse counts (512 and 1,024) equal the respective
+array capacities. This confirms the logical memory dimensions, not any
+manufacturer's commercial ordering code or programming algorithm. The rows
+therefore remain blank pending exact manufacturer part and JEDEC-format
+mapping evidence. The same guide defines EP as EPLD, F as the prefix for
+FPLA/FPGA/FPLS/FPSG subfamilies, P as PAL/PLD/PEEL subfamilies, and PLD as
+a pseudo logical device; these prefixes are architecture classifications,
+not manufacturer identifiers.
+
+Source: [Logical Devices, Inc., CUPL Programmers Reference Guide, Simulator
+Reference §2.1, p. 74](https://www.scribd.com/document/264879735/CUPL-Reference).
+
 ### ABEL device-list leads: F529, F30K12, P22RX8A, RA5P16 and RA6P16
 
 The Xilinx ABEL-6 Version 6.2 device support list (January 1996) includes
