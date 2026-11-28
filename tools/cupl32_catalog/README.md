@@ -228,8 +228,15 @@ The unresolved CUPL rows are p20rsp4 (64 product terms / 2688 fuses),
 p20rsp8 (64 / 2696), p20rsp4lcc and p20rsp8lcc (28-pin targets), and
 p20rs10mlcc / p20rs8mlcc (80 / 3338). The documented standard family has
 no PAL20RS6 member, so p20rsp6 (64 / 2692) must not be assigned a code by
-name similarity. The PALASM 2 July 1987 programmer-reference table gives
-PAL20RS4 and PAL20RS8 separate pin codes (2246 and 2244 respectively);
+name similarity. The PALASM 2 July 1987 documentation adds an important architectural
+detail: its fuse-plot checklist explicitly says that PAL20RS4, PAL20RS8,
+and PAL20RS10 have two unlabeled columns of product-term-sharing fuses at
+the right of the plot. These fuses let two outputs exclusively share a
+changeable fraction of the product terms in their bank. Thus a comparison
+must account for the sharing-control fields as well as the main AND-array
+crosspoints; a matching product-term count alone is especially weak
+evidence. The PALASM programmer-reference table also gives PAL20RS4 and
+PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
