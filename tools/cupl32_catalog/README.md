@@ -418,15 +418,23 @@ Data Book documents the early PAL10H8 architecture as 10 inputs, 8 outputs,
 with 64 product-term rows; its ordering format and logic diagram do not
 match the CUPL 24-pin, 32-product-term target either.
 
-A National Semiconductor 1990 data book documents a 24-pin PAL20P8 polarity
-device and shows a 28-lead PLCC pin-conversion drawing for its 24-pin PAL
-family. However, the PAL20P8 functional description provides seven logic
-product terms plus a tri-state term per combinatorial output, which does not
-match the CUPL target's 32 total product terms. The same book also lists an
-ECL PAL10/10016P8 family with 32 product terms as a separate architecture.
-Neither name similarity, pin-count similarity nor the 28-lead package
-drawing proves that either National device has the CUPL 1,352-fuse map.
-No order code is assigned to either CUPL row.
+A National Semiconductor 1990 data book documents a 24-pin PAL20P8
+polarity device and shows a 28-lead PLCC pin-conversion drawing for its
+24-pin PAL family. However, the PAL20P8 functional description provides
+seven logic product terms plus a tri-state term per combinatorial output,
+which does not match the CUPL target's 32 total product terms.
+
+The National 1993 ECL PAL data book provides a more exact architectural
+cross-check for the similarly named PAL10/10016P8. Its logic description
+specifies 16 complementary input pairs, 64 product terms and eight
+programmable-polarity outputs. This is not the CUPL p1020p8 architecture
+(24 pins, 32 product terms / 1,352 fuses). The ECL PAL10/10016P4A variants
+have 32 product terms, but only four outputs, so they are not a match for
+the CUPL P8 target either. The manufacturer's logic diagrams omit fuse
+symbols, and the reviewed material does not provide a QF total or
+coordinate map matching 1,352. The PAL10/10016 names and polarity feature
+therefore remain architectural leads only; no order code is assigned to
+either CUPL p1020p8 row.
 
 The National Semiconductor 1990 data book documents PAL18L4 as a
 24-pin small PAL and supplies its 28-lead PLCC pin conversion, while its
@@ -446,7 +454,8 @@ CUPL 28-pin LCC targets or the 80-product-term / 3,338-fuse mlcc targets use
 the same commercial fuse maps. Programmer device codes are not fuse counts;
 all these CUPL order-code fields remain blank pending direct fusemap evidence.
 
-Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book
+Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book,
+[National Semiconductor 1993 Programmable Logic Devices Databook, ECL PAL10/10016P8 logic array and PAL10/10016P4A description, pp. 2-116 and 2-132](https://bitsavers.trailing-edge.com/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf)
 and Design Guide, pp. 1-16, 2-95–2-101 and ECL PAL data sheets](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
 [AMD/MMI 1988 PAL Device Data Book, PAL20RS family, pp. 5-103 and programmer
 reference tables](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
