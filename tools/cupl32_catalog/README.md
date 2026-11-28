@@ -1373,3 +1373,33 @@ pp. 2-95–2-107](https://www.bitsavers.org/components/national/_dataBooks/1990_
 [MicroSim Application Notes, Figure 39: PAL20RP4B JEDEC example, QF2568](https://hotstreamer.deanostoybox.com/TeslaCoils/Programs/MicroSimAppNotes/appnts.pdf),
 [MMI, 1985 *LSI Databook*, Sixth Edition, 20RS family table, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
+
+#### PAL20RS8MLCC follow-up: primary-source package and architecture evidence
+
+A second pass against the complete 1988 AMD/MMI *PAL Device Data Book*
+confirms that PAL20RS8 is a real 24-pin registered TTL PAL in the
+manufacturer's product overview (registered-device table, printed p. 5-103),
+and provides a dedicated PAL/HAL logic diagram for 20RS8 (printed p. 5-76).
+The same 1988 volume groups PAL20RS10, PAL20RS8, and PAL20RS4 as
+product-term-steering devices. The earlier 1985 MMI catalog's generic
+20RS family entry explicitly allows 24(28)-pin packages N, J, W, (L), and
+(NL), so a 28-pin carrier option for the family is credible; it does not,
+however, specify an orderable PAL20RS8 military MLCC suffix.
+
+The package distinction remains material. MMI's ordering legend uses L for
+a leadless chip carrier and NL for a plastic leadless chip carrier; the
+1988 AMD/MMI package key separately describes NL as the non-JEDEC 28-pin
+PLCC and FN as the JEDEC PLCC. A generic family package option or a
+commercial RS10 CNL listing cannot be transferred to the `p20rs8mlcc`
+row. The CUPL target is 28-pin Rev. 20 / 80 product terms / 3,338 fuses,
+while the manufacturer material located here does not state QF3338 or
+publish a complete JEDEC fuse-coordinate map for the 28-pin RS8 variant.
+No exact PAL20RS8 military MLCC ordering code or matching JEDEC was found.
+Therefore `p20rs8mlcc` remains unresolved and the CSV is unchanged.
+
+Sources: [AMD/MMI, 1988 *PAL Device Data Book*, registered-device overview
+and PAL20RS8 logic diagram, printed pp. 5-103 and 5-76](https://archive.decromancer.ca/bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
+[MMI, 1985 *LSI Databook*, Sixth Edition, 20RS family table and ordering
+legend, pp. 5-18 and 1-3–1-4](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
