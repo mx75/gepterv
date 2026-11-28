@@ -741,3 +741,30 @@ The earlier GAL20V8 emulation aliases are not used as native PAL order codes.
 Sources: [1985 TI TTL Data Book, Volume 3, TIBPAL12P10 and TIBPAL14P8](https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf),
 [1985 TI TTL Data Book, Volume 3, TIBPAL16P6, TIBPAL18P4 and TIBPAL20P2](https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf),
 [CUPL Reference Guide, device mnemonic conventions](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
+
+
+### RA5P16 and RA6P16 bipolar PROM targets
+
+The CUPL 3.2 library lists ra5p16 as a 24-pin, 32-product-term / 512-fuse
+bipolar PROM target and ra6p16 as a 24-pin, 64-product-term / 1,024-fuse
+target. The capacity pattern is consistent with 32 × 16 and 64 × 16
+organizations, respectively, but that interpretation alone does not identify
+a manufacturer or an orderable device.
+
+The reviewed contemporary bipolar PROM catalogs do not provide a matching
+16-bit-wide family. The 1980 MMI generic PROM family covers 32 × 8 and
+larger 4-/8-bit organizations; the 1984 TI TTL data-book PROM index likewise
+lists standard bipolar PROMs in 4- and 8-bit widths, not 16-bit-wide 32- or
+64-word parts. A search result for a 32 × 16 / 512-bit device, GI ER2050,
+identifies it as electrically alterable ROM (EAROM), not a bipolar fusible-link
+PROM, and therefore not a valid match. Similarly, 64 × 16 serial EEPROM
+references are unrelated to the CUPL bipolar PROM targets.
+
+No exact manufacturer part number, QF declaration, or fuse-coordinate map
+matching either CUPL target was established. Both ordering-code fields remain
+blank; neither EAROM nor EEPROM part numbers are used as substitutes.
+
+Sources: [1980 MMI Bipolar LSI Data Book, Generic PROM family](https://manuals.plus/m/5288bc1b490fb26a252120bb5801c4908f23d5e172035b8544d4f4670865e3a2),
+[1984 TI TTL Data Book, Volume 1, PROM functional index](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/ti/_dataBooks/1984_TI_The_TTL_Data_Book_Vol_1.pdf),
+[1977 General Instrument Data Catalog, ER2050/ER2051 electrically alterable ROM](https://www.bitsavers.org/components/gi/_dataBooks/1977_GI_Data_Catalog.pdf),
+[1985 NCR Microelectronics Data Book, NCR 59308 serial EEPROM](https://bitsavers.trailing-edge.com/components/ncr_symbios/1985_NCR_Microlectronics_Data_Book.pdf).
