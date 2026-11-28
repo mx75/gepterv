@@ -428,6 +428,28 @@ these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
 
 Sources: [MMI 1986 PAL20RS10 Series data-sheet scan, indexed OCR and 4-page scan listing](https://www.datasheetarchive.com/?q=pal20rs10), [AMD/MMI 1988 PAL Device Data Book, PAL20RS10 Series, p. 5-103](https://bitsavers.computerhistory.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI PAL20RS10 Series data-sheet scan and indexed text](https://www.datasheetarchive.com/?q=PAL20RS10), [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf), and [MMI PALASM 2 User Documentation, July 1987, sharing-fuse description](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+### PALASM 2 archival disk-image check
+
+The Bitsavers MMI archive contains a PALASM 2.23 software directory with
+three PALASM disk images (DISK1–DISK3) and a fourth, separately labelled
+PLPL disk. The disk labels identify DISK1 as the main program set (MENU,
+PARSE, EXPAND, MINIMIZE, JEDMAN and TREPL2), DISK2 as the XPLOT/SIM/PROASM/
+PROSIM set, and DISK3 as supplementary software. These are useful historical
+software artifacts, but the labels do not identify a PAL Design Examples
+Disk. The July 1987 PALASM 2 manual explicitly distinguishes the Examples
+Disk, where the .PDS design files are located, from the executable disks,
+where the .PDF program files are located (Appendix A, p. A-5). Thus the
+currently indexed PALASM 2.23 disks do not, on the evidence available from
+their labels and directory listing, supply the missing PDS examples or
+their generated JEDEC/fuse plots. The manual's PAL16RP4 example and its
+PAL16RP6/RP8 and PAL20RS examples remain useful research leads, but the
+archived program disks alone do not close any of the unresolved fusemap
+questions. No ordering codes are added on this basis.
+
+Sources: [Bitsavers mirror, MMI PALASM/PLEASM archive directory](https://ftpmirror.your.org/pub/misc/bitsavers/components/mmi/palasm_pleasm/),
+[PALASM 2.23 disk-image directory and disk labels](https://ftpmirror.your.org/pub/misc/bitsavers/components/mmi/palasm_pleasm/program/palasm2_2.23/),
+[MMI PALASM 2 User Documentation, July 1987, Appendix A p. A-5 and Appendix D](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+
 ### 28-pin LCC/PLCC ordering-code cross-check
 
 The 28-pin package rows were checked against manufacturer ordering conventions
