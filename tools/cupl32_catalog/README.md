@@ -365,14 +365,23 @@ Sources: [ABEL-6 Version 6.2 device support list](https://www.scritub.com/limba/
 
 The CUPL User's Guide documents a device-specific `.CA` extension for
 complementary array nodes and explicitly identifies F501 and F502 as devices
-with this capability (User's Guide, §6, p. 85). This is useful architectural
-confirmation that the two CUPL mnemonics describe specialized programmable
-logic devices, but it does not identify their manufacturers, commercial
-ordering codes, package variants, or exact correspondence to the CUPL 3.2
-112-product-term / 15,780-fuse and 144-product-term / 23,464-fuse maps.
-Accordingly, both catalogue ordering-code fields remain blank.
+with this capability (User's Guide, §6, p. 85). The CUPL 3.2 device list gives
+F501 as 52 pins / 112 product terms / 15,780 fuses, F502 as 64 pins /
+144 product terms / 23,464 fuses, and F502LCC as 68 pins with the same
+144 / 23,464 logic-map dimensions. The LCC target's matching fuse count
+establishes only that CUPL uses the same logical map dimensions for the two
+F502 package targets; it does not establish a manufacturer's package
+ordering code or commercial part identity.
 
-Source: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf).
+The CUPL Reference's mnemonic-prefix table makes the identification problem
+more explicit: the prefix F is shared by four distinct device families
+(FPLA, FPGA, FPLS, and FPSG). The F501/F502 names and the documented
+complementary-array feature therefore do not, by themselves, distinguish
+which family implementation or manufacturer part is meant. Exact-part and
+fusemap evidence remains absent, so all three ordering-code fields stay blank.
+
+Sources: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf),
+[CUPL Reference, §2.1, p. 74](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
 
 ### PC508 identifier ambiguity and ABEL P508 lead
 
