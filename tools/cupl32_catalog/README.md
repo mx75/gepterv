@@ -172,29 +172,38 @@ Sources: [Lattice PALCE29MA16H-25 datasheet, pp. 2-349–2-351](https://www.latt
 
 ### PAL16P8A / PAL16RPxA programmable-polarity family review
 
-The MMI 1985/1988 PAL data books identify the 20-pin *16P8, *16RP8,
-*16RP6, and *16RP4 architectures as programmable-polarity devices. Their
-high-speed commercial part identifiers include PAL16P8A, PAL16RP8A,
-PAL16RP6A, and PAL16RP4A; the documented package options include N, J, L,
-and NL. The 1988 data book describes the RP family as registered
-AND-OR arrays with programmable polarity. This is a credible manufacturer
-lead for CUPL rows p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which
-has 64 product terms and 2,072 fuses in the CUPL 3.2 device list.
+The MMI 1985/1988 PAL data books identify the 20-pin PAL16P8A,
+PAL16RP8A, PAL16RP6A, and PAL16RP4A as programmable-polarity devices.
+The 1988 MMI data sheet gives the order-code format and lists the available
+packages: N (plastic DIP), J (ceramic DIP), NL (plastic leaded chip carrier),
+and SG (small-outline gull-wing). Its worked ordering example is
+PAL16RP8ACN; the package table explicitly includes NL, and distributor
+records list exact orderable examples such as PAL16RP8ACNL and
+PAL16RP6ACNL.
 
-However, the available manufacturer selection tables do not state the
-complete fuse count or provide a JEDEC fusemap that can be compared directly
-with those four CUPL 3.2 maps. A later CUPL Programmer's Reference Guide
-contains a sample design using device mnemonic p16rp4 and lists PAL16RP4
-as an allowable target, but that guide is a conversion of the WinCUPL 5.0
-documentation, not proof of CUPL 3.2 support for the distinct p16rp4v
-mnemonic. The plain PAL16RP4 and the programmable-polarity PAL16RP4A must
-not be conflated. Therefore no PAL16P8A/PAL16RPxA ordering code is assigned
-to the four 2,072-fuse CUPL rows yet. The missing direct evidence is the
-manufacturer fusemap (or an independently verified total-fuse specification)
-for the A-series parts, plus a direct correspondence to the CUPL 3.2 maps.
+The manufacturer logic diagrams show a 32-column by 64-row programmable
+matrix for the 16P8A and registered variants. This is consistent with the
+CUPL 3.2 rows p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which has
+64 product terms and 2,072 fuses. The matrix itself accounts for 2,048
+crosspoints; the CUPL total includes 24 further fuse positions. The data
+sheet documents programmable input/output polarity and output-control
+logic, but does not publish a complete fuse-coordinate map or explicitly
+state the 2,072 total. The matrix dimensions and common 2,072 total are
+strong architectural corroboration, but do not alone prove that the
+manufacturer and CUPL fuse numbering/layout are identical.
+
+A later CUPL Programmer's Reference Guide contains a sample design using
+device mnemonic p16rp4 and lists PAL16RP4 as an allowable target, but that
+guide is a conversion of WinCUPL 5.0 documentation, not proof of CUPL 3.2
+support for the distinct p16rp4v mnemonic. The plain PAL16RP4 and the
+programmable-polarity PAL16RP4A must not be conflated. Therefore no
+PAL16P8A/PAL16RPxA ordering code is assigned to the four 2,072-fuse CUPL
+rows yet. The missing direct evidence is a manufacturer fuse-coordinate
+map (or an independently verified total-fuse specification) establishing
+the exact correspondence to the CUPL 3.2 maps.
 
 Sources: [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
-[MMI 1988 PAL16RP8A Series data sheet, p. 5-17](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
+[MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
 [CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
 and [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
 
