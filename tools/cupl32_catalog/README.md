@@ -709,11 +709,15 @@ candidate behind the CUPL `pc508` mnemonic.
 
 A datasheet-index transcription describes the 85C508 as a programmable
 address decoder/latch with 16 dedicated inputs, eight latched outputs and
-one global latch-enable input. That architecture is suggestive but does not
-match the CUPL library's terse “8 product terms” field in any demonstrated
-way; the handbook's searchable text does not expose a QF declaration or
-the fuse-coordinate map. Therefore the matching device identity and JEDEC
-map are not yet proven, and no Intel ordering code is assigned. The bare
+one global latch-enable input. The same index's OCR text exposes the
+28-pin 300-mil speed-grade marking `85C508-7`; this is a useful exact-part
+lead, but the available extract is not a manufacturer ordering table and
+does not establish every suffix/package combination. The architecture is
+suggestive but does not match the CUPL library's terse “8 product terms”
+field in any demonstrated way; the handbook's searchable text does not
+expose a QF declaration or the fuse-coordinate map. Therefore the matching
+device identity and JEDEC map are not yet proven, and no Intel ordering
+code is assigned. The bare
 identifier PC508 also collides with the unrelated Burr-Brown/Texas
 Instruments MPC508 analog multiplexer; that part is excluded. The Xilinx
 ABEL-6 V6.2 support list's distinct `P508` entry, without the leading C,
