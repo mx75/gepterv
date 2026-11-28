@@ -306,7 +306,22 @@ found to verify the assumed 40-column array, the exact control allocation,
 or the output-control interpretation. It is not sufficient by itself to
 assign ordering codes or declare a fusemap match.
 
- The PALASM programmer-reference table also gives PAL20RS4 and
+ The sixth-edition MMI LSI Data Book (1985, pp. 5-16 to 5-17)
+describes the sharing mechanism in more detail. Its basic configuration
+is sixteen product terms shared between a pair of output cells. Sharing
+is exclusive: each term can be routed to either member of the pair, but
+not both. The device's two steering fuses select that destination; blowing
+both disables the term. The manual explicitly describes product-term
+editing by reprogramming an unused term after disabling an existing one.
+The same data book lists PAL20RS10, PAL20RS8, and PAL20RS4 as 24 (28)-pin
+registered devices with product-term sharing (pp. 5-36 and 5-76 to 5-78).
+This primary source makes the pairwise, exclusive steering behavior and
+the existence of the three variants clear. It still does not publish the
+complete fuse-coordinate map or a QF total, and the sixteen-term
+pair-configuration statement must not be conflated with CUPL's reported
+64-product-term field without a full logic/fuse-map reconciliation.
+
+The PALASM programmer-reference table also gives PAL20RS4 and
 PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
