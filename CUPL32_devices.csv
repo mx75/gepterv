@@ -221,7 +221,7 @@ Bipolar PROM,ra5p16,32,512,
 Bipolar PROM,ra6p16,64,1024,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167lcc,48,3361,PLS167AA
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168lcc,48,3553,PLS168AA
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173lcc,42,2178,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173lcc,42,2178,PLS173A
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179lcc,43,2452,PLS179A
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f473lcc,24,1499,PLHS473A
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f506lcc,98,10680,TIBPLS506CFN;TIBPLS506CFK;TIBPLS506MFK
