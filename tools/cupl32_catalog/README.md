@@ -62,8 +62,8 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 23 rows with an intentionally empty ordering-code field;
-- 1,399 nonempty ordering-code entries and 1,195 distinct strings;
+- 27 rows with an intentionally empty ordering-code field;
+- 1,391 nonempty ordering-code entries and 1,187 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 98 distinct ordering-code strings shared across more than one mnemonic;
@@ -80,7 +80,7 @@ The catalogue contains each physical mnemonic once.
 The following 27 rows remain blank because no sufficiently exact code has
 been established yet:
 
-`f529`,
+`f529`, `p16sp8`, `p16rsp4`, `p16rsp6`, `p16rsp8`,
 `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
 `f502`, `ep1200`, `ra5p16`, `ra6p16`,
@@ -128,6 +128,14 @@ programming-map cross-check is strongest for EPL16P8 (explicit QF2072)
 and the RP family (fuse positions through 2071 in the manufacturer's
 JEDEC/fuse documentation). This is a family-specific match, not a
 general equivalence between Ricoh EPLs and MMI PAL16 parts.
+
+This distinction also corrects four earlier catalogue assignments. The same
+Ricoh EPL16P8 and EPL16RPx order codes had previously been attached to
+`p16sp8` (2,168 fuses) and `p16rsp4/6/8` (2,176 / 2,180 / 2,184 fuses).
+Those are not the 2,072-fuse Ricoh models: the fuse-count mismatch is
+decisive, so those four rows have been cleared and remain unresolved.
+The similarly named CUPL mnemonics without the final `v` are distinct
+targets and must not inherit the Ricoh codes by name similarity.
 
 Sources: [Ricoh, 1988 *Electronic Devices Data Book*, CMOS EPL 20B Series,
 pp. 3-3–3-9 and EPL16RP6 JEDEC example, pp. 3-44–3-46](https://ftpmirror.your.org/pub/misc/bitsavers/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf),
