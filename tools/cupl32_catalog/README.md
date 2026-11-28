@@ -812,6 +812,23 @@ blank. The National 1993 ECL PAL10/10016P8 remains a distinct, non-matching
 architecture: its logic description specifies 16 complementary input
 pairs and 64 product terms.
 
+A targeted ordering-record cross-check surfaces the exact AMD string
+`PAL10H20P8NSSTD`. The manufacturer ordering field is printed as
+`PAL10H20P8 NS STD`; a Datasheet Archive index classifies that record as
+a 28-pin plastic skinny DIP. This is not an LCC/PLCC package code. The same
+index's package metadata for related ECL PAL records is inconsistent
+(`PAL10H20GBNSSTD` is described there as a 24-pin plastic skinny DIP),
+so the third-party pin-count label should not override the manufacturer's
+ordering string or package nomenclature. No PAL10H20P8 LCC/PLCC ordering
+variant, QF declaration, or complete fuse-coordinate map was established.
+Thus this adds a concrete skinny-DIP ordering lead for the physical PAL10H20P8
+family, but does not resolve `p1020p8lcc` or justify copying the code into
+either CUPL row.
+
+Sources: [AMD/MMI 1988 PAL Device Handbook, ECL PAL architecture and
+ordering reference](https://bitsavers.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf),
+[Datasheet Archive PAL10H20P8 ordering-record index](https://www.datasheetarchive.com/?q=pal10h).
+
 The National Semiconductor 1990 data book documents PAL18L4 as a
 24-pin small PAL and supplies its 28-lead PLCC pin conversion, while its
 ordering nomenclature defines V as plastic leaded chip carrier and M as
