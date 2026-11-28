@@ -62,8 +62,8 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 33 rows with an intentionally empty ordering-code field;
-- 1,384 nonempty ordering-code entries and 1,185 distinct strings;
+- 32 rows with an intentionally empty ordering-code field;
+- 1,386 nonempty ordering-code entries and 1,187 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 93 distinct ordering-code strings shared across more than one mnemonic;
@@ -77,7 +77,7 @@ The catalogue contains each physical mnemonic once.
 
 ### Unresolved ordering-code rows
 
-The following 33 rows remain blank because no sufficiently exact code has
+The following 32 rows remain blank because no sufficiently exact code has
 been established yet:
 
 `f529`,
@@ -88,7 +88,7 @@ been established yet:
 `f502`, `ep1200`, `ra5p16`, `ra6p16`,
 `p1020p8lcc`, `p12p10lcc`, `p14p8lcc`, `p16p6lcc`,
 `p18p4lcc`, `p20p2lcc`, `p20rsp4lcc`, `p20rsp6lcc`,
-`p20rsp8lcc`, `p22rx8lcc`, `p29ma16lcc`, `p18l4mlcc`,
+`p20rsp8lcc`, `p22rx8lcc`, `p29ma16lcc`,
 `p20rs10mlcc`, `p20rs8mlcc`.
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
@@ -384,13 +384,16 @@ architecture. Neither name similarity nor the 28-lead package drawing proves
 that either National device has the CUPL 1,352-fuse map. No order code is
 assigned to either CUPL row.
 
-The 1997 Cypress product-line cross-reference confirms that PAL18L4M was a
-commercial MMI/AMD base model and maps it to Cypress PLDC20G10-40M. That
-cross-reference is not a direct CUPL fusemap or package match: CUPL's
-p18l4mlcc target is a 28-pin LCC row (20 product terms / 720 fuses), while
-the legacy PAL18L4 is documented as a 24-pin small PAL. The Cypress PLDC20G10
-is a later replacement/cross-reference device, not proof of the old PAL's
-28-pin LCC ordering variant. Therefore no code is assigned to p18l4mlcc.
+The National Semiconductor 1990 data book documents PAL18L4 as a
+24-pin small PAL and supplies its 28-lead PLCC pin conversion, while its
+ordering nomenclature defines V as plastic leaded chip carrier and M as
+military temperature range. The National datasheet index explicitly lists
+PAL18L4VM and PAL18L4AVM. The CUPL p18l4mlcc target is the corresponding
+28-pin PLCC/LCC variant (20 product terms / 720 fuses); the PAL18L4 fuse
+count is independently listed as QF720 in the MAME jedutil device reference.
+The two National ordering codes are therefore assigned to p18l4mlcc. The
+Cypress PLDC20G10-40M entry is retained only as a later cross-reference,
+not as an order code for this CUPL row.
 
 The same 1988 AMD/MMI handbook confirms PAL20RS10/8/4 as 24-pin registered
 product-term-steering devices and lists programmer support for all three.
@@ -405,3 +408,20 @@ and Design Guide, pp. 1-16, 2-95–2-101 and ECL PAL data sheets](https://www.bi
 reference tables](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
 [Cypress 1997 Programmable Logic Data Book, MMI/AMD to Cypress cross-reference,
 p. 1-49](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf).
+
+### PAL18L4 military PLCC ordering codes
+
+The p18l4mlcc row (20 product terms / 720 fuses, 28 pins) is now assigned
+National Semiconductor ordering codes PAL18L4VM and PAL18L4AVM. The 1990
+National PLD data book documents PAL18L4 in the 24-pin small PAL family,
+shows the 28-lead PLCC pin conversion and identifies V as plastic leaded
+chip carrier and M as military temperature range. The National datasheet
+index lists both exact ordering-code strings. The independent MAME jedutil
+reference lists PAL18L4 as QF720, matching the CUPL fuse count. The
+commercial PAL18L4VC/PAL18L4AVC codes remain on the separate p18l4lcc row.
+
+Sources: [National Semiconductor 1990 PLD Data Book, ordering nomenclature
+and PAL18L4 PLCC pin conversion, pp. 1-7 and 2-53](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[National Semiconductor PAL18L4VM datasheet index, listing PAL18L4VM and
+PAL18L4AVM](https://www.alldatasheet.com/view.jsp?Searchword=PAL18L4VM&sField=4),
+[MAME jedutil device fuse-count reference](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
