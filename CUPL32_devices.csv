@@ -1,6 +1,6 @@
 arch,tipus,pterms,fuses,rendelesi kod
 EPLD,ep300,74,2720,
-EPLD,ep320,72,2916,
+EPLD,ep320,72,2916,EP320;EP320-1;EP320-2
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f151,15,564,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f153,42,1842,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f155,43,2108,
