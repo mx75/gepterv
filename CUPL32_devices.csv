@@ -12,7 +12,7 @@ F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f16v8,72,2617,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f16v8s,72,2617,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f16v8d,72,2617,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f9800,45,1830,
-GAL,g16v8,64,2194,
+GAL,g16v8,64,2194,GAL16V8D-5LP;GAL16V8D-5LJ;GAL16V8D-7LP;GAL16V8D-7LJ;GAL16V8D-10LP;GAL16V8D-10LJ
 GAL,g16v8ma,64,2194,
 GAL,g16v8ms,64,2194,
 GAL,g16v8s,64,2194,
