@@ -45,10 +45,12 @@ The validator checks:
 - exact `pterms`/`fuses` agreement with `0.LST`;
 - empty or repeated entries within a semicolon-separated code list.
 
-It also reports shared ordering-code strings across different CUPL mnemonics.
-Those overlaps are audit flags, not automatically errors: CUPL may expose
-multiple mnemonics for the same physical programming architecture. Each
-overlap still requires a deliberate alias/package/fuse-map review.
+It also reports shared ordering-code strings across different CUPL mnemonics,
+and separately flags cases where the same code is attached to different
+pterms/fuses metadata. Equal-metadata overlaps may be intentional aliases;
+different-metadata overlaps are higher-priority review items and must not be
+silently treated as equivalent. Neither category is automatically removed
+from the catalogue by the validator.
 
 **A successful structural validation does not certify manufacturer ordering
 codes.** Those require separate evidence, preferably manufacturer datasheets
@@ -64,9 +66,9 @@ The catalogue snapshot currently contains:
 - 1,373 nonempty ordering-code entries and 1,177 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
-- 98 distinct ordering-code strings shared across more than one mnemonic.
-  These shared-code groups are reported by the validator for manual review;
-  they are not all presumed to be errors.
+- 98 distinct ordering-code strings shared across more than one mnemonic;
+- 9 shared-code strings span different pterms/fuses pairs and are flagged
+  as metadata conflicts for manual review.
 
 The bundled `0.LST` contains 325 physical device records but 324 unique
 mnemonics because `p1016et6` occurs twice with identical metadata. The
@@ -90,3 +92,36 @@ been established yet:
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+### Shared-code metadata conflicts requiring review
+
+The current overlap scan identifies these nine strings as being assigned to
+mnemonics with different CUPL numeric metadata:
+
+| Ordering code | CUPL mnemonic | pterms | fuses |
+|---|---:|---:|---:|
+| EPL16P8BP | p16p8v | 64 | 2072 |
+| EPL16P8BP | p16sp8 | 64 | 2168 |
+| EPL16P8BD | p16p8v | 64 | 2072 |
+| EPL16P8BD | p16sp8 | 64 | 2168 |
+| EPL16RP4BP | p16rp4v | 64 | 2072 |
+| EPL16RP4BP | p16rsp4 | 64 | 2176 |
+| EPL16RP4BD | p16rp4v | 64 | 2072 |
+| EPL16RP4BD | p16rsp4 | 64 | 2176 |
+| EPL16RP6BP | p16rp6v | 64 | 2072 |
+| EPL16RP6BP | p16rsp6 | 64 | 2180 |
+| EPL16RP6BD | p16rp6v | 64 | 2072 |
+| EPL16RP6BD | p16rsp6 | 64 | 2180 |
+| EPL16RP8BP | p16rp8v | 64 | 2072 |
+| EPL16RP8BP | p16rsp8 | 64 | 2184 |
+| EPL16RP8BD | p16rp8v | 64 | 2072 |
+| EPL16RP8BD | p16rsp8 | 64 | 2184 |
+| AmPAL20RP8APC | p20rp8 | 64 | 2568 |
+| AmPAL20RP8APC | p20rp8a | 82 | 3290 |
+
+These are not yet declared errors. They are evidence conflicts between the
+device-library fuse map and the ordering-code assignment. The Ricoh EPL rows
+need their A/B package and programming-mode documentation reconciled against
+the CUPL 0.LST variants; the AMD AmPAL20RP8APC mapping needs an exact match to
+the 64-term versus 82-term CUPL entry. Do not remove or reassign these codes
+until manufacturer ordering and fuse-map evidence resolves the mapping.
