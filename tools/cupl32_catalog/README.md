@@ -195,6 +195,18 @@ those additional 42 architecture/programming bits or provide a complete
 CUPL-to-silicon bit map; the arithmetic is a hypothesis, not proof of an
 exact fusemap match.
 
+The patent does establish that the architecture-selection bits are separate
+EPROM transistors: its abstract says that individual EPROM transistors
+control data sources and destinations, and the detailed description gives
+examples for the feedback mux and output-polarity/invert-control circuit.
+It also specifies six shared output-enable product terms (one for each
+group of four output drivers) and six asynchronous-reset product terms.
+These are architectural details, not a count of the extra 42 map bits:
+the patent does not give a complete inventory or address map for the
+architectural feature-select transistors. In particular, the six OE and
+six reset terms are already among the 236 product terms and must not be
+added a second time to the 15,104 crosspoint estimate.
+
 A contemporaneous 1985 article by Altera's director of applications also
 describes the EP1200 as a CMOS EPROM-based EPLD, with local and global
 feedback, buried registers, and programmable clocks. This is an important
