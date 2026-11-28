@@ -1687,3 +1687,14 @@ No order code is assigned; CSV remains unchanged.
 Sources: [MMI, 1978 *Bipolar LSI Data Book*, PROM Selection Guide,
 pp. 2-2 to 2-3](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1978_MMI_Bipolar_LSI_Databook_1ed.pdf),
 [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
+
+#### P1020P8 follow-up: manufacturer ECL PAL and programmer identity confirmed, fuse map still absent
+
+The 1988 AMD *PAL Device Data Book* independently places PAL10H20P8 in its ECL combinatorial device group and lists it in the Data I/O programmer reference with adapter 303A-ECL and device code 22-42. The corresponding PAL10H20G8 appears in the same programmer family but is a distinct latched device and must not be substituted for the P8 combinatorial target. The MMI PALASM 2 documentation also names PAL10H20P8 as a supported device and uses it in an example design. These sources strengthen the identification of the manufacturer device and the historical software/programmer support, not CUPL 3.2 JEDEC compatibility.
+
+The available PAL10H20P8 datasheet excerpts describe 20 logic inputs (12 external and 8 feedback), eight outputs with programmable polarity, ECL operation, and 32 product terms with term sharing. This is consistent with the functional dimensions behind the CUPL p1020p8 target, but the reviewed manufacturer material does not provide a QF1352 declaration or a complete fuse-coordinate map that can be compared bit-for-bit with CUPL's 1,352-fuse target. MAME's current JEDEC utility known-device table also contains no PAL10H20P8 entry; that absence is only a cross-check, not proof that no JEDEC implementation exists.
+
+Package evidence requires care: the manufacturer ordering string is transcribed as PAL10H20P8 NS STD, and the 1988 AMD programmer table places the part in its ECL group. Secondary OCR/search records inconsistently label this device as 24-pin or 28-pin; the earlier 24-pin manufacturer documentation and the separate 28-pin OCR label cannot be reconciled into a reliable package-specific orderable code from the material reviewed here. The NS package suffix should not be expanded into a pin count without a verified manufacturer package table. No code is assigned to p1020p8 pending a primary pinout/package confirmation and exact JEDEC QF/fuse-map match; CSV remains unchanged.
+
+Sources: [AMD, 1988 *PAL Device Data Book*, Data I/O Programmer Reference Guide, ECL combinatorial device row](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf), [MMI, *PALASM 2 Software User Documentation*, supported-device list and example design](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf), [PAL10H20P8 datasheet index excerpts](https://www.datasheetarchive.com/?q=pal10h), [MAME JEDEC utility known-device table](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp), [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
