@@ -1508,3 +1508,39 @@ PAL family overview, pp. 1-3 and 2-3–2-10](https://ftpmirror.your.org/pub/misc
 [AMD, 1993 *PAL Device Data Book and Design Guide*, PAL16R8 family
 block diagrams and ordering information, pp. 2-4–2-10](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1993_AMD_PAL_Device_Handbook.pdf),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+### P16SP8: product-term-steering architecture identified, exact device and fuse map unresolved
+
+The CUPL 3.2 target `p16sp8` is a 20-pin device with 64 product
+terms and 2,168 fuses. The architecture mnemonic is consistent with
+the historical PAL naming convention in which S denotes product-term
+steering. AMD's 1988 *PAL Device Handbook* explicitly defines S as
+product-term steering and gives PAL20S10 as an example. A separate
+historical architecture table identifies a 16SP8 device and describes
+product-term steering as allowing product terms to be distributed
+between adjacent OR gates. This is useful architectural corroboration,
+but neither source supplies an exact manufacturer orderable part tied
+to CUPL's 2,168-fuse target.
+
+The AMD 1990 and 1993 PAL data books inspected in this pass document
+PAL16L8 and PAL16R4/R6/R8 families and their order/package systems,
+but do not provide a PAL16SP8-specific valid-combinations entry,
+QF2168 JEDEC declaration, or complete fuse-coordinate map. The
+well-documented PAL16R8 and PAL16RP8 devices are not substitutes:
+their published/known fuse totals are 2,048 and 2,056 respectively,
+and their architectures differ. Likewise, the 2,072-fuse Ricoh
+EPL16 Group-II family is not a match.
+
+No order code is assigned to `p16sp8`. CSV remains unchanged until
+a manufacturer datasheet or JEDEC/fusemap evidence ties a specific
+part to the CUPL target's 2,168 fuses.
+
+Sources: [AMD, 1988 *PAL Device Handbook*, architecture code table
+(defining S as product-term steering), Table 2](https://www.scribd.com/document/227303181/1988-AMD-PAL-Device-Handbook),
+[historical PAL architecture table listing 16SP8 and its steering
+configuration](https://tesiunamdocumentos.dgb.unam.mx/pd2005/0602277/0602277.pdf),
+[AMD, 1990 *PAL Device Data Book*, PAL16 family ordering and
+valid-combinations tables](https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf),
+[MAME `jedutil.cpp`, known PAL16 fuse totals](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
