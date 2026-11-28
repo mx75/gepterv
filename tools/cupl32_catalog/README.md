@@ -1162,3 +1162,12 @@ A further check against the primary 1982 MMI *Bipolar LSI Databook* (Fourth Edit
 This strengthens the earlier negative catalog result but is not proof that no such device was ever made by any manufacturer. It does mean that the obvious MMI cross-reference path offers no exact commercial match for CUPL ra5p16 (32 × 16 / 512 fuses) or ra6p16 (64 × 16 / 1,024 fuses). No QF declaration, manufacturer part number or fuse-coordinate map was found for either target, so both CSV fields remain blank and the CSV is unchanged.
 
 Source: [Monolithic Memories, 1982 Bipolar LSI Databook, Fourth Edition, PROM cross-reference guide and product index, pp. 3-2–3-4](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf).
+
+
+### F30K12: historical tool-list identity remains unresolved
+
+The CUPL 3.2 device library identifies `f30k12` as a 28-pin target with 72 product terms and 7,424 fuses. The name is independently present in the January 1996 Xilinx ABEL-6 Version 6.2 device-support list and in Appendix E's Link programmer support list in *The Art of PCB Reverse Engineering*. These are evidence that F30K12 was recognized as a PLD tool target, but neither source attributes it to a semiconductor manufacturer or supplies a package drawing, device architecture, QF declaration, JEDEC example, or fuse-coordinate map.
+
+Exact-string searches for `F30K12` combined with programmable-logic, semiconductor, datasheet and 7,424-fuse terms returned no manufacturer datasheet or orderable part. The unrelated modern product-code collision is not treated as evidence. In particular, the ABEL/Link entries cannot establish that their device model is identical to CUPL 3.2's 28-pin, 72-term / 7,424-fuse map. No ordering code is assigned and the CSV remains unchanged. A manufacturer-attributed datasheet or an actual JEDEC file with a matching fuse count and compatible architecture is still required.
+
+Sources: [Xilinx ABEL-6 Version 6.2 PLD and CPLD device-support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php), [*The Art of PCB Reverse Engineering*, Appendix E, Link programmer device list](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1), [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
