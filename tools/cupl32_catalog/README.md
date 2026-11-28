@@ -721,6 +721,26 @@ and no manufacturer 28-pin LCC variant with a matching 82 / 3,616 map was
 found. The 24-pin CUPL p22rx8 row has the same 82 / 3,616 metadata, but its
 exact fusemap correspondence also remains unproven.
 
+The 1988 AMD/MMI PAL Device Handbook separately lists the earlier
+AmPALC29MA16 as a 24-pin EE-CMOS asynchronous-macrocell device, with
+4–12 product terms per output and product-term steering. This supports
+keeping the existing 24-pin `AmPALC29MA16-45PC` entry distinct from
+the later PALCE29MA16H data-sheet revision; it does not establish a 28-pin
+LCC ordering code or a matching 188-term/10,460-fuse map for that package.
+
+A further near-name trap is PALCE29M16H (without the A). Its AMD data sheet
+does specify 188 product terms (176 logic plus 12 architectural/control
+terms), but it describes the Advanced Macrocell architecture, not the
+Advanced Asynchronous Macrocell (MA) architecture of PALCE29MA16. The shared
+188-term total therefore cannot be used to substitute PALCE29M16 ordering
+codes for either CUPL p29ma16 row. The MA and M variants must remain
+separate.
+
+Sources: [AMD/MMI 1988 PAL Device Handbook, asynchronous PAL overview and
+AmPALC29MA16 entry](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf),
+[AMD PALCE29M16H data sheet](https://dtsheet.com/doc/390070/amd-palce29m16h-25),
+[Lattice PALCE29MA16H data sheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en).
+
 A separate programmer-device listing explicitly includes PALCE29MA16 LCC-28,
 so the package variant itself is real. This does not resolve the CUPL
 p29ma16lcc row: CUPL lists 188 product terms / 10,460 fuses, whereas the
