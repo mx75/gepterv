@@ -426,36 +426,39 @@ and PAL18L4 PLCC pin conversion, pp. 1-7 and 2-53](https://www.bitsavers.org/com
 PAL18L4AVM](https://www.alldatasheet.com/view.jsp?Searchword=PAL18L4VM&sField=4),
 [MAME jedutil device fuse-count reference](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
 
-### P-type PAL LCC targets: correct family identification
+### P-type PAL LCC targets: TI family and fusemap correspondence
 
-The four CUPL mnemonics p12p10lcc, p14p8lcc, p16p6lcc and p20p2lcc are
-P-type PAL targets: the second P in the device suffix denotes programmable
-output polarity. They must not be identified with the superficially similar
-L-type parts PAL12L10, PAL14L8, PAL16L6 and PAL20L2. The earlier comparison
-of their CUPL fuse counts against the L-type QF480/QF560/QF640 references
-was therefore an invalid cross-family comparison and is withdrawn.
+The CUPL mnemonics p12p10lcc, p14p8lcc, p16p6lcc, p18p4lcc and p20p2lcc
+are P-type PAL targets: the P denotes programmable output polarity. They
+must not be confused with the superficially similar L-type parts. The
+earlier comparison against L-type QF values was an invalid cross-family
+comparison and is withdrawn.
 
-The CUPL 3.2 records are:
-- p12p10lcc: 28 pins, 20 product terms / 490 fuses;
-- p14p8lcc: 28 pins, 20 product terms / 568 fuses;
-- p16p6lcc: 28 pins, 20 product terms / 646 fuses;
-- p20p2lcc: 28 pins, 16 product terms / 642 fuses.
+The 1985 Texas Instruments TTL Data Book, Volume 3, documents the native
+IMPACT devices TIBPAL12P10, TIBPAL14P8, TIBPAL16P6, TIBPAL18P4 and
+TIBPAL20P2. Their output configuration is explicitly identified as
+polarity-select, implemented with a polarity fuse on each output. The book
+also documents 28-pin chip-carrier package options for these device families;
+for the 12-, 14-, 16- and 18-input parts it identifies commercial C-suffix
+FN packages and military M-suffix FH/FK packages. The 20P2 section documents
+chip-carrier options as well.
 
-The GAL20V8 compatibility tables list PAL14P8, PAL16P6 and PAL20P2 among
-functions that can be emulated by a GAL20V8. Programmer support tables also
-show PLCC28 aliases for those logical PAL functions. These are GAL-based
-emulation/programming aliases, not evidence that the corresponding native
-PAL P-type devices were sold in those packages or that a manufacturer's
-ordering code maps to the CUPL 3.2 fusemap. PAL12P10 is not present in the
-reviewed MMI standard PAL model list, so its exact commercial identity
-remains particularly uncertain.
+The TI array diagrams and CUPL 3.2 records agree on the relevant product-term
+dimensions and fuse totals:
+- p12p10lcc: 28 pins, 20 product terms / 490 fuses; TI array 24 × 20;
+- p14p8lcc: 28 pins, 20 product terms / 568 fuses; TI array 28 × 20;
+- p16p6lcc: 28 pins, 20 product terms / 646 fuses; TI array 32 × 20;
+- p18p4lcc: 28 pins, 20 product terms / 724 fuses; TI array 36 × 20;
+- p20p2lcc: 28 pins, 16 product terms / 642 fuses; TI array 40 × 16.
 
-No ordering codes are assigned to these four rows. The earlier L-type fuse
-count comparison must not be used as evidence either for or against their
-CUPL fusemap correspondence.
+Accordingly, the TI base part identifiers are recorded for these five CUPL
+LCC targets. No speed, temperature, or package suffix has been inferred:
+the source is a January 1985 product-preview data book and does not provide
+a complete orderable suffix matrix for these P-type parts. The identifiers
+therefore remain at the documented device-family level, consistent with
+the base identifiers already used for the corresponding non-LCC CUPL rows.
+The earlier GAL20V8 emulation aliases are not used as native PAL order codes.
 
-Sources: [CUPL Reference Guide, device mnemonic conventions](https://www.scribd.com/document/432728307/CUPL-Reference-pdf),
-[GAL-ASM Starterkit manual, PAL-to-GAL compatibility tables](https://www.mikrocontroller.net/attachment/20953/GAL-ASM-Starterkit_Manual.pdf),
-[MMI PAL family model list](https://www.break-ic.com/mcu_unlock/GAL_PAL_PALCE_PEEL_ATF_retrieving_lockbits_activated_hex_source_code.htm),
-[Elnec National device aliases](https://www.elnec.com/sw/dev_html/national_semicond._dev.htm),
-[Elnec Lattice device aliases](https://www.elnec.com/sw/dev_html/lattice_dev.htm).
+Sources: [1985 TI TTL Data Book, Volume 3, TIBPAL12P10 and TIBPAL14P8](https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf),
+[1985 TI TTL Data Book, Volume 3, TIBPAL16P6, TIBPAL18P4 and TIBPAL20P2](https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf),
+[CUPL Reference Guide, device mnemonic conventions](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
