@@ -206,6 +206,18 @@ count or a proof that the CUPL 3.2 fuse layout is identical. The 28-pin
 CUPL LCC rows and the 80-product-term p20rs10mlcc / p20rs8mlcc rows
 therefore remain unassigned.
 
+The original MMI 20/24-pin PAL/HAL data book provides an additional
+package-level result: its product table lists PAL20RS10, PAL20RS8, and
+PAL20RS4 as 24 (28)-pin devices, with package options N, J, W, (L), and
+(NL). The ordering-information legend defines L as Leadless Chip Carrier
+and NL as Plastic Leadless Chip Carrier. This confirms that 28-pin LCC
+package variants existed for the PAL20RS family. However, the data book does
+not establish that the specific CUPL 3.2 `p20rsp4lcc` / `p20rsp8lcc` fuse
+layouts are byte-for-byte identical to those commercial variants, nor does
+it connect the 80-product-term `p20rs10mlcc` / `p20rs8mlcc` layouts to the
+standard PAL20RS10 / PAL20RS8 fusemaps. Therefore no ordering code is
+assigned yet. The family has no PAL20RS6 member.
+
 No
 ordering codes were added from this review.
 
