@@ -185,43 +185,36 @@ and [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/
 
 ### PAL20RS family ordering-code review
 
-The AMD/MMI 1988 PAL Device Data Book documents the PAL20RS10, PAL20RS8,
-and PAL20RS4 as registered devices with product-term steering (Data Book
-pp. 5-103; product overview pp. 1-13 to 1-14). Historical and distributor
-records show ordering-code examples including PAL20RS4CNS, PAL20RS4CNL,
-PAL20RS4MJS/883B, and PAL20RS8CNS. These records establish that the
-manufacturer family and commercial codes existed, but the reviewed sources
-do not establish an exact JEDEC fusemap correspondence to CUPL 3.2 rows
-p20rsp4 (64 product terms / 2688 fuses), p20rsp8 (64 / 2696), or their
-28-pin LCC variants. The documented standard family also has no PAL20RS6
-member, so the p20rsp6 row (64 / 2692) must not be assigned a code by name
-similarity. The p20rs10mlcc and p20rs8mlcc rows have different CUPL metadata
-(80 / 3338), and remain unresolved pending a direct fusemap match. The 1988 Data Book's product overview independently lists all three
-PAL20RS variants as 24-pin devices and classifies them as product-term-steering
-architectures. Its programmer-reference appendix also gives the PAL20RS
-family separate device entries/pin codes (including PAL20RS4 = 2246 and
-PAL20RS8 = 2244 in the PALASM 2 July 1987 table). This strengthens the
-family-level identification, but a programmer pin code is not a JEDEC fuse
-count or a proof that the CUPL 3.2 fuse layout is identical. The 28-pin
-CUPL LCC rows and the 80-product-term p20rs10mlcc / p20rs8mlcc rows
-therefore remain unassigned.
+The AMD/MMI 1988 PAL Device Data Book documents PAL20RS10, PAL20RS8, and
+PAL20RS4 as registered devices with product-term steering (Data Book
+pp. 5-103; product overview pp. 1-13 to 1-14). The original MMI 20/24-pin
+PAL/HAL data book independently lists all three as 24 (28)-pin devices,
+with package options N, J, W, (L), and (NL). Its ordering-information legend
+defines L as Leadless Chip Carrier and NL as Plastic Leadless Chip Carrier.
+Thus native 28-pin LCC/PLCC package variants did exist for this family.
 
-The original MMI 20/24-pin PAL/HAL data book provides an additional
-package-level result: its product table lists PAL20RS10, PAL20RS8, and
-PAL20RS4 as 24 (28)-pin devices, with package options N, J, W, (L), and
-(NL). The ordering-information legend defines L as Leadless Chip Carrier
-and NL as Plastic Leadless Chip Carrier. This confirms that 28-pin LCC
-package variants existed for the PAL20RS family. However, the data book does
-not establish that the specific CUPL 3.2 `p20rsp4lcc` / `p20rsp8lcc` fuse
-layouts are byte-for-byte identical to those commercial variants, nor does
-it connect the 80-product-term `p20rs10mlcc` / `p20rs8mlcc` layouts to the
-standard PAL20RS10 / PAL20RS8 fusemaps. Therefore no ordering code is
-assigned yet. The family has no PAL20RS6 member.
+The MMI ordering examples and later distributor records include
+PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, and PAL20RS8CNS. The package
+legend establishes what the L/NL suffixes mean, but it does not by itself
+supply a complete valid-combinations table for every speed/temperature
+variant. More importantly, none of the reviewed MMI documents gives a
+JEDEC QF total or a complete fuse-coordinate map that can be compared
+directly with the CUPL 3.2 records. The family-level evidence therefore
+does not yet prove exact CUPL fusemap identity.
 
-No
-ordering codes were added from this review.
+The unresolved CUPL rows are p20rsp4 (64 product terms / 2688 fuses),
+p20rsp8 (64 / 2696), p20rsp4lcc and p20rsp8lcc (28-pin targets), and
+p20rs10mlcc / p20rs8mlcc (80 / 3338). The documented standard family has
+no PAL20RS6 member, so p20rsp6 (64 / 2692) must not be assigned a code by
+name similarity. The PALASM 2 July 1987 programmer-reference table gives
+PAL20RS4 and PAL20RS8 separate pin codes (2246 and 2244 respectively);
+these are programmer identifiers, not JEDEC fuse counts or proof of
+identical fuse layouts. No ordering codes were added from this review.
 
-Sources: [AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
+Sources: [1985 MMI LSI Data Book, 6th edition, ordering information and
+20/24-pin PAL/HAL product table, pp. 1-3 to 1-4 and 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[MMI 20/24-Pin PAL/HAL data sheet, package and product tables](https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf),
+[AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
 [PALASM 2 July 1987 programmer notes](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf),
 [PAL20RS4 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs4),
 and [PAL20RS8 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs8).
