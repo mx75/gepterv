@@ -1568,3 +1568,23 @@ Sources: [AMD, 1988 *PAL Device Data Book*, ECL device and programmer
 reference tables, pp. 3-83 and 3-86](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
 [MMI, 1987 *PALASM 2 Software*, supported-device table](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### PC508 follow-up: Intel primary datasheet confirmed, no 256-fuse correspondence
+
+The Intel 1989 *Microcomputer Programmable Logic Handbook* is a stronger
+primary-source confirmation than the previously used datasheet-index
+transcription: its table of contents and alphanumeric index explicitly list
+“85C508, Fast 1-Micron CHMOS EPLD” as section 3-38. This confirms the
+manufacturer device identity and product class, but the accessible handbook
+text does not expose a QF256 JEDEC declaration or a complete fuse-coordinate
+map. The 1989 handbook therefore does not close the essential compatibility
+gap with CUPL 3.2's 28-pin, 8-product-term / 256-fuse `pc508` target.
+The 85C508-7 marking remains a secondary-source speed-grade lead, not a
+verified complete orderable code. No code is assigned and CSV remains
+unchanged.
+
+Sources: [Intel, 1989 *Microcomputer Programmable Logic Handbook*,
+contents and alphanumeric index, section 3-38](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf),
+[Datasheet Archive Intel 85C508 index transcription](https://www.datasheetarchive.com/?q=intel+85c508),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
