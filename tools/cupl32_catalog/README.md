@@ -1079,3 +1079,48 @@ Sources: [AMD/MMI PAL20RS10 family data-sheet scan and ordering information](htt
 [PAL20RS10CNL 28-LCC product listing](https://www.enrgtech.co.uk/product/plds-programmable-logic-device/ET22704092/PAL20RS10CNL),
 [PAL20RS10CNL PQCC28 classification](https://sxapi.dasenic.com/manufacturers/xilinx-inc/embedded-plds-programmable-logic-device),
 [AMD PAL20R8 family data sheet, showing that ordinary PAL20R8 is a separate family](https://ardent-tool.com/datasheets/AMD_PAL20R8_Family.pdf).
+
+### P20RSP4 / P20RSP6 / P20RSP8: National 24-pin polarity-PAL candidate family
+
+The CUPL 3.2 device list contains `p20rsp4`, `p20rsp6`, and
+`p20rsp8`, each with 64 product terms and respectively 2,688, 2,692,
+and 2,696 fuses (24 pins). The corresponding 28-pin targets
+`p20rsp4lcc`, `p20rsp6lcc`, and `p20rsp8lcc` have the same respective
+metadata.
+
+A strong manufacturer-family candidate is National Semiconductor's
+24-pin Polarity PAL Series 8: `PAL20RP4B`, `PAL20RP6B`, and
+`PAL20RP8B`. The 1990 National data book identifies the family as
+registered polarity PALs, with 12 dedicated inputs, four/six/eight
+registered outputs and the remaining outputs combinatorial. It documents
+programmable output polarity, registered-output preload, and the JEDEC
+fuse-address diagrams for all three variants. This is architecturally
+consistent with the CUPL `p20rsp*` mnemonic family and 64 product terms.
+The manufacturer ordering nomenclature defines `P` as programmable
+polarity, `B` as the Series-8 speed/power grade, and package choices
+including 24-pin DIP and 28-pin PLCC.
+
+Exact 24-pin commercial order-code leads `PAL20RP4BNC`,
+`PAL20RP6BNC`, and `PAL20RP8BNC` appear in a semiconductor part-number
+index; the National ordering diagram's `N` package is a 24-pin plastic
+DIP and `C` denotes commercial temperature. These are credible
+candidates for the 24-pin targets, but the available manufacturer pages
+do not print an explicit QF total for the devices. The CUPL fuse totals
+(2,688 / 2,692 / 2,696) therefore remain an apparent metadata/architecture
+match, not a proven JEDEC fuse-map identity.
+
+The 28-pin CUPL LCC targets are not assigned the `V` / `XV` PLCC
+ordering leads merely from the generic ordering legend: an exact valid
+combination and the relevant package-specific fuse-map identity still need
+to be demonstrated. National's `PAL20RP*` devices must also remain
+distinct from AMD's `AmPAL20RP*` devices, which are already represented
+by separate CUPL `p20rp*` targets with different fuse totals (2,568).
+
+No CSV ordering code has been added. The next proof needed is an explicit
+manufacturer QF declaration or a direct comparison of a known JEDEC
+pattern / complete fuse-coordinate map against the CUPL target.
+
+Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book, 24-pin Polarity PAL family and fuse-address diagrams](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[National PAL20RP8 Series-8 data-sheet listing and order-code variants](https://www.datasheetarchive.com/?q=pal20rp8),
+[National PAL20RP4BNC / PAL20RP6BNC / PAL20RP8BNC part-number index](https://www.nacelle.co.jp/mitsukaru/partslist8857.html),
+[National order-number/package designator summary](https://www.vyrian.com/p/national-semiconductor/pal20rp4bnc-a/100135067).
