@@ -382,15 +382,22 @@ architecture tables](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AM
 
 The CUPL 3.2 targets p1020p8 (24 pins, 32 product terms / 1,352 fuses)
 and p1020p8lcc (28 pins, the same product-term and fuse counts) remain
-unassigned. A National Semiconductor 1990 data book documents a 24-pin
-PAL20P8 polarity device and shows a 28-lead PLCC pin-conversion drawing for
-its 24-pin PAL family. However, the PAL20P8 functional description provides
-seven logic product terms plus a tri-state term per combinatorial output,
-which does not match the CUPL target's 32 total product terms. The same book
-also lists an ECL PAL10/10016P8 family with 32 product terms as a separate
-architecture. Neither name similarity nor the 28-lead package drawing proves
-that either National device has the CUPL 1,352-fuse map. No order code is
-assigned to either CUPL row.
+unassigned. The name is not enough to equate them with the standard MMI
+PAL10P8: the MAME jedutil device reference lists PAL10P8 as QP20 / QF328,
+which is far from the CUPL target's 1,352 fuses. MMI's 1980 Bipolar LSI
+Data Book documents the early PAL10H8 architecture as 10 inputs, 8 outputs,
+with 64 product-term rows; its ordering format and logic diagram do not
+match the CUPL 24-pin, 32-product-term target either.
+
+A National Semiconductor 1990 data book documents a 24-pin PAL20P8 polarity
+device and shows a 28-lead PLCC pin-conversion drawing for its 24-pin PAL
+family. However, the PAL20P8 functional description provides seven logic
+product terms plus a tri-state term per combinatorial output, which does not
+match the CUPL target's 32 total product terms. The same book also lists an
+ECL PAL10/10016P8 family with 32 product terms as a separate architecture.
+Neither name similarity, pin-count similarity nor the 28-lead package
+drawing proves that either National device has the CUPL 1,352-fuse map.
+No order code is assigned to either CUPL row.
 
 The National Semiconductor 1990 data book documents PAL18L4 as a
 24-pin small PAL and supplies its 28-lead PLCC pin conversion, while its
