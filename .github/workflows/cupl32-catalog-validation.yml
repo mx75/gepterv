@@ -1,0 +1,26 @@
+name: Validate CUPL 3.2 device catalogue
+
+on:
+  push:
+    paths:
+      - "CUPL32_devices.csv"
+      - "apps_extracted/CUPL/0.LST"
+      - "tools/cupl32_catalog/**"
+      - ".github/workflows/cupl32-catalog-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate CUPL 3.2 catalogue
+        run: python tools/cupl32_catalog/validate_cupl32_catalog.py
