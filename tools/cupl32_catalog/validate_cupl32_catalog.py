@@ -112,6 +112,21 @@ def main() -> None:
         errors.append("Numeric metadata mismatches: " + "; ".join(numeric_mismatches))
 
     shared_codes = sorted(code for code, count in Counter(code_entries).items() if count > 1)
+    shared_code_metadata_conflicts = {
+        code: [
+            {
+                "device": device,
+                "pterms": catalog[device][0],
+                "fuses": catalog[device][1],
+            }
+            for device in code_to_devices[code]
+        ]
+        for code in shared_codes
+        if len({
+            (catalog[device][0], catalog[device][1])
+            for device in code_to_devices[code]
+        }) > 1
+    }
     summary = {
         "csv_rows": len(rows),
         "unique_catalog_devices": len(catalog),
@@ -123,6 +138,7 @@ def main() -> None:
         "shared_order_code_details": {
             code: code_to_devices[code] for code in shared_codes
         },
+        "shared_order_code_metadata_conflicts": shared_code_metadata_conflicts,
         "duplicate_0_lst_mnemonics": duplicate_source_devices,
         "numeric_mismatches": len(numeric_mismatches),
         "errors": errors,
