@@ -256,12 +256,16 @@ The MMI ordering examples and later distributor records include
 PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, and PAL20RS8CNS. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
 supply a complete valid-combinations table for every speed/temperature
-variant. The 1988 AMD/MMI book also lists PAL20RS10, PAL20RS8, and PAL20RS4
-explicitly in the programmer-reference tables: Kontron UPM-B revision 1.44
-(pp. 3-91) and Logical Devices software revision 1.44CR2 (p. 3-93).
-This confirms support by two contemporary programmer systems, not merely
-generic programmer compatibility. These tables give programmer/software
-support information, not JEDEC QF totals or fuse coordinates. The MAME `jedutil` reference's known-device
+variant. The 1988 AMD/MMI book lists PAL20RS10, PAL20RS8, and PAL20RS4
+explicitly in programmer-reference tables from multiple vendors. Examples
+include Adam's MacDonald Enterprises (software 3.0, pp. 3-91 to 3-92),
+Kontron UPM-B revision 1.44 (p. 3-91), Logical Devices software revision
+1.44CR2 (p. 3-93), Digelec FAM52/Adapter System 860 (p. 3-92), Micropross
+software 3.5 (p. 3-94), Stag ZL30/ZM2200 (p. 3-95), and Structured Design
+SD20/24 (p. 3-95). This is broad, explicit contemporary support across
+independent programmer vendors, not merely generic compatibility. These
+tables give programmer/software support information, not JEDEC QF totals
+or fuse coordinates. The MAME `jedutil` reference's known-device
 list includes several related PAL families but no PAL20RS entry. That
 omission is only a limit of this secondary reference, not proof that no
 PAL20RS fusemap exists. In the reviewed primary material, no JEDEC QF total
