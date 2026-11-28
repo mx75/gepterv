@@ -128,6 +128,13 @@ The CUPL 3.2 0.LST records are:
 - ra5p16: 32 product terms / 512 fuses;
 - ra6p16: 64 product terms / 1,024 fuses.
 
+A second, independent-looking historical device-support compilation, Appendix E
+of *The Art of PCB Reverse Engineering*, also lists F30K12 and F529 among the
+PLD targets supported by the referenced Link programmer. This corroborates
+that the names circulated as programmer targets, but the list supplies no
+manufacturer attribution, package, architecture, QF value or fuse coordinates;
+it therefore does not advance either target to an orderable-device match.
+
 No primary manufacturer data sheet or ordering table was found in this
 review that ties those exact CUPL fuse totals and architectures to orderable
 part numbers. Therefore no codes are assigned. The RA mnemonics are also
@@ -147,7 +154,8 @@ ordering-code evidence for that target.
 
 Sources: [Efinix Ti180 product page and orderable part numbers](https://www.efinixinc.com/shop/ti180.php),
 [Ti180 datasheet, package-dependent resources and 529-ball package](https://www.efinixinc.com/docs/titanium180-ds-v2.7.pdf),
-[ Efinix Titanium Packaging User Guide, package options](https://www.efinixinc.com/docs/titanium-packaging-ug-v5.4.pdf).
+[ Efinix Titanium Packaging User Guide, package options](https://www.efinixinc.com/docs/titanium-packaging-ug-v5.4.pdf),
+[*The Art of PCB Reverse Engineering*, Appendix E, Link programmer device list](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
 
 The ABEL list names P22RX8A, whereas the CUPL row is p22rx8lcc
 (82 product terms / 3,616 fuses); the A suffix and LCC target cannot be
