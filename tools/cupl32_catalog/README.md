@@ -1230,3 +1230,40 @@ Exact-name and targeted searches for an F529 programmable-logic IC, including 20
 No manufacturer-attributed device or exact fuse-map match is established. No ordering code is assigned and the CSV remains unchanged. A manufacturer datasheet or a JEDEC file whose QP/QF values and architecture match the CUPL target is still required.
 
 Sources: [Xilinx ABEL-6 Version 6.2 PLD and CPLD device-support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php), [Xilinx ABEL User Guide, supported-device table](https://manualzilla.com/doc/6865783/xilinx-abel-user-guide), [*The Art of PCB Reverse Engineering*, Appendix E, Link programmer device list](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1), [Efinix Titanium package listing (F529 is a package designation)](https://www.efinixinc.com/shop/ti120.php), [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
+
+### PAL10H20P8: strong architectural lead, package and fuse map unresolved
+
+CUPL 3.2 lists `p1020p8` as a 24-pin target with 32 product terms and
+1,352 fuses. The 1988 AMD/MMI *PAL Device Handbook* documents
+`PAL10H20P8` as a combinatorial ECL PAL with programmable output
+polarity: 20 logic inputs (12 external plus 8 feedback), 8 outputs, no
+flip-flops, product-term steering, and up to 8 product terms per output.
+The handbook explicitly distinguishes it from `PAL10H20G8`, whose
+outputs are latched. This is a strong architectural match for the CUPL
+mnemonic's P-versus-G distinction, and the 32-product-term organization
+is independently stated in the device-datasheet OCR record.
+
+The manufacturer's ordering-information string is
+`PAL10H20P8 NS STD`, conventionally concatenated as
+`PAL10H20P8NSSTD`. However, the available package evidence is
+inconsistent: secondary catalogue OCR describes the exact NSSTD code as
+a 28-pin plastic skinny DIP, while programmer/device listings describe
+PAL10H20P8 as a 24-pin DIP and the handbook's ECL section lists the
+family without resolving this suffix/package discrepancy. CUPL's
+`p1020p8` target is 24-pin, whereas `p1020p8lcc` is 28-pin; a 28-pin
+skinny DIP is not a 28-pin LCC.
+
+Most importantly, none of the located manufacturer material establishes
+that PAL10H20P8 has the CUPL target's exact 1,352-fuse JEDEC map. No
+manufacturer QF declaration or complete fuse-coordinate map was found.
+The candidate is therefore recorded here as an architectural lead only:
+neither `p1020p8` nor `p1020p8lcc` receives an ordering-code assignment.
+A primary package drawing and a JEDEC example or fuse-map documentation
+matching QF1352 are still needed.
+
+Sources: [AMD/MMI, 1988 *PAL Device Handbook*, ECL PAL architecture tables and PAL10H20P8 data-sheet entry, pp. 1-19 and 5-386](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf),
+[Datasheet Archive OCR: PAL10H20P8, 32 product terms and ordering string](https://www.datasheetarchive.com/?q=pal10h),
+[Datasheet Archive OCR: PAL10H20P8NSSTD package listing](https://www.datasheetarchive.com/?q=PAL10H20P8NSSTD),
+[programmer/device listing identifying PAL10H20P8 as DIP24](https://device-search.up.railway.app/sa?adapter=SM48DE),
+[CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
