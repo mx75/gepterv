@@ -216,19 +216,6 @@ family contains programmable functions beyond the bare 32 × 64 matrix, but
 they still do not enumerate the corresponding JEDEC fuse positions or
 establish whether the security fuse is counted in QF.
 
-The manufacturer's January 1988 PAL16RP8A-series sheet provides a more
-precise feature breakdown (pp. 5-17–5-25). It explicitly states that every
-output has programmable polarity, the input buffers provide complementary
-signals for programmable input polarity, and every output has a programmable
-three-state control. The combinatorial output's three-state control is
-implemented by a product term. The logic diagrams show a 32-column ×
-64-row array and eight output sections. These facts make the 2,048
-crosspoints and the additional polarity controls visible in the actual
-manufacturer diagrams, but the sheet still does not number or total the
-extra fuse positions. In particular, its mention of a security fuse means
-that a simple arithmetic sum must not silently assume which controls are
-included in QF.
-
 The MMI data sheet provides a plausible architectural explanation for
 why the A-family may have a larger fuse count: it documents a 32 × 64
 (2,048-crosspoint) matrix, user-programmable input polarity through
