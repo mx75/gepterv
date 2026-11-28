@@ -1441,3 +1441,37 @@ ordering information, pp. 2-112–2-113](https://bitsavers.trailing-edge.com/com
 p. 5-103](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
 [PAL20RS10 distributor cross-reference](https://www.datasheetarchive.com/?q=PAL20RS10),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### PAL20RS4MLCC follow-up: PAL20R4 military ML package is not transferable
+
+The CUPL 3.2 target `p20rs4mlcc` is Rev. 22, 28 pins, 80 product
+terms, and 3,330 fuses. MMI's 1985 *LSI Databook* lists the ordinary
+PAL20RS4 as a registered product-term-sharing array and gives the
+20RS family 24(28)-pin package choices N, J, W, (L), and (NL). This
+supports the existence of a 28-pin carrier form at family level, but
+does not identify a military MLCC orderable code for PAL20RS4.
+
+The AMD 1990 *PAL Device Data Book* contains an explicit military
+ordering scheme in which ML is a 28-pin ceramic leadless chip carrier,
+and its valid-combinations table includes PAL20R4 with ML/883B.
+Crucially, that table is for the ordinary PAL20R4 family, not the
+distinct PAL20RS4 product-term-sharing family. The extra S in RS is
+architecturally significant and cannot be dropped when transferring
+a package suffix or a valid-combination entry. The 1990 PAL20R4
+ordering evidence therefore does not establish PAL20RS4ML/883B.
+
+The existing commercial PAL20RS4 codes and the family-level 24(28)
+package table likewise do not prove a specific military 28-pin
+PAL20RS4 configuration. No PAL20RS4-specific military
+valid-combinations entry, QF3330 JEDEC file, or complete 28-pin
+fuse-coordinate map was found. Consequently no code is assigned to
+`p20rs4mlcc`; the CSV remains unchanged pending exact device-specific
+ordering and fuse-map evidence.
+
+Sources: [AMD, 1990 *PAL Device Data Book*, military ordering structure
+and PAL20R4 valid-combinations table, pp. 2-114–2-115](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf),
+[MMI, 1985 *LSI Databook*, Sixth Edition, 20RS family table and ordering
+legend, pp. 5-18 and 1-3–1-4](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[Datasheet Archive PAL20RS4 cross-reference](https://www.datasheetarchive.com/?q=pal20rs4),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
