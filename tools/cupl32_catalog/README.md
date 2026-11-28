@@ -345,3 +345,27 @@ compatibility for the CUPL 512- and 1,024-fuse bipolar PROM targets.
 
 Sources: [Xilinx ABEL-6 V6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
 [PC508 search results showing the unrelated MPC508 analog multiplexer](https://www.datasheetarchive.com/?q=pc508).
+
+### PAL22RX8 and PALCE29MA16 LCC cross-check
+
+The AMD/MMI 1988 PAL Device Handbook identifies PAL22RX8 as a 24-pin
+registered XOR device with eight J-K flip-flops. The CUPL 3.2 target
+p22rx8lcc is instead a 28-pin row (82 product terms / 3,616 fuses). The
+ABEL-6 P22RX8A lead therefore does not justify assigning a PAL22RX8 code to
+the CUPL LCC row: the documented standard PAL22RX8 pin count is different,
+and no manufacturer 28-pin LCC variant with a matching 82 / 3,616 map was
+found. The 24-pin CUPL p22rx8 row has the same 82 / 3,616 metadata, but its
+exact fusemap correspondence also remains unproven.
+
+A separate programmer-device listing explicitly includes PALCE29MA16 LCC-28,
+so the package variant itself is real. This does not resolve the CUPL
+p29ma16lcc row: CUPL lists 188 product terms / 10,460 fuses, whereas the
+reviewed Lattice PALCE29MA16H datasheet specifies 178 total product terms
+(112 logic terms plus architectural terms). The ten-term discrepancy
+prevents assigning the commercial PALCE29MA16 ordering codes to either CUPL
+row. Package-name and family-name agreement alone are insufficient.
+
+Sources: [AMD/MMI 1988 PAL Device Handbook, product overview and PAL22RX8
+architecture tables](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf),
+[Lattice PALCE29MA16H datasheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
+[programmer-device listing showing PALCE29MA16 LCC-28](https://static.chipdip.ru/lib/030/DOC001030204.pdf).
