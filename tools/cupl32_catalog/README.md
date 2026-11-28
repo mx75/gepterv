@@ -238,6 +238,19 @@ the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
 2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
 MMI's PAL16P8A/RPxA parts by name similarity.
 
+A separate National Semiconductor part-number search also surfaces a
+manufacturer-attributed 14-page data sheet for `PAL16P8AV`, classified as
+PAL Series 24. This is a genuine commercial part-number lead for the
+`p16p8v` spelling, but it is not the MMI `PAL16P8A` data sheet discussed
+above. The indexed listing alone does not expose a QF total or fuse-coordinate
+map, and the extra `A` in the National part number must not be discarded as
+though it were a package/speed suffix without consulting the complete
+manufacturer ordering nomenclature. No code is assigned to `p16p8v` on this
+basis. The separate PAL16RPxV targets remain without a matching manufacturer
+part-number family in the sources reviewed here.
+
+Source: [National Semiconductor PAL16P8AV, PAL Series 24 data-sheet listing](https://www.alldatasheet.com/datasheet-pdf/pdf/109491/NSC/PAL16P8AV.html).
+
 The January 1988 manufacturer sheet is more explicit about the added
 programmability than the abbreviated logic diagram: it states that the
 input buffers provide complementary outputs for user-programmable input
