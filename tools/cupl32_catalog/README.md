@@ -773,3 +773,29 @@ Sources: [1980 MMI Bipolar LSI Data Book, Generic PROM family](https://manuals.p
 [1984 TI TTL Data Book, Volume 1, PROM functional index](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/ti/_dataBooks/1984_TI_The_TTL_Data_Book_Vol_1.pdf),
 [1977 General Instrument Data Catalog, ER2050/ER2051 electrically alterable ROM](https://www.bitsavers.org/components/gi/_dataBooks/1977_GI_Data_Catalog.pdf),
 [1985 NCR Microelectronics Data Book, NCR 59308 serial EEPROM](https://bitsavers.trailing-edge.com/components/ncr_symbios/1985_NCR_Microlectronics_Data_Book.pdf).
+
+
+### F22V8Z family: Philips PLC22V8Z candidate, not yet fusemap-verified
+
+The CUPL 3.2 library contains f22v8z and f22v8zd at 24 pins, 72 product
+terms and 3,281 fuses; f22v8zs has the same pin and product-term counts but
+3,287 fuses. A Philips Semiconductors device-list source identifies
+PLC22V8Z as a 24-pin DIP device, and a programmer-software readme places
+Philips PLC22V8Z in its PALP4 support group. Independent programmer lists
+also name PLC22V8Z. This makes PLC22V8Z a credible family-level research
+lead for the 24-pin CUPL F22V8Z target, rather than a random 22V8-family
+analogy.
+
+However, the available Philips ordering and programmer references do not
+supply a QF value, a fuse-coordinate map, or enough detail to distinguish
+the CUPL f22v8z, f22v8zd and f22v8zs variants. The Philips part name also
+does not by itself establish the exact CUPL 3.2 JEDEC implementation.
+Accordingly, no PLC22V8Z ordering code has been entered in any of the three
+CSV rows. The candidate remains a lead pending a primary Philips datasheet
+or a JEDEC/fusemap comparison.
+
+Sources: [1991 Signetics/Philips Master Product Catalog, PLD ordering
+nomenclature](https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Signetics-Philips/1991_Signetics_Master_Product_Catalog.pdf),
+[programmer software readme, PALP4 support list](https://studylib.net/doc/8999394/tup4001-readme01),
+[Philips device-search listing, PLC22V8Z DIP(24)](https://device-search.up.railway.app/ms?mfr=Philips+Semiconductors),
+[HILO ALL-07 device list, Philips PLC22V8Z](https://atari.myftp.org/narzedzia/all_07/devlist_dip32-40-48-v9-23.pdf).
