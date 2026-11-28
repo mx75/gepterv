@@ -1333,3 +1333,43 @@ Sources: [National Semiconductor, 1986 Programmable Logic Design Guide,
 [MicroSim Application Notes, Figure 39: PAL20RP4B JEDEC example](https://hotstreamer.deanostoybox.com/TeslaCoils/Programs/MicroSimAppNotes/appnts.pdf),
 [MMI, 1985 LSI Databook, Sixth Edition, 20RS family table, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
+
+### P20RSP8: National PAL20RP8B is not a fuse-map match
+
+CUPL 3.2 defines p20rsp8 as a 24-pin, 64-product-term target with
+2,696 fuses; p20rsp8lcc is the corresponding 28-pin target with the
+same array metadata. National Semiconductor's 1990 *Programmable Logic
+Devices Data Book and Design Guide* documents a superficially close
+24-pin Polarity PAL Series-8 family: PAL20RP4B, PAL20RP6B, and
+PAL20RP8B. The PAL20RP8B has 12 dedicated inputs and 8 registered
+outputs, with the RP designation meaning registered plus programmable
+output polarity. Its manufacturer logic diagram is on pp. 2-106–2-107;
+the ordering diagram on p. 2-103 lists 24-pin plastic DIP, 24-pin ceramic
+DIP, and 28-lead PLCC package forms (the PLCC is not an LCC package).
+
+The National Series-8 family is a real architectural lead, but it is not
+safe to assign to p20rsp8. The detailed array diagram describes a
+40-input-line by 64-product-line fuse array, with its product-line fuse
+addresses reaching the 2,5xx range; the related PAL20RP4B JEDEC example
+is explicitly QF2568. This is materially different from CUPL's 2,696
+fuses. No PAL20RP8B JEDEC file declaring QF2696, nor a complete fuse-map
+comparison establishing equivalence, was found. The National ordering
+suffixes also identify a 28-pin PLCC, not the 28-pin LCC required by
+p20rsp8lcc. Thus even the package variants cannot be transferred to the
+LCC target by name alone.
+
+MMI's 1985 *LSI Databook* separately lists the ordinary PAL20RS8 as a
+product-term-sharing registered PAL in 24(28)-pin packages. That is a
+different family and CUPL target: this repository's p20rs8 is 80
+product terms / 3,338 fuses, whereas p20rsp8 is 64 / 2,696. The MMI
+PAL20RS8 ordering codes must therefore not be copied to p20rsp8. No
+ordering code is assigned to p20rsp8 or p20rsp8lcc; the CSV remains
+unchanged pending an exact QF2696 JEDEC/fuse-coordinate match.
+
+Sources: [National Semiconductor, 1990 *Programmable Logic Devices Data
+Book and Design Guide*, Series-8 PAL20RP8B architecture and fuse diagrams,
+pp. 2-95–2-107](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[MicroSim Application Notes, Figure 39: PAL20RP4B JEDEC example, QF2568](https://hotstreamer.deanostoybox.com/TeslaCoils/Programs/MicroSimAppNotes/appnts.pdf),
+[MMI, 1985 *LSI Databook*, Sixth Edition, 20RS family table, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
