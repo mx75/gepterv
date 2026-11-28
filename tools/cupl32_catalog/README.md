@@ -291,13 +291,17 @@ manufacturer evidence for the 20-pin A-family candidate than the separate
 PAL16P8AV Series-24 listing, which must not be conflated with the 20-pin
 Series-20AP parts.
 
-The 1986 programming description still does not publish a QF total or a
-complete JEDEC address map. It therefore does not prove that the CUPL
-2,072-fuse targets use these exact National/AMD parts. In particular, the
-two security fuses and the output-polarity programming mechanism cannot
-simply be added to the 2,048 crosspoints to claim a 2,072-position map:
-the complete map accounting and coordinates remain unverified. No
-ordering code is assigned on this evidence alone.
+The 1986 programming description gives a more detailed address-selection
+procedure: it selects 32 input-line addresses and 64 product lines arranged
+as paired banks (0–31 and 32–63). It then treats array programming,
+output-polarity programming, and the two security fuses (programmed
+separately at pins 1 and 11) as distinct programming phases. This is useful
+architectural evidence, but it is not a JEDEC fuse-coordinate table and does
+not state the QF total or whether the separately programmed security and
+polarity elements are included in that total. It therefore does not prove
+that the CUPL 2,072-fuse targets use these exact National/AMD parts. The
+complete map accounting and coordinates remain unverified. No ordering
+code is assigned on this evidence alone.
 
 The January 1988 manufacturer sheet is more explicit about the added
 programmability than the abbreviated logic diagram: it states that the
@@ -345,7 +349,8 @@ Sources: [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resourc
 [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
 [MMI PALASM 2 User Documentation, July 1987, PAL16RP4 fuseplot and JEDEC example, pp. 4-12–4-22](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87), [CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
 [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
-and [Super-EX programmer device list, 15 October 1990, AMD PAL16P8A/PAL16RPxA entries](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf).
+[National Semiconductor High-Speed PAL Series 20AP data sheet, January 1986, TL/L/8504](https://www.ndr-nkc.de/download/datenbl/pal16p8.pdf),
+and and [Super-EX programmer device list, 15 October 1990, AMD PAL16P8A/PAL16RPxA entries](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf).
 
 ### PAL20RS family ordering-code review
 
