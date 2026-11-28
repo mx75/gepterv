@@ -69,14 +69,15 @@ The catalogue snapshot currently contains:
 - 93 distinct ordering-code strings shared across more than one mnemonic;
 - 0 shared-code strings span different pterms/fuses pairs.
 
-The bundled `0.LST` contains 325 device records, including the duplicate `p1016et6` entry and two
-nonphysical generic targets (`VIRTUAL` and `pld9000`). After excluding those
-two pseudo-targets, 323 unique physical mnemonics remain. The catalogue
-contains each physical mnemonic once.
+The bundled `0.LST` contains 326 device records: 324 physical records,
+one duplicate `p1016et6` record, and two nonphysical generic targets
+(`VIRTUAL` and `pld9000`). After excluding the two pseudo-targets and
+collapsing the identical duplicate, 323 unique physical mnemonics remain.
+The catalogue contains each physical mnemonic once.
 
 ### Unresolved ordering-code rows
 
-The following 34 rows remain blank because no sufficiently exact code has
+The following 33 rows remain blank because no sufficiently exact code has
 been established yet:
 
 `f529`,
