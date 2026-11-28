@@ -1475,3 +1475,36 @@ and PAL20R4 valid-combinations table, pp. 2-114–2-115](https://bitsavers.trail
 legend, pp. 5-18 and 1-3–1-4](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [Datasheet Archive PAL20RS4 cross-reference](https://www.datasheetarchive.com/?q=pal20rs4),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+### P16RSP family: AMD PAL16RS is an architectural lead, not a fuse-map match
+
+CUPL 3.2 defines the 20-pin targets p16rsp4, p16rsp6, and p16rsp8
+with 64 product terms and respectively 2,176, 2,180, and 2,184
+fuses. The 28-pin LCC-suffixed targets are not present for this family.
+The exact RSP spelling must be retained when searching for a manufacturer
+part; it is not safe to silently shorten it to RS or RP.
+
+AMD's 1993 *PAL Device Data Book and Design Guide* confirms that AMD
+offered a high-speed 20-pin PAL16RS family, with a 4.5 ns version using
+a 28-pin PLCC pinout. The overview lists 16RS alongside registered
+16R4/16R6 and 20RS families. However, the book's detailed 20-pin
+PAL16R8 family material is a separate architecture: its block diagrams
+show a 32 x 64 AND array, and its ordering tables list PAL16R8/R6/R4,
+not a device-specific PAL16RSP4/6/8 orderable series. The 28-pin
+high-speed package is explicitly PLCC, not evidence for a 28-pin LCC
+variant (and these CUPL targets themselves are 20-pin).
+
+No manufacturer document located in this pass identifies a PAL16RSP4,
+PAL16RSP6, or PAL16RSP8 with matching QF2176/QF2180/QF2184 JEDEC
+declarations or a complete fuse-coordinate map. The AMD PAL16RS family
+name alone is therefore insufficient to assign an order code to any
+of the three CUPL RSP targets. Existing Ricoh EPL16 Group-II candidates
+remain excluded: their documented 2,072-fuse maps do not match these
+targets' fuse counts. CSV remains unchanged.
+
+Sources: [AMD, 1993 *PAL Device Data Book and Design Guide*, high-speed
+PAL family overview, pp. 1-3 and 2-3–2-10](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1993_AMD_PAL_Device_Handbook.pdf),
+[AMD, 1993 *PAL Device Data Book and Design Guide*, PAL16R8 family
+block diagrams and ordering information, pp. 2-4–2-10](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1993_AMD_PAL_Device_Handbook.pdf),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
