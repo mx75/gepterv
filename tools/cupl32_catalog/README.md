@@ -182,20 +182,29 @@ the available evidence, despite the matching family name and CUPL language
 reference to a P29MA16 target. The LCC mnemonic p29ma16lcc also has a
 separate 188 / 10,460 map and remains unresolved.
 
-The Altera EP1200 is a closer architectural lead: the 1986 Altera patent
-specifies 236 product terms, 28 sum terms, 28 flip-flops, and 56 feedback
-lines, matching the CUPL ep1200 row's 236 product terms. A contemporaneous
-1985 article by Altera's director of applications describes the EP1200 as a
-CMOS EPROM-based EPLD, with an erasable EPROM array, local and global
+The Altera EP1200 is a close architectural lead: the 1986 Altera patent
+specifies 236 product terms in total, 28 sum terms, 28 flip-flops, and 56
+feedback lines, matching the CUPL ep1200 row's 236 product terms. The patent
+further describes two mirrored AND-array groups, each with 64 inputs and
+118 product terms, and states that the programmable AND arrays are made of
+EPROM transistors. A first-order crosspoint count is therefore
+2 × 64 × 118 = 15,104 programmable array cells. CUPL 0.LST lists 15,146
+"Fuses" for ep1200, only 42 above that crosspoint count. This is a
+promising quantitative clue, but the reviewed patent does not enumerate
+those additional 42 architecture/programming bits or provide a complete
+CUPL-to-silicon bit map; the arithmetic is a hypothesis, not proof of an
+exact fusemap match.
+
+A contemporaneous 1985 article by Altera's director of applications also
+describes the EP1200 as a CMOS EPROM-based EPLD, with local and global
 feedback, buried registers, and programmable clocks. This is an important
 terminology distinction: the CUPL 0.LST field called "Fuses" is a compiler
 map-size count here, not evidence that the physical EP1200 array uses
-fusible links. Neither source establishes a direct match to the CUPL row's
-15,146-bit map. A commercial EP1200-ES code is documented by a secondary
+fusible links. A commercial EP1200-ES code is documented by a secondary
 surplus listing, and third-party programmer lists also recognize EP1200.
 However, the reviewed sources do not provide an EP1200 manufacturer
-ordering table or a direct match to the CUPL map. Therefore no EP1200
-ordering code is entered until that map and exact ordering suffix are
+ordering table or the complete 15,146-bit mapping. Therefore no EP1200
+ordering code is entered until the exact map and ordering suffix are
 verified.
 
 Sources: [Lattice PALCE29MA16H-25 datasheet, pp. 2-349–2-351](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
