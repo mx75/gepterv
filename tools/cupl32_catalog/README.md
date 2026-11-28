@@ -156,6 +156,18 @@ The ABEL list does not contain evidence for CUPL f22v8z, f22v8zd or f22v8zs.
 Their CUPL metadata is 72 product terms / 3,281, 3,281 and 3,287 fuses,
 respectively. They remain unresolved, as does pc508.
 
+
+A separate exact-string check for `PC508` did not identify a historical PLD
+manufacturer or a fuse-map source. Search results instead prominently return
+Texas Instruments' `MPC508`, an 8-channel analog multiplexer, and unrelated
+uses of the string PC508. The CUPL library's `pc508` target is a 28-pin,
+8-pterm / 256-fuse entry; neither the similar multiplexer name nor generic
+string matches establish an identity or JEDEC correspondence. Its ordering
+code remains blank.
+
+Sources: [Datasheet Archive PC508 search results and MPC508 description](https://www.datasheetarchive.com/?q=pc508),
+[CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
+
 Source: [Xilinx ABEL-6 Version 6.2 device support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 
 ### P29MA16 and EP1200 architecture cross-check
