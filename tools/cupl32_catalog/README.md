@@ -234,10 +234,16 @@ The MMI ordering examples and later distributor records include
 PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, and PAL20RS8CNS. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
 supply a complete valid-combinations table for every speed/temperature
-variant. More importantly, none of the reviewed MMI documents gives a
-JEDEC QF total or a complete fuse-coordinate map that can be compared
-directly with the CUPL 3.2 records. The family-level evidence therefore
-does not yet prove exact CUPL fusemap identity.
+variant. The 1988 AMD/MMI book also lists the PAL20RS family in its
+programmer-reference tables, confirming contemporary programming support;
+those tables give programmer/software support information, not JEDEC QF
+totals or fuse coordinates. The MAME `jedutil` reference's known-device
+list includes several related PAL families but no PAL20RS entry. That
+omission is only a limit of this secondary reference, not proof that no
+PAL20RS fusemap exists. In the reviewed primary material, no JEDEC QF total
+or complete fuse-coordinate map has been found that can be compared directly
+with the CUPL 3.2 records. The family-level evidence therefore does not yet
+prove exact CUPL fusemap identity.
 
 The unresolved CUPL rows are p20rsp4 (64 product terms / 2688 fuses),
 p20rsp8 (64 / 2696), p20rsp4lcc and p20rsp8lcc (28-pin targets), and
@@ -258,7 +264,7 @@ identical fuse layouts. No ordering codes were added from this review.
 Sources: [1985 MMI LSI Data Book, 6th edition, ordering information and
 20/24-pin PAL/HAL product table, pp. 1-3 to 1-4 and 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [MMI 20/24-Pin PAL/HAL data sheet, package and product tables](https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf),
-[AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
+[AMD/MMI 1988 PAL Device Data Book, PAL20RS product overview and programmer-reference tables, pp. 1-13 to 1-14, 3-93 to 3-95](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
 [PALASM 2 July 1987 programmer notes](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf),
 [PAL20RS4 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs4),
 and [PAL20RS8 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs8).
