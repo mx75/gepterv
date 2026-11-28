@@ -280,6 +280,25 @@ part-number family in the sources reviewed here.
 
 Source: [National Semiconductor PAL16P8AV, PAL Series 24 data-sheet listing](https://www.alldatasheet.com/datasheet-pdf/pdf/109491/NSC/PAL16P8AV.html).
 
+A separate National Semiconductor primary data sheet for the High-Speed
+PAL Series 20AP (January 1986) documents the PAL16P8A, PAL16RP8A,
+PAL16RP6A, and PAL16RP4A family. Its package drawing identifies a
+20-lead DIP, consistent with the 20-pin field for CUPL's p16p8v and
+p16rp*v rows. The sheet describes programmable output polarity and its
+programming procedure; it also has a distinct security-fuse procedure
+that programs two security fuses, at pins 1 and 11. This is stronger
+manufacturer evidence for the 20-pin A-family candidate than the separate
+PAL16P8AV Series-24 listing, which must not be conflated with the 20-pin
+Series-20AP parts.
+
+The 1986 programming description still does not publish a QF total or a
+complete JEDEC address map. It therefore does not prove that the CUPL
+2,072-fuse targets use these exact National/AMD parts. In particular, the
+two security fuses and the output-polarity programming mechanism cannot
+simply be added to the 2,048 crosspoints to claim a 2,072-position map:
+the complete map accounting and coordinates remain unverified. No
+ordering code is assigned on this evidence alone.
+
 The January 1988 manufacturer sheet is more explicit about the added
 programmability than the abbreviated logic diagram: it states that the
 input buffers provide complementary outputs for user-programmable input
