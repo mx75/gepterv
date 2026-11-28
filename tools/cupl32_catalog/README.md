@@ -1293,3 +1293,43 @@ unchanged.
 Source: [Monolithic Memories, 1985 *LSI Databook*, Sixth Edition, ordering
 key pp. 1-3–1-4; product-term-sharing description pp. 5-16–5-17; 20RS
 family table p. 5-18; 20RS4 logic diagram p. 5-76](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+
+
+### P20RSP6: National PAL20RP6B is not an established match
+
+CUPL 3.2 defines p20rsp6 as a 24-pin, 64-product-term target with
+2,692 fuses; its 28-pin p20rsp6lcc counterpart has the same array
+metadata. The closest readily identifiable commercial family is
+National Semiconductor's 24-pin Polarity PAL Series-B: PAL20RP4B,
+PAL20RP6B, and PAL20RP8B. The National 1986 and 1990 selection guides
+confirm that PAL20RP6B is a real 6-register, 2-combinatorial-output
+member of this family. Programmer listings also show DIP24 and PLCC28
+support for the exact part number.
+
+This name similarity is not enough to assign PAL20RP6B. National's
+PAL20RP family uses the RP designation for its registered polarity
+architecture; the CUPL target is RSP, and the extra S must not be
+silently discarded. The National part's architecture and complete
+JEDEC fuse map have not been shown to match CUPL's 2,692-fuse target.
+The 24-pin Series-B family also offers a 28-pin PLCC option, not proof
+of the 28-pin LCC package required by p20rsp6lcc. In particular, the
+known PAL20RP4B JEDEC example is QF2568, incompatible with p20rsp4's
+QF2688; this warns against assuming that similarly named National
+variants share the CUPL RSP maps.
+
+MMI's 1985 product table separately documents PAL20RS4, PAL20RS8, and
+PAL20RS10 as product-term-sharing registered parts, but does not list
+PAL20RS6 or PAL20RSP6. That source therefore provides no exact
+manufacturer ordering code for p20rsp6. The ordinary PAL20RS family
+must remain distinct from the CUPL RSP targets. No ordering code is
+assigned to p20rsp6 or p20rsp6lcc; the CSV remains unchanged pending a
+manufacturer QF2692 declaration or a matching JEDEC/fuse-coordinate map.
+
+Sources: [National Semiconductor, 1986 Programmable Logic Design Guide,
+24-pin Polarity PAL Series-B selection table](https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf),
+[National Semiconductor, 1990 Programmable Logic Devices Data Book,
+24-pin Polarity PAL Series-B table](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
+[programmer device listing for National PAL20RP6B](https://device-search.up.railway.app/ms?mfr=National+Semiconductor),
+[MicroSim Application Notes, Figure 39: PAL20RP4B JEDEC example](https://hotstreamer.deanostoybox.com/TeslaCoils/Programs/MicroSimAppNotes/appnts.pdf),
+[MMI, 1985 LSI Databook, Sixth Edition, 20RS family table, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
