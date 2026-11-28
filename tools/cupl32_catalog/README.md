@@ -786,13 +786,20 @@ also name PLC22V8Z. This makes PLC22V8Z a credible family-level research
 lead for the 24-pin CUPL F22V8Z target, rather than a random 22V8-family
 analogy.
 
-However, the available Philips ordering and programmer references do not
-supply a QF value, a fuse-coordinate map, or enough detail to distinguish
-the CUPL f22v8z, f22v8zd and f22v8zs variants. The Philips part name also
-does not by itself establish the exact CUPL 3.2 JEDEC implementation.
-Accordingly, no PLC22V8Z ordering code has been entered in any of the three
-CSV rows. The candidate remains a lead pending a primary Philips datasheet
-or a JEDEC/fusemap comparison.
+The programmer software readme is unusually explicit: its PALP4.EXE
+description names Philips PLC22V8Z alongside PLC18V8Z, PLC20V8 and PLC16V8.
+A separate ALL-07 device list also names PLC22V8Z, and a programmer database
+classifies it as a 24-pin DIP supported by ten programmers. These references
+confirm a specifically named Philips device and external programming
+support; they do not prove that CUPL 3.2 can generate the correct JEDEC data
+for it. The readme's notes about later JEDEC-format and programming-algorithm
+revisions concern that programmer software, not the CUPL target's fuse map.
+
+The available Philips references still do not supply a QF value, a
+fuse-coordinate map, or enough detail to distinguish the CUPL f22v8z,
+f22v8zd and f22v8zs variants. Accordingly, no PLC22V8Z ordering code has
+been entered in any of the three CSV rows. The candidate remains a lead
+pending a primary Philips PLC22V8Z datasheet or a JEDEC/fusemap comparison.
 
 Sources: [1991 Signetics/Philips Master Product Catalog, PLD ordering
 nomenclature](https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Signetics-Philips/1991_Signetics_Master_Product_Catalog.pdf),
