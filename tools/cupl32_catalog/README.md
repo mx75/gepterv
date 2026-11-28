@@ -95,6 +95,32 @@ Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
 
 
+
+### P29MA16 and EP1200 architecture cross-check
+
+The Lattice PALCE29MA16H-25 manufacturer datasheet documents 178 total
+product terms (112 logic terms plus architectural terms), 29 array inputs,
+and commercial ordering configurations PALCE29MA16H-25PC/4 and
+PALCE29MA16H-25JC/4. The CUPL 3.2 row p29ma16, however, is 188 product
+terms / 10,460 fuses. The 10-product-term discrepancy means that the
+PALCE29MA16 ordering codes cannot safely be assigned to this CUPL row on
+the available evidence, despite the matching family name and CUPL language
+reference to a P29MA16 target. The LCC mnemonic p29ma16lcc also has a
+separate 188 / 10,460 map and remains unresolved.
+
+The Altera EP1200 is a closer architectural lead: the 1986 Altera patent
+specifies 236 product terms, 28 sum terms, 28 flip-flops, and 56 feedback
+lines, matching the CUPL ep1200 row's 236 product terms. A commercial
+EP1200-ES code is documented by a secondary surplus listing, and third-party
+programmer lists also recognize EP1200. However, the reviewed sources do
+not provide an EP1200 manufacturer ordering table or a direct match to the
+CUPL row's 15,146-fuse map. Therefore no EP1200 ordering code is entered
+until that fuse-map and exact ordering suffix are verified.
+
+Sources: [Lattice PALCE29MA16H-25 datasheet, pp. 2-349–2-351](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
+[Altera EP1200 patent US4609986A](https://patents.google.com/patent/US4609986A/en),
+[EP1200-ES commercial listing](https://www.electronicsurplus.com/altera-ep1200-es-programmable-logic-device-pulls-clean).
+
 ### PAL20RS family ordering-code review
 
 The AMD/MMI 1988 PAL Device Data Book documents the PAL20RS10, PAL20RS8,
