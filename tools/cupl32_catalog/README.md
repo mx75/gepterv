@@ -890,11 +890,19 @@ fuse-coordinate map, or enough detail to distinguish the CUPL f22v8z,
 f22v8zd and f22v8zs variants. A direct check of the May 1993 Philips Master
 Product Catalog also found no PLC22V8Z or 22V8 entry; the catalog's generic
 PLD ordering-code legend is not a substitute for a device-specific listing.
+The same catalog does spotlight the distinct PLC18V8Z family and describes
+that 20-pin device as having 10 inputs, 74 AND gates (product terms), and
+eight output macrocells. This is not a match for the CUPL 24-pin
+f22v8z/f22v8zd/f22v8zs records (72 product terms), and the similar
+zero-power suffix must not be used to transfer the PLC18V8Z ordering codes
+or fusemap to the unresolved 22V8 target.
 Accordingly, no PLC22V8Z ordering code has been entered in any of the three
 CSV rows. The candidate remains a lead pending a primary Philips
 PLC22V8Z datasheet or a JEDEC/fusemap comparison.
 
-Sources: [1991 Signetics/Philips Master Product Catalog, PLD ordering
+Sources: [Philips Semiconductors May 1993 Master Product Catalog, PLC18V8Z product spotlight](https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1993_Philips_Master_Product_Catalog.pdf),
+[Philips PLC18V8Z product specification](https://pdf.dzsc.com/PLC/PLC18V8Z.pdf),
+[1991 Signetics/Philips Master Product Catalog, PLD ordering
 nomenclature](https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Signetics-Philips/1991_Signetics_Master_Product_Catalog.pdf),
 [programmer software readme, PALP4 support list](https://studylib.net/doc/8999394/tup4001-readme01),
 [Philips device-search listing, PLC22V8Z DIP(24)](https://device-search.up.railway.app/ms?mfr=Philips+Semiconductors),
