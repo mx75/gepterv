@@ -253,7 +253,15 @@ defines L as Leadless Chip Carrier and NL as Plastic Leadless Chip Carrier.
 Thus native 28-pin LCC/PLCC package variants did exist for this family.
 
 The MMI ordering examples and later distributor records include
-PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, and PAL20RS8CNS. The package
+PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, PAL20RS8CNS, and
+PAL20RS10CNL. The package designations are independently identified in
+distributor listings: CNS is 24-pin PDIP, while CNL is 28-pin LCC/PQCC.
+This confirms concrete CNL ordering codes for the RS4 and RS10 devices,
+rather than merely inferring that the family had a leadless package option.
+No comparably reliable exact CNL code for PAL20RS8 was established in this
+review. These order-code/package records still do not prove that the CUPL
+LCC targets have the same JEDEC fusemap as the 24-pin targets; no code is
+therefore assigned to the unresolved CUPL rows. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
 supply a complete valid-combinations table for every speed/temperature
 variant. The 1988 AMD/MMI handbook also preserves a concrete MMI application
