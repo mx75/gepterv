@@ -196,7 +196,17 @@ p20rsp4 (64 product terms / 2688 fuses), p20rsp8 (64 / 2696), or their
 28-pin LCC variants. The documented standard family also has no PAL20RS6
 member, so the p20rsp6 row (64 / 2692) must not be assigned a code by name
 similarity. The p20rs10mlcc and p20rs8mlcc rows have different CUPL metadata
-(80 / 3338), and remain unresolved pending a direct fusemap match. No
+(80 / 3338), and remain unresolved pending a direct fusemap match. The 1988 Data Book's product overview independently lists all three
+PAL20RS variants as 24-pin devices and classifies them as product-term-steering
+architectures. Its programmer-reference appendix also gives the PAL20RS
+family separate device entries/pin codes (including PAL20RS4 = 2246 and
+PAL20RS8 = 2244 in the PALASM 2 July 1987 table). This strengthens the
+family-level identification, but a programmer pin code is not a JEDEC fuse
+count or a proof that the CUPL 3.2 fuse layout is identical. The 28-pin
+CUPL LCC rows and the 80-product-term p20rs10mlcc / p20rs8mlcc rows
+therefore remain unassigned.
+
+No
 ordering codes were added from this review.
 
 Sources: [AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
