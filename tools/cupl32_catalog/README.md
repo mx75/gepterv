@@ -259,7 +259,15 @@ distributor listings: CNS is 24-pin PDIP, while CNL is 28-pin LCC/PQCC.
 This confirms concrete CNL ordering codes for the RS4 and RS10 devices,
 rather than merely inferring that the family had a leadless package option.
 No comparably reliable exact CNL code for PAL20RS8 was established in this
-review. These order-code/package records still do not prove that the CUPL
+review.
+A separate Datasheet Archive index identifies a four-page 1986 MMI LSI Data
+Book scan for PAL20RS10 and currently indexes distributor records for
+PAL20RS10CNL; its PAL20RS8 page, by contrast, surfaces PAL20RS8CNS records
+but no corresponding CNL record. These are useful discovery and corroboration
+leads, not a manufacturer-issued valid-combinations table: the indexed stock
+records cannot establish that every package suffix was an officially valid
+combination, and the absence of an indexed RS8CNL record is not proof that
+such a code never existed. These order-code/package records still do not prove that the CUPL
 LCC targets have the same JEDEC fusemap as the 24-pin targets; no code is
 therefore assigned to the unresolved CUPL rows. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
