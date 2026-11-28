@@ -205,6 +205,13 @@ the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
 2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
 MMI's PAL16P8A/RPxA parts by name similarity.
 
+An independent October 1990 Super-EX programmer device list identifies
+AMD as the maker and lists PAL16P8A, PAL16RP8A, PAL16RP6A, and PAL16RP4A
+with programmer type codes 720014 through 720017. This independently
+corroborates the commercial device identities and period programmer support.
+Those four-digit type codes are programmer identifiers, not JEDEC fuse
+counts, so they do not resolve the 2,072-versus-2,056 fuse-map discrepancy.
+
 A later CUPL Programmer's Reference Guide contains a sample design using
 device mnemonic p16rp4 and lists PAL16RP4 as an allowable target, but that
 guide is a conversion of WinCUPL 5.0 documentation, not proof of CUPL 3.2
@@ -218,7 +225,8 @@ the exact correspondence to the CUPL 3.2 maps.
 Sources: [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [MMI 1988 PAL16RP8A Series data sheet, pp. 5-17–5-25](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
 [CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
-and [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
+[MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
+and [Super-EX programmer device list, 15 October 1990, AMD PAL16P8A/PAL16RPxA entries](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf).
 
 ### PAL20RS family ordering-code review
 
