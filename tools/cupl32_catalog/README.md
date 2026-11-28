@@ -426,29 +426,36 @@ and PAL18L4 PLCC pin conversion, pp. 1-7 and 2-53](https://www.bitsavers.org/com
 PAL18L4AVM](https://www.alldatasheet.com/view.jsp?Searchword=PAL18L4VM&sField=4),
 [MAME jedutil device fuse-count reference](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
 
-### Small-PAL LCC targets: package evidence versus fuse-count mismatch
+### P-type PAL LCC targets: correct family identification
 
-The National Semiconductor 1990 PLD Data Book contains explicit 28-lead
-PCC/PLCC pin-conversion diagrams for PAL12L10, PAL14L8, PAL16L6 and PAL18L4
-(pp. 2-53). Programmer databases independently list PAL12L10, PAL14L8 and
-PAL16L6 in PLCC28 packages; a separate device-list reference also lists
-PAL20L2 in PLCC28. This confirms that these package variants existed, but
-not that every suffix or manufacturer's order code can be transferred to a
-CUPL 3.2 row.
+The four CUPL mnemonics p12p10lcc, p14p8lcc, p16p6lcc and p20p2lcc are
+P-type PAL targets: the second P in the device suffix denotes programmable
+output polarity. They must not be identified with the superficially similar
+L-type parts PAL12L10, PAL14L8, PAL16L6 and PAL20L2. The earlier comparison
+of their CUPL fuse counts against the L-type QF480/QF560/QF640 references
+was therefore an invalid cross-family comparison and is withdrawn.
 
-The fuse-count cross-check is especially important. MAME's jedutil device
-reference lists standard small-PAL fuse counts as QF480 (PAL12L10), QF560
-(PAL14L8), QF640 (PAL16L6 and PAL20L2), and QF720 (PAL18L4). CUPL 3.2's
-0.LST gives the LCC targets p12p10lcc = 490, p14p8lcc = 568, p16p6lcc =
-646, and p20p2lcc = 642. These are not exact QF matches; the differences
-(+10, +8, +6, +2) mean that the package diagrams and programmer PLCC entries
-alone cannot certify a direct fusemap match. The PAL18L4 comparison is an
-exact QF720 match, which is why its separately documented National PLCC
-ordering codes were treated differently. No new codes are assigned to the
-four rows in this review.
+The CUPL 3.2 records are:
+- p12p10lcc: 28 pins, 20 product terms / 490 fuses;
+- p14p8lcc: 28 pins, 20 product terms / 568 fuses;
+- p16p6lcc: 28 pins, 20 product terms / 646 fuses;
+- p20p2lcc: 28 pins, 16 product terms / 642 fuses.
 
-Sources: [National Semiconductor 1990 PLD Data Book, 24-pin Small PAL
-family PLCC pin conversion, p. 2-53](https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
-[Minato MODEL 1883 AMD/MMI programmer device list](https://www.minatoat.co.jp/dpexralist/2024/1121/M1883dev/M1883dev/amd_mmi_dev.htm),
-[Quasar Plus programmer device support list](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf),
-[MAME jedutil known device fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
+The GAL20V8 compatibility tables list PAL14P8, PAL16P6 and PAL20P2 among
+functions that can be emulated by a GAL20V8. Programmer support tables also
+show PLCC28 aliases for those logical PAL functions. These are GAL-based
+emulation/programming aliases, not evidence that the corresponding native
+PAL P-type devices were sold in those packages or that a manufacturer's
+ordering code maps to the CUPL 3.2 fusemap. PAL12P10 is not present in the
+reviewed MMI standard PAL model list, so its exact commercial identity
+remains particularly uncertain.
+
+No ordering codes are assigned to these four rows. The earlier L-type fuse
+count comparison must not be used as evidence either for or against their
+CUPL fusemap correspondence.
+
+Sources: [CUPL Reference Guide, device mnemonic conventions](https://www.scribd.com/document/432728307/CUPL-Reference-pdf),
+[GAL-ASM Starterkit manual, PAL-to-GAL compatibility tables](https://www.mikrocontroller.net/attachment/20953/GAL-ASM-Starterkit_Manual.pdf),
+[MMI PAL family model list](https://www.break-ic.com/mcu_unlock/GAL_PAL_PALCE_PEEL_ATF_retrieving_lockbits_activated_hex_source_code.htm),
+[Elnec National device aliases](https://www.elnec.com/sw/dev_html/national_semicond._dev.htm),
+[Elnec Lattice device aliases](https://www.elnec.com/sw/dev_html/lattice_dev.htm).
