@@ -1634,3 +1634,30 @@ devices*, product specification (20-pin, 74 product terms)](https://www.alldatas
 [AMD, *PALCE22V10Z Family* datasheet (24-pin, 22-input/10-output
 family)](https://datasheet.ciiva.com/26786/palce22v10z-25jc-26786150.pdf),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### F30K12 follow-up: ABEL and Link support names, but no silicon or fuse-map identification
+
+CUPL 3.2 defines `f30k12` as a 28-pin target with 72 product terms
+and 7,424 fuses. The January 1996 ABEL-6 Standard PLD Device Kit list
+includes the name F30K12. A separately published Link programmer
+support list also includes F30K12; the same list places F30K12 among
+many unrelated manufacturer-style and generic device mnemonics. These
+are useful independent indications that the identifier circulated as
+a programmable-logic device model, but neither list names a silicon
+manufacturer, orderable part number, package drawing, JEDEC QF value,
+or fuse-coordinate map.
+
+The nearby F30S16 entry is not interchangeable: CUPL defines it as
+28-pin / 71 product terms / 7,236 fuses, while F30K12 is 28-pin /
+72 product terms / 7,424 fuses. Similar family-style names and shared
+software support do not establish a common architecture or fuse map.
+No manufacturer part can therefore be assigned to `f30k12`; CSV
+remains unchanged pending a primary datasheet or exact JEDEC/fusemap
+equivalence.
+
+Sources: [ABEL-6 Version 6.2, Standard PLD Device Kit support list
+(January 1996), F30K12 entry](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
+[Data I/O Link programmer supported-device list, reproduced in *The
+Art of PCB Reverse Engineering*, Appendix E](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
