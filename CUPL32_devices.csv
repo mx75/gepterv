@@ -76,9 +76,9 @@ F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173,42,2178,PLS173N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179,43,2452,PLS179N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f273,42,2698,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f473,24,1499,PLHS473N
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f506,98,10680,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f507,80,7370,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f839,32,1094,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f506,98,10680,TIBPLS506CNT;TIBPLS506MJT;TIBPLS506ACNT;TIBPLS506ACJT
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f507,80,7370,TIBPSG507CJT;TIBPSG507CNT;TIBPSG507MJT
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f839,32,1094,TIFPLA839CJT;TIFPLA839CNT;TIFPLA839MJT
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f20v8,72,3193,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f20v8s,72,3193,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f20v8d,72,3193,
@@ -224,8 +224,8 @@ F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168lcc,48,3553,PLS168A
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173lcc,42,2178,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179lcc,43,2452,PLS179A
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f473lcc,24,1499,PLHS473A
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f506lcc,98,10680,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f507lcc,80,7370,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f506lcc,98,10680,TIBPLS506CFN;TIBPLS506MFK
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f507lcc,80,7370,TIBPSG507CFK;TIBPSG507CFN
 GAL,g20v8lcc,64,2706,GAL20V8C-5LJ;GAL20V8C-7LJ;GAL20V8C-10LJ;GAL20V8B-15QJ;GAL20V8B-15LJ;GAL20V8B-25QJ;GAL20V8B-25LJ;GAL20V8C-10LJI;GAL20V8B-10LJI;GAL20V8B-15LJI;GAL20V8B-20QJI;GAL20V8B-25QJI;GAL20V8B-25LJI
 GAL,g20v8malcc,64,2706,
 GAL,g20v8mslcc,64,2706,
