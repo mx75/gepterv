@@ -62,8 +62,8 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 27 rows with an intentionally empty ordering-code field;
-- 1,391 nonempty ordering-code entries and 1,187 distinct strings;
+- 23 rows with an intentionally empty ordering-code field;
+- 1,399 nonempty ordering-code entries and 1,195 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 98 distinct ordering-code strings shared across more than one mnemonic;
@@ -81,7 +81,6 @@ The following 27 rows remain blank because no sufficiently exact code has
 been established yet:
 
 `f529`,
-`p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`,
 `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
 `f502`, `ep1200`, `ra5p16`, `ra6p16`,
@@ -95,6 +94,46 @@ the catalogue look complete.
 
 
 
+
+### Ricoh EPL16 Group-II devices: four 2072-fuse matches
+
+The four 20-pin CUPL targets `p16p8v`, `p16rp4v`, `p16rp6v` and
+`p16rp8v` each specify 64 product terms and 2,072 fuses in the bundled
+CUPL 3.2 device list. These are not the ordinary MMI PAL16P8 / PAL16RPx
+parts: those standard PAL targets use a different 2,056-fuse map.
+
+Ricoh's 1988 *Electronic Devices Data Book* documents the matching CMOS
+EPL 20B Group-II family: `EPL16P8B`, `EPL16RP8B`, `EPL16RP6B` and
+`EPL16RP4B`. It specifies 20-pin packages, 64 product-term lines, the
+combinational EPL16P8 configuration, and the 8-, 6- and 4-register
+configurations of the RP variants. The RP6 design example exposes the
+device's additional feature/control fuse positions numbered 2048 through
+2071, consistent with the 2,072-fuse CUPL target. Independently, the
+MAME JEDEC utility identifies `EPL16P8` as `QP20 QF2072`. Together,
+the manufacturer architecture and the fuse-count evidence distinguish
+these Ricoh parts from the 2,056-fuse MMI PAL16 family.
+
+Ricoh's part-number key defines `B` as the programming-voltage code and
+the final package letter as `D` for a ceramic DIP with quartz window
+(reprogrammable) or `P` for a plastic DIP (one-shot). Accordingly, the
+CSV records both documented package variants for each of the four
+matching device models:
+- `p16p8v`: `EPL16P8BD`, `EPL16P8BP`;
+- `p16rp4v`: `EPL16RP4BD`, `EPL16RP4BP`;
+- `p16rp6v`: `EPL16RP6BD`, `EPL16RP6BP`;
+- `p16rp8v`: `EPL16RP8BD`, `EPL16RP8BP`.
+
+The manufacturer documents these models and package suffixes; the
+programming-map cross-check is strongest for EPL16P8 (explicit QF2072)
+and the RP family (fuse positions through 2071 in the manufacturer's
+JEDEC/fuse documentation). This is a family-specific match, not a
+general equivalence between Ricoh EPLs and MMI PAL16 parts.
+
+Sources: [Ricoh, 1988 *Electronic Devices Data Book*, CMOS EPL 20B Series,
+pp. 3-3–3-9 and EPL16RP6 JEDEC example, pp. 3-44–3-46](https://ftpmirror.your.org/pub/misc/bitsavers/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf),
+[MAME JEDEC utility: EPL16P8 = QP20 QF2072](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
+[documented EPL16P8BP Ricoh order code](https://www.veswin.com/product-epl16p8bp.html),
+[documented EPL16RP4BD and RP package variants](https://www.netcomponents.com/sitemap/EPL16RP4BD.html).
 
 ### CUPL mnemonic semantics and bipolar PROM dimensions
 
