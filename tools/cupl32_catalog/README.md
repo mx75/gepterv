@@ -798,17 +798,32 @@ corresponding 28-pin CUPL p1020p8lcc row may be a package variant, but no
 manufacturer LCC ordering code or package conversion was established.
 
 The AMD/MMI 1988 PAL Device Data Book identifies PAL10H20P8 as the
-combinatorial ECL PAL architecture (20 logic inputs including feedback,
-eight outputs, no flip-flops, programmable output polarity) and lists it
-as a PALASM 2-supported device. Its ordering-information field gives
-PAL10H20P8 NS STD; the programmer reference guide also lists PAL10H20P8
-for supported programmers. This establishes a concrete manufacturer
-ordering string and software/programmer ecosystem, but the reviewed sources
-do not establish that its fuse map is the CUPL p1020p8 1,352-fuse map.
-No independent QF total or fuse-coordinate map for PAL10H20P8 was found. The
-architectural and pin-count evidence is therefore recorded as a strong
-candidate, not as fusemap proof; both CUPL ordering-code fields remain
-blank. The National 1993 ECL PAL10/10016P8 remains a distinct, non-matching
+combinatorial ECL PAL architecture (20 logic inputs: 12 external and eight
+feedback, eight outputs, programmable output polarity) and specifies 32
+product terms with term sharing. Its ordering-information field gives
+`PAL10H20P8 NS STD`; the programmer reference guide lists PAL10H20P8 for
+supported programmers. The 1988 manufacturer datasheet context and the
+1986 MMI databook both identify this as a 24-pin device, matching the
+24-pin CUPL `p1020p8` target's pin count and product-term count.
+
+The package suffix must be read from the manufacturer's ordering legend:
+the AMD/MMI 1990 PAL Device Data Book defines `NS` as a 24-pin 300-mil
+plastic SKINNYDIP, while `FN` and `NL` denote 28-pin PLCC packages
+(JEDEC and non-JEDEC pinouts, respectively). Thus `PAL10H20P8NSSTD`
+is a concrete 24-pin commercial ordering string, not a 28-pin LCC code.
+A Datasheet Archive result labels this record "28PLASTIC SKINNY DIP", but
+that conflicts with the manufacturer's package nomenclature and the
+manufacturer's 24-pin datasheet context; the third-party package label is
+not adopted. No manufacturer-valid PAL10H20P8 FN/NL ordering combination
+or 28-pin LCC version has been established.
+
+This substantially strengthens the identification of `p1020p8` as a
+PAL10H20P8 candidate, and `PAL10H20P8NSSTD` is the exact 24-pin ordering
+string. However, no independent QF total or complete JEDEC fuse-coordinate
+map for PAL10H20P8 was found. The CUPL target has 1,352 fuses, so the
+ordering string is not added to the CSV until that fusemap correspondence
+is established. The 28-pin `p1020p8lcc` row remains unresolved separately.
+The National 1993 ECL PAL10/10016P8 remains a distinct, non-matching
 architecture: its logic description specifies 16 complementary input
 pairs and 64 product terms.
 
