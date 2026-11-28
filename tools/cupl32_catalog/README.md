@@ -134,6 +134,16 @@ part numbers. Therefore no codes are assigned. The RA mnemonics are also
 listed in ABEL, but a PROM family name and matching storage capacity alone
 do not identify the manufacturer or prove the CUPL JEDEC layout.
 
+A search collision worth explicitly excluding: Efinix uses `F529` as a
+529-ball FBGA package designation for modern Titanium-series FPGAs (for
+example, Ti180-F529), not as the historical standalone PLD target name
+`F529` in the ABEL device list. This package suffix is unrelated to the
+CUPL `f529` target (8 product terms / 128 fuses) and must not be used as
+manufacturer or ordering-code evidence for it.
+
+Source: [Efinix Ti180 datasheet, package options and package-dependent
+resources](https://www.efinixinc.com/docs/titanium180-ds-v1.8.pdf).
+
 The ABEL list names P22RX8A, whereas the CUPL row is p22rx8lcc
 (82 product terms / 3,616 fuses); the A suffix and LCC target cannot be
 treated as interchangeable without an exact fusemap/package cross-reference.
