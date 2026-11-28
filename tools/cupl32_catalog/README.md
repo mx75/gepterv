@@ -325,6 +325,18 @@ programmer-support listings. The example is a logic design, not a printed
 fuse plot or JEDEC file, so it does not establish the 2,688-fuse total or
 the exact fuse-coordinate map.
 
+The July 1987 MMI PALASM 2 User Documentation provides a further, distinct
+kind of evidence: its Design Examples Disk index lists `V32_2.PDS` as a
+Trellis Encoder for PAL20RS8, a 10-Bit Counter for PAL20RS10, and an
+8-Bit Successive Approximation Register for PAL20RS10 (manual pp. D-2 to
+D-4). The manual also describes the two product-term-sharing fuse columns
+for PAL20RS4/8/10. These entries establish concrete PALASM 2 design examples
+for the RS family, but the published manual does not print the corresponding
+RS fuse plots or JEDEC records. The PAL16RP4 JEDEC example elsewhere in the
+same manual cannot stand in for these different architectures. Therefore
+this additional PALASM evidence still does not determine the RS QF totals or
+fuse-coordinate maps needed to match CUPL's p20rsp* rows.
+
 The 1991 Lattice GAL Data Book cross-reference maps PAL20RS4, PAL20RS8,
 and PAL20RS10 to GAL22V10/B with footnote 1. The same book defines this
 footnote as a possible conversion that is not 100% compatible. Its separate
