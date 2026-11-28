@@ -1661,3 +1661,29 @@ Sources: [ABEL-6 Version 6.2, Standard PLD Device Kit support list
 [Data I/O Link programmer supported-device list, reproduced in *The
 Art of PCB Reverse Engineering*, Appendix E](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### RA5P16 / RA6P16 follow-up: 1978 MMI PROM guide does not contain 16-bit-wide matches
+
+The 1978 first-edition MMI *Bipolar LSI Data Book* provides an earlier,
+manufacturer-authored cross-reference and selection guide than the
+previously checked 1982 MMI databook. Its PROM selection table explicitly
+covers 32x8, 256x4, 256x8, 512x4, 512x8, 1024x4/8, and larger
+organizations. It does not list either 32x16 (512 bits) or 64x16
+(1,024 bits), the organizations implied by the CUPL ra5p16 and
+ra6p16 target names and fuse totals. This is additional negative
+evidence against assigning an MMI bipolar PROM order code to either
+target; it is not proof that no other manufacturer ever offered such
+an organization.
+
+The same MMI guide uses RA as the output-mode designation
+Registered Asynchronous for certain larger PROM entries (for example,
+24-pin 512x8 and 24S-pin 1024x8/2048x4 variants). That terminology alone
+does not identify the CUPL ra5p16/ra6p16 architecture, nor does it
+supply matching 32x16 or 64x16 fuse maps. The mnemonic prefix must
+therefore not be treated as evidence of a direct MMI RA-PROM match.
+No order code is assigned; CSV remains unchanged.
+
+Sources: [MMI, 1978 *Bipolar LSI Data Book*, PROM Selection Guide,
+pp. 2-2 to 2-3](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1978_MMI_Bipolar_LSI_Databook_1ed.pdf),
+[CUPL 3.2 device library, 0.LST](../../apps_extracted/CUPL/0.LST).
