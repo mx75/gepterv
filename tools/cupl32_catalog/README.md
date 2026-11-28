@@ -259,7 +259,10 @@ distributor listings: CNS is 24-pin PDIP, while CNL is 28-pin LCC/PQCC.
 This confirms concrete CNL ordering codes for the RS4 and RS10 devices,
 rather than merely inferring that the family had a leadless package option.
 No comparably reliable exact CNL code for PAL20RS8 was established in this
-review.
+review. A separate distributor cross-reference also surfaces
+PAL20RS8CJS as an MMI ceramic-DIP ordering-code lead. This is a concrete
+exact-part-number record, but it is not a manufacturer-issued valid-
+combinations table and does not establish a PAL20RS8 CNL variant.
 A separate Datasheet Archive index identifies a four-page 1986 MMI LSI Data
 Book scan for PAL20RS10 and currently indexes distributor records for
 PAL20RS10CNL; its PAL20RS8 page, by contrast, surfaces PAL20RS8CNS records
