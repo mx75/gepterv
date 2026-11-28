@@ -117,18 +117,33 @@ not manufacturer identifiers.
 Source: [Logical Devices, Inc., CUPL Programmers Reference Guide, Simulator
 Reference §2.1, p. 74](https://www.scribd.com/document/264879735/CUPL-Reference).
 
-### ABEL device-list leads: F529, F30K12, P22RX8A, RA5P16 and RA6P16
+### ABEL device-list leads and CUPL metadata cross-check
 
 The Xilinx ABEL-6 Version 6.2 device support list (January 1996) includes
-F30K12, F529, P22RX8A, RA5P16 and RA6P16. This establishes that these
-mnemonics were recognized by that ABEL release, but it does not establish
-CUPL 3.2 support, a manufacturer ordering code, or a fusemap match to the
-CUPL 3.2 rows. The P22RX8 entry in the CUPL list is specifically
-p22rx8lcc (82 product terms / 3,616 fuses), while the ABEL list names
-P22RX8A; the package and suffix difference must not be assumed equivalent.
-The ABEL list does not contain evidence for the CUPL F22V8Z/F22V8ZD/F22V8ZS
-mnemonics or for PC508. These rows remain blank. Source: [Xilinx ABEL-6
-Version 6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+F30K12, F529, P22RX8A, RA5P16 and RA6P16. This establishes recognition by
+that ABEL release only; it is not evidence of CUPL 3.2 support, a commercial
+manufacturer ordering code, or a JEDEC fusemap match.
+
+The CUPL 3.2 0.LST records are:
+- f529: 8 product terms / 128 fuses;
+- f30k12: 72 product terms / 7,424 fuses;
+- ra5p16: 32 product terms / 512 fuses;
+- ra6p16: 64 product terms / 1,024 fuses.
+
+No primary manufacturer data sheet or ordering table was found in this
+review that ties those exact CUPL fuse totals and architectures to orderable
+part numbers. Therefore no codes are assigned. The RA mnemonics are also
+listed in ABEL, but a PROM family name and matching storage capacity alone
+do not identify the manufacturer or prove the CUPL JEDEC layout.
+
+The ABEL list names P22RX8A, whereas the CUPL row is p22rx8lcc
+(82 product terms / 3,616 fuses); the A suffix and LCC target cannot be
+treated as interchangeable without an exact fusemap/package cross-reference.
+The ABEL list does not contain evidence for CUPL f22v8z, f22v8zd or f22v8zs.
+Their CUPL metadata is 72 product terms / 3,281, 3,281 and 3,287 fuses,
+respectively. They remain unresolved, as does pc508.
+
+Source: [Xilinx ABEL-6 Version 6.2 device support list, January 1996](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 
 ### P29MA16 and EP1200 architecture cross-check
 
