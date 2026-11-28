@@ -1611,8 +1611,7 @@ F529 row (implied clock pins 19 and 1; BUF/INV output types)](https://manualzill
 
 #### F22V8Z family follow-up: similarly named 18V8Z and 22V10Z parts do not match
 
-The unresolved CUPL targets `f22v8z`, `f22v8zd`, and `f22v8zs
-`are 24-pin models with 72 product terms; the first two have 3,281
+The unresolved CUPL targets `f22v8z`, `f22v8zd`, and `f22v8zs` are 24-pin models with 72 product terms; the first two have 3,281
 fuses and the last has 3,287. A targeted search for the exact `22V8Z`
 identifier did not locate a manufacturer datasheet, orderable part
 number, JEDEC QF declaration, or fuse-coordinate map for that name.
@@ -1633,5 +1632,5 @@ required.
 Sources: [Philips, *PLC18V8Z Zero standby power CMOS versatile PAL
 devices*, product specification (20-pin, 74 product terms)](https://www.alldatasheetde.com/html-pdf/18661/PHILIPS/PLC18V8ZIA/503/2/PLC18V8ZIA.html),
 [AMD, *PALCE22V10Z Family* datasheet (24-pin, 22-input/10-output
-family)](https://www.elektronikjk.com/elementy_czynne/IC/PALCE16V8.pdf),
+family)](https://datasheet.ciiva.com/26786/palce22v10z-25jc-26786150.pdf),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
