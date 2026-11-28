@@ -83,13 +83,13 @@ def main() -> None:
             continue
         device, _revision, _pins, fuses_text, pterms_text = match.groups()
         source_duplicates[device] += 1
-        if device.lower() == "virtual":
+        if device.lower() in {"virtual", "pld9000"}:
             continue
         library[device] = (int(pterms_text), int(fuses_text), int(_pins))
 
     duplicate_source_devices = sorted(
         device for device, count in source_duplicates.items()
-        if count > 1 and device.lower() != "virtual"
+        if count > 1 and device.lower() not in {"virtual", "pld9000"}
     )
     missing = sorted(set(library) - set(catalog))
     unexpected = sorted(set(catalog) - set(library))
