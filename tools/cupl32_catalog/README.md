@@ -62,8 +62,8 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 324 data rows and 324 unique CUPL mnemonics;
-- 38 rows with an intentionally empty ordering-code field;
-- 1,380 nonempty ordering-code entries and 1,181 distinct strings;
+- 34 rows with an intentionally empty ordering-code field;
+- 1,384 nonempty ordering-code entries and 1,185 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
 - 93 distinct ordering-code strings shared across more than one mnemonic;
@@ -76,11 +76,11 @@ device and is excluded.
 
 ### Unresolved ordering-code rows
 
-The following 38 rows remain blank because no sufficiently exact code has
+The following 34 rows remain blank because no sufficiently exact code has
 been established yet:
 
 `f529`,
-`p1020p8`, `p14p8`, `p16p6`, `p18p4`, `p20p2`,
+`p1020p8`,
 `p20rsp4`, `p20rsp6`, `p20rsp8`, `p16p8v`, `p16rp4v`,
 `p16rp6v`, `p16rp8v`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
@@ -92,6 +92,10 @@ been established yet:
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
+
+### TI IMPACT polarity-select PAL ordering codes
+
+The Texas Instruments 1985 *TTL Data Book, Volume 3* identifies the polarity-select devices TIBPAL14P8, TIBPAL16P6, TIBPAL18P4, and TIBPAL20P2. Their documented array dimensions and polarity-fuse arrangement correspond to the CUPL rows' metadata: 20 product terms / 568 fuses, 20 / 646, 20 / 724, and 16 / 642 respectively. The base manufacturer device identifiers are therefore recorded on p14p8, p16p6, p18p4, and p20p2. This evidence does not establish package-specific suffixes, so no additional package variants are inferred. Source: [Texas Instruments, 1985 TTL Data Book, Volume 3, pp. 3-33, 3-35, 3-51, 3-53](https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf).
 
 ### Lattice ispGAL16Z8 ordering codes
 
