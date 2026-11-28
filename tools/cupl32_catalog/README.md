@@ -1103,11 +1103,16 @@ including 24-pin DIP and 28-pin PLCC.
 Exact 24-pin commercial order-code leads `PAL20RP4BNC`,
 `PAL20RP6BNC`, and `PAL20RP8BNC` appear in a semiconductor part-number
 index; the National ordering diagram's `N` package is a 24-pin plastic
-DIP and `C` denotes commercial temperature. These are credible
-candidates for the 24-pin targets, but the available manufacturer pages
-do not print an explicit QF total for the devices. The CUPL fuse totals
-(2,688 / 2,692 / 2,696) therefore remain an apparent metadata/architecture
-match, not a proven JEDEC fuse-map identity.
+DIP and `C` denotes commercial temperature. However, a concrete OrCAD/PLD
+JEDEC example for `PAL20RP4B` declares `QP24` and `QF2568`, not CUPL
+`p20rsp4`'s 2,688 fuses. The National 1990 fuse-address diagram likewise
+shows the product-line array ending in the 2,560-range, consistent with
+the 2,568-fuse JEDEC file. This is a direct negative fuse-count result,
+not merely an absence of evidence: National `PAL20RP4B` must not be mapped
+to CUPL `p20rsp4` (2,688 fuses). The 6- and 8-output National parts belong
+to the same 24-pin family and should not be assigned to `p20rsp6/8`
+without an exact JEDEC comparison; their CUPL totals are 2,692 and 2,696,
+while the National family candidate remains unproven.
 
 The 28-pin CUPL LCC targets are not assigned the `V` / `XV` PLCC
 ordering leads merely from the generic ordering legend: an exact valid
@@ -1119,6 +1124,18 @@ by separate CUPL `p20rp*` targets with different fuse totals (2,568).
 No CSV ordering code has been added. The next proof needed is an explicit
 manufacturer QF declaration or a direct comparison of a known JEDEC
 pattern / complete fuse-coordinate map against the CUPL target.
+
+A further primary/near-primary cross-check resolves the main uncertainty
+negatively for the 4-output part: the MicroSim application-note example
+contains an actual OrCAD/PLD-generated `PAL20RP4B` JEDEC file with header
+`QP24* QF2568*`. That is incompatible with CUPL `p20rsp4`'s 2,688-fuse
+target. The National Series-B family is therefore not a valid match for
+this CUPL target on the available evidence, despite the architectural
+similarity and 64 product terms. The 28-pin CUPL LCC targets are likewise
+not mapped to National PLCC variants.
+
+Sources: [MicroSim Application Notes, Figure 39: PAL20RP4B JEDEC example](https://hotstreamer.deanostoybox.com/TeslaCoils/Programs/MicroSimAppNotes/appnts.pdf),
+[National Semiconductor 1990 PLD Data Book, PAL20RP4B fuse-address diagram](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
 
 Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book, 24-pin Polarity PAL family and fuse-address diagrams](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf),
 [National PAL20RP8 Series-8 data-sheet listing and order-code variants](https://www.datasheetarchive.com/?q=pal20rp8),
