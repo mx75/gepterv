@@ -1153,3 +1153,12 @@ Sources: [National Semiconductor 1990 Programmable Logic Devices Data Book, 24-p
 [National PAL20RP8 Series-8 data-sheet listing and order-code variants](https://www.datasheetarchive.com/?q=pal20rp8),
 [National PAL20RP4BNC / PAL20RP6BNC / PAL20RP8BNC part-number index](https://www.nacelle.co.jp/mitsukaru/partslist8857.html),
 [National order-number/package designator summary](https://www.vyrian.com/p/national-semiconductor/pal20rp4bnc-a/100135067).
+
+
+### RA5P16 / RA6P16: expanded MMI cross-reference check
+
+A further check against the primary 1982 MMI *Bipolar LSI Databook* (Fourth Edition, ©1981) does not identify a 32 × 16 or 64 × 16 bipolar PROM family. Its PROM cross-reference guide and contents enumerate the standard bipolar organizations offered across the listed manufacturers: 32 × 8, 256 × 4/8, 512 × 4/8, 1,024 × 4/8, and larger 4-/8-bit organizations. The book's own MMI product index similarly lists 32 × 8, 256 × 4/8, 512 × 4/8 and 1,024 × 4/8 devices, with no 16-bit-wide 32- or 64-word PROM.
+
+This strengthens the earlier negative catalog result but is not proof that no such device was ever made by any manufacturer. It does mean that the obvious MMI cross-reference path offers no exact commercial match for CUPL ra5p16 (32 × 16 / 512 fuses) or ra6p16 (64 × 16 / 1,024 fuses). No QF declaration, manufacturer part number or fuse-coordinate map was found for either target, so both CSV fields remain blank and the CSV is unchanged.
+
+Source: [Monolithic Memories, 1982 Bipolar LSI Databook, Fourth Edition, PROM cross-reference guide and product index, pp. 3-2–3-4](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf).
