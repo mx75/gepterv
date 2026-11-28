@@ -697,7 +697,13 @@ Sources: [CUPL User's Guide, §6, p. 85](https://www.qsl.net/bh1phl/a/cupl_for_g
 ### PC508 identifier ambiguity and ABEL P508 lead
 
 The exact CUPL 3.2 mnemonic `pc508` (8 product terms / 256 fuses) remains
-unresolved. Searches for the bare identifier PC508 are dominated by the
+unresolved. A 1991 Data I/O wall chart identifies Intel 85C508 as an MPLD
+in both 28-pin DIP and PLCC packages and lists the device file P508 with
+ABEL 3.2 support. This is a credible candidate behind the ABEL P508 entry,
+and its 28-pin packaging is compatible with the general scale of the CUPL
+target, but the chart does not provide fuse count or architecture details.
+It therefore cannot establish that Intel 85C508 is the CUPL pc508 target or
+that its JEDEC map is the same. Searches for the bare identifier PC508 are dominated by the
 unrelated Burr-Brown/Texas Instruments MPC508 analog multiplexer and do not
 identify a programmable-logic manufacturer part. The Xilinx ABEL-6 V6.2
 support list contains a distinct entry `P508`, without the leading C; this
