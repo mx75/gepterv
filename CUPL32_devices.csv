@@ -70,8 +70,8 @@ EPLD,ep600,160,6482,EP600DC;EP600DC-3;EP600PC;EP600PC-3;EP600PC-45
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f161,48,1544,PLS161N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f162,5,165,PLS162N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f163,9,225,PLS163N
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167,48,3361,PLS167N
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168,48,3553,PLS168N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167,48,3361,PLS167N;PLS167AN
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168,48,3553,PLS168N;PLS168AN
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173,42,2178,PLS173N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179,43,2452,PLS179N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f273,42,2698,
@@ -219,8 +219,8 @@ Bipolar PROM,ra12p8,4096,32768,63S3281;53S3281;63S3281A;53S3281A
 Bipolar PROM,ra13p8,8192,65536,63S6481;53S6481;63S6481A;53S6481A
 Bipolar PROM,ra5p16,32,512,
 Bipolar PROM,ra6p16,64,1024,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167lcc,48,3361,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168lcc,48,3553,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167lcc,48,3361,PLS167AA
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168lcc,48,3553,PLS168AA
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173lcc,42,2178,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179lcc,43,2452,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f473lcc,24,1499,
