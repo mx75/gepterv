@@ -256,7 +256,16 @@ The MMI ordering examples and later distributor records include
 PAL20RS4CNS, PAL20RS4CNL, PAL20RS4MJS/883B, and PAL20RS8CNS. The package
 legend establishes what the L/NL suffixes mean, but it does not by itself
 supply a complete valid-combinations table for every speed/temperature
-variant. The 1988 AMD/MMI book lists PAL20RS10, PAL20RS8, and PAL20RS4
+variant. The 1988 AMD/MMI handbook also preserves a concrete MMI application
+dated 12 March 1987: the HDB3 decoder design "HDB3DE" targets PAL20RS4.
+It includes the complete 24-pin assignment, logic equations, and
+simulation vectors (handbook pp. 2399-2402). This is direct evidence that
+MMI used PAL20RS4 as a real design target, beyond product-table and
+programmer-support listings. The example is a logic design, not a printed
+fuse plot or JEDEC file, so it does not establish the 2,688-fuse total or
+the exact fuse-coordinate map.
+
+The 1988 AMD/MMI book lists PAL20RS10, PAL20RS8, and PAL20RS4
 explicitly in programmer-reference tables from multiple vendors. Examples
 include Adam's MacDonald Enterprises (software 3.0, pp. 3-91 to 3-92),
 Kontron UPM-B revision 1.44 (p. 3-91), Logical Devices software revision
