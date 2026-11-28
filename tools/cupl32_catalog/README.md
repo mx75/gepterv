@@ -66,9 +66,8 @@ The catalogue snapshot currently contains:
 - 1,365 nonempty ordering-code entries and 1,177 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
-- 90 distinct ordering-code strings shared across more than one mnemonic;
-- 1 shared-code string spans different pterms/fuses pairs and is flagged
-  as a metadata conflict for manual review.
+- 89 distinct ordering-code strings shared across more than one mnemonic;
+- 0 shared-code strings span different pterms/fuses pairs.
 
 The bundled `0.LST` contains 325 physical device records but 324 unique
 mnemonics because `p1016et6` occurs twice with identical metadata. The
@@ -94,20 +93,17 @@ been established yet:
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
 
-### Shared-code metadata conflict requiring review
+### AMD AmPAL20RP8 A/B variant separation
 
-After the Ricoh reassignment described below, one code string remains
-assigned to two CUPL mnemonics with different numeric metadata:
-
-| Ordering code | CUPL mnemonic | pterms | fuses |
-|---|---:|---:|---:|
-| AmPAL20RP8APC | p20rp8 | 64 | 2568 |
-| AmPAL20RP8APC | p20rp8a | 82 | 3290 |
-
-The AMD mapping remains unresolved. The exact suffix AmPAL20RP8A points to
-the A-variant, but the available family-level documentation does not yet
-prove which of the two CUPL fuse maps is the correct JEDEC target. Keep this
-overlap flagged until the exact fuse-map correspondence is verified.
+The 1988 AMD PAL Device Data Book lists distinct AmPAL20RP8A and
+AmPAL20RP8B device variants in its AmPAL20RP10 family section and index.
+The ordering-code suffixes in the catalogue distinguish these variants:
+AmPAL20RP8APC belongs to the A variant, while AmPAL20RP8BPC belongs to the
+B variant. Accordingly, the A code is retained only on CUPL mnemonic
+p20rp8a (82 product terms / 3290 fuses), and the B code only on p20rp8
+(64 product terms / 2568 fuses). This removes the cross-architecture
+metadata collision; it does not imply that the two JEDEC fuse maps are
+interchangeable.
 
 ### Ricoh EPL code reassignment
 
