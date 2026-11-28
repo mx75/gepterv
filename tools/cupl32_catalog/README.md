@@ -122,7 +122,7 @@ Reference §2.1, p. 74](https://www.scribd.com/document/264879735/CUPL-Reference
 The Xilinx ABEL-6 Version 6.2 device support list (January 1996) includes
 F30K12, F529, P22RX8A, RA5P16 and RA6P16. This establishes that these
 mnemonics were recognized by that ABEL release, but it does not establish
-CUPL 3.2 support, a manufacturer ordering code, or a fuse-map match to the
+CUPL 3.2 support, a manufacturer ordering code, or a fusemap match to the
 CUPL 3.2 rows. The P22RX8 entry in the CUPL list is specifically
 p22rx8lcc (82 product terms / 3,616 fuses), while the ABEL list names
 P22RX8A; the package and suffix difference must not be assumed equivalent.
@@ -149,11 +149,39 @@ EP1200-ES code is documented by a secondary surplus listing, and third-party
 programmer lists also recognize EP1200. However, the reviewed sources do
 not provide an EP1200 manufacturer ordering table or a direct match to the
 CUPL row's 15,146-fuse map. Therefore no EP1200 ordering code is entered
-until that fuse-map and exact ordering suffix are verified.
+until that fusemap and exact ordering suffix are verified.
 
 Sources: [Lattice PALCE29MA16H-25 datasheet, pp. 2-349–2-351](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en),
 [Altera EP1200 patent US4609986A](https://patents.google.com/patent/US4609986A/en),
 [EP1200-ES commercial listing](https://www.electronicsurplus.com/altera-ep1200-es-programmable-logic-device-pulls-clean).
+
+### PAL16P8A / PAL16RPxA programmable-polarity family review
+
+The MMI 1985/1988 PAL data books identify the 20-pin *16P8, *16RP8,
+*16RP6, and *16RP4 architectures as programmable-polarity devices. Their
+high-speed commercial part identifiers include PAL16P8A, PAL16RP8A,
+PAL16RP6A, and PAL16RP4A; the documented package options include N, J, L,
+and NL. The 1988 data book describes the RP family as registered
+AND-OR arrays with programmable polarity. This is a credible manufacturer
+lead for CUPL rows p16p8v, p16rp4v, p16rp6v, and p16rp8v, each of which
+has 64 product terms and 2,072 fuses in the CUPL 3.2 device list.
+
+However, the available manufacturer selection tables do not state the
+complete fuse count or provide a JEDEC fusemap that can be compared directly
+with those four CUPL 3.2 maps. A later CUPL Programmer's Reference Guide
+contains a sample design using device mnemonic p16rp4 and lists PAL16RP4
+as an allowable target, but that guide is a conversion of the WinCUPL 5.0
+documentation, not proof of CUPL 3.2 support for the distinct p16rp4v
+mnemonic. The plain PAL16RP4 and the programmable-polarity PAL16RP4A must
+not be conflated. Therefore no PAL16P8A/PAL16RPxA ordering code is assigned
+to the four 2,072-fuse CUPL rows yet. The missing direct evidence is the
+manufacturer fusemap (or an independently verified total-fuse specification)
+for the A-series parts, plus a direct correspondence to the CUPL 3.2 maps.
+
+Sources: [MMI 1985 LSI Data Book, PAL/HAL selection chart, p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[MMI 1988 PAL16RP8A Series data sheet, p. 5-17](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf),
+[CUPL Programmer's Reference Guide, COUNT10 example](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf),
+and [MAME JEDEC utility known fuse counts](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp).
 
 ### PAL20RS family ordering-code review
 
@@ -163,12 +191,12 @@ pp. 5-103; product overview pp. 1-13 to 1-14). Historical and distributor
 records show ordering-code examples including PAL20RS4CNS, PAL20RS4CNL,
 PAL20RS4MJS/883B, and PAL20RS8CNS. These records establish that the
 manufacturer family and commercial codes existed, but the reviewed sources
-do not establish an exact JEDEC fuse-map correspondence to CUPL 3.2 rows
+do not establish an exact JEDEC fusemap correspondence to CUPL 3.2 rows
 p20rsp4 (64 product terms / 2688 fuses), p20rsp8 (64 / 2696), or their
 28-pin LCC variants. The documented standard family also has no PAL20RS6
 member, so the p20rsp6 row (64 / 2692) must not be assigned a code by name
 similarity. The p20rs10mlcc and p20rs8mlcc rows have different CUPL metadata
-(80 / 3338), and remain unresolved pending a direct fuse-map match. No
+(80 / 3338), and remain unresolved pending a direct fusemap match. No
 ordering codes were added from this review.
 
 Sources: [AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfdea45c9ff94118d4d04f6e08ec695f6abb7d3610e0f9701ecf9c3.pdf),
@@ -193,7 +221,7 @@ The Texas Instruments 1985 *TTL Data Book, Volume 3* identifies the polarity-sel
 
 The Lattice 1991 GAL Data Book gives four commercial ordering codes for
 ispGAL16Z8: ispGAL16Z8-20LP, ispGAL16Z8-20LJ, ispGAL16Z8-25LP, and
-ispGAL16Z8-25LJ. Its fuse-map diagrams enumerate 2195 fuses, matching
+ispGAL16Z8-25LJ. Its fusemap diagrams enumerate 2195 fuses, matching
 CUPL mnemonic g16z8 (64 product terms / 2195 fuses). The same manual lists
 CUPL V2.15 among supported development tools. The 1991 data book also maps the ispGAL16Z8 architecture to the four
 CUPL device modes: G16V8 (automatic), G16V8S (simple), G16V8MA (complex),
