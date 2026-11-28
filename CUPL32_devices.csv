@@ -1,11 +1,11 @@
 arch,tipus,pterms,fuses,rendelesi kod
 EPLD,ep300,74,2720,EP300DC;EP300PC
 EPLD,ep320,72,2916,EP320DC;EP320DC-1;EP320DC-2;EP320IDC;EP320IPC;EP320PC;EP320PC-1;EP320PC-2
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f151,15,564,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f153,42,1842,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f155,43,2108,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f157,43,2108,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f159,43,2108,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f151,15,564,PLS151N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f153,42,1842,PLS153N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f155,43,2108,PLS155N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f157,43,2108,PLS157N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f159,43,2108,PLS159N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f253,42,2378,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f529,8,128,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f16v8,72,2617,
@@ -67,12 +67,12 @@ PAL,p23s8,135,6234,AmPAL23S8-20PC;AmPAL23S8-25PC
 P-család (altípus nem igazolt),pc220,72,2916,
 EPLD,ep312,200,13713,EP312DC-25;EP312DC-30;EP312PC-25;EP312PC-30
 EPLD,ep600,160,6482,EP600DC;EP600DC-3;EP600PC;EP600PC-3;EP600PC-45
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f161,48,1544,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f162,5,165,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f163,9,225,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167,48,3361,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f161,48,1544,PLS161N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f162,5,165,PLS162N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f163,9,225,PLS163N
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f167,48,3361,PLS167N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f168,48,3553,
-F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173,42,2178,
+F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f173,42,2178,PLS173N
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f179,43,2452,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f273,42,2698,
 F-család (FPLA/FPGA/FPLS/FPSG; altípus ellenőrzendő),f473,24,1499,
