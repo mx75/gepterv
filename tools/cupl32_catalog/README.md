@@ -826,9 +826,12 @@ revisions concern that programmer software, not the CUPL target's fuse map.
 
 The available Philips references still do not supply a QF value, a
 fuse-coordinate map, or enough detail to distinguish the CUPL f22v8z,
-f22v8zd and f22v8zs variants. Accordingly, no PLC22V8Z ordering code has
-been entered in any of the three CSV rows. The candidate remains a lead
-pending a primary Philips PLC22V8Z datasheet or a JEDEC/fusemap comparison.
+f22v8zd and f22v8zs variants. A direct check of the May 1993 Philips Master
+Product Catalog also found no PLC22V8Z or 22V8 entry; the catalog's generic
+PLD ordering-code legend is not a substitute for a device-specific listing.
+Accordingly, no PLC22V8Z ordering code has been entered in any of the three
+CSV rows. The candidate remains a lead pending a primary Philips
+PLC22V8Z datasheet or a JEDEC/fusemap comparison.
 
 Sources: [1991 Signetics/Philips Master Product Catalog, PLD ordering
 nomenclature](https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Signetics-Philips/1991_Signetics_Master_Product_Catalog.pdf),
