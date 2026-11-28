@@ -205,17 +205,18 @@ the known 2,056-fuse PAL entries cannot be treated as proof for the CUPL
 2,072-fuse targets, and the 2,072-fuse EPL entry cannot be transferred to
 MMI's PAL16P8A/RPxA parts by name similarity.
 
-The MMI data sheet does, however, provide a plausible architectural
-accounting for the larger 2,072-fuse total: the visible matrix is 32 × 64
-(2,048 crosspoints), while the same family provides user-programmable input
-polarity through complementary input-buffer outputs and programmable
-polarity on each output. Sixteen input-polarity controls plus eight
-output-polarity controls would add 24 configuration fuses:
-2,048 + 16 + 8 = 2,072. This is consistent with the CUPL total and explains
-why the older 2,056-fuse PAL entries need not describe the A-family
-implementation. It remains an architectural fuse-count inference, not a
-published fuse-coordinate map or explicit manufacturer QF declaration;
-the exact placement/order of those 24 controls is still unverified.
+The MMI data sheet provides a plausible architectural explanation for
+why the A-family may have a larger fuse count: it documents a 32 × 64
+(2,048-crosspoint) matrix, user-programmable input polarity through
+complementary input-buffer outputs, and programmable polarity on each
+output. However, the data sheet does not enumerate the fuse locations or
+state how many independent input-polarity controls are included in the
+JEDEC stream. It also lists a security fuse without specifying whether
+that fuse is included in a published total. Consequently, the tempting
+2,048 + 16 + 8 = 2,072 accounting is only a hypothesis; it does not
+independently establish QF2072 or the exact fuse-coordinate map. The
+2,072-fuse CUPL value remains plausible, but must not be presented as
+manufacturer-verified from this architecture diagram alone.
 
 
 An independent October 1990 Super-EX programmer device list identifies
