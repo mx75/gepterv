@@ -1403,3 +1403,41 @@ and PAL20RS8 logic diagram, printed pp. 5-103 and 5-76](https://archive.decroman
 [MMI, 1985 *LSI Databook*, Sixth Edition, 20RS family table and ordering
 legend, pp. 5-18 and 1-3–1-4](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### PAL20RS10MLCC follow-up: military LCC suffix cannot be inferred from the family
+
+The 1985 MMI *LSI Databook* identifies PAL20RS10 as a 24(28)-pin
+registered product-term-sharing array and lists N, J, W, (L), and (NL)
+package options for the family. This establishes that an LCC/PLCC family
+option existed, but the parentheses and family-level table do not provide
+a complete orderable part-number matrix for every device and grade.
+
+The 1990 AMD *PAL Device Data Book* makes the suffix distinction explicit
+for other MMI 20-input PAL families: in the commercial PAL20R8 family,
+NL is a 28-pin plastic leaded chip carrier, while in the military PAL20R8
+ordering scheme, L is a 28-pin ceramic leadless chip carrier (CL 028).
+The corresponding valid-combinations table is specifically for PAL20R8,
+not PAL20RS10. Its military suffix pattern therefore cannot be copied to
+the RS10 device. Distributor records show PAL20RS10CNL and
+PAL20RS10MJS/883B, but the former is a commercial plastic-carrier lead
+and the latter is a 24-pin ceramic skinny-DIP lead; neither establishes
+a military 28-pin LCC order code for PAL20RS10.
+
+CUPL's `p20rs10mlcc` is Rev. 20, 28 pins, 80 product terms, and 3,338
+fuses. The 1988/1990 manufacturer sources confirm the PAL20RS10 product
+identity and family architecture, but no PAL20RS10-specific military
+valid-combinations entry, QF3338 JEDEC file, or complete 28-pin fuse
+coordinate map was found. Consequently no code is assigned to
+`p20rs10mlcc`; the CSV remains unchanged. This is deliberately stricter
+than transferring the PAL20R8 `/B L A` pattern or the commercial RS10 CNL
+code across distinct device families.
+
+Sources: [MMI, 1985 *LSI Databook*, Sixth Edition, PAL/HAL family table,
+p. 5-18](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf),
+[AMD, 1990 *PAL Device Data Book*, PAL20R8 commercial and military
+ordering information, pp. 2-112–2-113](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf),
+[AMD/MMI, 1988 *PAL Device Data Book*, registered PAL product overview,
+p. 5-103](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
+[PAL20RS10 distributor cross-reference](https://www.datasheetarchive.com/?q=PAL20RS10),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
