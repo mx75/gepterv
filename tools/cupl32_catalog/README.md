@@ -284,7 +284,20 @@ the right of the plot. These fuses let two outputs exclusively share a
 changeable fraction of the product terms in their bank. Thus a comparison
 must account for the sharing-control fields as well as the main AND-array
 crosspoints; a matching product-term count alone is especially weak
-evidence. The PALASM programmer-reference table also gives PAL20RS4 and
+evidence.
+The CUPL totals admit a useful, but still inferential, structural
+accounting for the two small targets: a 20-input true/complement array has
+40 columns, so 64 product rows contain 40 × 64 = 2,560 crosspoints. The
+two documented sharing-fuse columns add 2 × 64 = 128 controls, giving
+2,688, exactly the CUPL p20rsp4 total. The p20rsp8 total is 2,696, eight
+more fuses, plausibly one additional output-related control per output.
+This arithmetic is consistent with the PALASM sharing architecture and
+CUPL totals, but no manufacturer fuse plot or QF declaration has been
+found to verify the assumed 40-column array, the exact control allocation,
+or the output-control interpretation. It is not sufficient by itself to
+assign ordering codes or declare a fusemap match.
+
+ The PALASM programmer-reference table also gives PAL20RS4 and
 PAL20RS8 separate programmer pin codes (2246 and 2244 respectively);
 these are programmer identifiers, not JEDEC fuse counts or proof of
 identical fuse layouts. No ordering codes were added from this review.
