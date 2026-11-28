@@ -204,6 +204,43 @@ Sources: [AMD/MMI 1988 PAL Device Data Book](https://manuals.plus/m/5d32e4fd7bfd
 [PAL20RS4 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs4),
 and [PAL20RS8 ordering-code examples](https://www.datasheetarchive.com/?q=pal20rs8).
 
+### 28-pin LCC/PLCC ordering-code cross-check
+
+The 28-pin package rows were checked against manufacturer ordering conventions
+and later programmer cross-reference lists. These sources provide useful leads,
+but none establishes an exact CUPL 3.2 fusemap match for the blank LCC rows.
+
+AMD's 1984 PAL Handbook defines the Chip-Pak LCC package code as `L`, but
+the documented Chip-Pak mechanical drawing in the relevant 20-pin PAL section
+is specifically the 20-contact L-20-1 package. The handbook's 28-pin Chip-Pak
+reference appears under the AmPAL22V10 section, where the package drawing is
+marked "to be announced"; this does not prove a 28-pin LCC ordering variant
+for PAL22RX8A or the smaller P-series devices. The PAL22RX8A family is
+documented as a registered XOR architecture with 22 array inputs and eight
+outputs, which is a useful architectural lead for CUPL p22rx8lcc (82 product
+terms / 3,616 fuses), but no manufacturer fuse count or 28-pin LCC ordering
+table has been matched to that CUPL map.
+
+The Lattice GAL20V8D programmer cross-reference lists aliases such as
+PAL16P6, PAL18P4 and PAL20P2 in 28-pin PLCC form. This is not sufficient
+evidence for the CUPL rows p16p6lcc (20 / 646), p18p4lcc (20 / 724), or
+p20p2lcc (16 / 642): GAL20V8D is a different programmable architecture and
+its full GAL fusemap must not be equated with the legacy bipolar PAL maps.
+Similarly, the AMD PAL12L10 and PAL14L8 PLCC28 entries are active-low
+combinatorial devices; they are not evidence for the distinct active-high
+P-type CUPL rows p12p10lcc or p14p8lcc. The remaining P-series LCC rows
+(p16p6lcc, p18p4lcc, p20p2lcc) also remain blank until a manufacturer
+ordering table and matching fusemap are found.
+
+No ordering codes were added from this cross-check.
+
+Sources: [AMD 1984 Programmable Array Logic Handbook, ordering/package
+information and AmPAL22V10 package section](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1984_AMD_Programmable_Array_Logic_Handbook.pdf),
+[AMD/MMI 1988 PAL Device Handbook](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf),
+[Elnec Lattice GAL20V8D as PAL18P4](https://www.elnec.com/en/device/Lattice/GAL20V8D%20as%20PAL18P4/),
+[Elnec Lattice GAL20V8D as PAL20P2 PLCC28](https://www.elnec.com/en/device/Lattice/GAL20V8D%20as%20PAL20P2%5BPLCC28%5D/),
+and [Minato AMD/MMI programmer device list](https://www.minatoat.co.jp/dpexralist/2024/1121/M1883dev/dev_html/M1883dev/amd_mmi_dev.htm).
+
 ### Generic PLD9000 target exclusion
 
 The `pld9000` entry in `0.LST` is a generic software target, not a physical
