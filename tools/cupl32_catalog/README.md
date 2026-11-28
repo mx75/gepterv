@@ -62,11 +62,11 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The catalogue snapshot currently contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 32 rows with an intentionally empty ordering-code field;
-- 1,386 nonempty ordering-code entries and 1,187 distinct strings;
+- 27 rows with an intentionally empty ordering-code field;
+- 1,391 nonempty ordering-code entries and 1,187 distinct strings;
 - 0 structural errors and 0 numeric metadata mismatches in the latest
   successful GitHub Actions run;
-- 93 distinct ordering-code strings shared across more than one mnemonic;
+- 98 distinct ordering-code strings shared across more than one mnemonic;
 - 0 shared-code strings span different pterms/fuses pairs.
 
 The bundled `0.LST` contains 326 device records: 324 physical records,
@@ -77,17 +77,15 @@ The catalogue contains each physical mnemonic once.
 
 ### Unresolved ordering-code rows
 
-The following 32 rows remain blank because no sufficiently exact code has
+The following 27 rows remain blank because no sufficiently exact code has
 been established yet:
 
 `f529`,
-`p1020p8`,
-`p20rsp4`, `p20rsp6`, `p20rsp8`, `p16p8v`, `p16rp4v`,
-`p16rp6v`, `p16rp8v`, `f30k12`,
+`p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`,
+`p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
 `f502`, `ep1200`, `ra5p16`, `ra6p16`,
-`p1020p8lcc`, `p12p10lcc`, `p14p8lcc`, `p16p6lcc`,
-`p18p4lcc`, `p20p2lcc`, `p20rsp4lcc`, `p20rsp6lcc`,
+`p1020p8lcc`, `p20rsp4lcc`, `p20rsp6lcc`,
 `p20rsp8lcc`, `p22rx8lcc`, `p29ma16lcc`,
 `p20rs10mlcc`, `p20rs8mlcc`.
 
