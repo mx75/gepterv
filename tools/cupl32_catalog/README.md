@@ -1544,3 +1544,27 @@ configuration](https://tesiunamdocumentos.dgb.unam.mx/pd2005/0602277/0602277.pdf
 valid-combinations tables](https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf),
 [MAME `jedutil.cpp`, known PAL16 fuse totals](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp),
 [CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+#### PAL10H20P8 follow-up: programmer references do not establish the CUPL fuse map
+
+A further check of the original 1988 AMD *PAL Device Data Book* confirms
+that PAL10H20P8 appears in the ECL combinatorial/latch device section
+and in the programmer-reference table. The Data I/O reference assigns
+the ECL family adapter 303A-ECL and device code 22-42; the book's
+ordering field is PAL10H20P8 NS STD. This independently reinforces the
+existence of the 24-pin commercial device and its exact ordering string.
+PALASM 2's device table also lists PAL10H20P8, but that is software
+support evidence only.
+
+None of these programmer/software references publishes a QF1352 JEDEC
+declaration or the complete fuse-coordinate mapping required to equate
+the part with CUPL 3.2's 24-pin `p1020p8` target (32 product terms,
+1,352 fuses). The 28-pin `p1020p8lcc` target remains a separate,
+unsubstantiated package question; the manufacturer's `NS` suffix
+denotes skinny DIP and must not be reinterpreted as LCC. No CSV change.
+
+Sources: [AMD, 1988 *PAL Device Data Book*, ECL device and programmer
+reference tables, pp. 3-83 and 3-86](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf),
+[MMI, 1987 *PALASM 2 Software*, supported-device table](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87),
+[CUPL 3.2 device library, `0.LST`](../../apps_extracted/CUPL/0.LST).
