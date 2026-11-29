@@ -67,3 +67,5 @@ The catalogue now has five mnemonic rows with evidence-backed order codes: `pc22
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
+
+National `p1020rp4` received a further 1990/1993 databook cross-check. The 1993 National ECL product table lists only 16-input ECL PAL architectures and no PAL1020RP4/10020RP4. The similarly named 1990 PAL20RP4B is a TTL PAL with a 2566-fuse array, not the CUPL4 2568-fuse target, and is not a valid substitute. `p1020rp4` therefore remains unresolved; no order code was added. See the expanded National section in `CUPL4_order_code_research.md`.
