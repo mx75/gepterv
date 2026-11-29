@@ -142,3 +142,6 @@ The PAL16RSP4 mnemonic remains unresolved: available MMI/CUPL references identif
 
 
 The 28-pin 'p20rsp4lcc' target remains unresolved. No manufacturer order code or 28-lead package evidence for PAL20RSP4 was found; do not infer a suffix from other PAL20RS devices or from the 24-pin row. See 'CUPL4_order_code_research.md'.
+
+
+A promising but unconfirmed ECL candidate for 'p1020p8'/'p1020p8lcc' is MMI/AMD PAL10H20P8 (20 logic inputs, 8 outputs, 32 shared product terms). No exact CUPL cross-reference, matching 1352-fuse map, or verified package-specific order codes have been established. National PAL20P8 is a different TTL device. Both rows remain unresolved; see 'CUPL4_order_code_research.md'.
