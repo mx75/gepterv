@@ -316,3 +316,8 @@ CUPL4 `pc508` remains unresolved (28 pins / 8 Pterms / 256 fuses / rev01). A fre
 ### F30K12 re-screen (2026-11-29)
 
 CUPL4 `f30k12` remains unresolved (28 pins / 72 Pterms / 7424 fuses / rev02). A fresh exact-name and shortened-name search reconfirmed historical ABEL support: the January 1996 ABEL-6 6.2 Standard PLD Device Kit lists `F30K12`, and *The Art of PCB Reverse Engineering* Appendix E reproduces the name in an ABEL-supported-device list. Neither source identifies a manufacturer, silicon family, physical package, orderable part, or matching JEDEC map. No manufacturer ordering table or device-specific datasheet was located. No CSV change; do not infer a vendor or architecture from the F-prefix or metadata. See `CUPL4_order_code_research.md`.
+
+
+### PAL1016RD4 28-pin PLCC follow-up — unresolved
+
+STAG's Quasar Plus 1044/1084 programmer list (Q2 2001 Rev C, p.46) explicitly supports PAL1016RD4 and PAL10016RD4 in DIP/PLCC packages with 24/28 pins. This corroborates the 28-pin physical package variant, but the list supplies no manufacturer order code. National's 1986 guide identifies the RD4 family; the reviewed 1993 National databook does not list RD4. Previously located suffix-bearing RD4 strings are 24-terminal flatpacks, not PLCC. No manufacturer-confirmed 28-lead PLCC order code or full CUPL4 fuse-map match was established. No CSV change; \`p1016rd4lcc\` remains unresolved. See \`CUPL4_order_code_research.md\`.
