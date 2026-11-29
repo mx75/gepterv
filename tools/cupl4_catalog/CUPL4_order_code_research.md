@@ -788,3 +788,22 @@ Sources:
 - Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, lists a dedicated MMI PAL64R32 84-pin LCC programming pak, [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
 - Datasheet Archive PAL64R32 result shows exact distributor-listed 'PAL64R32CP' as an 88-pin ceramic PGA, [search result](https://www.datasheetarchive.com/?q=pal64r32).
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### RA5P16 / RA6P16 exact-name screen — both CUPL4 targets remain unresolved (2026-11-29)
+
+CUPL4 target metadata from '0DEV.LST':
+- 'ra5p16': 24 pins / 32 Pterms / 512 fuses / library revision 02.
+- 'ra6p16': 24 pins / 64 Pterms / 1024 fuses / library revision 02.
+
+The Data I/O ABEL-6 6.2 Standard PLD Device Kit list (January 1996) includes both RA5P16 and RA6P16, alongside related RA-family types RA5P8, RA8P4/P8, RA9P4/P8/R8 and RA10–RA13 variants. This corroborates that these are recognized programmable-logic device types in the ABEL ecosystem. A separate later reproduction of the ABEL device list repeats both identifiers, but does not add manufacturer or physical-part information.
+
+Targeted exact-name searches for 'RA5P16' and 'RA6P16' with PLD, programmable logic, semiconductor, PAL, JEDEC and PALASM terms did not locate a manufacturer datasheet, device-specific ordering table, package drawing, compiler cross-reference to a manufacturer's base part, or manufacturer fuse map. Search results were dominated by copies of the ABEL support list or unrelated text. The 24/32/512 and 24/64/1024 library geometry alone is not sufficient to infer an orderable device or package suffix.
+
+**Catalogue action:** no CSV change. Keep 'ra5p16' and 'ra6p16' unresolved. Do not assign a manufacturer or construct order codes from the ABEL mnemonic alone.
+
+Sources:
+- Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, January 1996, Standard PLD Device Kit list includes RA5P16 and RA6P16, [reproduced device-support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+- A separate reproduced ABEL device-list appendix also includes both RA5P16 and RA6P16, [The Art of PCB Reverse Engineering, Appendix E](https://it.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
+- Exact-name searches: no relevant manufacturer datasheet/order table located; indexed results largely reproduce the ABEL support list.
+- CUPL4 metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
