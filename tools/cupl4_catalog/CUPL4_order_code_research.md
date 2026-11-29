@@ -573,3 +573,20 @@ Primary/supporting sources:
 - Signetics, *Application Specific Products — PLD Data Manual*, 1987, PLHS501 pp. 3-9–3-18 and PLHS502 pp. 3-19 onward. [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf).
 - Data I/O, *1991 Wall Chart of Programmable Devices*, complex PLD listings, Signetics PLHS502 (68-pin PLCC, F502 device file) and PLHS501 (52-pin PLCC, PML501 device file). [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
 - CUPL Programmer's Reference Guide, `.CA` extension. [PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
+
+### RA5P16 / RA6P16 — ABEL cross-tool recognition; manufacturer identity unresolved (2026-11-29)
+
+The CUPL4 target inventory lists:
+- `ra5p16`: 24 pins / 32 Pterms / 512 fuses / library revision 02.
+- `ra6p16`: 24 pins / 64 Pterms / 1024 fuses / library revision 02.
+
+The January 1996 Data I/O ABEL-6 Version 6.2 device-support list includes the exact device identifiers `RA5P16` and `RA6P16` in its Standard PLD Device Kit. The same identifiers also appear in a later reproduced ABEL supported-device appendix. This independently confirms that both names were recognized by the ABEL toolchain, but it does not identify a silicon manufacturer or provide a physical package drawing, pinout, fuse-map definition, JEDEC QF, or orderable part number.
+
+Targeted exact-name searches for both identifiers, including datasheet/manufacturer/programmable-logic variants, did not locate a manufacturer primary datasheet or ordering table. The ABEL list alone is not sufficient to infer a manufacturer from the `RA` prefix or to convert the two device names into physical order codes. The CUPL4 pin/Pterms/fuse metadata remains the only target-specific electrical geometry available in this pass.
+
+**Catalogue action:** no CSV change. Keep `ra5p16` and `ra6p16` unresolved. Do not assign a manufacturer or order code based on the ABEL support-list appearance alone.
+
+Sources:
+- Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996, Standard PLD Device Kit (exact `RA5P16` and `RA6P16` entries), [accessible reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+- Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, reproduced ABEL supported-device list (corroborating tool-name inventory only), [accessible copy](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
+- CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
