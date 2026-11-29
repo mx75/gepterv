@@ -71,3 +71,25 @@ Implement a parser for manufacturer `$C2` rows and `ARCH.BDS` `$HARDWIRE`, `$ALI
 ### Next task
 
 Run the updated ABEL4 workflow, inspect artifacts and resolve parser errors. Then examine exact/normalized/unmatched compiler target rows and create explicit architecture/alias/manufacturer-part mappings. Do not infer JEDEC support from selector presence alone; eventually test actual JEDEC generation. Do not start bulk external order-code research yet.
+
+
+## 2026-11-29 — BDS parser CI passed; measured crosswalk
+
+- The first CI attempt found 11 20-token `$C2` rows in `ATM.BDS`; parser now preserves the extra pre-timing token without assigning it meaning and right-anchors the documented five timing/cost fields. Remaining 4,624 vendor rows have 19 tokens.
+- Explicit slash-form target resolution was added, but only where every component maps to members of the same declared `ARCH.BDS` alias group.
+- Final workflow run 14 completed/success: https://github.com/mx75/gepterv/actions/runs/46277601644
+- Validated totals: 22 manufacturer BDS files; 4,635 vendor `$C2` rows; 302 architecture `$C2` rows; 321 HARDWIRE definitions; 25 alias member pairs plus `NO_ABEL`; 318 vendor rows marked `NO_ABEL`.
+- Of the 264 compiler mnemonics, 239 have literal exact source-name matches and 10 have explicit alias-group slash-form matches. 15 remain unmatched. Crosswalk has 946 evidence rows.
+- Unmatched targets: `E1210`, `F9804Cx`, `FPGA2020`, `H2020A84`, `ISPGDS14`, `ISPGDS18`, `ISPGDS22`, `P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, `P24V10C/R/S`, `XC727268`, `XC7723644`.
+- Artifact inspected; parser output count validation passed. This establishes selector-source name reconciliation, not JEDEC-generation success.
+- Full results and caveats: `tools/abel4_catalog/bds-parser-crosswalk-2026-11-29.md`.
+
+### Next task
+
+Investigate the 15 unmatched compiler mnemonics one at a time against the existing BDS source records, aliases and `DEVICES.TXT` manufacturer/part rows. Distinguish:
+1. a different but explicit BDS/ARCH alias or naming convention;
+2. a `NO_ABEL` selector entry;
+3. no corresponding selector source entry;
+4. an unresolved case requiring binary/compiler evidence.
+
+Do not infer mappings from similar family names alone. Do not start bulk external order-code research. Once the source crosswalk is understood, select representative matched and unmatched targets for actual ABEL4 JEDEC-generation tests.
