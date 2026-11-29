@@ -22,17 +22,17 @@ jobs:
           qemu-system-i386 -cpu help > qemu-cpu-models.txt
           grep -Ei '(^|[[:space:]])(486|pentium|pentium2|qemu32)([[:space:]]|$)' qemu-cpu-models.txt || true
 
-      - name: Retrieve official FreeDOS 1.4 floppy edition
+      - name: Retrieve official FreeDOS 1.4 LiveCD
         run: |
           set -euo pipefail
           curl --fail --location --retry 3 \
-            https://download.freedos.org/1.4/FD14-FloppyEdition.zip \
-            --output FD14-FloppyEdition.zip
-          sha256sum FD14-FloppyEdition.zip | tee freedos-archive.sha256
-          unzip -l FD14-FloppyEdition.zip | tee freedos-archive-list.txt
-          mkdir freedos-floppy
-          unzip -q FD14-FloppyEdition.zip -d freedos-floppy
-          find freedos-floppy -type f -printf '%P\t%s bytes\n' | sort > freedos-file-manifest.txt
+            https://download.freedos.org/1.4/FD14-LiveCD.zip \
+            --output FD14-LiveCD.zip
+          sha256sum FD14-LiveCD.zip | tee freedos-archive.sha256
+          unzip -l FD14-LiveCD.zip | tee freedos-archive-list.txt
+          mkdir freedos-livecd
+          unzip -q FD14-LiveCD.zip -d freedos-livecd
+          find freedos-livecd -type f -printf '%P\t%s bytes\n' | sort > freedos-file-manifest.txt
 
       - name: Upload environment inspection
         uses: actions/upload-artifact@v4
@@ -43,6 +43,6 @@ jobs:
             freedos-archive.sha256
             freedos-archive-list.txt
             freedos-file-manifest.txt
-            FD14-FloppyEdition.zip
+            FD14-LiveCD.zip
           if-no-files-found: error
           retention-days: 30
