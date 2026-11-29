@@ -157,3 +157,7 @@ The 84-pin LCC package for PAL64R32 is now corroborated by MMI databooks, PALASM
 
 
 ABEL-6 Version 6.2 lists RA5P16 and RA6P16 as supported device types, but no manufacturer/silicon identity, package evidence, matching fuse map, or order-code table has been found. Both CUPL4 targets remain unresolved; no order codes were added. See CUPL4_order_code_research.md.
+
+
+
+- **`p22rx8lcc` remains unresolved:** AMD/MMI's 1988 handbook places PAL22RX8 in its 24-pin registered PAL group and does not establish a 28-lead PLCC order code or matching fuse map for the 28-pin CUPL4 target. Do not transfer a 24-pin PAL22RX8A code. See `CUPL4_order_code_research.md`.
