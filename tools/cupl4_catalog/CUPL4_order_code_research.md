@@ -493,3 +493,21 @@ Primary/tool-vendor sources:
 - AMD, *PAL Device Data Book: Bipolar and CMOS* (1990), PAL16RP4 ordering information and valid combinations, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
 - Texas Instruments, *TIBPAL20SP8-30M, TIBPAL20SP8-20C*, document D3088 (December 1987), PRODUCT PREVIEW, [1988 TI Programmable Logic Data Book scan](https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf).
 - CUPL4 target geometries: bundled [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+## PAL22RX8A / CUPL4 p22rx8lcc package-specific follow-up (2026-11-29)
+
+CUPL4 has a 24-pin p22rx8 target with an inherited order-code list, and a separate unresolved 28-pin p22rx8lcc target (82 Pterms / 3616 fuses / library revision 05). The package-specific row cannot inherit the 24-pin list solely because the mnemonic and array geometry are related.
+
+AMD/MMI's 1988 *PAL Device Handbook* identifies PAL22RX8A as a 24-pin registered XOR PAL and describes the 24-pin architecture. Its 1988 contents and device overview identify PAL22RX8A as the product, but the inspected manufacturer text does not show a 28-lead PLCC ordering table or a complete order code explicitly assigned to that package. The manufacturer datasheet's OCR-visible ordering example is PAL22RX8A C NS STD; the N package family is not evidence of a 28-lead PLCC variant.
+
+The STAG Quasar Plus 1044/1084 Q2 2001 device support list includes PAL22RX8 among parts with package choices “DIP/PLCC/SOIC” and physical pin counts “24/28”. This supports that a 28-pin PLCC implementation was accepted by that programmer, but it does not provide a complete manufacturer order code, and does not prove that the CUPL4 p22rx8lcc JEDEC map matches that implementation. The CUPL4 LCC row's 82 Pterms / 3616 fuses must remain distinct from the 24-pin master row's evidence until a manufacturer PLCC drawing/order table or exact JEDEC map is found.
+
+**Catalogue decision:** no code added to p22rx8lcc; keep unresolved. Do not invent a J/L/other package suffix from the DIP example, and do not transfer the 24-pin p22rx8 list to the 28-pin target. The programmer list is corroborating package-support evidence only.
+
+Sources: AMD/MMI, *PAL Device Handbook*, 1988, product overview and PAL22RX8A device description (printed pp. 1-7 and 2-114; [PDF](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf)); STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, p. 7 ([PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf)); CUPL4 target geometry in [apps_extracted/CUPL4/0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+## Correction to the preceding F529/RSP/SP screening note (2026-11-29)
+
+The preceding section's statement “keep f529 and all eight RSP/SP rows unresolved” was too broad and is corrected here. The current CUPL4 master already contains order codes for p20sp8 (TIBPAL20SP8-20CJT;TIBPAL20SP8-30MJT), so p20sp8 is **not** unresolved and must not be counted among the open rows. The unresolved 28-pin counterpart is p20sp8lcc. The current unresolved CSV confirms that the still-open members of this family are p16rsp4, p16rsp6, p16rsp8, p16sp8, p20rsp4, p20rsp6, p20rsp8, and p20sp8lcc; f529 is also unresolved. The earlier research discussion remains relevant to the eight open rows, but its final count/wording must be read with this correction.
+
+No CSV change was made in this round. The unresolved total remains 32.
