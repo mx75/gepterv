@@ -271,3 +271,17 @@ Find and validate a second DOS execution environment, preferably a booted FreeDO
 ### Next bounded task
 
 Boot the official FreeDOS 1.4 LiveCD under QEMU with a writable FAT volume containing a clean DATAIO copy. Capture boot diagnostics and verify access to the data volume. Run only the known-source `ACTLOW` control first. Repeat the three target fixtures only if ACTLOW passes beyond the `DEVICE` declaration. Do not repeat the DOSBox-X 386/387 setup, infer target support from the previous FPU error, resume VISTA binary speculation, or begin order-code research.
+
+
+## 2026-11-29 — ABEL4PLD.DEV directory-index cross-check
+
+- Starting HEAD for this step: `64c2fb38b41c8911c176b4fa77acc4e3dad9c8f9`.
+- Read `ABEL4PLD.DEV` directly (260,862 bytes; blob SHA `4b21d17b52920edb0a9f0c0ca0b6a314f0d5b8e9`). Its trailing printable directory region contains records shaped `NAME.DEV offset length ""`; treat these as indexed payload entries, but validate offset/length semantics before decoding payloads.
+- Exact directory entries were found for 9 of the 15 previously unmatched compiler targets: `ISPGDS14`, `ISPGDS18`, `ISPGDS22`, `P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, and the three component entries `P24V10C.DEV`, `P24V10R.DEV`, `P24V10S.DEV` for slash-group target `P24V10C/R/S`.
+- `F9804Cx` has no literal entry, but `F9804C0/C1/C2/C4.DEV` entries exist. This still does not prove target expansion. `E1210`, `FPGA2020`, `H2020A84`, `XC727268`, and `XC7723644` have no exact directory entry; do not infer mappings from related BDS names.
+- This materially improves the static evidence for nine targets, but a directory entry is not yet proof of successful compilation or JEDEC generation.
+- Detailed offsets, lengths and caveats: `tools/abel4_catalog/abel4pld-dev-directory-crosscheck-2026-11-29.md`.
+
+### Next bounded task
+
+Validate the `ABEL4PLD.DEV` directory offset/length interpretation by extracting a few referenced `.DEV` payloads (including exact target `P22V10`, unmatched exact entry `P16V8HDC`, and related `F9804C1`). Compare payload headers and structural consistency. Keep QEMU/FreeDOS paused until the DOS622 PATH/environment details arrive. Do not repeat the 15-target BDS review, do not restart VISTA DBD speculation, and do not begin order-code web research.
