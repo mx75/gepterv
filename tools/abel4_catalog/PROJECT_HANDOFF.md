@@ -135,9 +135,23 @@ Move from readable-source crosswalk to selector/compiler evidence: decode or oth
 - K01 (1,040,384 bytes) contains repeated 56-byte-stride index-like records with device names and vendor part strings. `FPGA2020` hits are only prefixes of part designations (e.g. `FPGA2020-40C-84PG`), not standalone device-name entries.
 - None of the 15 unmatched target strings is an exact `*DEVICE` menu token or exact standalone name in the extracted D02/K01 strings. Several related names exist without the suffix or spelling in the unmatched target.
 - DBD schema includes ARCH_INFO, CHIP_INFO, MAN_INFO, DEV_NAME, PART_NAME, PART_ID, MAN_ID and relation fields, but the physical table/record layout remains undecoded.
-- DEVSEL.D01 remains unavailable through the GitHub file-fetch endpoint (empty returned payload despite known 1,694,720-byte Git object); do not treat as empty.
+- DEVSEL.D01 was retrieved unchanged through the Actions artifact after the GitHub file-fetch endpoint returned an empty payload. First-pass scan: 1,694,720 bytes, VISTA 3.10, 4,937 `no_stock_number` markers, variable record extents, and a provisional device-name-like section followed by part-designation-like records. None of the 15 unmatched target strings occurs as an exact full string; `FPGA2020` occurs only as a part-name prefix. Full evidence: `tools/abel4_catalog/selector-d01-first-read-2026-11-29.md`.
 - Full evidence: `tools/abel4_catalog/selector-binary-crosscheck-2026-11-29.md`.
 
 ### Next task
 
-Obtain and inspect DEVSEL.D01 through a reliable binary path, then use DBD metadata to decode the VISTA record/index relationships. Extend the D02/K01 analysis from printable strings to explicit field-level joins. If selector database data still cannot explain compiler target resolution, inspect ABEL4.EXE or test the compiler in a DOS-compatible environment. Do not repeat the BDS unmatched-target batches, begin order-code research, or infer JEDEC support from selector/menu presence alone.
+Use the now-retrieved DEVSEL.D01 together with DBD and K01 to decode VISTA record boundaries and key/index relationships. Start with known control device names (`P16V8HD`, `P20RA10`, `XC723644`) and their part rows. If field-level selector evidence still cannot explain compiler target resolution, inspect ABEL4.EXE or test the compiler in a DOS-compatible environment. Do not repeat the BDS unmatched-target batches, begin order-code research, or infer JEDEC support from selector/database presence alone.
+
+
+## 2026-11-29 — DEVSEL.D01 retrieved from Actions artifact
+
+- Workflow update commit `ba956f087c6a2f4b15d1fc55f29f2283546818a` adds the original `DEVSEL.D01` to the existing export artifact and its path filter.
+- Workflow run #17 (`46279381462`) completed/success; artifact ID `15316759160`. Extracted D01 is exactly 1,694,720 bytes and begins with the VISTA 3.10 header.
+- First-pass scan: 17,398 printable strings, 4,937 `no_stock_number` markers, with marker-position gaps of 268/488/536/756 bytes. This is a structured record collection, but record boundaries/field meanings remain undecoded.
+- The first 336 name/marker pairs appear to be device-name-like records, followed by part-designation-like names. This is a provisional boundary inferred from the transition in names, not a decoded DBD schema mapping.
+- None of the 15 unmatched target strings occurs as an exact full string in D01. `FPGA2020` appears only as a prefix of full part designations such as `FPGA2020-40C-84PP`. Related but distinct device names are present.
+- Detailed report: `tools/abel4_catalog/selector-d01-first-read-2026-11-29.md`.
+
+### Next task
+
+Decode D01 record prefixes and K01 index references against DBD metadata. Begin with known control names `P16V8HD`, `P20RA10`, and `XC723644`, then connect their part rows. Do not repeat BDS crosswalk work or start ordering-code research.
