@@ -331,3 +331,8 @@ Altera patent 4,609,986 identifies EP1200 as a 40-pin device with 236 Pterms, ma
 ### MMI PAL20RS military LCC suffix follow-up (2026-11-29)
 
 A targeted check of the MMI ordering key, PAL20RS10 Series sheet and later AMD databook did not verify military NL-package order codes for the three CUPL4 M-suffixed rows. `PAL20RS10MJS/883B` appears as a military ceramic skinny-DIP listing, not an LCC part; exact `MNL` searches found no manufacturer valid-combination evidence. The generic `M` temperature and `NL` package keys do not justify constructing `PAL20RSxMNL`. No CSV change; `p20rs10mlcc`, `p20rs8mlcc` and `p20rs4mlcc` remain unresolved. See `CUPL4_order_code_research.md`.
+
+
+### PAL64R32 84-pin LCC follow-up (2026-11-29)
+
+MMI's 1985 device selector and PAL64R32 logic diagram confirm the 84-pin LCC variant separately from the 88-pin PGA. PALASM 2 documents the 84-pin pinout and Data I/O programmer family code 2284; Data I/O's 1988 price list has separate programming/test pak models for the 84-pin LCC and 88-pin PGA. The existing `PAL64R32CP` order code is specifically indexed as an 88-pin ceramic PGA and remains only on CUPL4 `p64r32pga`. No manufacturer valid-combination row or authenticated order record for the 84-pin LCC was found; do not construct `PAL64R32CL` from the generic package selector. No CSV change; `p64r32` remains unresolved. See `CUPL4_order_code_research.md`.
