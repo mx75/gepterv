@@ -351,3 +351,10 @@ Logical Devices' *CUPL Programmer's Reference Guide* explicitly defines the `RA`
 ### CUPL mnemonic-prefix architecture classification (2026-11-29)
 
 The CUPL Programmer's Reference Guide, section 2.1 Table 2.1, explicitly defines `EP` as EPLD and `G` as GAL. The 10 CUPL4 `ep*` targets are now `epld`; the 33 `g*` targets are now `gal`. This includes the unresolved-order-code target `ep1200`, whose architecture is now known while its physical order code remains unresolved. The same table assigns multiple meanings to `F` (FPLA/FPGA/FPLS/FPSG) and `P` (PAL/PLD/PEEL), so those prefixes remain unclassified pending target-specific evidence. Existing `ra5p16`/`ra6p16` = `bipolar-prom` classifications remain. No order codes were added or removed. Details and complete mnemonic lists: [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md). Source: [CUPL Programmer's Reference Guide, Table 2.1](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
+
+
+### PAL10H20P8 ECL family clarification — order codes still unresolved (2026-11-29)
+
+AMD/MMI's 1988 *PAL Device Handbook* Table 13 explicitly defines ECL PAL architecture code `P` as combinatorial with programmable polarity and uses `PAL10H20P8` as its example. Table 14 gives 20 logic inputs (including feedback), 8 outputs, no flip-flops, product-term steering, and 6 ns; the programmer-reference section lists PAL10H20P8 in the 24-pin ECL-combinatorial family. This materially strengthens the family-level interpretation of CUPL4 `p1020p8` (24 pins / 32 Pterms / 1352 fuses) and its LCC sibling `p1020p8lcc` (28 / 32 / 1352).
+
+However, the exact AMD-attributed order string `PAL10H20P8NSSTD` found in the device-sheet archive is described as a **28-pin plastic skinny DIP**, not a 24-pin DIP and not a 28-pin LCC. Do not place it on either CUPL4 row, and do not synthesize an N/FN/J suffix. The handbook source examined does not provide a manufacturer QF=1352 fuse-map or a 28-pin LCC ordering row. **No CSV change; both target rows remain unresolved for ordering.** Details and source references are in [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md).

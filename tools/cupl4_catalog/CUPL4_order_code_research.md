@@ -1161,3 +1161,23 @@ Applied to the 340-target CUPL4 inventory:
 The classification is based on the compiler's explicit mnemonic-prefix definitions, not on guessed manufacturer identities or order-code suffixes. Package suffixes such as `lcc` do not change the family classification. The unresolved `ep1200` remains unresolved for ordering purposes even though its architecture family is now known. The existing `ra5p16` and `ra6p16` `bipolar-prom` classification remains unchanged.
 
 Source: Logical Devices, *CUPL Programmer's Reference Guide*, section 2.1, Table 2.1, printed page 74, [USC-hosted PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf). The table also documents the ambiguity of `F` and `P` prefixes, which is why those were not classified in this pass.
+
+
+### PAL10H20P8 ECL architecture confirmation; order-code package mismatch remains (2026-11-29)
+
+A fresh examination of AMD/MMI's 1988 *PAL Device Handbook* strengthens the identity of the CUPL4 `p1020p8` family beyond the earlier candidate-only note:
+
+- Table 13 explicitly defines ECL PAL architecture code `P` as **combinatorial, programmable polarity**, with `PAL10H20P8` as its example.
+- The accompanying 10KH-compatible device table lists `PAL10H20P8` as a 20-input (including feedback), 8-output, zero-flip-flop device, with product-term steering and 6 ns propagation delay.
+- The 1988 AMD programmer-reference section places `PAL10H20P8` under the **24-pin and MegaPAL device families**, in the ECL combinatorial group. This supports the 24-pin CUPL4 row's family-level interpretation; it is not itself a manufacturer ordering table.
+- The CUPL4 `0DEV.LST` rows remain `p1020p8` = 24 pins / 32 Pterms / 1352 fuses and `p1020p8lcc` = 28 pins / 32 Pterms / 1352 fuses. The manufacturer handbook's product overview and the archived device-sheet OCR support the 32-term combinatorial ECL architecture, but the handbook text examined here does **not** state a JEDEC QF value of 1352. Therefore the fuse-count agreement is not independently proven by a manufacturer QF/fuse-map.
+
+**Order-code/package boundary.** The AMD-attributed exact ordering string `PAL10H20P8NSSTD` is indexed with the package description **28-pin plastic skinny DIP**. That is neither the CUPL4 24-pin `p1020p8` target nor the 28-pin LCC/PLCC `p1020p8lcc` target. A 28-pin skinny DIP must not be relabeled as an LCC merely because both have 28 leads. The 1988 programmer guide's 24-pin family listing confirms that the base device was supported in the 24-pin family, but the material found does not establish a valid 24-pin order-code string such as a guessed `N`-package variant. No exact 28-pin LCC ordering row was found either.
+
+**Catalogue decision:** no CSV change. Both `p1020p8` and `p1020p8lcc` remain unresolved for order-code purposes. Do not add `PAL10H20P8NSSTD` to either row, and do not synthesize a 24-pin package suffix. The earlier National `PAL20P8` false-positive remains rejected: it is a separate TTL polarity PAL with a different fuse map. The new AMD evidence is useful family/architecture corroboration, but does not close either physical package's ordering gap.
+
+Sources:
+- AMD/MMI, *PAL Device Handbook*, 1988, ECL PAL architecture Table 13 and 10KH device Table 14 (printed pp. 1-15–1-16), plus the programmer-reference family table (printed pp. 3-86–3-91), [manufacturer handbook scan](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf).
+- AMD, *PAL10H20P8 Combinatorial ECL PAL Device*, device-specific sheet/order-code OCR (`PAL10H20P8 NS STD`, 32 product terms with term sharing), [archived scan index](https://www.datasheetarchive.com/?q=pal10h).
+- AMD-attributed exact part record `PAL10H20P8NSSTD`, listed as 28-pin plastic skinny DIP, [archived manufacturer record](https://www.datasheetarchive.com/datasheet/PAL10H20P8NSSTD/Advanced-Micro-Devices).
+- CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).

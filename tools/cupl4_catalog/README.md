@@ -187,3 +187,6 @@ CUPL4 `ra5p16` / `ra6p16` architecture clarification: Logical Devices' CUPL Prog
 
 
 Architecture classification update: based on the explicit prefix table in the CUPL Programmer's Reference Guide, the 10 `EP` targets are classified as `epld` and the 33 `G` targets as `gal`. The two `RA` PROM targets remain `bipolar-prom`. Prefixes `F` and `P` are deliberately left unclassified because the same reference assigns each of them multiple family meanings. This changes architecture metadata only; it does not establish new order codes. See `CUPL4_order_code_research.md`.
+
+
+PAL10H20P8 follow-up: AMD/MMI's 1988 handbook identifies PAL10H20P8 as a 10KH ECL combinatorial, programmable-polarity PAL with 20 inputs, 8 outputs and product-term steering; the programmer-reference section places it in the 24-pin family. The only exact AMD-attributed order string found, `PAL10H20P8NSSTD`, is described as a 28-pin plastic skinny DIP, not a 24-pin package or an LCC. No manufacturer QF=1352 map or exact 28-pin LCC ordering row was found. Consequently neither `p1020p8` nor `p1020p8lcc` receives an order code; both remain unresolved and the CSV is unchanged. See `CUPL4_order_code_research.md`.
