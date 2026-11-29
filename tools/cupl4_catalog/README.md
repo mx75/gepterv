@@ -235,3 +235,10 @@ A record-level comparison was performed across all seven binary device libraries
 All 342 binary-library mnemonic records are unique. Their set matches the 342 device records in `apps_extracted/CUPL4/0DEV.LST` exactly: no missing mnemonic, no extra mnemonic and no duplicate. The two non-physical records are exactly `virtual` and `pld9000`; removing them leaves the catalogue's 340 physical targets.
 
 This establishes that the binary-library inventory and the authoritative text inventory have exact one-to-one mnemonic coverage. It strengthens the compiler-support/inventory audit, but does **not** decode the 8-byte descriptors, prove manufacturer part identity, or supply order codes, package suffixes or a JEDEC fuse map. The CSV inventory and the 311 coded / 29 unresolved decision therefore remain unchanged.
+
+
+## Deferred unresolved-target research (2026-11-29)
+
+The 29 unresolved CUPL4 target rows are intentionally parked for now; do not continue target-by-target order-code or architecture research in this catalogue as the immediate next task. Resume only after the broader PLD development-environment research is sufficiently complete, including ABEL4, ABEL5, PALASM2, PALASM4, PLDShell, PALCE and other planned environments. Cross-environment results may provide new identification, architectural or order-code evidence and should be assessed together rather than repeatedly screening CUPL4 in isolation.
+
+Preserve the unresolved catalogue rows and all existing research notes as-is. At the final cross-environment consolidation stage, return to these 29 unresolved targets, using the current notes as a handoff: `CUPL4_order_code_research.md`, prior exact-name screens and cross-tool corroboration, the unresolved CSV, and the complete binary-library inventory audit. The unresolved targets are not abandoned or considered closed; they are deferred pending the broader matrix and shared evidence. Avoid repeating searches already documented unless new cross-tool evidence or a materially new primary source appears.
