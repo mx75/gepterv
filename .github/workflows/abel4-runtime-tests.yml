@@ -1,0 +1,99 @@
+name: ABEL4 DOS runtime target probes
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/abel4-runtime-tests.yml"
+      - "tools/abel4_catalog/runtime-tests/**"
+      - "apps_extracted/DATAIO/**"
+
+permissions:
+  contents: read
+
+jobs:
+  runtime-probes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install DOSBox-X
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes dosbox-x xvfb
+          dosbox-x -help | head -35
+
+      - name: Prepare isolated test trees
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p runtime-artifacts
+          for target in RTEXACT RTSUFFIX RTUNRES; do
+            work="$RUNNER_TEMP/abel4-$target"
+            mkdir -p "$work"
+            cp -a apps_extracted/DATAIO "$work/dataio"
+            cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"
+
+            # Keep the generated batch file for audit. All other commands in
+            # the original ABEL4BAT wrapper remain unchanged.
+            sed 's/^del %1\.bat/rem generated batch retained for audit/' \
+              "$work/dataio/ABEL4BAT.BAT" > "$work/dataio/RTWRAP.BAT"
+
+            cat > "$work/dataio/RTTEST.BAT" <<EOF
+          @echo off
+          echo TEST_BEGIN=$target
+          RTWRAP $target
+          if errorlevel 1 goto failed
+          echo ABEL4BAT_ERRORLEVEL=0> $target.STA
+          goto done
+          :failed
+          echo ABEL4BAT_ERRORLEVEL_GE_1> $target.STA
+          :done
+          echo TEST_END=$target
+          EOF
+            printf 'target=%s\ncommand=RTTEST %s\n' "$target" "$target" > "$work/HOST-INFO.txt"
+            dosbox-x -help > "$work/DOSBOX-X-HELP.txt" 2>&1 || true
+            grep -m1 -E 'DOSBox-X version|DOSBox-X' "$work/DOSBOX-X-HELP.txt" >> "$work/HOST-INFO.txt" || true
+
+            mkdir -p "runtime-artifacts/$target"
+            cp "$work/dataio/$target.ABL" "runtime-artifacts/$target/"
+            cp "$work/dataio/ABEL4BAT.BAT" "$work/dataio/RTWRAP.BAT" "$work/dataio/RTTEST.BAT" "runtime-artifacts/$target/"
+            cp "$work/HOST-INFO.txt" "runtime-artifacts/$target/"
+          done
+
+      - name: Execute each fixture in DOSBox-X
+        shell: bash
+        run: |
+          set -euo pipefail
+          for target in RTEXACT RTSUFFIX RTUNRES; do
+            work="$RUNNER_TEMP/abel4-$target"
+            echo "=== Running $target ==="
+            set +e
+            timeout 180s xvfb-run -a dosbox-x -silent -fastlaunch -defaultconf \
+              -set "log logfile=$work/dosbox-x.log" \
+              -set "dosbox log console=quiet" \
+              -c "mount c $work/dataio" \
+              -c "c:" \
+              -c "RTTEST $target > $target.LOG"
+            rc=$?
+            set -e
+            echo "DOSBOX_X_PROCESS_EXIT=$rc" | tee -a "runtime-artifacts/$target/HOST-INFO.txt"
+            if [ -f "$work/dosbox-x.log" ]; then
+              cp "$work/dosbox-x.log" "runtime-artifacts/$target/"
+            fi
+            for ext in LOG STA BAT LST TT1 TT2 TT3 FIT DOC JED EQ1 SAV; do
+              [ ! -f "$work/dataio/$target.$ext" ] || cp "$work/dataio/$target.$ext" "runtime-artifacts/$target/"
+            done
+            find "runtime-artifacts/$target" -maxdepth 1 -type f -printf '%f\t%s bytes\n' | sort > "runtime-artifacts/$target/FILE-MANIFEST.txt"
+          done
+
+      - name: Upload raw runtime evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: abel4-dosbox-x-runtime-probes
+          path: runtime-artifacts/
+          if-no-files-found: error
+          retention-days: 30
