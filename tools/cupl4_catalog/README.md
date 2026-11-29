@@ -124,3 +124,6 @@ CUPL4 'f529' follow-up: Xilinx ABEL 1996 and ABEL-6 6.2 list the device type, bu
 
 
 CUPL4 'p64r32' follow-up: MMI documents PAL64R32 in 84-pin LCC and 88-pin PGA; CUPL4's 84-pin target matches the LCC. 'PAL64R32CL' is suggested by the generic order-code key but is not printed as a complete device-specific order code. The exact 'PAL64R32CP' belongs to 88-pin PGA and must not be assigned to this target. No code added; 'p64r32' remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+CUPL4 'ra5p16' and 'ra6p16' are listed in ABEL-6 6.2's Standard PLD Device Kit, but no manufacturer identity, physical orderable part, package ordering table or matching fuse map was located. No codes assigned; both remain unresolved. See 'CUPL4_order_code_research.md'.
