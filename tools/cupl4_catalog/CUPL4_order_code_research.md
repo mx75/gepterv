@@ -109,3 +109,16 @@ The catalogue records manufacturer order codes only where the CUPL4 release-note
 4. Bundled CUPL4 release notes: [apps_extracted/CUPL4/README](../../apps_extracted/CUPL4/README).
 5. Bundled CUPL4 target inventory: [apps_extracted/CUPL4/0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
 6. Bundled CUPL4 Quick Reference Guide: [apps_extracted/CUPL4/CQRG.TXT](../../apps_extracted/CUPL4/CQRG.TXT).
+
+
+## Exel XL78C800 — target confirmed; exact ordering code unresolved
+
+The CUPL4 release notes explicitly map Exel XL78C800 to `xl78c800`. The CUPL4 `0DEV.LST` record is 24 pins, 66 Pterms, 6400 fuses, library revision 01. The device-specific datasheet indexed as *XL78C800 Multi-Level E2PLDs* identifies the device as a 600–800 gate-equivalent CMOS ERASIC PLD and specifies a 24-pin skinny DIP, package type P3. This agrees with the CUPL4 target pin count.
+
+Searchable copies of the Exel datasheet are indexed by DatasheetArchive; its OCR also shows Data I/O ABEL PLD tool compatibility and the device's advanced ERASIC architecture. The original scan itself does not expose a complete ordering-information table in the accessible text. A separate component database lists `XLS78C800P3-35`, but the record is not a manufacturer source and its `XLS` prefix does not match the device name `XL78C800`; it is not safe to silently normalize this to `XL78C800P3-35` or to infer that `P3-35` is the manufacturer's orderable suffix.
+
+An October 1990 Super-EX programmer compatibility list includes EXEL XL78C800 (architecture C800, type code 300183, adapter R49711A B00). This is evidence for that programmer's support only, not for CUPL4-specific support and not for a manufacturer ordering suffix; it is therefore not used to populate the catalogue.
+
+**Catalogue action:** none. Keep `xl78c800` unresolved until an Exel/Exar/Rohm primary ordering table or a manufacturer document explicitly ties a complete orderable part string to the P3 package and speed grade. Do not treat the later `XLS78C800P3-35` database entry as authoritative.
+
+Sources: Exel, *XL78C800 Multi-Level E2PLDs* device datasheet (indexed OCR copies: [DatasheetArchive XL78C800 search](https://www.datasheetarchive.com/?q=XL78C800)); Computer History Museum, *A Decade of Semiconductor Start-ups*, 1990, Exel profile (identifies XL78C800 as Exel's 600–800-gate CMOS ERASIC PLD) [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723216-05-01-acc.pdf); Super-EX *Programming Device Compatibility List*, October 15, 1990 (external programmer evidence only) [PDF](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf); secondary `XLS78C800P3-35` listing [Datasheets360](https://www.datasheets360.com/part/detail/xls78c800p3-35/-7220483137126569418/).
