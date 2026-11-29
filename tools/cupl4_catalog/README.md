@@ -175,3 +175,6 @@ CUPL4 EP1200 (40 pins / 236 Pterms / 15146 fuses) is corroborated by Altera pate
 
 
 The M-suffixed PAL20RS LCC rows received a military-ordering cross-check. The MMI sources define the generic military-temperature and NL-package suffixes, but no manufacturer valid-combination record for the combined military LCC variants was found. The indexed `PAL20RS10MJS/883B` is a ceramic skinny-DIP, not the 28-pin LCC target. Do not construct `PAL20RSxMNL`; `p20rs10mlcc`, `p20rs8mlcc` and `p20rs4mlcc` remain unresolved. No CSV changes. See `CUPL4_order_code_research.md`.
+
+
+PAL64R32 has confirmed manufacturer documentation for its 84-pin LCC and separate 88-pin PGA variants. PALASM 2 and Data I/O documentation confirm historical programming support for the 84-pin LCC. The already-recorded `PAL64R32CP` is the 88-pin ceramic PGA code and must remain only on `p64r32pga`; no manufacturer ordering evidence for the 84-pin LCC string was found. Do not construct `PAL64R32CL` from the generic package selector. `p64r32` remains unresolved; no CSV change. See `CUPL4_order_code_research.md`.
