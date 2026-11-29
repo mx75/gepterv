@@ -151,3 +151,6 @@ MMI/AMD primary sources now confirm PAL10H20P8 as a 20-input, 8-output combinato
 
 
 The PAL10H20P8 package screen found an AMD-attributed exact code 'PAL10H20P8NSSTD' for a 28-pin plastic skinny DIP, not LCC. MMI source indexing also references 24-pin and 28-pin package drawings, but no complete order matrix, CUPL4 cross-reference, or 1352-fuse map has been verified. Both 'p1020p8' rows remain unresolved; no order code has been added. See 'CUPL4_order_code_research.md'.
+
+
+The 84-pin LCC package for PAL64R32 is now corroborated by MMI databooks, PALASM 2's 84-pin pinout, and Data I/O programmer support. The indexed 'PAL64R32CP' is 88-pin PGA; the plausible 'PAL64R32CL' has not been verified in a manufacturer valid-combination table. No order code was added; p64r32 remains unresolved. See CUPL4_order_code_research.md.
