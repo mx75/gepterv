@@ -290,3 +290,8 @@ MMI's 1986 manufacturer sheet and AMD/MMI's 1988 handbook identify PAL10H20P8 as
 ### PAL10H20P8 package-variant check — unresolved
 
 The original MMI 1986 PAL10H20P8 scan is indexed with both 24-pin and 28-pin package references. A separate AMD-attributed exact-part record 'PAL10H20P8NSSTD' specifies a 28-pin plastic skinny DIP, not a leaded chip carrier. This does not establish a 28-pin LCC order code or a complete 24-pin ordering row. The 32-term architecture and PALASM/programmer support remain useful candidate evidence, but no matching 1352-fuse JEDEC map or direct CUPL4 mnemonic cross-reference was found. No CSV change; 'p1020p8' and 'p1020p8lcc' remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL64R32 — 84-pin LCC established; order code unresolved
+
+The 84-pin LCC physical variant is corroborated by the MMI 1985/1986 LSI Databooks, PALASM 2's explicit 84-pin pinout and programmer-family code 2284, and Data I/O's 1988 programmer-pak listing that distinguishes 84-pin LCC from 88-pin PGA. A distributor listing for 'PAL64R32CP' is specifically the 88-pin ceramic PGA, not the CUPL4 84-pin target. Although 'PAL64R32CL' appears plausible from generic package selectors, no device-specific valid-combination order table was found. No CSV change; p64r32 remains unresolved. See CUPL4_order_code_research.md.
