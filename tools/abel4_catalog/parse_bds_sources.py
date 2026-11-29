@@ -149,9 +149,42 @@ def main() -> None:
 
     crosswalk: list[dict[str, str]] = []
     unresolved: list[dict[str, str]] = []
+    alias_groups: dict[str, set[str]] = defaultdict(set)
+    for row in alias_rows:
+        alias_groups[row["canonical_name"]].add(row["alias_name"])
+
     for target in targets:
         matches = sorted(set(exact_index.get(target, [])))
         evidence = "exact"
+        if not matches and "/" in target:
+            # Some compiler mnemonics compact explicit BDS aliases into a slash
+            # form (e.g. P5016A/S). Resolve only when every slash component is
+            # represented by members of the same declared alias group.
+            slash_matches: set[tuple[str, str]] = set()
+            components = target.split("/")
+            for canonical, members in alias_groups.items():
+                for first in members:
+                    if components[0] != first and norm(components[0]) != norm(first):
+                        continue
+                    valid = True
+                    selected = [first]
+                    for component in components[1:]:
+                        candidates = []
+                        for member in members:
+                            common = 0
+                            while common < min(len(first), len(member)) and first[common] == member[common]:
+                                common += 1
+                            if member[common:] == component and common > 0:
+                                candidates.append(member)
+                        if not candidates:
+                            valid = False
+                            break
+                        selected.extend(candidates)
+                    if valid:
+                        slash_matches.update(("slash_alias_member_candidate", name) for name in selected)
+            if slash_matches:
+                matches = sorted(slash_matches)
+                evidence = "explicit_alias_candidate"
         if not matches:
             matches = sorted(set(normalized_index.get(norm(target), [])))
             evidence = "normalized_candidate"
@@ -194,6 +227,7 @@ def main() -> None:
         "matching_policy": {
             "exact": "literal name match to BDS/ARCH/alias source",
             "variable_c2_width": "tokens beyond the standard 19 are retained in extra_pre_timing_fields; trailing five documented timing/cost fields are right-anchored",
+            "explicit_alias_candidate": "slash-separated compiler mnemonic expanded only when every component is supported by members of one explicit ARCH.BDS alias group",
             "normalized_candidate": "case/punctuation-insensitive match; candidate only",
             "unresolved": "no literal or normalized source-name match",
             "no_abel": "excluded from vendor device-name index, retained in source CSV",
