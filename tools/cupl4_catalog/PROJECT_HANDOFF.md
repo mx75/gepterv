@@ -160,3 +160,9 @@ The 28-pin CUPL4 target `p1016rd4lcc` remains unresolved. National's May 1986 *P
 ### F529 and RSP/SP target screening (2026-11-29)
 
 The 1996 Xilinx ABEL User Guide independently lists `F529` as a supported device type and gives implied clock pin 19 / output-enable pin 1, but does not identify a physical manufacturer part or ordering code. The same guide's `P16RPx` and `P20RSx` identifiers are not exact matches for CUPL4's `p16rspx` / `p20rspx` mnemonics. The 1990 AMD PAL16RP family has a different fuse count from CUPL4 `p16rsp4`; the TI TIBPAL20SP8 preview is only a possible lead for `p20sp8`, without explicit CUPL4 mapping or matching JEDEC fuse evidence. No codes or CSV changes. Keep `f529` and the eight RSP/SP rows unresolved. Full evidence boundary and source links are in `CUPL4_order_code_research.md`.
+
+### PAL22RX8A 28-pin LCC follow-up and RSP correction (2026-11-29)
+
+The unresolved CUPL4 target p22rx8lcc (28 pins / 82 Pterms / 3616 fuses) was checked against AMD/MMI's 1988 PAL Device Handbook and the STAG Quasar Q2 2001 support list. The manufacturer handbook describes PAL22RX8A as a 24-pin device and the reviewed order information does not establish a 28-lead PLCC order code. STAG lists PAL22RX8 with DIP/PLCC/SOIC and 24/28-pin options, but supplies no manufacturer order code or proof of the CUPL4 LCC JEDEC map. No code was added; do not copy the 24-pin p22rx8 list or synthesize a package suffix. Full source assessment is in CUPL4_order_code_research.md.
+
+Correction: the prior F529/RSP/SP note incorrectly described all eight RSP/SP entries as unresolved. p20sp8 is already coded in the current master with TIBPAL20SP8-20CJT and TIBPAL20SP8-30MJT. The unresolved members are p16rsp4/6/8, p16sp8, p20rsp4/6/8, and p20sp8lcc; f529 also remains unresolved. The unresolved total remains 32.
