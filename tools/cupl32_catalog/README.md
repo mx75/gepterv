@@ -1792,3 +1792,12 @@ A cross-check of MAME's `src/tools/jedutil.cpp` known JEDEC device table finds n
 This negative result adds no manufacturer, package, JEDEC QF declaration or fuse-coordinate evidence to the existing ABEL/programmer-list leads. The CUPL targets remain unresolved: f30k12 is 28-pin / 72 product terms / 7,424 fuses; f529 is 20-pin / 8 product terms / 128 fuses. No ordering codes are assigned and the CSV remains unchanged.
 
 Source: [MAME, `src/tools/jedutil.cpp`, “Known types” table](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp); [Xilinx ABEL-6 Version 6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, 0.LST.
+
+
+#### P16SP8 follow-up: National's later comprehensive PLD databook does not identify a matching device
+
+A further check of National Semiconductor's 1993 *Programmable Logic Devices Databook and Design Guide* finds no entry for PAL16SP8 in its alphanumeric index, product-selection tables, device datasheets or the documented low-density GAL/ECL PAL product line. The databook describes its scope as National's PLD products and development tools, and its ECL PAL section covers the 10/10016P8 and P4 variants; it does not provide a PAL16SP8 ordering code, JEDEC QF2168 declaration or fuse-coordinate map.
+
+This is a useful manufacturer-catalogue cross-check, but it is not proof that no PAL16SP8 was ever produced by another manufacturer or under an earlier product line. The earlier AMD handbook evidence for a 16SP8 product-term-steering architecture remains only an architectural lead. The CUPL target p16sp8 (20 pins / 64 product terms / 2,168 fuses) therefore remains unassigned; no CSV change is justified.
+
+Source: [National Semiconductor, 1993 *Programmable Logic Devices Databook and Design Guide*, contents, product-selection guide and device index](https://bitsavers.trailing-edge.com/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf); CUPL 3.2 device library, 0.LST.
