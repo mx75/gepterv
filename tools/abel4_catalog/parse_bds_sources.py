@@ -36,12 +36,20 @@ def tokens(line: str) -> list[str]:
 
 def parse_c2(path: Path, line_no: int, line: str) -> dict[str, str]:
     parts = tokens(line)
-    if len(parts) != 19:
-        raise ValueError(f"{path}:{line_no}: expected 19 $C2 tokens, got {len(parts)}")
-    _, manufacturer, part, kind, technology, package, device, pins, spec, erasable, preload, family, pinout, did, speed, setup, hold, power, price = parts
+    if len(parts) < 19:
+        raise ValueError(f"{path}:{line_no}: expected at least 19 $C2 tokens, got {len(parts)}")
+    _, manufacturer, part, kind, technology, package, device, pins, spec, erasable, preload, family, pinout, did = parts[:14]
+    # The standard layout has five timing/cost fields after DID. Some ATM records
+    # contain an additional numeric token before those five fields. Preserve such
+    # tokens without guessing their meaning; anchor the documented trailing fields
+    # from the right so their values do not shift.
+    speed, setup, hold, power, price = parts[-5:]
+    extra = parts[14:-5]
     return {
         "source_file": path.name,
         "source_line": str(line_no),
+        "record_token_count": str(len(parts)),
+        "extra_pre_timing_fields": " ".join(extra),
         "manufacturer": manufacturer,
         "part": part,
         "type": kind,
@@ -61,7 +69,6 @@ def parse_c2(path: Path, line_no: int, line: str) -> dict[str, str]:
         "power": power,
         "price": price,
     }
-
 
 def norm(value: str) -> str:
     return re.sub(r"[^A-Z0-9]", "", value.upper())
@@ -170,6 +177,7 @@ def main() -> None:
 
     summary = {
         "manufacturer_bds_files": len(source_files),
+        "manufacturer_c2_token_counts": dict(sorted(__import__("collections").Counter(row["record_token_count"] for row in vendor_rows).items())),
         "manufacturer_c2_records": len(vendor_rows),
         "expected_manufacturer_c2_records": EXPECTED_VENDOR_C2,
         "manufacturer_c2_count_valid": len(vendor_rows) == EXPECTED_VENDOR_C2,
@@ -185,6 +193,7 @@ def main() -> None:
         "outputs": sorted(p.name for p in OUT.iterdir()),
         "matching_policy": {
             "exact": "literal name match to BDS/ARCH/alias source",
+            "variable_c2_width": "tokens beyond the standard 19 are retained in extra_pre_timing_fields; trailing five documented timing/cost fields are right-anchored",
             "normalized_candidate": "case/punctuation-insensitive match; candidate only",
             "unresolved": "no literal or normalized source-name match",
             "no_abel": "excluded from vendor device-name index, retained in source CSV",
