@@ -166,3 +166,10 @@ The 1996 Xilinx ABEL User Guide independently lists `F529` as a supported device
 The unresolved CUPL4 target p22rx8lcc (28 pins / 82 Pterms / 3616 fuses) was checked against AMD/MMI's 1988 PAL Device Handbook and the STAG Quasar Q2 2001 support list. The manufacturer handbook describes PAL22RX8A as a 24-pin device and the reviewed order information does not establish a 28-lead PLCC order code. STAG lists PAL22RX8 with DIP/PLCC/SOIC and 24/28-pin options, but supplies no manufacturer order code or proof of the CUPL4 LCC JEDEC map. No code was added; do not copy the 24-pin p22rx8 list or synthesize a package suffix. Full source assessment is in CUPL4_order_code_research.md.
 
 Correction: the prior F529/RSP/SP note incorrectly described all eight RSP/SP entries as unresolved. p20sp8 is already coded in the current master with TIBPAL20SP8-20CJT and TIBPAL20SP8-30MJT. The unresolved members are p16rsp4/6/8, p16sp8, p20rsp4/6/8, and p20sp8lcc; f529 also remains unresolved. The unresolved total remains 32.
+
+
+### PALCE29MA16 — p29ma16lcc resolved (2026-11-29)
+
+The 28-pin CUPL4 target p29ma16lcc (188 library Pterms / 10460 fuses / rev08) now has the exact manufacturer-listed PLCC code PALCE29MA16H-25JC/4. The Lattice PALCE29MA16 datasheet explicitly lists the 28-pin PLCC package and its valid order combination JC/4. Its 58 x 178 AND-array plus 136 macrocell configuration cells totals 10460 fuses, matching the CUPL4 target. The CUPL library's 188 Pterm count is retained as its own metadata and is not equated to the datasheet's 178 physical array terms. The 24-pin p29ma16 row retains its separate AmPALC29MA16-45PC code. Full source and reasoning: CUPL4_order_code_research.md.
+
+Current expected catalogue count after this addition: 309 coded / 31 unresolved of 340.
