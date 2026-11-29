@@ -1030,3 +1030,22 @@ The searches did not connect `F30K12` to a silicon vendor, device family, physic
 **Catalogue action:** none. Keep `f30k12` unresolved; no CSV change and no order-code inference. Reopen only on a manufacturer datasheet/ordering table, a direct compiler cross-reference tied to a physical device, or a matching JEDEC map.
 
 Sources: Data I/O ABEL-6 Version 6.2 device support list, January 1996 [indexed copy](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E and ABEL 6.00 JED2AHDL context [indexed copy](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1); CUPL4 target inventory [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL1016RD4 28-pin PLCC follow-up — package support corroborated, order code unresolved (2026-11-29)
+
+CUPL4 target \`p1016rd4lcc\`: 28 pins / 64 Pterms / 2056 fuses / library revision 01.
+
+A new check of STAG's Quasar Plus 1044/1084 Device Support List (Q2 2001, Rev C, page 46) explicitly lists both \`PAL1016RD4\` and \`PAL10016RD4\` with package \`DIP/PLCC\` and pin counts \`24/28\`. This is useful independent evidence that the registered ECL family was supported in a 28-pin PLCC as well as a 24-pin DIP by a commercial programmer. It strengthens the physical package case for keeping the CUPL4 28-pin target under the PAL1016RD4 family candidate; it is not a manufacturer ordering table and does not provide a suffix-bearing PLCC order number.
+
+National's 1986 *Programmable Logic Design Guide* selection table independently lists PAL1016RD4 and PAL10016RD4 as registered ECL PAL devices, with four combinatorial and four registered outputs. The later 1993 National PLD Databook does not list these RD4 parts in its index or device-sheet contents, and no RD4-specific manufacturer ordering matrix or PLCC package code was found in the reviewed material. Previously located suffix-bearing strings \`PAL1016RD4WC/B+\` and \`PAL10016RD4WC/A+\` are documented as 24-terminal flatpacks, not 28-lead PLCCs; they must not be assigned to this LCC target.
+
+The programmer package listing still does not establish a CUPL4 compiler-to-silicon cross-reference or a manufacturer-confirmed orderable PLCC code. Nor does it provide the target's full JEDEC QF/fuse-coordinate map. Do not construct a code by combining the generic package suffix key with the family name.
+
+**Catalogue action:** none. Keep \`p1016rd4lcc\` unresolved; no CSV change. Reopen if a manufacturer RD4 ordering table or a device-specific order record explicitly ties a complete part number to the 28-lead PLCC.
+
+Sources:
+- STAG, *Device Support List for Quasar Plus 1044 & 1084*, Q2 2001 Rev C, p.46: [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf).
+- National Semiconductor, *Programmable Logic Design Guide*, 1986, selection table: [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
+- National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1993 edition: [PDF](https://bitsavers.trailing-edge.com/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf).
+- CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
