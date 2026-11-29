@@ -1,0 +1,14 @@
+MODULE rtsuffix
+
+TITLE 'ABEL4 runtime target lookup probe - suffix candidate';
+
+rtsuffix DEVICE 'p16v8hdc';
+
+a PIN 2;
+b PIN 3;
+y PIN 19;
+
+EQUATIONS
+y = a & b;
+
+END
