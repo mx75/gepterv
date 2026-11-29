@@ -108,3 +108,19 @@ Do not infer mappings from similar family names alone. Do not start bulk externa
 ### Next task
 
 Investigate the remaining eight unmatched mnemonics (`P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, `P24V10C/R/S`, `XC727268`, `XC7723644`) using exact DEVICES.TXT vendor/part joins to BDS records and explicit aliases. Do not repeat this first seven-target batch, infer mappings from family resemblance, or begin order-code web research. After the eight-target pass, assess what binary/compiler evidence is still required.
+
+
+## 2026-11-29 — unmatched target investigation, batch 2 completed
+
+- Rechecked `main` HEAD (`883bee48f9c47dffe5633265dbf24809071358e5`) and latest ABEL4 Actions run #16 (completed/success); inspected its export artifact.
+- Completed the remaining eight unmatched target checks: `P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, `P24V10C/R/S`, `XC727268`, `XC7723644`.
+- Several are represented by matching manufacturer part/family records under an internal BDS name with a different suffix: P16V8HD, P16Z8, P20CG10, P22V10G/P22V10C, and P24V10. These are source-backed candidates, not explicit aliases.
+- P20RA10G has related P20RA10/P20RA10C records but no direct Lattice/National part join or G alias.
+- XC727268 has BDS evidence for the 84-pin sibling XC727284 only; no 68-pin record found.
+- XC7723644 has 44-pin Plus Logic BDS rows under internal name XC723644, plus separate XC7236 rows marked NO_ABEL. This is not sufficient to classify the compiler target itself as NO_ABEL; spelling discrepancy remains unresolved.
+- Detailed per-target evidence and conservative classifications: `tools/abel4_catalog/unmatched-targets-batch2-2026-11-29.md`.
+- Across both batches, all 15 previously unmatched target strings have been checked against DEVICES.TXT vendor/part associations and readable BDS sources. None should be silently promoted to exact alias status based on naming/package resemblance alone.
+
+### Next task
+
+Move from readable-source crosswalk to selector/compiler evidence: decode or otherwise inspect the binary selector records and/or trace ABEL4's device lookup behavior to establish how these non-literal target names are handled. Then select representative exact-match and unresolved targets for actual JEDEC-generation tests. Do not repeat the two unmatched-target batches or start bulk ordering-code research.
