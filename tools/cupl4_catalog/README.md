@@ -69,3 +69,7 @@ As of 2026-11-29, **308 of 340** CUPL4 mnemonic rows have order-code lists and *
 ### Latest unresolved-target screening (2026-11-29)
 
 The F529/RSP/SP group received an additional historical-tool and manufacturer-source screen. Xilinx ABEL documentation confirms F529's pin-function semantics, but not a physical order code; similarly named AMD/TI/Xilinx PAL targets were not conflated with CUPL4's exact mnemonics. The TI TIBPAL20SP8 preview remains a lead only. No CSV changes; these targets remain unresolved. See `CUPL4_order_code_research.md`.
+
+### PAL22RX8 LCC and unresolved-count correction (2026-11-29)
+
+The 28-pin p22rx8lcc row remains unresolved: AMD/MMI's 1988 handbook documents PAL22RX8A as a 24-pin device, while a STAG programmer list recognizes DIP/PLCC/SOIC and 24/28-pin support but does not give a manufacturer PLCC order code or establish the CUPL4 JEDEC mapping. No code was added. Also, p20sp8 is already coded in the master; only p20sp8lcc and the seven RSP rows remain open in that group. See CUPL4_order_code_research.md for details.
