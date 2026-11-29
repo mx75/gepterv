@@ -611,3 +611,21 @@ Sources:
 - Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, lists programming/test support packs for MMI PAL64R32 84-pin LCC and 88-pin PGA, [archival copy](https://manuals.plus/m/1deb13801c33a7a3b0a1b131880512ac3ac48421b9929218ab8c7d18f756b597).
 - PAL64R32CP as an 88-pin ceramic PGA is independently indexed in the [Datasheet Archive PAL64R32 listing](https://www.datasheetarchive.com/?q=pal64r32); this is distributor/catalog corroboration, not the basis for the unresolved 84-pin order code.
 - CUPL4 target metadata: ['apps_extracted/CUPL4/0DEV.LST'](../../apps_extracted/CUPL4/0DEV.LST).
+
+### National PAL20P8 false-positive screening and unresolved CUPL4 'p1020p8' / 'p1020p8lcc' (2026-11-29)
+
+CUPL4 unresolved targets:
+- 'p1020p8': 24 pins / 32 Pterms / 1352 fuses / library revision 06.
+- 'p1020p8lcc': 28 pins / 32 Pterms / 1352 fuses / library revision 06.
+
+A targeted review of National Semiconductor's 1990 *Programmable Logic Devices Databook and Design Guide* found a documented device named PAL20P8 in the 24-pin Polarity PAL family (datasheet section 2-95 onward). The same book's ordering key defines package N as 24-pin plastic DIP, J as 24-pin ceramic DIP, V as 28-lead PLCC with JEDEC pinout, and XV as 28-lead PLCC with non-JEDEC pinout. It also documents PAL20P8-specific fuse-map diagrams and JEDEC-compatible programming support.
+
+However, this is not sufficient to map the CUPL4 'p1020p8' target to National PAL20P8. The CUPL4 mnemonic contains the additional '10' family designation, which National's general ordering key uses for 10-kH ECL PAL devices; the National PAL20P8 documented here is a TTL Polarity PAL. More importantly, the CUPL4 target has 1352 fuses, whereas the National PAL20P8's own fuse-map diagram is a separate, much larger map with terminal fuse addresses in the 2500 range. Thus the apparent string similarity and 24/28-pin package pair are not an architecture/fuse-map match. The 28-pin PLCC order suffix options in the National PAL20P8 sheet must not be copied to CUPL4 'p1020p8lcc'.
+
+Exact-name searches for 'PAL1020P8' and 'PAL10020P8' did not produce a manufacturer device sheet or ordering table establishing those devices, nor a direct CUPL4 mapping. This review therefore does not prove that the target is National Semiconductor's PAL20P8 or any particular alternative vendor device.
+
+**Catalogue action:** no CSV change. Both 'p1020p8' and 'p1020p8lcc' remain unresolved. Do not assign PAL20P8 N/J/V/XV order-code variants based on name resemblance or pin count. The 24-pin and 28-pin CUPL4 rows remain separate package-specific targets pending an exact manufacturer mapping and matching fuse geometry.
+
+Sources:
+- National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1990 edition: product-number nomenclature and package suffix key (printed pp. 1-7; PDF lines 843-917); 24-pin Polarity PAL family selection (printed p. 1-16; PDF lines 1098-1117); PAL20P8 ordering information and fuse-map diagram (printed pp. 2-103 to 2-104; PDF lines 9480-9623), [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
+- CUPL4 source target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
