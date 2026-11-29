@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; twenty-one mnemonic rows have manufacturer-backed order codes  
+**Status:** initial target inventory established; twenty-two mnemonic rows have manufacturer-backed order codes  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **21 mnemonic rows** with evidence-backed order codes; the remaining **319 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **22 mnemonic rows** with evidence-backed order codes; the remaining **318 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
