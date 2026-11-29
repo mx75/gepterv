@@ -885,3 +885,25 @@ Sources:
 - AMD/MMI, *PAL Device Data Book*, 1988, identifies PAL20RS10/8/4 shared-product-term family and separately documents XRP families, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
 - Exact-name searches for PAL20RSP4/PAL20RSP4LCC with manufacturer/order/package terms: no relevant manufacturer ordering evidence located.
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL10H20P8 candidate screen for CUPL4 'p1020p8' / 'p1020p8lcc' — not yet mapped (2026-11-29)
+
+CUPL4 target rows:
+- 'p1020p8': 24 pins / 32 Pterms / 1352 fuses / library revision 06.
+- 'p1020p8lcc': 28 pins / 32 Pterms / 1352 fuses / library revision 06.
+
+A more focused search surfaced a plausible ECL-family candidate that is distinct from National's similarly named TTL PAL20P8: **PAL10H20P8**, documented in MMI/AMD ECL literature. The indexed device-specific material describes 20 logic inputs (12 external plus 8 feedback), eight outputs with programmable polarity, and 32 product terms with term sharing. The 32-term count is consistent with the CUPL target's Pterms field and the ECL/20-input naming is a materially better lead than the previously screened National PAL20P8 TTL device. The AMD 1988 PAL Device Data Book Programmer Reference Guide lists PAL10H20P8 in its ECL combinatorial device family and gives a programmer family code (303A-ECL); PALASM 2 documentation also names PAL10H20P8 as a supported device type.
+
+However, this is **not sufficient to assign an order code**. The accessible MMI/AMD records do not yet establish a direct CUPL4 mnemonic cross-reference, a complete manufacturer fuse map/QF value that can be compared with CUPL's 1352 fuses, or a reliable mapping between the 24-pin CUPL target and the 28-pin LCC target. Indexed product listings disagree in their package descriptions, and the MMI advance-information sheet / AMD product record should not be used to infer missing suffix/package combinations. No specific 28-lead LCC ordering code was verified.
+
+National's 1990 databook confirms why the earlier PAL20P8 lead is a false friend: it places PAL20P8 in a **24-pin TTL polarity PAL** family, separate from the ECL PAL10/10016 family. Its fuse geometry and device identity cannot be transferred to CUPL's p1020p8 rows merely because of the similar string. The 1990 databook's ECL section lists PAL10/10016P8, not PAL10H20P8, so it is not the needed device-specific source.
+
+**Catalogue action:** no CSV change. Retain both 'p1020p8' and 'p1020p8lcc' as unresolved, but record PAL10H20P8 as a high-value candidate for a future primary-source/fuse-map investigation. Do not copy National PAL20P8 or construct 24-/28-pin order codes by suffix analogy.
+
+Sources:
+- MMI, *LSI Databook*, 1986, PAL10H20P8 advance-information data sheet, indexed as a 20-input / 8-output ECL PAL with 32 shared product terms and ordering-information heading: [Datasheet Archive record](https://www.datasheetarchive.com/?q=pal10h).
+- AMD, *PAL Device Data Book*, 1988, Programmer Reference Guide lists PAL10H20P8 under ECL combinatorial / ECL latched and assigns programmer family code 303A-ECL: [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- MMI, *PALASM 2 Software*, July 1987, supported-device list and CHIP example name PAL10H20P8: [manual scan](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+- National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1990, lines 1100–1116 and 9220–9265 place PAL20P8 in the separate 24-pin TTL polarity family and show its DIP/PLCC conversion: [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
