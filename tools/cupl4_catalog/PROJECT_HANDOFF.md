@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has fifteen mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, `p1016c4`, `p16p8c`, `p16p8clcc`, `p16p4c`, and `p16p4clcc`, `g16v8a`, `g20v8a`, and `g20v8alcc`, `g16v8as`, and `g20v8aslcc`. The remaining 321 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
+The catalogue now has **19 mnemonic rows** with evidence-backed order codes; the remaining **321 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -84,3 +84,6 @@ Atmel G22V10 follow-up: the Atmel ATF22V10C(Q) datasheet explicitly assigns the 
 
 
 Lattice ispGAL16Z8 follow-up: the 1991 Lattice GAL Data Book explicitly maps the CUPL device types G16V8 (auto), G16V8S (simple), G16V8MA (complex), and G16V8MS (registered) to the four ispGAL16Z8 compiler modes. Its fuse map totals 2195 cells and its commercial ordering table lists 28-lead PLCC parts `ispGAL16Z8-20LJ` and `ispGAL16Z8-25LJ`. Added both exact codes to the four 28-pin CUPL4 LCC mode targets: `g16z8lcc`, `g16z8slcc`, `g16z8malcc`, and `g16z8mslcc`. The 24-pin DIP order codes were not assigned to the LCC rows. See `CUPL4_order_code_research.md`.
+
+
+Cypress PLDC18G8 follow-up: the 1990 Cypress *BiCMOS/CMOS Data Book* confirms the CUPL4-only `p18g8` device family as a 20-pin generic 18G8 PLD, lists package classes D/L/P/Q/V/W and gives general suffix/package definitions. However, the available manufacturer selector does not provide a device-specific ordering matrix or complete order strings. Secondary listings are not accepted as order-code evidence. `p18g8` therefore remains unresolved and no code was added. See `CUPL4_order_code_research.md`.
