@@ -98,3 +98,16 @@ SGS-Thomson GAL20V8AS follow-up: the 24-pin PDIP order code `GAL20V8AS-15HB1` wa
 ### Common-target metadata discrepancy follow-up — f273 (2026-11-29)
 
 A targeted web search for device-specific `f273` fuse-map documentation did not locate an authoritative primary source that reconciles the CUPL 3.2 value (42 Pterms / 2698 fuses) with CUPL 4 (42 / 2714). The mismatch remains open. Equal Pterms and the mnemonic alone do not establish device equivalence, nor do the fuse totals identify the specific extra configuration cells. No CSV changes or compatibility claims were made. Continue by locating the individual manufacturer datasheet or inspecting both environment's library records beyond aggregate listing data.
+
+
+### Common-target metadata discrepancy follow-up — p7c331 (2026-11-29)
+
+A targeted manufacturer-source review identifies the likely physical family behind the common `p7c331` mnemonic as Cypress CY7C331: the CY7C331 datasheet describes a 28-pin asynchronous registered EPLD with 192 product terms and a 192 × 62 programmable AND array, consistent with the broad target identity. The 1994 Cypress *Programmable Logic Data Book* also provides explicit CY7C331 ordering information. However, the inspected manufacturer material does not give a JEDEC QF total or a complete fuse-coordinate map that can reconcile the compiler library counts.
+
+The bundled library records remain:
+- CUPL 4: revision 04, 28 pins, 216 Pterms, 11934 fuses.
+- CUPL 3.2: revision 03, 28 pins, 216 Pterms, 11935 fuses.
+
+The revision difference is a research lead only; no source found states that the p7c331 fuse map changed between revisions. The manufacturer datasheet's 192 × 62 array diagram does not by itself explain the one-fuse difference, and it would be speculative to call the extra cell a security/configuration fuse.
+
+No CSV changes or compatibility claims were made. Keep the one-fuse discrepancy open pending a manufacturer JEDEC/QF specification, a complete fuse-coordinate map, or validated JEDEC outputs from both compiler versions. Full source assessment: [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
