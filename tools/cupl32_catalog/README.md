@@ -1758,3 +1758,10 @@ The Lattice/AMD PALCE29MA16H-25 primary datasheet explicitly specifies 178 produ
 A separate programmer database warns that PALCE29MA16 and PALCE29MA16/4 use different programming algorithms, reinforcing that even suffix/revision variants cannot be conflated. That is programming-algorithm evidence, not a JEDEC fuse-map equivalence.
 
 Sources: [Lattice/AMD PALCE29MA16H-25 datasheet, publication 08811G, pp. 2-349–2-351](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en); [BPM Microsystems PALCE29MA16H-25/4 device entry](https://device-search.up.railway.app/ds?device=Lattice%2FVantis+PALCE29MA16H-25%2F4+DIP%2824%29); [Xeltek Lattice programming support list](https://www.xeltek.com/resources/technical-articles/ic-manufacturers/programming-lattice-devices-on-xeltek-programmers/); CUPL 3.2 device library, 0.LST.
+
+
+#### EP1200 follow-up: 1985 Altera application article corroborates EPLD architecture, not the 42 extra fuse bits
+
+Altera's August 1985 *Digital Design* article, “Erasable Programmable Logic Devices Simplify Logic Design,” is contemporary manufacturer-authored material describing the EP1200-class erasable programmable logic approach and its programmable logic array/register organization. Read alongside Altera patent US4609986A, it supports the broad architectural identification of the CUPL ep1200 target as an early Altera EPLD candidate. It does not publish a JEDEC QF15146 declaration or the complete fuse-coordinate assignment for the 15,146-position CUPL target. The patent-derived two 64-by-118 arrays account for 15,104 array cells; the remaining 42 positions are still not mapped to verified configuration bits. The application article does not close that gap, so no commercial ordering code is assigned.
+
+Sources: [Altera, “Erasable Programmable Logic Devices Simplify Logic Design,” *Digital Design*, August 1985, pp. 45–50](https://bitsavers.trailing-edge.com/magazines/Digital_Design/Digital_Design_V15_N08_198508.pdf); [Altera patent US4609986A](https://patents.google.com/patent/US4609986A/en); CUPL 3.2 device library, 0.LST.
