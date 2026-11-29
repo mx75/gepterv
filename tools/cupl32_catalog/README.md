@@ -1924,3 +1924,12 @@ A fresh exact-string search for the unresolved ABEL 6.2 target `F529` returns a 
 This is recorded as a search-result disambiguation only. It does not identify the historical F529 silicon, provide an orderable part number, or establish a JEDEC QF128/fuse-coordinate map. The ABEL device-kit entry remains a software-target lead, and no CSV code is assigned.
 
 Sources: [Efinix, Titanium Ti120 datasheet, package-dependent resource table and available package options](https://www.efinixinc.com/docs/titanium120-ds-v2.3.pdf); [Efinix, Titanium Ti90 product page, F529 package option](https://www.efinixinc.com/shop/ti90.php); [ABEL 6.2 January 1996 device support list, including F529](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, `0.LST`.
+
+
+#### F30K12 follow-up: an independent Data I/O Link list confirms the software target, not a physical part
+
+Keng-Tiong Ng's *The Art of PCB Reverse Engineering* reproduces a Data I/O `[Link]` supported-device appendix (Appendix E-1) that includes `F30K12`. This is independent corroboration of the older ABEL 6.2 device-kit entry: the name was used by more than one historical PLD software environment and is not merely a transcription error in the ABEL list. The appendix is a programmer/software supported-device list, however; it does not identify a semiconductor manufacturer, orderable device number, package, logic architecture, JEDEC `QF7424`, or fuse-coordinate map.
+
+The CUPL 3.2 target remains `f30k12` (28 pins / 72 product terms / 7,424 fuses). The Link and ABEL references are useful search leads only and do not meet the catalogue's CUPL 3.2 JEDEC-evidence threshold. No physical part or ordering code is assigned; CSV remains unchanged.
+
+Sources: [Keng-Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, “Devices Supported by [Link]”, pp. E-1–E-2](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1); [ABEL 6.2 January 1996 Standard PLD Device Kit list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, `0.LST`.
