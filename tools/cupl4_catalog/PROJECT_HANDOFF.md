@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** 308 of 340 target mnemonic rows have order-code lists; 32 remain unresolved  
+**Status:** 309 of 340 target mnemonic rows have order-code lists; 31 remain unresolved  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -178,3 +178,8 @@ Current expected catalogue count after this addition: 309 coded / 31 unresolved 
 ### p7c331 — extended Cypress datasheet review (2026-11-29)
 
 Cypress's 1994/1995 *Programmable Logic Data Book* confirms CY7C331 as a 28-pin asynchronous registered EPLD with twelve I/O macrocells, 192 physical product terms and a security bit; it also supplies exact order-code examples including CY7C331-20JC (28-lead plastic PLCC). However, CUPL4 and CUPL3.2 both report 216 library Pterms and differ by one fuse (11934 vs 11935; library rev04 vs rev03). The manufacturer source does not publish a JEDEC QF total or a complete fuse-coordinate map sufficient to establish that the CUPL target is this device or to attribute the one-fuse difference to the security bit. The order codes remain candidates only; no CSV change. See p7c331_fuse_discrepancy_research.md.
+
+
+### Altera EP1200 identity and ordering follow-up (2026-11-29)
+
+The unresolved CUPL4 `ep1200` target (40 pins / 236 Pterms / 15146 fuses / revision 03) is strongly identified as Altera EP1200: Altera's US Patent 4,609,986 explicitly describes a 40-pin EP1200 with 236 P-terms, matching the target's pin and Pterms metadata. However, the inspected 1988 Altera databook names EP1200 historically but omits an EP1200 datasheet/order table from its selector/index; the 1990 databook's listed EP-series datasheets likewise do not include EP1200. A STAG programmer list recognizes DIP/PLCC 40/44-pin package options, but supplies no manufacturer order code. No code was added. Keep `ep1200` unresolved; do not infer EP1200D/P suffixes from other Altera families. See `CUPL4_order_code_research.md`.
