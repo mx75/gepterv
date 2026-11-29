@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; twenty mnemonic rows have manufacturer-backed order codes  
+**Status:** initial target inventory established; twenty-one mnemonic rows have manufacturer-backed order codes  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **20 mnemonic rows** with evidence-backed order codes; the remaining **320 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **21 mnemonic rows** with evidence-backed order codes; the remaining **319 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -90,3 +90,6 @@ Cypress PLDC18G8 follow-up: the 1990 Cypress *BiCMOS/CMOS Data Book* confirms th
 
 
 Cypress PLDC18G8 follow-up: the 1993 Cypress *High Performance Data Book* (document 38-00080-E) contains a device-specific ordering table for the exact base device PLDC18G8. Added the 22 explicitly printed commercial, industrial and military order codes to CUPL4 target `p18g8` (20 pins / 72 Pterms / 2624 fuses). The separate low-power `PLDC18G8L` variants were excluded because the CUPL4 release-note mapping names PLDC18G8, not PLDC18G8L. The catalogue now has 20 coded mnemonic rows and 320 unresolved rows. See `CUPL4_order_code_research.md`.
+
+
+SGS-Thomson GAL20V8AS follow-up: the 24-pin PDIP order code `GAL20V8AS-15HB1` was corroborated against the manufacturer datasheet's ordering-code structure/package definition and a component listing for the exact part. Added to `g20v8as`; see `CUPL4_order_code_research.md`.
