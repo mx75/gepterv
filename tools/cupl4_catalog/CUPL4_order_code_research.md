@@ -442,3 +442,16 @@ The first cross-environment reconciliation reuses the already researched CUPL 3.
 The source snapshots used were `CUPL32_devices.csv` (blob `c2f9a8ad26bb619e4454b1a4e56bc00e79dec718`), CUPL32 coded view (blob `792284d146c07b66152399152710c1f608c654b4`), CUPL32 `0.LST` (blob `870c184a24b9afbdd63c31bd83441dfa70a58172`), and CUPL4 `0DEV.LST` (blob `f4483019ffb113c86f04d975f67030c8316e4285`). This is reuse of prior audited evidence, not a new independent manufacturer validation round.
 
 **Catalogue result:** 308 of 340 CUPL 4 mnemonic rows now have order-code lists; 32 remain unresolved. The 273 inherited rows retain `arch=unclassified`; this update changes only the `order_codes` field.
+
+
+## National PAL1016RD4 / PAL10016RD4 — CUPL4 28-pin LCC follow-up (2026-11-29)
+
+The unresolved CUPL4 target `p1016rd4lcc` is 28 pins / 64 Pterms / 2056 fuses. The audited CUPL3.2 row with the same mnemonic family geometry is a 24-pin target, and its inherited `PAL10016RD4` code was deliberately not transferred because the physical pin counts differ.
+
+A primary National Semiconductor source now confirms the likely device family: the May 1986 *Programmable Logic Design Guide* lists both `PAL1016RD4` and `PAL10016RD4` in its ECL registered PAL table (printed page viii; the registered family entry is on the guide's selection pages). This establishes the National ECL RD4 family names and registered/four-output function, but that selection table does not give a 28-lead PLCC ordering suffix or package-specific order code. The same guide's RD4 listing is therefore not enough to assign the DIP code to the CUPL4 LCC row.
+
+A later STAG Quasar Plus 1044/1084 programmer compatibility list (Q2 2001, revision C) lists `PAL1016RD4` and `PAL10016RD4` with package options “DIP/PLCC” and pin counts “24/28”. This is useful corroboration that 28-pin PLCC implementations were recognized by that programmer, but it is a programmer support list, not a National manufacturer ordering table; it does not print a complete PLCC part number or show whether every speed/temperature variant existed. A reseller record for `PAL1016RD4WC/B+` identifies a 24-terminal flatpack, not a 28-lead PLCC, so it is not applicable to this target.
+
+**Catalogue decision:** no order code added. Keep `p1016rd4lcc` unresolved. Do not copy `PAL10016RD4` from the 24-pin CUPL3.2 row, and do not synthesize a PLCC suffix from generic National package conventions. A device-specific National ordering table or primary order-code record explicitly pairing the RD4 family with a 28-lead PLCC is still required.
+
+Sources: National Semiconductor, *Programmable Logic Design Guide*, May 1986, document 320100 Rev. 1, ECL registered PAL selection table, [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf); STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, p. 46, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf); secondary component record for `PAL1016RD4WC/B+`, [Vyrian](https://www.vyrian.com/p/national-semiconductor/pal1016rd4wc-b/100127160) (24-terminal flatpack only; excluded from assignment).
