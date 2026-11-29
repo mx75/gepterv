@@ -88,3 +88,8 @@ The 1994/1995 Cypress data book confirms CY7C331 package options and order-code 
 ### Altera EP1200 target identity confirmed; order code still unresolved (2026-11-29)
 
 Altera's US Patent 4,609,986 describes EP1200 as a 40-pin device with 236 P-terms, matching CUPL4 `ep1200` metadata. The period Altera databook and STAG programmer list corroborate the historical device and package availability but do not provide a complete manufacturer order code for the 40-pin CUPL4 target. No suffix was inferred and no CSV change was made. See `CUPL4_order_code_research.md`.
+
+
+### F30K12 cross-tool target corroboration (2026-11-29)
+
+The exact `F30K12` mnemonic also appears in the January 1996 Data I/O ABEL-6 Version 6.2 Standard PLD Device Kit list. This independently corroborates tool support but does not identify the silicon manufacturer or establish an order code. No CSV change; the target remains unresolved. See `CUPL4_order_code_research.md`.
