@@ -1933,3 +1933,14 @@ Keng-Tiong Ng's *The Art of PCB Reverse Engineering* reproduces a Data I/O `[Lin
 The CUPL 3.2 target remains `f30k12` (28 pins / 72 product terms / 7,424 fuses). The Link and ABEL references are useful search leads only and do not meet the catalogue's CUPL 3.2 JEDEC-evidence threshold. No physical part or ordering code is assigned; CSV remains unchanged.
 
 Sources: [Keng-Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, “Devices Supported by [Link]”, pp. E-1–E-2](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1); [ABEL 6.2 January 1996 Standard PLD Device Kit list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, `0.LST`.
+
+
+#### P16RSP follow-up: AMD's RP and RS architectures do not identify a PAL16RSP match
+
+A manufacturer-document cross-check helps separate two easily conflated PAL naming families. AMD's 1988 *PAL Device Handbook* explicitly defines **RP** as registered outputs with programmable polarity and **RS** as registered outputs with product-term steering. Its product overview lists PAL16RP4A/6A/8A as programmable-polarity devices, while the registered product-term-steering family it lists is PAL20RS4/8/10. The handbook does not identify a PAL16RSP4, PAL16RSP6 or PAL16RSP8 device. The combined CUPL mnemonic p16rsp* therefore cannot safely be expanded into either AMD's PAL16RP or PAL16R family based on similar letters alone.
+
+The TI PAL16R4/R6/R8 manufacturer datasheet documents a conventional 20-pin registered PAL with a 32 × 64 programmable AND array and a 2,048-fuse array. That is distinct from the CUPL 3.2 p16rsp4/6/8 targets, whose 0.LST entries specify 2,176 / 2,180 / 2,184 fuses respectively. The TI datasheet is useful as a concrete exclusion: its device family and fuse count do not match these targets. Neither the handbook's family overview nor the TI datasheet establishes a physical device with the CUPL target's exact fuse count and coordinate map.
+
+No order code is assigned to p16rsp4, p16rsp6 or p16rsp8; the CSV remains unchanged. This is a bounded manufacturer-document cross-check, not proof that no other manufacturer ever used a similar name.
+
+Sources: [AMD, 1988 *PAL Device Handbook*, product overview and registered-architecture nomenclature](https://www.scribd.com/document/227303181/1988-AMD-PAL-Device-Handbook); [Texas Instruments, *Standard High-Speed PAL Circuits*, datasheet SRPS016/D2705, especially the PAL16R4/R6/R8 fuse-array and functional diagrams](https://www.ti.com/lit/ds/symlink/pal16r6am.pdf); CUPL 3.2 device library, `0.LST`.
