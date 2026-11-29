@@ -275,3 +275,8 @@ The exact 'PAL16RSP4' identity/order-code search found no manufacturer datasheet
 ### PAL20RSP4 28-pin LCC follow-up — unresolved
 
 The exact 'PAL20RSP4'/'PAL20RSP4LCC' search found no manufacturer device sheet, valid ordering combination or 28-lead package evidence. PAL20RS10/8/4 and AmPAL20XRP are separately named families; neither proves the CUPL4 RSP target identity. The 24-pin and 28-pin rows are kept distinct. No CSV change; 'p20rsp4lcc' remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL10H20P8 candidate for PAL10/20P8 targets — unresolved
+
+A stronger ECL candidate for 'p1020p8'/'p1020p8lcc' is MMI/AMD PAL10H20P8: sources describe 20 logic inputs, 8 outputs, and 32 shared product terms; AMD's 1988 programmer reference lists it as an ECL combinatorial device, and PALASM 2 also supports the exact device name. This is a lead, not a confirmed CUPL mapping: no complete 1352-fuse map, CUPL cross-reference, or exact 24-/28-pin LCC order matrix was established. National PAL20P8 is a separate 24-pin TTL polarity PAL and must not be substituted. No CSV change; both CUPL4 rows remain unresolved. Details and sources in 'CUPL4_order_code_research.md'.
