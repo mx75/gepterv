@@ -154,3 +154,6 @@ The PAL10H20P8 package screen found an AMD-attributed exact code 'PAL10H20P8NSST
 
 
 The 84-pin LCC package for PAL64R32 is now corroborated by MMI databooks, PALASM 2's 84-pin pinout, and Data I/O programmer support. The indexed 'PAL64R32CP' is 88-pin PGA; the plausible 'PAL64R32CL' has not been verified in a manufacturer valid-combination table. No order code was added; p64r32 remains unresolved. See CUPL4_order_code_research.md.
+
+
+ABEL-6 Version 6.2 lists RA5P16 and RA6P16 as supported device types, but no manufacturer/silicon identity, package evidence, matching fuse map, or order-code table has been found. Both CUPL4 targets remain unresolved; no order codes were added. See CUPL4_order_code_research.md.
