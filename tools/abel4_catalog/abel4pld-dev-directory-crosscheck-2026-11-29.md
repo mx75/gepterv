@@ -51,3 +51,17 @@ Decode a small set of referenced `.DEV` payloads using the directory offsets/len
 3. the related-but-non-exact cases `F9804C1` and `F9804Cx`.
 
 First validate that directory offsets and lengths point to coherent payloads. Do not infer semantic fields without repeatable structural evidence. Keep QEMU/FreeDOS paused until the DOS622 environment details are available; do not begin order-code web research yet.
+
+
+## Payload-range validation
+
+A second pass parsed all directory records and checked their ranges against the binary payload region ending at byte 252,388:
+
+- 328 records parsed; all 328 names are unique.
+- All 328 offsets are within the payload region, all lengths are nonzero, and every `offset + length` is at or before byte 252,388.
+- No two indexed payload ranges overlap.
+- Maximum payload end is byte 252,381, leaving 7 bytes before the directory-region boundary.
+- 327 of 328 payloads begin with the same four-byte signature `4B 50 27 1F`; the remaining entry is `VERSION.DEV`, beginning `4B 15 38 30`.
+- Sample slices for `P22V10.DEV` (190,209; 823 bytes), `P16V8HDC.DEV` (107,265; 1,532 bytes), `F9804C1.DEV` (81,037; 1,268 bytes), `ISPGDS14.DEV` (86,103; 480 bytes), and `P22V10GC.DEV` (192,715; 847 bytes) all land on coherent, in-bounds binary payloads with the common device-payload signature.
+
+This validates the directory offset/length interpretation as a non-overlapping index into the payload area. It does not decode the payload schema: the blocks are binary and their internal fields remain unknown. The common signature is evidence of a shared payload format, not a decoded device identity or proof of compiler/JEDEC behavior.
