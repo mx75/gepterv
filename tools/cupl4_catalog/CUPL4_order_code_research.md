@@ -1049,3 +1049,24 @@ Sources:
 - National Semiconductor, *Programmable Logic Design Guide*, 1986, selection table: [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
 - National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1993 edition: [PDF](https://bitsavers.trailing-edge.com/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf).
 - CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+## Altera EP1200 — 40-pin architecture corroborated; order code unresolved (2026-11-29)
+
+CUPL4 target EP1200: 40 pins / 236 Pterms / 15146 fuses / library revision 03.
+
+A review of Altera's own US patent 4,609,986, *Programmable logic array device using EPROM technology*, provides a strong device-identity/architecture cross-check: it explicitly names the Altera EP1200, calls it a 40-pin device, and specifies 236 product terms, 28 fixed sum terms, 28 D flip-flops, and 24 outputs. The 40-pin and 236-Pterm figures match the CUPL4 0DEV.LST entry. This corroborates the EP1200 physical-device identity and core library metadata, but the patent is not an ordering document and contains no commercial suffix/package ordering matrix.
+
+A new check of Altera's September 1988 *User-Configurable Logic Databook* is also informative. Its alphanumeric product index and device-selector/datasheet contents enumerate the EP-series devices documented in that edition, including EP1210, but do not list EP1200 as a current device datasheet entry. The only occurrence of the string EP1200 in the searchable text is in the trademark/legal front matter. The book's general ordering-information appendix therefore cannot be used to infer an EP1200-specific valid order string from the current product suffix conventions.
+
+A reseller listing offers EP1200-ES and describes a 40-pin ceramic 600-mil DIP, but this is secondary sales evidence, not an Altera manufacturer order table or a device-specific manufacturer drawing. It does not establish whether -ES is a valid production order code, a sample/engineering suffix, or how the target library's 40-pin mapping relates to any alternate package. Do not add EP1200-ES to the catalogue on this evidence alone.
+
+Previously checked programming evidence (Altera PLE-12/PLE3-12 hardware references and programmer lists) shows that the EP1200 was a programmable device, but does not supply a manufacturer order code. No complete EP1200 JEDEC QF/fuse-coordinate map matching CUPL4's 15146-fuse accounting was located in this pass.
+
+**Catalogue action:** none. Keep EP1200 unresolved; no CSV change. Reopen if an Altera/Intel manufacturer device sheet, valid-ordering table, or manufacturer-authenticated order record establishes the exact suffix and package. Do not infer EP1200-ES from the reseller listing or copy EP1210 suffix conventions.
+
+Sources:
+- Altera, US Patent 4,609,986, *Programmable logic array device using EPROM technology*: [Google Patents](https://patents.google.com/patent/US4609986A).
+- Altera, *User-Configurable Logic Databook*, September 1988, front-matter index and device selector guide: [Bitsavers PDF](https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf).
+- Secondary reseller listing for EP1200-ES (candidate only, not accepted as manufacturer evidence): [Electronics Surplus](https://www.electronicsurplus.com/altera-ep1200-es-programmable-logic-device-pulls-clean).
+- CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
