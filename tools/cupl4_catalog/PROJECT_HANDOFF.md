@@ -255,3 +255,8 @@ ABEL-6 6.2's January 1996 Standard PLD Device Kit includes both device types. Ex
 ### F273 follow-up — unresolved
 
 A 1993 *Broadcast Engineering* article provides a contemporary F273 compiler example with JEDEC ('J') output suitable for an IC programmer, but no manufacturer/base-part identity or ordering table. It does not resolve the 2714-versus-2698 fuse discrepancy. No CSV change; 'f273' remains unresolved. Details in 'CUPL4_order_code_research.md'.
+
+
+### PAL1016RD4 LCC follow-up — unresolved
+
+STAG Quasar Plus lists PAL1016RD4 and PAL10016RD4 in DIP/PLCC, 24/28-pin forms, corroborating programmer support for the 28-pin package. The suffix-bearing distributor records found for these names (PAL1016RD4WC/B+ and PAL10016RD4WC/A+) are 24-terminal flatpacks, not PLCC. No exact manufacturer order code for the 28-lead LCC form was established. No CSV change; 'p1016rd4lcc' remains unresolved. See 'CUPL4_order_code_research.md'.
