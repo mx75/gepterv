@@ -150,3 +150,8 @@ DLA Standard Microcircuit Drawing 81035 revision G explicitly defines device typ
 ### CUPL 3.2 order-code inheritance (2026-11-29)
 
 Reused the already completed CUPL 3.2 research for common targets rather than repeating physical-device research. Transferred the CUPL32 order-code list verbatim to 273 CUPL4 rows where mnemonic, Pterms, fuse count, and pin count all match across `apps_extracted/CUPL/0.LST`, `apps_extracted/CUPL4/0DEV.LST`, and the respective catalogues. No package/suffix expansion or new code inference was made. The sole same-mnemonic/Pterms/fuses candidate excluded by the pin gate is `p1016rd4lcc`: CUPL32 lists 24 pins, CUPL4 lists 28 pins, so `PAL10016RD4` was not inherited. `f273` and `p7c331` remain excluded due to fuse-count differences; CUPL4-only targets remain unchanged. The research note records source blob SHAs and the complete transfer rule. Current result: **308 coded / 32 unresolved**.
+
+
+### PAL1016RD4 LCC pin-count mismatch follow-up (2026-11-29)
+
+The 28-pin CUPL4 target `p1016rd4lcc` remains unresolved. National's May 1986 *Programmable Logic Design Guide* confirms the ECL registered PAL1016RD4/PAL10016RD4 family, and a 2001 STAG Quasar support list recognizes DIP/PLCC package options at 24/28 pins. However, neither source supplies an exact National 28-lead PLCC ordering code. The CUPL3.2 `PAL10016RD4` code belongs to its 24-pin target and was not transferred. No CSV change; do not infer a package suffix. Full assessment and source links are in `CUPL4_order_code_research.md`.
