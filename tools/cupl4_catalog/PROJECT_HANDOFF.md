@@ -245,3 +245,8 @@ Xilinx's 1996 ABEL guide lists F529 (implied clock pin 19, OE pin 1), and the Ja
 ### PAL64R32 package/order-code follow-up — remains unresolved (2026-11-29)
 
 MMI's databook identifies PAL64R32 in 84-pin LCC ('L') and 88-pin PGA ('P') packages; PALASM documents the 84-pin pinout. CUPL4 'p64r32' is the 84-pin target. The generic MMI ordering key makes 'PAL64R32CL' a plausible commercial-LCC construction, but the device-specific table does not print that complete string. The exact observed 'PAL64R32CP' is the 88-pin PGA variant, not the CUPL target. No CSV change; keep 'p64r32' unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### RA5P16 / RA6P16 exact-name screen — remains unresolved (2026-11-29)
+
+ABEL-6 6.2's January 1996 Standard PLD Device Kit includes both device types. Exact-name searches found no manufacturer datasheet, physical orderable part mapping, package/order table or fuse map. CUPL4 metadata is 24/32/512 for 'ra5p16' and 24/64/1024 for 'ra6p16'. No CSV change; both remain unresolved. See 'CUPL4_order_code_research.md'.
