@@ -118,3 +118,6 @@ CUPL4 'p16rsp6'/'p16rsp8' follow-up: MMI/National PAL16RP6A/PAL16RP8A products a
 
 
 CUPL4 RSP-family screen: AMD/MMI documents PAL20RS10/8/4 but no PAL20RS6; its RS family is distinct from XRP/RP. PAL20RS8 is not a match for CUPL4 'p20rsp8' (64 Pterms/2696 fuses), while the separate 'p20rs8lcc' target has 80/3338 and is already coded. No RSP mapping or codes assigned; p20rsp6/8 and their LCC variants remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+CUPL4 'f529' follow-up: Xilinx ABEL 1996 and ABEL-6 6.2 list the device type, but no manufacturer identity, physical orderable part, ordering table or matching fuse map was found. No order code assigned; 'f529' remains unresolved. See 'CUPL4_order_code_research.md'.
