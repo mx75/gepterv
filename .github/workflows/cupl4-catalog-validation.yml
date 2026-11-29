@@ -1,0 +1,22 @@
+name: Validate CUPL 4 device catalogue
+
+on:
+  push:
+    paths:
+      - "tools/cupl4_catalog/**"
+      - "apps_extracted/CUPL4/0DEV.LST"
+      - ".github/workflows/cupl4-catalog-validation.yml"
+  pull_request:
+    paths:
+      - "tools/cupl4_catalog/**"
+      - "apps_extracted/CUPL4/0DEV.LST"
+      - ".github/workflows/cupl4-catalog-validation.yml"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate CUPL 4 catalogue
+        run: python tools/cupl4_catalog/validate_cupl4_catalog.py
