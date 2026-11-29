@@ -835,3 +835,24 @@ Sources:
 - National Semiconductor, *Programmable Logic Design Guide*, 1986, ECL Registered PAL family table lists PAL1016RD4 and PAL10016RD4, [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
 - Distributor-indexed PAL1016RD4WC/B+ and PAL10016RD4WC/A+ records identify 24-terminal flatpack versions, [Vyrian PAL1016RD4WC/B+](https://www.vyrian.com/p/national-semiconductor/pal1016rd4wc-b/100127160), [Vyrian PAL10016RD4WC/A+](https://www.vyrian.com/p/national-semiconductor/pal10016rd4wc-a/100127331).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+
+### PAL20RS military-suffix package screen — M-suffixed LCC targets remain unresolved (2026-11-29)
+
+CUPL4 still has three unresolved 28-pin M-suffixed rows:
+- 'p20rs10mlcc': 80 Pterms / 3338 fuses / library revision 20.
+- 'p20rs8mlcc': 80 Pterms / 3338 fuses / library revision 20.
+- 'p20rs4mlcc': 80 Pterms / 3330 fuses / library revision 22.
+
+A fresh exact-family search located distributor-indexed military order strings for the underlying PAL20RS family, notably 'PAL20RS10MJS/883B' and 'PAL20RS4MJS/883B' (also an MJS/883B listing for PAL20RS8). The PAL20RS4 listing explicitly classifies 'PAL20RS4MJS/883B' as CDIP24. The 'J' package position is consistent with the MMI package key's ceramic DIP designation; these are not 28-lead PLCC/LCC order strings. The previously documented commercial LCC codes ('PAL20RS10CNL', 'PAL20RS8CNL', 'PAL20RS4CNL') do not establish corresponding military MNL codes.
+
+The 1985 MMI LSI databook lists PAL20RS10/8/4 as the shared-product-term registered family and shows 24(28)-pin package options, including leadless-carrier forms. The 1988 AMD/MMI programmer reference confirms PAL20RS10/8/4 as a distinct supported shared-product-term family. Neither source supplies a military 28-lead PLCC order-code row for the CUPL4 M-suffixed LCC variants. Exact searches for 'PAL20RS10MNL', 'PAL20RS8MNL' and 'PAL20RS4MNL' returned no relevant manufacturer ordering evidence.
+
+**Catalogue action:** no CSV change. Keep 'p20rs10mlcc', 'p20rs8mlcc' and 'p20rs4mlcc' unresolved. Do not copy the MJS/883B ceramic-DIP evidence to LCC targets, and do not manufacture MNL suffixes by analogy with the commercial CNL codes.
+
+Sources:
+- MMI, *LSI Databook*, 1985, PAL I/O/function/performance chart: PAL20RS10/8/4 shared-product-term family, 24(28)-pin package options, [reproduced scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- AMD/MMI, *PAL Device Data Book*, 1988, Programmer Reference Guide lists PAL20RS10/8/4 as a shared-product-term family, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- Datasheet Archive PAL20RS4 results identify 'PAL20RS4MJS/883B' as CDIP24; PAL20RS10 results list 'PAL20RS10MJS/883B', [PAL20RS4](https://www.datasheetarchive.com/?q=pal20rs4), [PAL20RS10](https://www.datasheetarchive.com/?q=pal20rs10).
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
