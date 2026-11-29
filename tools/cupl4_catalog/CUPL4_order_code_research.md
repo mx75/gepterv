@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Current outcome:** 308 mnemonic rows have order-code lists (35 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 32 remain unresolved. Research records below retain their original per-round outcomes.
+**Current outcome:** 309 mnemonic rows have order-code lists (36 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 31 remain unresolved. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
@@ -522,3 +522,24 @@ The manufacturer device architecture has 16 I/O macrocells and a 58 x 178 progra
 **Catalogue action:** added the one manufacturer-listed valid order code PALCE29MA16H-25JC/4 to CUPL4 p29ma16lcc. No additional speed, temperature, or package variants were inferred. The 24-pin AmPALC29MA16-45PC code remains on p29ma16 only; the two package-specific order-code strings are not merged.
 
 Primary source: Lattice Semiconductor, *PALCE29MA16H-25 Data Sheet*, publication 08811 Rev. G, June 1993, printed pp. 2-349 to 2-351 (device packages, architecture, array geometry, order-number key and valid combinations), [manufacturer PDF](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/PAL/PALCE29MA16DataSheet.ashx?la=en). CUPL4 target rows are cross-checked against [apps_extracted/CUPL4/0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); CUPL's P29MA16 architecture is described in the *CUPL User's Guide*.
+
+
+## Altera EP1200 — target identity confirmed; order code unresolved (2026-11-29)
+
+The CUPL4 target inventory lists `ep1200` as 40 pins / 236 Pterms / 15146 fuses / library revision 03. The Altera EP1200 identity is strongly corroborated by period primary material:
+
+- Altera's September 1988 *User-Configurable Logic Databook* names EP1200 among its trademarks and historical products (printed front matter, lines/pages ii–iii), but its device-selector guide and datasheet index do not provide an EP1200 package/order table or an EP1200 device datasheet. The same guide does provide exact package-order identifiers for other EPLDs (for example EP900D/P/J/L and EP320D/P), showing the type of explicit ordering evidence that is missing for EP1200.
+- The Altera EP1200 patent, US 4,609,986, explicitly identifies the device as Altera EP1200, describes it as a 40-pin device, and specifies 236 P-terms. These are an exact match to the CUPL4 `ep1200` target's pin and Pterms metadata. The patent is architectural evidence, not an ordering table; it does not identify a complete commercial order code or package/speed/temperature suffix.
+- The STAG Quasar Plus 1044/1084 Q2 2001 support list records EP1200 with DIP/PLCC package choices and 40/44 pins. This is programmer-vendor evidence for package variants, not manufacturer ordering evidence, and it does not distinguish exact Altera order codes or establish that the 44-pin variants correspond to this 40-pin CUPL4 row.
+- A 1986 Altera corporate profile records the EP1200 as a marketed product and describes a 40-pin DIP version, but likewise does not provide an orderable suffix.
+
+The 1988 Altera databook's selector guide does not list EP1200 among the current selector entries; its device datasheet index likewise has no EP1200 datasheet. The 1990 Altera databook contents focus on EP300-, EP600-, EP900- and EP1800-series devices, without an EP1200 datasheet entry. These omissions are consistent with an older/discontinued product, but do not establish that the device had no orderable variants.
+
+**Catalogue decision:** no order code added. Keep `ep1200` unresolved. In particular, do not synthesize `EP1200D`, `EP1200P`, or package suffixes from the order-code conventions of other Altera devices. A manufacturer ordering table, price list, or exact primary-source order-code record is still required. The exact 40-pin / 236-Pterm architecture match establishes the likely target identity, not a complete orderable part number.
+
+Sources:
+- Altera, *User-Configurable Logic Databook*, September 1988, front matter, device selector guide and device datasheet index, [Bitsavers PDF](https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf).
+- Altera, US Patent 4,609,986, *An improved programmable logic array device using CMOS EPROM floating gate technology*, [Google Patents](https://patents.google.com/patent/US4609986A/en).
+- STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf) (programmer/package corroboration only).
+- Altera corporate profile, *IC Start-Ups 1987*, [archival scan](https://device.report/m/29bc1d6aeed7123f436bb7b24879b3a27afe973aa21c96a47026216e43b8cb6a.pdf) (historical product evidence only).
+- CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
