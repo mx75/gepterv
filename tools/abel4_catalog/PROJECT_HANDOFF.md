@@ -93,3 +93,18 @@ Investigate the 15 unmatched compiler mnemonics one at a time against the existi
 4. an unresolved case requiring binary/compiler evidence.
 
 Do not infer mappings from similar family names alone. Do not start bulk external order-code research. Once the source crosswalk is understood, select representative matched and unmatched targets for actual ABEL4 JEDEC-generation tests.
+
+
+## 2026-11-29 — unmatched target investigation, batch 1
+
+- Rechecked `main` and ABEL4 Actions before work: latest branch HEAD was `11ed0486a124473f5bea893e7ed98ac466fe479a`; latest ABEL4 run 15 completed/success. Inspected its exported CSV artifact.
+- Investigated `E1210`, `F9804Cx`, `FPGA2020`, `H2020A84`, `ISPGDS14`, `ISPGDS18`, and `ISPGDS22` against `DEVICES.TXT`, all parsed BDS manufacturer records, architecture records and aliases.
+- `F9804Cx`: Toshiba selector parts 9804P/9805P map to `F9804Cx`; TOS.BDS records TC9804P/TC9805P use internal `F9804Cx_GEN`; ARCH.BDS has `F9804CX_GEN` and explicit aliases F9804C1/C2/C4. This is a strong architecture candidate but not a literal alias member.
+- `FPGA2020`: Plus Logic BDS includes FPGA2020-* parts mapped internally to XC727284, but DEVICES.TXT only has generic part 2020. Shared naming/pin count is insufficient for a confirmed mapping.
+- `E1210`, `H2020A84`, and the three ISPGDS targets have no corresponding exact part/device-name/architecture rows in the readable BDS data examined. Do not infer from neighboring device families.
+- No matching `NO_ABEL` selector row was found for this batch.
+- Detailed evidence and classifications: `tools/abel4_catalog/unmatched-targets-batch1-2026-11-29.md`.
+
+### Next task
+
+Investigate the remaining eight unmatched mnemonics (`P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, `P24V10C/R/S`, `XC727268`, `XC7723644`) using exact DEVICES.TXT vendor/part joins to BDS records and explicit aliases. Do not repeat this first seven-target batch, infer mappings from family resemblance, or begin order-code web research. After the eight-target pass, assess what binary/compiler evidence is still required.
