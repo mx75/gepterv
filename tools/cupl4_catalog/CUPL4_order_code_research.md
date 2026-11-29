@@ -948,3 +948,25 @@ Sources:
 - AMD/MMI, *PAL Device Data Book*, 1988, Programmer Reference Guide, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
 - MMI, *PALASM 2 Software User Documentation*, July 1987, supported-device table and Octal Latch example: [Scribd scan](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL64R32 — 84-pin LCC package confirmed, exact order code still unproven (2026-11-29)
+
+CUPL4 unresolved target: 'p64r32' = 84 pins / 256 Pterms / 33316 fuses / library rev16.
+
+New source review:
+- MMI 1985 LSI Databook (6th ed.) selection table identifies PAL64R32 as an 84-pin device (88-pin alternate is PGA) and lists package selectors 'L,(P)'. The accompanying package/logic material labels the 84-pin LCC and 88-pin PGA geometries separately. The table establishes the package classes, not a fully printed order-code combination.
+- MMI 1986 LSI Data Book PAL64R32 device-sheet scan is indexed as a manufacturer source. Its 1986 device-family listing likewise gives 84(88) pins and L,(P) package options.
+- PALASM 2 Software User Documentation (July 1987) explicitly says the PAL64R32 pinout is specified for an 84-pin package. It also documents PAL64R32 in the programmer family-pin code table as 2284, and explains JEDEC .JED file transfer to the programmer. This supports historical design/programming workflow but does not state a commercial manufacturer ordering number.
+- Data I/O's July 1988 price list identifies separate programmer/test pak configurations for 'MMI PAL64R32, 84-pin LCC' and 'MMI PAL64R32, 88-pin PGA'. This independently confirms that the 84-pin LCC was a real, programmer-supported physical variant.
+- A searchable distributor record shows 'PAL64R32CP' as an 88-pin ceramic PGA item. It must not be assigned to the 84-pin target. The suffix 'CL' looks plausible from the generic package selector but no device-specific manufacturer valid-combination row printing 'PAL64R32CL' was found. Do not synthesize it.
+
+**Catalogue action:** no CSV change. 'p64r32' remains unresolved. The 84-pin LCC identity is now well-supported, but the exact commercial order code and direct CUPL4-to-manufacturer order-code mapping remain unproven. Do not copy the PGA code or infer 'CL'.
+
+Sources:
+- MMI, *LSI Databook*, 1985, 6th ed., PAL64R32 selection/package table and die configuration, scan/OCR: [Scribd scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- MMI, *LSI Data Book*, 1986, PAL64R32 device-sheet scan: [Datasheet Archive record](https://www.datasheetarchive.com/?q=pal64r32).
+- MMI, *PALASM 2 Software User Documentation*, July 1987, 84-pin pinout and programmer code 2284: [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, separate 84-pin LCC / 88-pin PGA programmer pak entries: [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
+- Distributor-indexed 'PAL64R32CP' 88-pin ceramic PGA listing: [Datasheet Archive search](https://www.datasheetarchive.com/?q=pal64r32).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
