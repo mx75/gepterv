@@ -151,3 +151,24 @@ The Cypress 1990 product selector lists the ECL families and package availabilit
 Only CY10 10KH codes directly visible in the detailed datasheet order-code OCR were added. Although the selector guide confirms the corresponding CY100 100K product families, their full suffix combinations were not separately established in the inspected ordering rows and have not been inferred.
 
 Sources: Cypress Semiconductor, *BiCMOS/CMOS Data Book* (1990), ECL PLD product selector, printed page 1-6, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf); Cypress Semiconductor, CY10E301/CY100E301 ECL 16P8 device datasheet, indexed OCR and scan [DatasheetArchive search record](https://www.datasheetarchive.com/?q=CY10E301); Cypress Semiconductor, CY10E302/CY100E302 ECL 16P4 device datasheet, indexed OCR and scan [DatasheetArchive search record](https://www.datasheetarchive.com/?q=CY10E302); Cypress package-code key, [1989 CMOS/BiCMOS databook OCR](https://www.scribd.com/document/362811092/1989-Cmos-Bicmos-Data-Book).
+
+
+## Lattice GAL16V8A / GAL20V8A — three CUPL4 target rows mapped
+
+The 1991 Lattice GAL Data Book contains device-specific datasheets and explicit commercial ordering tables for GAL16V8A and GAL20V8A. Its product index identifies GAL16V8A as a 20-pin device and GAL20V8A as a 24-pin device; the detailed order tables separately identify plastic DIP and PLCC packages. The GAL20V8A PLCC is explicitly a 28-lead package, which corresponds to the CUPL4 28-pin LCC target rather than its 24-pin DIP target.
+
+CUPL4 target metadata:
+- `g16v8a`: 20 pins, 64 Pterms, 2194 fuses.
+- `g20v8a`: 24 pins, 64 Pterms, 2706 fuses.
+- `g20v8alcc`: 28 pins, 64 Pterms, 2706 fuses.
+
+The manufacturer tables provide these directly named orderable variants:
+- `g16v8a`: `GAL16V8A-10LP`, `-10LJ`, `-15QP`, `-15QJ`, `-15LP`, `-15LJ`, `-25QP`, `-25QJ`, `-25LP`, `-25LJ`.
+- `g20v8a` (24-pin DIP only): `GAL20V8A-10LP`, `-15QP`, `-15LP`, `-25QP`, `-25LP`.
+- `g20v8alcc` (28-lead PLCC): `GAL20V8A-10LJ`, `-15QJ`, `-15LJ`, `-25QJ`, `-25LJ`.
+
+The order-code suffixes above are copied only where the 1991 device-specific tables list them. No industrial or military variants were extrapolated into the commercial tables. The GAL20V8A PLCC physical 28-lead package is intentionally assigned to the CUPL4 `g20v8alcc` entry (28 pins), not the 24-pin `g20v8a` entry.
+
+This work does not assign `g16v8as`, `g20v8as`, `g20v8aslcc`, or any G16Z8 target: their precise manufacturer/device mapping has not been independently established by this table. It also does not infer a Lattice manufacturer identity for other CUPL4 targets merely from similar names.
+
+Primary source: Lattice Semiconductor, *GAL Data Book*, 1991, GAL16V8A/B datasheet and ordering table (printed pages 2-1 onward), GAL20V8A/B datasheet and ordering table (printed pages 2-25 onward), [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf).
