@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; three mnemonic rows have manufacturer-backed order codes  
+**Status:** initial target inventory established; five mnemonic rows have manufacturer-backed order codes  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -26,7 +26,7 @@ The 0DEV.LST is the authoritative CUPL 4 target source. The generic `VIRTUAL` an
 - Order-code evidence: [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md)
 - Validator: [`validate_cupl4_catalog.py`](validate_cupl4_catalog.py)
 
-Schema: `arch,mnemonic,pins,pterms,fuses,library_rev,order_codes`. The master is authoritative; derived views must exactly partition it. The initial architecture field is deliberately `unclassified`, and all order-code fields are blank pending evidence.
+Schema: `arch,mnemonic,pins,pterms,fuses,library_rev,order_codes`. The master is authoritative; derived views must exactly partition it. The initial architecture field is deliberately `unclassified`; order-code fields are populated only where primary-source evidence is documented.
 
 ## Cross-environment comparison
 
@@ -63,4 +63,4 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The initial catalogue scaffold now has three evidence-backed order-code assignments: `pc224`, `pc224lcc`, and `f48n22`. The remaining 337 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information was found but was not converted into guessed full ordering codes.
+The catalogue now has five mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, and `p1016c4`. The remaining 335 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
