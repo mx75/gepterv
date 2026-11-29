@@ -230,3 +230,8 @@ Target metadata: 28 pins / 8 Pterms / 256 fuses / rev01. Exact-name searches acr
 ### PAL16RP6/PAL16RP8 candidate check — CUPL4 'p16rsp6' and 'p16rsp8' remain unresolved (2026-11-29)
 
 MMI 1985 databook and 1986 device-sheet indexes establish real 20-pin PAL16RP6A/PAL16RP8A registered programmable-polarity devices; National's 20AP-series datasheet also lists the A variants. But these are near-name candidates, not an exact CUPL4 mnemonic mapping. MAME's JEDEC type table gives standard PAL16RP6/RP8 QP20/QF2056, while CUPL4 'p16rsp6' is 20/64/2180/rev01 and 'p16rsp8' is 20/64/2184/rev01 (differences +124/+128 fuses). No manufacturer QF/fuse map or CUPL cross-reference reconciles the gap. No codes transferred; both remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL20RS near-family screen — CUPL4 RSP targets remain unresolved (2026-11-29)
+
+AMD/MMI 1988 documents PAL20RS10/8/4 (registered product-term steering), but no PAL20RS6; it separately lists AmPAL20XRP and AmPAL20RP families. CUPL4 'p20rsp8' is 24/64/2696, unlike the distinct 'p20rs8lcc' target (28/80/3338/rev21), already coded as PAL20RS8CNL. Therefore that code is not transferable to 'p20rsp8' or 'p20rsp8lcc'. No exact PAL20RSP6/RSP8 compiler mapping, manufacturer order table or matching fuse map was found. No CSV change; keep 'p20rsp6', 'p20rsp6lcc', 'p20rsp8' and 'p20rsp8lcc' unresolved. See 'CUPL4_order_code_research.md'.
