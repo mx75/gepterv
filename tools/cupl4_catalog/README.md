@@ -112,3 +112,6 @@ CUPL4 'p20rsp4' follow-up: AMD's 1988 databook documents AmPAL20XRP4 as a 24-pin
 
 
 CUPL4 'pc508' exact-name screening found no manufacturer datasheet, compiler cross-reference, programmer record, package drawing or ordering table. Search results were unrelated/ambiguous (including MPC508 analog multiplexers); no mapping is assigned and 'pc508' remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+CUPL4 'p16rsp6'/'p16rsp8' follow-up: MMI/National PAL16RP6A/PAL16RP8A products are real 20-pin near-name candidates, but no exact CUPL4 mapping was found. Standard PAL16RP6/RP8 JEDEC references show QF2056, unlike CUPL4's 2180/2184 fuse counts. No order codes assigned; both targets remain unresolved. See 'CUPL4_order_code_research.md'.
