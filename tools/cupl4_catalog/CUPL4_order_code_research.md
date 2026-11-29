@@ -1144,3 +1144,20 @@ Sources:
 - MMI, *LSI Databook*, Sixth Edition (1985), PAL ordering key and product index, [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
 - AMD/MMI, *PAL Device Data Book*, 1990, commercial valid-combination tables for PAL16L8/R8/R6/R4, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
 - CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+## CUPL4 mnemonic-prefix architecture classification: EP and G (2026-11-29)
+
+The Logical Devices *CUPL Programmer's Reference Guide*, Table 2.1, explicitly defines the CUPL/CSIM device-mnemonic prefixes:
+- `EP` = Erasable Programmable Logic Device (EPLD).
+- `G` = Generic Array Logic (GAL).
+
+The same table distinguishes these from ambiguous prefixes: `F` is used for several different families (FPLA, FPGA, FPLS and FPSG), while `P` is used for PAL, PLD and PEEL. Therefore this classification deliberately changes only `EP` and `G` prefixes; it does not infer a single architecture for all `F` or `P` targets.
+
+Applied to the 340-target CUPL4 inventory:
+- 10 `EP` targets are now classified as `epld`: `ep300`, `ep312`, `ep320`, `ep324`, `ep600`, `ep600lcc`, `ep900`, `ep900lcc`, `ep1200`, `ep1800`.
+- 33 `G` targets are now classified as `gal`: `g16v8`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g18v10`, `g16v8a`, `g16v8as`, `g16z8`, `g16z8s`, `g16z8ma`, `g16z8ms`, `g20v8`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8a`, `g20v8as`, `g22v10`, `g6001`, `g20ra10`, `g26cv12`, `g16z8lcc`, `g16z8malcc`, `g16z8mslcc`, `g16z8slcc`, `g20v8lcc`, `g20v8malcc`, `g20v8mslcc`, `g20v8slcc`, `g20v8alcc`, `g20v8aslcc`, `g22v10lcc`, `g6001lcc`.
+
+The classification is based on the compiler's explicit mnemonic-prefix definitions, not on guessed manufacturer identities or order-code suffixes. Package suffixes such as `lcc` do not change the family classification. The unresolved `ep1200` remains unresolved for ordering purposes even though its architecture family is now known. The existing `ra5p16` and `ra6p16` `bipolar-prom` classification remains unchanged.
+
+Source: Logical Devices, *CUPL Programmer's Reference Guide*, section 2.1, Table 2.1, printed page 74, [USC-hosted PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf). The table also documents the ambiguity of `F` and `P` prefixes, which is why those were not classified in this pass.
