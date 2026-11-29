@@ -42,3 +42,16 @@ The two bundled listings identify library revisions 03 and 04, respectively. A r
 3. Cypress Semiconductor, *Programmable Logic Data Book* (1994), CY7C331 device description and explicit ordering table, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf).
 4. Bundled CUPL 4 target listing: [`0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
 5. Bundled CUPL 3.2 target listing: [`0.LST`](../../apps_extracted/CUPL/0.LST).
+
+
+## Additional manufacturer clue: explicit security-bit feature (1996)
+
+A later Cypress *Programmable Logic Data Book* (1996, printed page 2-69) explicitly lists a **security bit** among the CY7C331 features. The same datasheet confirms the 192 × 62 programmable AND array and the 28-pin package. This adds a plausible architectural explanation worth testing: the CUPL library totals differ by exactly one, and one implementation may count a security-related fuse while the other does not.
+
+That remains only a hypothesis. The datasheet does not state the total JEDEC fuse count, does not identify the security bit's fuse coordinate, and does not say whether the security bit is included in the compiler's aggregate fuse total. The arithmetic 192 × 62 = 11,904, leaving 30 or 31 cells beyond the raw array in the two library totals, is not enough to assign those cells to specific functions.
+
+The manufacturer document also does not provide a JEDEC `QF` value; a text search of the full 1996 databook finds no `QF` entry for CY7C331. Therefore the new source strengthens the security-bit hypothesis but does not close the discrepancy.
+
+**Updated conclusion:** keep both library values as recorded and keep the compatibility question open. Do not normalize either fuse count or claim that the one-count difference is explained by the security bit without a complete fuse map or explicit manufacturer programming specification.
+
+Additional source: Cypress Semiconductor, *Programmable Logic Data Book*, 1996, CY7C331 datasheet, printed page 2-69, especially the Features list and 192 × 62 array diagram, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1996_Cypress_Programmable_Logic_Data_Book.pdf).
