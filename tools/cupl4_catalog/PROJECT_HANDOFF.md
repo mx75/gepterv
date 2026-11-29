@@ -270,3 +270,8 @@ Exact-family searches located PAL20RS10MJS/883B and PAL20RS4MJS/883B military or
 ### PAL16RSP4 follow-up — unresolved
 
 The exact 'PAL16RSP4' identity/order-code search found no manufacturer datasheet, package ordering table, or fuse map. MMI documentation lists nearby but differently named PAL16RP4/PAL16RP4A devices; the CUPL Programmer's Reference Guide likewise names PAL16RP4, not RSP4. No architecture or order-code equivalence is established. No CSV change; keep 'p16rsp4' unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL20RSP4 28-pin LCC follow-up — unresolved
+
+The exact 'PAL20RSP4'/'PAL20RSP4LCC' search found no manufacturer device sheet, valid ordering combination or 28-lead package evidence. PAL20RS10/8/4 and AmPAL20XRP are separately named families; neither proves the CUPL4 RSP target identity. The 24-pin and 28-pin rows are kept distinct. No CSV change; 'p20rsp4lcc' remains unresolved. See 'CUPL4_order_code_research.md'.
