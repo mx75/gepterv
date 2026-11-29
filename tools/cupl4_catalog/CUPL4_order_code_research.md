@@ -556,3 +556,20 @@ This is a tool-support cross-reference only. The located ABEL list does not name
 Sources:
 - Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996 (accessible reprint; exact `F30K12` entry in Standard PLD Device Kit), [document](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 - CUPL4 target inventory: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+### Signetics PLHS501/PLHS502 and CUPL F501/F502 cross-check (2026-11-29)
+
+A targeted follow-up examined the unresolved CUPL4 targets `f501` (52 pins / 112 library Pterms / 15780 fuses) and `f502` (64 pins / 144 Pterms / 23464 fuses), and checked the already-coded `f502lcc` (68 pins / 144 Pterms / 23464 fuses).
+
+**CUPL architecture evidence.** The CUPL Programmer's Reference Guide identifies `.CA` as the complementary-array-node extension and explicitly names F501 and F502 as devices supporting it. This is a useful architectural discriminator, but the guide does not identify a silicon manufacturer, physical package, or orderable part number. Source: [CUPL Programmer's Reference Guide, .CA extension](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf), printed page 30.
+
+**Signetics PLHS501.** The Signetics 1987 PLD Data Manual documents PLHS501 as a 52-pin PML device, 32 × 72 × 24, with 72 internal NAND foldback terms. Its device-specific ordering table explicitly lists `PLHS501A` for the 52-pin plastic leaded chip carrier. The 52-pin physical package matches CUPL4 `f501`, and the PML architecture is a plausible lead given CUPL's complementary-array feature. However, the available Signetics specification reports 72 internal terms while CUPL4 records 112 Pterms; it describes a NAND-foldback architecture and a matrix roughly the size of a 16-kbit PROM, but does not publish a fuse-map/QF total that reconciles the CUPL library's 15780 fuses. Further, the 1991 Data I/O Wall Chart lists the Signetics PLHS501 as an FPLA with device file/family code `PML501`, not `F501`. The available material therefore does not prove that CUPL mnemonic `f501` is the same programming target as Signetics PLHS501. `PLHS501A` is recorded as a candidate only, not assigned.
+
+**Signetics PLHS502.** The 1987 manual's preliminary PLHS502 specification describes a 52-pin device (32 × 64 × 24), so that early document does not match either CUPL4 64-pin `f502` or 68-pin `f502lcc`. The 1991 Data I/O Wall Chart later lists Signetics PLHS502 as a 68-pin PLCC device, family/pinout code `F502`, with Data I/O device file `F502`. This matches the physical pin count and mnemonic of CUPL4 `f502lcc` (68 / 144 / 23464), which already carries the inherited order-code entry `PLHS502A-T`. This is independent cross-tool corroboration of that existing row; no catalogue change was needed. It does not establish a 64-pin package or ordering code for CUPL4 `f502`.
+
+**Catalogue action:** no CSV changes. Keep `f501` and the 64-pin `f502` unresolved. Do not copy candidate `PLHS501A` to `f501`, and do not transfer the 68-pin `PLHS502A-T` code from `f502lcc` to the 64-pin `f502` target. The already-coded `f502lcc` row remains unchanged.
+
+Primary/supporting sources:
+- Signetics, *Application Specific Products — PLD Data Manual*, 1987, PLHS501 pp. 3-9–3-18 and PLHS502 pp. 3-19 onward. [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf).
+- Data I/O, *1991 Wall Chart of Programmable Devices*, complex PLD listings, Signetics PLHS502 (68-pin PLCC, F502 device file) and PLHS501 (52-pin PLCC, PML501 device file). [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
+- CUPL Programmer's Reference Guide, `.CA` extension. [PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
