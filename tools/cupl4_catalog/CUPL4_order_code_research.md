@@ -690,3 +690,15 @@ Sources:
 - CUPL4 device metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
 - Secondary historical architecture reference: Universidad Nacional Autónoma de México thesis, *Control de un brazo robótico utilizando un FPGA*, table 1.1.7(a), 16SP8 entry (10 inputs, 8 outputs, 6 I/Os, product-term distribution; 1986) and product-term steering discussion, [PDF](https://tesiunamdocumentos.dgb.unam.mx/pd2005/0602277/0602277.pdf).
 - National Semiconductor, *Programmable Logic Design Guide*, May 1986, 20-pin PAL family selection table, printed pp. iv-v, [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
+
+### AMD AmPAL20XRP4 near-name candidate screened against CUPL4 'p20rsp4' (2026-11-29)
+
+CUPL4 target 'p20rsp4' is 24 pins / 64 Pterms / 2688 fuses / library revision 01. The 1988 AMD/MMI *PAL Device Data Book* confirms a distinct 24-pin product family named AmPAL20XRP10/8/6/4. The manufacturer overview identifies these devices as TTL parts with an XOR-gate-and-polarity architecture, and lists 30/22/14 ns speed classes. The book's product index and programming reference guide list exact AmPAL20XRP4 variants including -20, -30, -30L and -40L. These are legitimate manufacturer devices and programmer-supported parts, but the reviewed manufacturer overview does not provide a CUPL4 mnemonic cross-reference or a fuse-map/QF that ties AmPAL20XRP4 to the CUPL target 'p20rsp4'.
+
+The spelling is not an exact mnemonic match: AMD's family is 'XRP' (XOR / registered / polarity family designation), while CUPL4 uses 'RSP'. The 1988 databook separately lists the PAL20RS4 shared-product-term family, showing that the 'RS' and 'XRP' architectures are distinct manufacturer families. The CUPL target's 2688-fuse metadata and 64 Pterms alone are not sufficient to choose between these or another implementation. In particular, do not treat AmPAL20XRP4 as an alias for PAL20RS4 or as the silicon behind 'p20rsp4' without a compiler mapping or matching fuse map.
+
+**Catalogue action:** no CSV change. Keep 'p20rsp4' unresolved. This manufacturer candidate is recorded as a lead only; none of the AmPAL20XRP4 order codes are assigned to CUPL4.
+
+Sources:
+- AMD/MMI, *PAL Device Data Book*, 1988: 24-pin registered device overview identifies AmPAL20XRP4 as TTL, XOR-gate-and-polarity architecture, with 30/22/14 ns classes (printed pp. ix-x); product index lists AmPAL20XRP4-20/-30/-30L/-40L (printed pp. xi-xiii); Data I/O programmer support table lists AmPAL20XRP4 products (printed pp. 3-81 to 3-86), [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- CUPL4 metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
