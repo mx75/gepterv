@@ -381,3 +381,28 @@ These are compiler mode selections for the same physical device, not four differ
 **Catalogue action:** added `ispGAL16Z8-20LP;ispGAL16Z8-25LP` to `g16z8`, `g16z8s`, `g16z8ma`, and `g16z8ms`. No speed/package variants beyond the manufacturer's explicit table were inferred.
 
 Primary source: Lattice Semiconductor, *GAL Data Book*, April 1991, ispGAL16Z8 compiler-mode table, fuse map, and commercial ordering information, printed pp. 2-121 to 2-123, [manufacturer databook scan](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf). CUPL4 target geometry is cross-checked against `apps_extracted/CUPL4/0DEV.LST`.
+
+
+## MMI combinatorial PAL10H8 family cross-check (2026-11-29)
+
+The 1988 Monolithic Memories *ADV MICRO PLA/PLE/ARRAYS* device sheet titled “Combinatorial PAL10H8 Series” explicitly groups nine 20-pin combinatorial PAL architectures: PAL10H8, PAL12H6, PAL14H4, PAL16H2, PAL16C1, PAL10L8, PAL12L6, PAL14L4, and PAL16L2. It states that each device has 16 product terms total and documents DIP/SO and PLCC pinouts. The sheet's architecture names and geometry align with these CUPL4 20-pin library records:
+
+| CUPL4 mnemonic | CUPL4 Pterms / fuses | MMI architecture candidate |
+|---|---:|---|
+| `p10h8` | 16 / 320 | PAL10H8 |
+| `p12h6` | 16 / 384 | PAL12H6 |
+| `p14h4` | 16 / 448 | PAL14H4 |
+| `p16h2` | 16 / 512 | PAL16H2 |
+| `p16c1` | 16 / 512 | PAL16C1 |
+| `p10l8` | 16 / 320 | PAL10L8 |
+| `p12l6` | 16 / 384 | PAL12L6 |
+| `p14l4` | 16 / 448 | PAL14L4 |
+| `p16l2` | 16 / 512 | PAL16L2 |
+
+This is a strong family/architecture cross-check, but the inspected sheet's “Ordering Information” block is a part-number format example (`PAL10H8 C N STD`) and a suffix legend, not a complete device-specific ordering matrix. It does not enumerate exact complete order codes or all speed/package/temperature combinations for each of the nine architectures. Consequently, no complete ordering numbers were added. The exact MMI architecture mapping should be treated as a supported candidate pending an explicit CUPL4 compiler mapping statement or a device-specific ordering table; geometry agreement alone is not used as final identity proof.
+
+The document also states the family is 20-pin and describes 16 total product terms per device; the CUPL4 `0DEV.LST` records match the 20-pin/16-Pterm geometry. The source does not establish a per-device programmer list.
+
+**Catalogue decision:** no CSV or order-code changes. Keep all nine targets unresolved for ordering purposes; do not expand the example `PAL10H8 C N STD` into guessed suffix permutations.
+
+Primary source: Monolithic Memories, *ADV MICRO PLA/PLE/ARRAYS*, “Combinatorial PAL10H8 Series,” document 0257526, January 1988, printed pp. 5-56 to 5-60, [digitized device sheet](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal10h8cj.pdf). Cross-check: CUPL4 `apps_extracted/CUPL4/0DEV.LST`.
