@@ -64,3 +64,6 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 ## Current state
 
 The catalogue now has five mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, and `p1016c4`. The remaining 335 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
+
+
+Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
