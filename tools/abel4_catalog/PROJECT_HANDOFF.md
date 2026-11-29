@@ -208,3 +208,18 @@ Classify K01 regions and repeated 56-byte layouts by D01-key and D02-ID patterns
 ### Next bounded task
 
 Inspect DBD descriptor structures and determine whether D01/D02 physical record groups can be tied to the logical DBD table names and field types. If the dictionary cannot resolve the mapping, stop binary-format speculation and move to an ABEL4.EXE runtime/device-lookup test in a DOS-compatible environment. Do not repeat BDS unmatched-target review or begin order-code research.
+
+
+## 2026-11-29 — DBD descriptor examination
+
+- Starting HEAD: `17627ad773822e4d602a9a879f93587b5391deab`; latest known ABEL4 run #18 (`46280081531`) completed/success.
+- Examined the 3,215-byte `DEVSEL.DBD` directly from the validated run-18 artifact.
+- DBD has its own `V3.00` marker and explicitly registers `devsel.d01`, `devsel.d02`, `devsel.d03`, and `devsel.k01`. The populated data files carry VISTA 3.10 markers; keep these component version markers distinct.
+- The dictionary's printable schema-name pool contains `ARCH_INFO`, `CHIP_INFO`, `MAN_INFO`, device/pin/logic fields, part/manufacturer metadata, and relation names `ARCH_TO_CHIP`, `ARCH_ALIASES`, `MAN_TO_CHIP`.
+- A compact binary descriptor/control region precedes the string pool and includes short type-like codes (`uc`, `nc`, `ni`, `uk`, `di`). Their meanings and offsets have not been established.
+- The DBD confirms logical schema vocabulary and the companion-file registry, but it does not yet provide a defensible physical mapping of D01/D02/K01 records to named tables or fields. Do not claim D01=CHIP_INFO or D02=ARCH_INFO without further evidence.
+- Detailed report: `tools/abel4_catalog/vista-dbd-descriptor-examination-2026-11-29.md`.
+
+### Next task
+
+Stop manual VISTA descriptor speculation for now. Move to a controlled ABEL4.EXE runtime/device-lookup test in a DOS-compatible environment. Test one exact-match target, one unresolved target and one suffix/alias candidate. Preserve command lines, diagnostics, return status and JEDEC output evidence. Successful lookup alone is not proof of valid JEDEC generation. Do not repeat BDS crosswalk work, unmatched-target batches, or start ordering-code research.
