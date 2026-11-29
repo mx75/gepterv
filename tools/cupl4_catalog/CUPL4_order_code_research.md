@@ -134,3 +134,20 @@ An October 1990 Super-EX programmer compatibility list includes EXEL XL78C800 (a
 **Catalogue action:** none. Keep `xl78c800` unresolved until an Exel/Exar/Rohm primary ordering table or a manufacturer document explicitly ties a complete orderable part string to the P3 package and speed grade. Do not treat the later `XLS78C800P3-35` database entry as authoritative.
 
 Sources: Exel, *XL78C800 Multi-Level E2PLDs* device datasheet (indexed OCR copies: [DatasheetArchive XL78C800 search](https://www.datasheetarchive.com/?q=XL78C800)); Computer History Museum, *A Decade of Semiconductor Start-ups*, 1990, Exel profile (identifies XL78C800 as Exel's 600–800-gate CMOS ERASIC PLD) [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723216-05-01-acc.pdf); Super-EX *Programming Device Compatibility List*, October 15, 1990 (external programmer evidence only) [PDF](https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf); secondary `XLS78C800P3-35` listing [Datasheets360](https://www.datasheets360.com/part/detail/xls78c800p3-35/-7220483137126569418/).
+
+
+## Cypress ECL 16P8 / 16P4 — four package-specific order codes established
+
+The CUPL4 release notes explicitly map the Cypress CY10E301/CY100E301 family to `p16p8c` and `p16p8clcc`, and CY10E302/CY100E302 to `p16p4c` and `p16p4clcc`. The CUPL4 target inventory distinguishes the 24-pin non-LCC entries from their 28-pin LCC counterparts.
+
+The Cypress 1990 product selector lists the ECL families and package availability: CY10E301 and CY100E301 standard-power versions in D/K/Y packages, low-power L versions in P/J; CY10E302 and CY100E302 likewise in D/K/Y, with low-power L versions in P/J. The detailed Cypress device datasheet OCR indexed for CY10E301 lists the concrete order strings `CY10E301-4DC` and `CY10E301-4YC`; the CY10E302 datasheet OCR lists `CY10E302-3DC` and `CY10E302-3YC`, among other speed/package combinations. The package-code key in Cypress databook material identifies D as CERDIP and Y as ceramic leaded chip carrier. Thus D-package codes are assigned to the 24-pin CUPL target and Y-package codes to the 28-pin LCC target. This is a package-specific mapping, not a claim that every possible speed/temperature variant is enumerated.
+
+**Catalogue additions:**
+- `p16p8c`: `CY10E301-4DC` (24-pin D/CERDIP)
+- `p16p8clcc`: `CY10E301-4YC` (28-pin Y/ceramic leaded chip carrier)
+- `p16p4c`: `CY10E302-3DC` (24-pin D/CERDIP)
+- `p16p4clcc`: `CY10E302-3YC` (28-pin Y/ceramic leaded chip carrier)
+
+Only CY10 10KH codes directly visible in the detailed datasheet order-code OCR were added. Although the selector guide confirms the corresponding CY100 100K product families, their full suffix combinations were not separately established in the inspected ordering rows and have not been inferred.
+
+Sources: Cypress Semiconductor, *BiCMOS/CMOS Data Book* (1990), ECL PLD product selector, printed page 1-6, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf); Cypress Semiconductor, CY10E301/CY100E301 ECL 16P8 device datasheet, indexed OCR and scan [DatasheetArchive search record](https://www.datasheetarchive.com/?q=CY10E301); Cypress Semiconductor, CY10E302/CY100E302 ECL 16P4 device datasheet, indexed OCR and scan [DatasheetArchive search record](https://www.datasheetarchive.com/?q=CY10E302); Cypress package-code key, [1989 CMOS/BiCMOS databook OCR](https://www.scribd.com/document/362811092/1989-Cmos-Bicmos-Data-Book).
