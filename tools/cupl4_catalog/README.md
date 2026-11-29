@@ -139,3 +139,6 @@ Military PAL20RS MJS/883B order strings were found, but the PAL20RS4 example is 
 
 
 The PAL16RSP4 mnemonic remains unresolved: available MMI/CUPL references identify PAL16RP4 or PAL16RP4A, not an equivalent RSP4 device, and no matching manufacturer fuse map/order table was found. No suffix or device identity is inferred. See 'CUPL4_order_code_research.md'.
+
+
+The 28-pin 'p20rsp4lcc' target remains unresolved. No manufacturer order code or 28-lead package evidence for PAL20RSP4 was found; do not infer a suffix from other PAL20RS devices or from the 24-pin row. See 'CUPL4_order_code_research.md'.
