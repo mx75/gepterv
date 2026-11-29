@@ -542,6 +542,7 @@ Sources:
 - Altera, US Patent 4,609,986, *An improved programmable logic array device using CMOS EPROM floating gate technology*, [Google Patents](https://patents.google.com/patent/US4609986A/en).
 - STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf) (programmer/package corroboration only).
 - Altera corporate profile, *IC Start-Ups 1987*, [archival scan](https://device.report/m/29bc1d6aeed7123f436bb7b24879b3a27afe973aa21c96a47026216e43b8cb6a.pdf) (historical product evidence only).
+- Logical Devices, *CUPL Programmer's Reference Guide*, section 2.1, device-mnemonic prefix table and RA10P8 array-size example: [USC-hosted PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
 
 
@@ -582,9 +583,15 @@ The CUPL4 target inventory lists:
 
 The January 1996 Data I/O ABEL-6 Version 6.2 device-support list includes the exact device identifiers `RA5P16` and `RA6P16` in its Standard PLD Device Kit. The same identifiers also appear in a later reproduced ABEL supported-device appendix. This independently confirms that both names were recognized by the ABEL toolchain, but it does not identify a silicon manufacturer or provide a physical package drawing, pinout, fuse-map definition, JEDEC QF, or orderable part number.
 
-Targeted exact-name searches for both identifiers, including datasheet/manufacturer/programmable-logic variants, did not locate a manufacturer primary datasheet or ordering table. The ABEL list alone is not sufficient to infer a manufacturer from the `RA` prefix or to convert the two device names into physical order codes. The CUPL4 pin/Pterms/fuse metadata remains the only target-specific electrical geometry available in this pass.
+The January 1996 Data I/O ABEL-6 Version 6.2 device-support list includes the exact device identifiers `RA5P16` and `RA6P16` in its Standard PLD Device Kit. This confirms cross-tool recognition, but the ABEL list itself does not identify a silicon manufacturer or supply a package drawing, pinout, JEDEC QF, or orderable part number.
 
-**Catalogue action:** no CSV change. Keep `ra5p16` and `ra6p16` unresolved. Do not assign a manufacturer or order code based on the ABEL support-list appearance alone.
+**New compiler-documentation finding.** Logical Devices' *CUPL Programmer's Reference Guide* explicitly defines the `RA` device-mnemonic prefix as **Bipolar Programmable Read-Only Memory (PROM)**. It states that for bipolar PROMs the suffix describes the array size and gives `RA10P8` as a 1024 × 8 example, explaining that the number before `P` is the address-input count and the number after `P` is the data-output width. Applied to the two CUPL4 targets:
+- `RA5P16` = 5 address bits × 16 data outputs = **32 × 16** (512-bit array).
+- `RA6P16` = 6 address bits × 16 data outputs = **64 × 16** (1024-bit array).
+
+This interpretation agrees with CUPL4 `0DEV.LST`: `ra5p16` is 24 pins / 32 Pterms / 512 fuses, while `ra6p16` is 24 pins / 64 Pterms / 1024 fuses. The Pterm counts equal the address-space word counts, and the fuse totals equal the array bit capacities. This is strong evidence for the **logical architecture and array geometry**, not proof of a specific manufacturer, package pinout, commercial device identity, or order code. The reference guide is CUPL documentation for the mnemonic convention; it does not name a physical supplier for these two target variants.
+
+**Catalogue action:** classify the `arch` field of both rows as `bipolar-prom`. Keep both rows in the unresolved-order-code view. No order codes are added. Do not assign a manufacturer or synthesize physical part numbers from the architecture mnemonic.
 
 Sources:
 - Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996, Standard PLD Device Kit (exact `RA5P16` and `RA6P16` entries), [accessible reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
