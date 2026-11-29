@@ -363,3 +363,8 @@ However, the exact AMD-attributed order string `PAL10H20P8NSSTD` found in the de
 ### PAL22RX8 28-pin LCC target screen (2026-11-29)
 
 AMD/MMI's 1988 handbook identifies PAL22RX8 as a 24-pin TTL registered-XOR PAL; its Programmer Reference Guide lists PAL22RX8A in the 24-pin/MegaPAL family. PALASM 2 (July 1987) supports PAL22RX8 and assigns Data I/O family pin code 2278, but supplies no 28-pin LCC variant. None of the reviewed sources gives a manufacturer QF=3616 map, 28-lead package drawing, or LCC ordering row for CUPL4 `p22rx8lcc` (28 pins / 82 Pterms / 3616 fuses / rev05). No CSV change; keep the target unresolved. Do not copy a 24-pin code or synthesize an LCC suffix. Details: [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### ABEL 6.2 cross-tool screen (2026-11-29)
+
+The published Data I/O ABEL-6 Version 6.2 device-support list (January 1996) contains exact base-mnemonic overlaps with unresolved CUPL4 targets: `f273`, `f30k12`, `f529`, `p20rs4`, `p20rs8`, `ra5p16`, and `ra6p16`. It also lists `P20RS10` (family-level only for CUPL4's M-suffixed LCC variants) and `P22RX8A` (not an exact match for `p22rx8lcc`). `P508` is not treated as an alias for `pc508`. This is historical compiler/device-library support evidence only, not manufacturer identity, package mapping, fuse-map confirmation, or ordering evidence. No CSV change; all 30 unresolved rows remain unresolved. Details in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
