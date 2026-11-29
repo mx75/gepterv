@@ -155,3 +155,20 @@ Use the now-retrieved DEVSEL.D01 together with DBD and K01 to decode VISTA recor
 ### Next task
 
 Decode D01 record prefixes and K01 index references against DBD metadata. Begin with known control names `P16V8HD`, `P20RA10`, and `XC723644`, then connect their part rows. Do not repeat BDS crosswalk work or start ordering-code research.
+
+
+## 2026-11-29 — K01 index / D01 record correlation
+
+- Starting HEAD `c1986c71018dde23f9ad7b2644ebad6d471b193e`; latest workflow run #17 (`46279381462`) completed/success.
+- K01 exhibits repeated 56-byte index entries. In inspected entries the key string begins at entry offset +24 and a 32-bit identifier candidate sits at entry offset +40.
+- Three control names have exact K01-to-D01 identifier matches:
+  - `P16V8`: `0x010000A7`
+  - `P20RA10`: `0x010000D9`
+  - `XC723644`: `0x01000140`
+  In D01 the same value occurs 24 bytes before the corresponding name string. This is direct byte-level evidence of a shared record key; field semantics are not yet fully proven.
+- D02 contains the same device names in a separate record region, with repeated 222-byte name spacing in the inspected subset. Its nearby numeric identifiers differ from the D01/K01 keys, so D02 has not yet been joined unambiguously.
+- Full evidence: `tools/abel4_catalog/vista-index-record-correlation-2026-11-29.md`.
+
+### Next task
+
+Decode K01's entry classes and D02 identifiers systematically, using the three proven controls. Determine whether K01 has distinct index entries for D01 part/device records and D02 architecture/chip records. Decode DBD field descriptors only as needed to assign semantics to numeric slots. Do not restart BDS crosswalk work or order-code research.
