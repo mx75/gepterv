@@ -25,6 +25,9 @@ jobs:
       - name: Generate and validate CSV
         run: python tools/abel4_export/export_abel4_devices.py
 
+      - name: Parse selector BDS sources and crosswalk compiler targets
+        run: python tools/abel4_catalog/parse_bds_sources.py
+
       - name: Upload export artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -32,5 +35,7 @@ jobs:
           path: |
             build/abel4_vendor_parts.csv
             build/abel4_export_summary.json
+            build/abel4_bds/*.csv
+            build/abel4_bds/summary.json
           if-no-files-found: error
           retention-days: 30
