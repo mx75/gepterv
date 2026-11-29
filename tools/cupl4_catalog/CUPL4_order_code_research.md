@@ -991,3 +991,13 @@ Sources:
 - ABEL-6 Version 6.2, *Device Support List as of January, 1996*, Standard PLD Device Kit, exact entries RA5P16 and RA6P16: [transcribed list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 - Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, secondary reproduction of supported-device names: [scan/transcription](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+
+### PAL22RX8A package cross-check — CUPL4 `p22rx8lcc` remains unresolved (2026-11-29)
+
+A further check of AMD/MMI's 1988 *PAL Device Handbook* does not establish a 28-lead package for the CUPL4 target `p22rx8lcc` (28 pins / 82 Pterms / 3616 fuses / revision 05). The handbook's product overview places PAL22RX8 in the 24-pin registered TTL/CMOS PAL group and gives its 24-pin device-sheet reference (section 5, page 5-87). The same handbook's state-machine selection table lists PAL22RX8A as a registered-XOR product, but does not give a 28-pin package/order-code variant in that overview. A separate datasheet-index OCR exposes an ordering string formatted `PAL22RX8A C NS STD`; the indexed text does not establish a 28-lead PLCC package, and it is not sufficient to map that part string to this LCC target.
+
+This reinforces the earlier distinction between the 24-pin PAL22RX8/PAL22RX8A family evidence and the CUPL4 28-pin `p22rx8lcc` library entry. Neither the device-family name nor the fact that a programmer list mentions generic PLCC support proves that this exact target's JEDEC map is the 28-pin variant. No matching manufacturer 28-lead ordering row, package drawing, or fuse-map/QF evidence was found in this pass. No code was added; keep `p22rx8lcc` unresolved and do not transfer a 24-pin PAL22RX8A order string.
+
+Sources: AMD/MMI, *PAL Device Handbook*, 1988, product overview (24-pin registered PAL group) and state-machine device table, [PDF](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf); DatasheetArchive OCR index for PAL22RX8A ordering text (secondary index only), [search](https://www.datasheetarchive.com/?q=pal22r).
