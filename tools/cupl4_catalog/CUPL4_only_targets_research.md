@@ -28,6 +28,7 @@ The same release notes' “Device changes” section says that the **G20V8A LCC*
 - `g16v8as`
 - `g20v8a`
 - `g20v8as`
+- `g16z8lcc`
 - `g16z8malcc`
 - `g16z8mslcc`
 - `g16z8slcc`
