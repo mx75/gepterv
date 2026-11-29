@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; nine mnemonic rows have manufacturer-backed order codes  
+**Status:** initial target inventory established; twelve mnemonic rows have manufacturer-backed order codes  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has nine mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, `p1016c4`, `p16p8c`, `p16p8clcc`, `p16p4c`, and `p16p4clcc`. The remaining 331 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
+The catalogue now has twelve mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, `p1016c4`, `p16p8c`, `p16p8clcc`, `p16p4c`, and `p16p4clcc`, `g16v8a`, `g20v8a`, and `g20v8alcc`. The remaining 328 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -72,3 +72,6 @@ National `p1020rp4` received a further 1990/1993 databook cross-check. The 1993 
 
 
 Cypress ECL follow-up: four exact CY10-family order codes were matched to the four CUPL4-only ECL targets using Cypress detailed-device-datasheet ordering OCR plus the manufacturer databook's package selector/key: `CY10E301-4DC` → `p16p8c`, `CY10E301-4YC` → `p16p8clcc`, `CY10E302-3DC` → `p16p4c`, and `CY10E302-3YC` → `p16p4clcc`. Only these directly visible order strings were added; no CY100 suffix combinations were inferred. See `CUPL4_order_code_research.md`.
+
+
+Lattice GAL follow-up: the 1991 Lattice GAL Data Book's explicit ordering tables support three further CUPL4 rows: `g16v8a` (20-pin GAL16V8A variants), `g20v8a` (24-pin DIP GAL20V8A variants), and `g20v8alcc` (28-lead PLCC GAL20V8A variants). Exact listed commercial order codes and the package-to-target distinction are recorded in `CUPL4_order_code_research.md`. Similar-looking `AS` targets remain unresolved.
