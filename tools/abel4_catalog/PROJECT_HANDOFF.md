@@ -191,3 +191,20 @@ Decode K01's entry classes and D02 identifiers systematically, using the three p
 ### Next task
 
 Classify K01 regions and repeated 56-byte layouts by D01-key and D02-ID patterns; map names and identifiers systematically to the two data files. Decode DBD descriptors only as needed to verify field semantics. Avoid repeating BDS crosswalk work or starting order-code research.
+
+
+
+## 2026-11-29 — K01 index-region classification
+
+- Rechecked repository baseline before work: `main` HEAD `6cce61cb58b56a233e54483c589abe5edc1b169f`. Latest ABEL4 run observed was #18 (`46280081531`), completed/success; artifact `15317204369` was re-downloaded and inspected. No workflow changes were made.
+- Systematic scan found K01 repeated 56-byte-spaced entries, with name strings at more than one offset phase. Do not assume one global fixed name offset or classify every printable K01 string as a record.
+- D01-oriented join: K01 little-endian 32-bit value at name offset +16 matched the D01 key 24 bytes before a name associated with the `no_stock_number` marker pattern. Scan produced 527 candidate occurrences / 303 distinct (name,key) pairs; 514 occurrences are literal name matches. The 13 non-literal cases are `F9804CX_GEN`, `MACH110_GEN`, `MACH120_GEN`, `MACH130_GEN`, `MACH210_GEN`, `MACH215_GEN`, `MACH220_GEN`, `MACH230_GEN`, `NO_ABEL`, `P5016_GEN`, `P5024_GEN`, `P5032C_GEN`, and `P5032_GEN`.
+- D02-oriented join: K01 little-endian 16-bit value at name offset +46 matched the D02 32-bit identifier 32 bytes before the corresponding name. There were 609 numeric-slot candidates; 585 are exact name/ID matches representing 290 distinct pairs. Exclude 24 numeric-only false positives where the K01 string is not the D02 name associated with that ID.
+- The exact D01 and D02 joins share 290 names. D02 has 13 additional names not present as exact D01-side names: `A1225-PG100B`, `F9804`, `MACH110`, `MACH120`, `MACH130`, `MACH210`, `MACH215`, `MACH220`, `MACH230`, `P5016`, `P5024`, `P5032`, and `P5032C`. This is consistent with two related but non-identical record collections; formal DBD table mapping remains unproven.
+- Exact matches occur in 56-byte-spaced runs: 45 D01 runs (23 of length 17) and 79 D02 runs (19 of length 17). These repeated runs support the index stride but do not alone prove all table boundaries or row semantics.
+- Detailed evidence: `tools/abel4_catalog/vista-k01-region-classification-2026-11-29.md`.
+- Do not conflate D01 keys with D02 IDs; do not infer physical order-code identity from a D01 key; do not infer JEDEC success from selector presence.
+
+### Next bounded task
+
+Inspect DBD descriptor structures and determine whether D01/D02 physical record groups can be tied to the logical DBD table names and field types. If the dictionary cannot resolve the mapping, stop binary-format speculation and move to an ABEL4.EXE runtime/device-lookup test in a DOS-compatible environment. Do not repeat BDS unmatched-target review or begin order-code research.
