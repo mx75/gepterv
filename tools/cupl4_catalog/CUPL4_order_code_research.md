@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Current outcome:** twenty mnemonic rows have evidence-backed order codes; 320 remain unresolved. Research records below retain their original per-round outcomes.
+**Current outcome:** twenty-one mnemonic rows have evidence-backed order codes; 319 remain unresolved. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
@@ -295,3 +295,14 @@ CUPL4 mnemonic `g20v8as` corresponds to the 24-pin GAL20V8AS target (0DEV.LST: 2
 Catalogue action: added the exact code `GAL20V8AS-15HB1` to CUPL4 mnemonic `g20v8as`. This is a single corroborated order-code example, not an exhaustive listing of available variants. No additional codes or package suffixes were inferred.
 
 Sources: SGS-Thomson, *GAL20V8AS E²PROM CMOS Programmable Logic Device*, ordering-code field definitions and package information, [datasheet](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_20v8as_sgstd011_43.pdf); supplier listing of the exact commercial order code [GAL20V8AS-15HB1](https://www.datasheetarchive.com/?q=GAL20V8AS).
+
+
+### National PAL1020RP4 — 1990 databook search completed (2026-11-29)
+
+A direct full-text search of the complete 1990 National *Programmable Logic Devices Data Book and Design Guide* (Bitsavers scan) for the exact string PAL1020 found no match. The book's table of contents and product-family index identify the 20-pin and 24-pin conventional TTL PAL families and the 10/100-series ECL PAL datasheets, but no PAL1020RP4 individual datasheet or ordering table was located. The 1990 book does contain the similarly named PAL20RP4B in its Series-B TTL family; that device remains excluded because its 2566-fuse array does not match CUPL4 `p1020rp4` (28 pins / 32 Pterms / 2568 fuses), and the name belongs to a different TTL family.
+
+Combined with the earlier 1993 databook cross-check, this leaves no manufacturer ordering evidence for the CUPL4 release-note family name PAL1020RP4/10020RP4. The absence from two databook editions is a documented search result, not proof that the part never existed. It may have been discontinued, omitted from those editions, or the release-note name may be erroneous; none of these possibilities supports synthesizing an order code.
+
+**Catalogue action:** none. Keep `p1020rp4` unresolved; do not borrow PAL20RP4B order strings or infer PAL10/10020RP4 suffixes.
+
+Source: National Semiconductor, *Programmable Logic Devices Data Book and Design Guide*, 1990 edition, complete scan and product-family index, [Bitsavers PDF](https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf). Exact-string search for PAL1020 returned no match.
