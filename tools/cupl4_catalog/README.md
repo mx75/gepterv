@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** 308 of 340 physical target mnemonics have order-code lists; 32 remain unresolved  
+**Status:** 309 of 340 physical target mnemonics have order-code lists; 31 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -78,3 +78,8 @@ The 28-pin p22rx8lcc row remains unresolved: AMD/MMI's 1988 handbook documents P
 ### PALCE29MA16 PLCC target resolved (2026-11-29)
 
 CUPL4 p29ma16lcc now includes the exact manufacturer-listed 28-pin PLCC order code PALCE29MA16H-25JC/4. The 24-pin p29ma16 code remains separate. The manufacturer fuse geometry matches 10460 cells; see CUPL4_order_code_research.md for the Pterm-count distinction and source details. Catalogue status: 309 coded / 31 unresolved.
+
+
+### p7c331 fuse discrepancy remains open (2026-11-29)
+
+The 1994/1995 Cypress data book confirms CY7C331 package options and order-code examples, but states 192 physical product terms and does not provide a complete JEDEC QF/fuse-coordinate map. CUPL4 and CUPL3.2 each report 216 library Pterms and differ by one fuse. The security-bit existence is not enough to explain that delta. No code added; see p7c331_fuse_discrepancy_research.md.
