@@ -1836,7 +1836,19 @@ The 1985 MMI *LSI Data Book* identifies PAL20RS8 as an eight-register, 20-input 
 
 The 1990 AMD PAL data book's APL ordering table is explicit that valid combinations are device-specific: its PAL20R8/R6/R4 entries permit ML/883B, while the table does not list PAL20RS8. PAL20R8 is not interchangeable with PAL20RS8: the latter has product-term sharing and is separately documented as the 20RS architecture. A generic package legend or the neighboring PAL20R8 military ordering options therefore cannot be transferred to PAL20RS8ML/883B. No exact manufacturer-valid PAL20RS8 ML/883B code, QF3338 declaration, or complete fuse-coordinate map was found. The p20rs8mlcc row remains unassigned; CSV unchanged.
 
-Sources: [MMI, 1985 *LSI Data Book*, 6th ed., “20/24-Pin PAL/HAL” selection chart and 20RS8 logic diagram](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf); [AMD, 1990 *PAL Device Data Book*, APL ordering information](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf); [AMD, 1988 *PAL Device Data Book*, programmer reference guide](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf); CUPL 3.2 device library, 0.LST.
+A later primary-source cross-check in AMD's 1993 *PAL Device Data Book and
+Design Guide* describes the PAL20RS family as a volume-production family
+with a standard 24-pin DIP and a 28-pin PLCC pinout. Its PAL20R8-family
+datasheet also identifies PAL20RS as a supported 24-pin architecture. This
+is a useful date- and package-specific qualification: the 1985 MMI chart's
+family-level L package option cannot automatically be carried forward to
+every later PAL20RS ordering variant, and the 1993 datasheet's 28-pin package
+is explicitly PLCC, not ceramic LCC. The 1993 book's APL ordering material
+does not add a PAL20RS8-specific ML/883B valid combination. This does not
+erase the earlier MMI family-level LCC evidence, but it leaves the exact
+military LCC order code and the CUPL 3,338-fuse map unverified.
+
+Sources: [MMI, 1985 *LSI Data Book*, 6th ed., “20/24-Pin PAL/HAL” selection chart and 20RS8 logic diagram](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf); [AMD, 1990 *PAL Device Data Book*, APL ordering information](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf); [AMD, 1993 *PAL Device Data Book and Design Guide*, PAL20R8 family description and package options, pp. 2-165–2-166](https://www.bitsavers.org/components/amd/programmable_logic/1993_AMD_PAL_Device_Handbook.pdf); [AMD, 1988 *PAL Device Data Book*, programmer reference guide](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf); CUPL 3.2 device library, 0.LST.
 
 
 #### P1020P8 follow-up: PALASM 2 independently places PAL10H20P8 in the 24-pin device set
