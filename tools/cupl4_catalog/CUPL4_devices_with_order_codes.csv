@@ -1,1 +1,4 @@
 arch,mnemonic,pins,pterms,fuses,library_rev,order_codes
+unclassified,pc224,24,72,3204,01,D85C224-80;P85C224-80;D85C224-66;P85C224-66
+unclassified,f48n22,68,73,7008,01,PHD48N22-7A
+unclassified,pc224lcc,28,72,3204,01,N85C224-100;N85C224-80;N85C224-66
