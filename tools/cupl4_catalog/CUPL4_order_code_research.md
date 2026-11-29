@@ -84,6 +84,18 @@ For both device types, the individual datasheet explicitly presents the 10KH (`P
 
 **Catalogue action:** populated `p1016pe8` with `PAL1016PE8-3VC;PAL10016PE8-3VC` and `p1016c4` with `PAL1016C4-2VC;PAL10016C4-2VC`. The release-note mapping, target pin/Pterms/fuse metadata, device-specific ordering diagrams, and package match agree. No non-commercial or unlisted package variants are inferred.
 
+### National PAL1020RP4 — further databook cross-check (2026-11-29)
+
+A targeted review of the complete 1993 National *Programmable Logic Devices Databook and Design Guide* adds a useful negative result. Its alphanumeric index and ECL PAL product-selection table enumerate the ECL architectures covered in that edition: PAL10/10016P8, P8-3, PE8-3, P4A, P4-2 and C4-2. There is no 20-input ECL PAL1020RP4/10020RP4 entry in that published ECL product line. The 1993 ECL datasheets are all 16-input devices. This means the 1993 databook cannot provide a matching ordering table for the CUPL4 mnemonic.
+
+The 1990 National databook does contain a similarly named **PAL20RP4B**, but it appears in the conventional TTL PAL family, not the 10KH/100K ECL PAL family. Its fuse-array diagram identifies a 2566-fuse array, whereas CUPL4 p1020rp4 has 2568 fuses (28 pins, 32 Pterms). The 1990 databook's general part-number nomenclature distinguishes PAL20... TTL devices from PAL10... and PAL100... ECL devices. Therefore PAL20RP4B is not accepted as a substitute, and its package/suffix information must not be used to manufacture a PAL1020RP4 order code.
+
+The exact CUPL4 release-note mapping PAL1020RP4/10020RP4 remains the only direct family-name evidence currently available. It establishes the name used by the CUPL4 release notes, but not a manufacturer-published orderable code or package/speed/temperature matrix. The absence of this family from the 1993 databook does not prove that it never existed; it may have been an earlier/discontinued product, a special family, or an erroneous release-note reference. None of those possibilities is sufficient to fill the catalogue.
+
+**Catalogue action:** none. Keep p1020rp4 unresolved. Do not substitute PAL20RP4B, do not infer PAL10/10020RP4 suffixes from the generic naming key, and do not infer a 28-pin PLCC code from the 28-pin CUPL target alone.
+
+Sources: National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1993 edition, alphanumeric index and ECL PAL product selection table (printed pages vii–ix), [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf); National Semiconductor, *Programmable Logic Devices Data Book and Design Guide*, 1990 edition, general PLD part-number nomenclature and PAL20RP4B logic/fuse diagram, [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
+
 ### National PAL1020RP4 — still unresolved
 
 The CUPL4 release notes map PAL1020RP4/10020RP4 to `p1020rp4`, whose `0DEV.LST` entry is 28 pins, 32 Pterms, 2568 fuses. The 1990 and 1993 National PLD databooks examined in this round did not expose a matching PAL1020RP4 individual datasheet or ordering table. The 1990 selection table includes other 20-input ECL PAL families, but that is not sufficient to substitute a similarly named PAL20RP4 or infer the missing device's order code. No code was assigned.
