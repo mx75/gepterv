@@ -1728,3 +1728,10 @@ The AMD 1988 PAL Device Data Book identifies AmPAL20XRP4, AmPAL20XRP6, AmPAL20XR
 These are relevant candidates for CUPL p20xrp4/6/8/10 (which have 86/84/82/80 Pterms and 3450/3370/3290/3210 fuses respectively), but the reviewed source material does not supply the exact QF declarations and full fuse-coordinate map for the matching CUPL targets. The AMD family entry therefore remains an architectural/programmer lead only; no order codes are added.
 
 Sources: [AMD, 1988 PAL Device Data Book, AmPAL20XRP family and programmer reference](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf); [AMD, 1988 PAL Device Data Book, product overview](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf); CUPL 3.2 device library, 0.LST.
+
+
+#### F501 / F502 follow-up: generic FPLA references do not identify CUPL targets
+
+The National Semiconductor 1985 and 1986 Programmable Logic Design Guides explain the general dual programmable AND/OR-array architecture of FPLAs and its distinction from PAL and PROM structures. These guides are useful background, but the reviewed passages do not identify a manufacturer device corresponding to CUPL target f501 (112 Pterms / 15780 fuses) or f502 (144 Pterms / 23464 fuses), nor do they establish a JEDEC QF declaration or matching fuse-coordinate map. The target mnemonic's leading F therefore remains ambiguous among historical FPLA/FPLS/FPSG/F-related device classes. No CSV assignment is made.
+
+Sources: [National Semiconductor, 1985 Programmable Logic Design Guide](https://www.bitsavers.org/components/national/_dataBooks/1985_National_Programmable_Logic_Design_Guide.pdf); [National Semiconductor, 1986 Programmable Logic Design Guide](https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf); CUPL 3.2 device library, 0.LST.
