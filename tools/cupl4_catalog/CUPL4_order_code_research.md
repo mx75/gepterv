@@ -871,3 +871,17 @@ Sources:
 - Logical Devices, *CUPL Programmer's Reference Guide*, example target list names PAL16RP4 (not PAL16RSP4), [reference scan](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
 - AMD/MMI, *PAL Device Data Book*, 1990, PAL16RP4 family/order-code context, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/_dataBooks/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL20RSP4 28-pin LCC target — exact package identity remains unresolved (2026-11-29)
+
+CUPL4 target 'p20rsp4lcc' is 28 pins / 64 Pterms / 2688 fuses / library revision 01. This is a separate physical target from the 24-pin 'p20rsp4' row (also 64 Pterms / 2688 fuses); matching logic geometry does not itself establish a package-specific order code.
+
+A fresh exact-name search for 'PAL20RSP4' and 'PAL20RSP4LCC' with PLCC, LCC, ordering-information and manufacturer-datasheet terms returned no relevant manufacturer datasheet, valid-combination table, package drawing or exact order string. The earlier AMD/MMI 1988 PAL Device Data Book review identifies PAL20RS10/8/4 as the shared-product-term registered family, but does not document a PAL20RSP4 device or a 28-lead package ordering variant. It also distinguishes AmPAL20XRP devices from PAL20RS devices; neither naming family can be substituted for CUPL's 'RSP' spelling without a compiler cross-reference and matching fuse map. The existence of 28-pin LCC variants for other PAL20RS family members cannot be used to manufacture a suffix for this separate RSP target.
+
+**Catalogue action:** no CSV change. Keep 'p20rsp4lcc' unresolved. Do not copy the 24-pin target's status or infer a 28-pin package suffix from PAL20RS family conventions.
+
+Sources:
+- AMD/MMI, *PAL Device Data Book*, 1988, identifies PAL20RS10/8/4 shared-product-term family and separately documents XRP families, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- Exact-name searches for PAL20RSP4/PAL20RSP4LCC with manufacturer/order/package terms: no relevant manufacturer ordering evidence located.
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
