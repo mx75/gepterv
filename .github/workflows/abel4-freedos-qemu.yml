@@ -102,6 +102,33 @@ jobs:
           s.close()
           PY
           test -s freedos-boot.ppm
+          python3 - <<'PY'
+          import socket, time
+          s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+          s.connect("/tmp/abel4-qemu-monitor")
+          s.settimeout(2)
+          try: s.recv(4096)
+          except Exception: pass
+          def cmd(x):
+              s.sendall((x + "\\n").encode())
+              time.sleep(0.25)
+              try: return s.recv(4096).decode("latin1", "replace")
+              except Exception: return ""
+          print(cmd("sendkey c"))
+          print(cmd("sendkey ret"))
+          time.sleep(2)
+          print(cmd("sendkey d"))
+          print(cmd("sendkey i"))
+          print(cmd("sendkey r"))
+          print(cmd("sendkey ret"))
+          time.sleep(3)
+          print(cmd("screendump freedos-drive-c.ppm"))
+          print(cmd("sendkey ret"))
+          time.sleep(2)
+          print(cmd("screendump freedos-drive-c-after.ppm"))
+          s.close()
+          PY
+          test -s freedos-drive-c.ppm
 
       - name: Upload boot evidence
         if: always()
