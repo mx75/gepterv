@@ -368,3 +368,8 @@ AMD/MMI's 1988 handbook identifies PAL22RX8 as a 24-pin TTL registered-XOR PAL; 
 ### ABEL 6.2 cross-tool screen (2026-11-29)
 
 The published Data I/O ABEL-6 Version 6.2 device-support list (January 1996) contains exact base-mnemonic overlaps with unresolved CUPL4 targets: `f273`, `f30k12`, `f529`, `p20rs4`, `p20rs8`, `ra5p16`, and `ra6p16`. It also lists `P20RS10` (family-level only for CUPL4's M-suffixed LCC variants) and `P22RX8A` (not an exact match for `p22rx8lcc`). `P508` is not treated as an alias for `pc508`. This is historical compiler/device-library support evidence only, not manufacturer identity, package mapping, fuse-map confirmation, or ordering evidence. No CSV change; all 30 unresolved rows remain unresolved. Details in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### XL78C800 ERASIC classification update (2026-11-29)
+
+The 1991 Data I/O Wall Chart lists EXEL 78C800 as ERASIC in 24-pin DIP and 28-pin PLCC packages. CUPL4 release notes explicitly map Exel XL78C800 to mnemonic `xl78c800`. Together these sources support `xl78c800.arch = erasic`; the CUPL4 target is the 24-pin variant (66 Pterms / 6400 fuses / rev01). The chart does not provide a manufacturer orderable part number. No order code added; `xl78c800` remains in the unresolved-order-code view. Details: [XL78C800 follow-up](XL78C800_followup_research.md) and [CUPL4_order_code_research.md](CUPL4_order_code_research.md).

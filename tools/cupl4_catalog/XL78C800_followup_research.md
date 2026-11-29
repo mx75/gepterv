@@ -1,18 +1,27 @@
-# Exel XL78C800 — follow-up name cross-check
+# Exel XL78C800 — architecture and package cross-check
 
 **Date:** 2026-11-29
 
 ## Finding
 
-A Xeltek SP580/SP580U device list (dated 2010) lists the related ERASIC families XLE78C800 and XLS78C800 in P and S package variants, with -25, -35 and -45 speed suffixes. These strings are not accepted as order codes for CUPL4 mnemonic `xl78c800`: they use different base prefixes and the list does not establish a mapping from the CUPL4 target to the exact device family or package variant.
+The earlier Xeltek list screen was insufficient to identify an exact manufacturer order code, and that limitation remains. A stronger, contemporaneous source now resolves the family-level classification:
 
-The available XL78C800 device-sheet OCR continues to identify the base XL78C800 as a 600–800 gate-equivalent ERASIC in a 24-pin skinny DIP, package P3, but no complete manufacturer ordering table has been found.
+- CUPL4 release notes explicitly list **Exel XL78C800** under “New Device Architectures” and map it to mnemonic `xl78c800`.
+- Data I/O's 1991 *Wall Chart of Programmable Devices* lists manufacturer **EXEL**, device **78C800**, part type **ERASIC**, in 24-pin DIP and 28-pin PLCC packages. It also lists support in ABEL and several Data I/O programmer families.
+- CUPL4 `0DEV.LST` gives `xl78c800` as 24 pins / 66 Pterms / 6400 fuses / revision 01. The 24-pin DIP entry in the Data I/O chart is consistent with that physical package.
+
+The CUPL4 release notes' XL78C800 spelling and the wall chart's 78C800 base spelling are not a full manufacturer order-code mapping. The chart's family/product and programmer pinout codes are not commercial part numbers. The 28-pin PLCC entry does not authorize an LCC order-code suffix or an additional CUPL4 target.
 
 ## Catalogue action
 
-None. Keep `xl78c800` unresolved. Do not normalize XLE/XLS-prefixed names to XL78C800 or infer a speed suffix.
+Set `xl78c800.arch = erasic`. Keep `order_codes` empty and leave the row in `CUPL4_devices_without_order_codes.csv`. No speed, temperature, or package suffix has been inferred. The earlier conclusion that even the architecture identity was unresolved is superseded; only the exact order code remains unresolved.
 
 ## Sources
 
-- Xeltek, SP580/SP580U device list, 2010: https://www.xeltek.com/software/sp580/sp580uDevice.pdf
-- DatasheetArchive XL78C800 index/OCR: https://www.datasheetarchive.com/?q=XL78C800
+- Data I/O, *The 1991 Wall Chart of Programmable Devices*, EXEL 78C800 entries (ERASIC; 24-pin DIP; 28-pin PLCC): https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf
+- CUPL4 release notes, “New Device Architectures” (repository source): Exel XL78C800 -> `xl78c800`.
+- CUPL4 device metadata: `apps_extracted/CUPL4/0DEV.LST`.
+
+## Previous lead retained with limitation
+
+Xeltek SP580/SP580U's 2010 list contains XLE78C800 and XLS78C800 in P/S package variants and speed grades. Those differently prefixed names are not accepted as order codes for CUPL4's XL78C800. They do not replace the manufacturer ordering table that is still missing.

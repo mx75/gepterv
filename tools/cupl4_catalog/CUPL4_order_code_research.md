@@ -1220,3 +1220,17 @@ This cross-tool list adds historical evidence that the exact base mnemonics abov
 **Catalogue decision:** no CSV change. The 30 unresolved rows remain unresolved. Record this as cross-tool corroboration only; do not convert ABEL mnemonic similarity into manufacturer identity or package equivalence.
 
 Source: Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, “Device Support List as of January, 1996,” [published reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php). The source is a reprint rather than a manufacturer-hosted original, so its evidentiary use is limited to the displayed tool-support list.
+
+
+### Exel 78C800 / CUPL4 XL78C800: ERASIC classification confirmed (2026-11-29)
+
+The 1991 Data I/O *Wall Chart of Programmable Devices* lists manufacturer **EXEL**, device **78C800**, part type **ERASIC**, in both a **24-pin DIP** and a **28-pin PLCC**. The chart explicitly identifies the 24-pin DIP as an available physical package and shows programming-tool support columns including ABEL and multiple Data I/O programmer families. Separately, the CUPL4 release notes' “New Device Architectures” section explicitly maps **Exel XL78C800** to CUPL4 mnemonic `xl78c800`. Read together, the compiler release-note mapping and the contemporaneous Data I/O device chart support classifying the CUPL4 target as an **ERASIC**; the 24-pin DIP package in the chart agrees with CUPL4's 24-pin target record (66 Pterms / 6400 fuses / library rev01).
+
+The chart uses the base device spelling `78C800`, while the CUPL4 release notes use `XL78C800`. This is sufficient for the family-level architecture classification in the context of the explicit CUPL4 mapping, but it is **not** a manufacturer ordering table and does not provide an exact commercial orderable code. The Data I/O chart's family/product and programmer pinout codes are programming-support metadata, not order codes. No speed/temperature/package suffix is inferred.
+
+**Catalogue action:** set `xl78c800.arch = erasic`. Keep `order_codes` empty and retain the target in the unresolved-order-code view. The 28-pin PLCC row in the Data I/O chart is not a separate CUPL4 target here and must not be used to invent an LCC mnemonic or code. This supersedes the earlier follow-up's overly cautious “identity not established” wording: architecture family and 24-pin package are now supported; exact order code remains unresolved.
+
+Sources:
+- Data I/O, *The 1991 Wall Chart of Programmable Devices*, table rows for EXEL 78C800, ERASIC, 24-pin DIP and 28-pin PLCC, [Bitsavers mirror PDF](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf), table around printed pp. 30–31; searchable extract at [lines 2201–2236](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
+- CUPL4 release notes, “New Device Architectures”: Exel XL78C800 -> `xl78c800` (repository source).
+- CUPL4 device metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).

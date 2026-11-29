@@ -200,3 +200,8 @@ AMD/MMI's 1988 handbook and PALASM 2 documentation support the base PAL22RX8 as 
 ### ABEL cross-tool check of unresolved targets
 
 Data I/O ABEL-6 Version 6.2's January 1996 support list independently includes the exact base mnemonics `F273`, `F30K12`, `F529`, `P20RS4`, `P20RS8`, `RA5P16`, and `RA6P16`. It also contains family-level near matches `P20RS10` and `P22RX8A`; neither establishes the CUPL4 M-suffix LCC variants or `p22rx8lcc`. `P508` is not equated with `pc508`. This is tool-support corroboration only, not physical-device or order-code evidence. No CSV change; unresolved count remains 30. See `CUPL4_order_code_research.md`.
+
+
+### XL78C800 architecture classification
+
+CUPL4 release notes explicitly map Exel XL78C800 to `xl78c800`; Data I/O's 1991 device wall chart identifies EXEL 78C800 as an ERASIC and lists the 24-pin DIP package. The CUPL4 target is therefore classified as `erasic`. The wall chart does not supply a manufacturer ordering code, so `xl78c800` remains unresolved for order-code purposes. See `XL78C800_followup_research.md`.
