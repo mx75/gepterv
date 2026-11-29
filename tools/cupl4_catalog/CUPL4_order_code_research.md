@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Current outcome:** 309 mnemonic rows have order-code lists (36 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 31 remain unresolved. Research records below retain their original per-round outcomes.
+**Current outcome:** 310 mnemonic rows have order-code lists (37 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 30 remain unresolved. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
