@@ -55,3 +55,19 @@ Identify/decode the VISTA selector database and the ABEL4PLD.DEV binary format, 
 ### Next task
 
 Implement a parser for manufacturer `$C2` rows and `ARCH.BDS` `$HARDWIRE`, `$ALIAS`, and architecture `$C2` records, then create a target-to-device crosswalk report against `DEVICES.TXT`. Preserve unresolved aliases and `NO_ABEL` records. Do not repeat initial tree discovery, VISTA header inspection, or the initial fixed-width parser inspection. Do not bulk-search ordering codes yet.
+
+
+## 2026-11-29 — BDS parser and initial crosswalk implementation
+
+- Added `tools/abel4_catalog/parse_bds_sources.py`: parses all 22 manufacturer BDS files, `ARCH.BDS` and the verified compiler target field in `DEVICES.TXT`.
+- Parses 19-token `$C2` rows, continued `$HARDWIRE` vectors and canonical/member `$ALIAS` pairs. Preserves the special `$ALIAS NO_ABEL` sentinel.
+- Exports manufacturer parts, architecture records, hardwire vectors, aliases, target crosswalk and unmatched target report under `build/abel4_bds/`.
+- Crosswalk distinguishes literal exact matches, punctuation/case-normalized candidates and unresolved targets. Normalized candidates are explicitly not promoted to confirmed mappings. No family/suffix guesswork is used.
+- Parser has a guard for 4,635 manufacturer `$C2` rows and exact 19-token row shape. This guard has not yet run in CI.
+- Updated `.github/workflows/abel4-device-export.yml` to execute the parser after the existing DEVICES.TXT export and upload its artifacts.
+- Detailed implementation notes: `tools/abel4_catalog/bds-parser-crosswalk-2026-11-29.md`.
+- No ABEL4 Actions run was observed after the workflow update at documentation time; latest available runs remained CUPL4 validations.
+
+### Next task
+
+Run the updated ABEL4 workflow, inspect artifacts and resolve parser errors. Then examine exact/normalized/unmatched compiler target rows and create explicit architecture/alias/manufacturer-part mappings. Do not infer JEDEC support from selector presence alone; eventually test actual JEDEC generation. Do not start bulk external order-code research yet.
