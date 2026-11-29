@@ -629,3 +629,27 @@ Exact-name searches for 'PAL1020P8' and 'PAL10020P8' did not produce a manufactu
 Sources:
 - National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1990 edition: product-number nomenclature and package suffix key (printed pp. 1-7; PDF lines 843-917); 24-pin Polarity PAL family selection (printed p. 1-16; PDF lines 1098-1117); PAL20P8 ordering information and fuse-map diagram (printed pp. 2-103 to 2-104; PDF lines 9480-9623), [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
 - CUPL4 source target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+### MMI PAL20RS shared-product-term family — 'p20rs10mlcc', 'p20rs8mlcc', 'p20rs4mlcc' (2026-11-29)
+
+The unresolved CUPL4 rows are:
+- 'p20rs10mlcc': 28 pins / 80 Pterms / 3338 fuses / library revision 20.
+- 'p20rs8mlcc': 28 pins / 80 Pterms / 3338 fuses / library revision 20.
+- 'p20rs4mlcc': 28 pins / 80 Pterms / 3330 fuses / library revision 22.
+
+**Manufacturer family evidence.** Monolithic Memories' 1988 *PAL Device Data Book* contains a device-specific PAL20RS10 Series data sheet (printed pp. 5-103 to 5-108). It names PAL20S10, PAL20RS10, PAL20RS8 and PAL20RS4; describes product-term steering, programmable polarity, register preload, power-up reset and a security fuse; and states that the commercial family is available in plastic SKINNYDIP (NS), ceramic SKINNYDIP (JS), plastic leaded chip carrier (NL), and small-outline gull-wing (SG) packages. The ordering key explicitly defines NL as plastic leaded chip carrier and C as commercial operating conditions. The product selector states 20 array inputs and the RS10/RS8/RS4 registered/combinatorial output arrangements. It also describes 16 product terms shared between each pair of outputs. This family architecture is consistent with the CUPL library's 80-Pterm totals (five output pairs × 16 shared terms); the CUPL fuse totals are 3338 for RS10/RS8 and 3330 for RS4.
+
+The 1985 MMI *LSI Databook* independently lists PAL20RS10, PAL20RS8 and PAL20RS4 as 24(28)-pin devices, with package options N, J, W, and the 28-pin LCC/PLCC options L and NL. The 1988 data book supplies the specific NL package name and device-family ordering syntax. Thus the manufacturer family includes a physical 28-lead PLCC variant and valid standard commercial order-code forms include PAL20RS10CNL, PAL20RS8CNL and PAL20RS4CNL. The exact strings are independently present in the distributor catalog for these products; for the non-M CUPL4 mnemonics they are already recorded in the master catalogue:
+- 'p20rs10lcc' — 'PAL20RS10CNL' (28 / 80 / 3338 / rev19).
+- 'p20rs8lcc' — 'PAL20RS8CNL' (28 / 80 / 3338 / rev19).
+- 'p20rs4lcc' — 'PAL20RS4CNL' (28 / 80 / 3330 / rev21).
+
+**Why the three M-suffixed CUPL targets are not yet coded.** CUPL4 separately lists the three M-suffixed mnemonics with the same pin/Pterm/fuse geometry but different library revisions (20/20/22 rather than 19/19/21). The CUPL32 master also contains the exact M-suffixed mnemonic rows with matching Pterm/fuse data but empty order-code fields. No manufacturer document located in this round explains what the additional 'M' in the CUPL mnemonic means, states that these M-suffixed compiler targets are aliases for the non-M PAL20RS family targets, or confirms that the same JEDEC fuse map is used by both target variants. The manufacturer's PAL20RS family datasheet proves the physical device family and its 28-lead NL package, but it does not resolve that compiler-target distinction. Identical pin/Pterm/fuse counts are strong corroboration, not proof that two separate compiler target identifiers have identical JEDEC behavior.
+
+**Catalogue action:** no CSV change. Do not copy the existing non-M 'PAL20RSxCNL' codes into the M-suffixed rows until the CUPL M-variant mapping or identical JEDEC-map behavior is independently established. Keep all three M-suffixed rows unresolved.
+
+Sources:
+- Monolithic Memories, *PAL Device Data Book*, 1988, PAL20RS10 Series device sheet, ordering information and package list (printed pp. 5-103 to 5-108), [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- Monolithic Memories, *LSI Databook*, Sixth Edition, 1985, PAL/HAL selection chart, PAL20RS10/RS8/RS4 24(28)-pin package options (printed p. 5-18), [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- Monolithic Memories, *PALASM 2 Software User Documentation*, July 1987, PAL20RS10/RS8/RS4 device family pin-code and programming notes, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); CUPL32 canonical target/code records: [CUPL32_devices.csv](../../CUPL32_devices.csv).
