@@ -148,3 +148,6 @@ A promising but unconfirmed ECL candidate for 'p1020p8'/'p1020p8lcc' is MMI/AMD 
 
 
 MMI/AMD primary sources now confirm PAL10H20P8 as a 20-input, 8-output combinatorial ECL PAL with 32 shared/steered product terms, and PALASM 2 supports the exact device type. The exact AMD-attributed code PAL10H20P8NSSTD is a 28-pin skinny DIP, not LCC. The CUPL4 1352-fuse map and 28-pin LCC ordering variant are still unverified, so neither 'p1020p8' row is coded. See 'CUPL4_order_code_research.md'.
+
+
+The PAL10H20P8 package screen found an AMD-attributed exact code 'PAL10H20P8NSSTD' for a 28-pin plastic skinny DIP, not LCC. MMI source indexing also references 24-pin and 28-pin package drawings, but no complete order matrix, CUPL4 cross-reference, or 1352-fuse map has been verified. Both 'p1020p8' rows remain unresolved; no order code has been added. See 'CUPL4_order_code_research.md'.
