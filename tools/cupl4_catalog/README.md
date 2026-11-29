@@ -73,3 +73,8 @@ The F529/RSP/SP group received an additional historical-tool and manufacturer-so
 ### PAL22RX8 LCC and unresolved-count correction (2026-11-29)
 
 The 28-pin p22rx8lcc row remains unresolved: AMD/MMI's 1988 handbook documents PAL22RX8A as a 24-pin device, while a STAG programmer list recognizes DIP/PLCC/SOIC and 24/28-pin support but does not give a manufacturer PLCC order code or establish the CUPL4 JEDEC mapping. No code was added. Also, p20sp8 is already coded in the master; only p20sp8lcc and the seven RSP rows remain open in that group. See CUPL4_order_code_research.md for details.
+
+
+### PALCE29MA16 PLCC target resolved (2026-11-29)
+
+CUPL4 p29ma16lcc now includes the exact manufacturer-listed 28-pin PLCC order code PALCE29MA16H-25JC/4. The 24-pin p29ma16 code remains separate. The manufacturer fuse geometry matches 10460 cells; see CUPL4_order_code_research.md for the Pterm-count distinction and source details. Catalogue status: 309 coded / 31 unresolved.
