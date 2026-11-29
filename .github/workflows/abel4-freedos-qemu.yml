@@ -5,19 +5,24 @@ on:
   push:
     paths:
       - ".github/workflows/abel4-freedos-qemu.yml"
+      - "apps_extracted/DATAIO/**"
+      - "runtime-tests/**"
 
 permissions:
   contents: read
 
 jobs:
-  inspect-environment:
+  boot-freedos:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Install QEMU and image tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes qemu-system-x86 mtools unzip
+          sudo apt-get install --yes qemu-system-x86 mtools dosfstools unzip
           qemu-system-i386 --version
           qemu-system-i386 -cpu help > qemu-cpu-models.txt
           grep -Ei '(^|[[:space:]])(486|pentium|pentium2|qemu32)([[:space:]]|$)' qemu-cpu-models.txt || true
@@ -29,19 +34,88 @@ jobs:
             https://download.freedos.org/1.4/FD14-LiveCD.zip \
             --output FD14-LiveCD.zip
           sha256sum FD14-LiveCD.zip | tee freedos-archive.sha256
-          unzip -l FD14-LiveCD.zip | tee freedos-archive-list.txt
-          mkdir freedos-livecd
           unzip -q FD14-LiveCD.zip -d freedos-livecd
-          find freedos-livecd -type f -printf '%P\t%s bytes\n' | sort > freedos-file-manifest.txt
+          test -s freedos-livecd/FD14LIVE.iso
+          test -s freedos-livecd/FD14BOOT.img
+          stat -c '%n %s bytes' freedos-livecd/FD14LIVE.iso freedos-livecd/FD14BOOT.img
 
-      - name: Upload environment inspection
+      - name: Prepare writable FAT test volume
+        run: |
+          set -euo pipefail
+          truncate -s 128M abel4-fat.img
+          mkfs.fat -F 16 -n ABEL4TEST abel4-fat.img
+          mcopy -s -i abel4-fat.img apps_extracted/DATAIO/* ::/
+          mcopy -s -i abel4-fat.img runtime-tests ::/
+          mdir -i abel4-fat.img ::/ > fat-root-list.txt
+          mdir -i abel4-fat.img ::/LIB4 > fat-lib4-list.txt
+          mdir -i abel4-fat.img ::/LIB4/DEVICES > fat-selector-list.txt
+          mdir -i abel4-fat.img ::/ > /dev/null
+
+      - name: Boot FreeDOS LiveCD in QEMU and capture screen
+        run: |
+          set -euo pipefail
+          qemu-system-i386 \
+            -machine pc,accel=tcg \
+            -cpu 486 \
+            -m 32 \
+            -boot order=d \
+            -cdrom freedos-livecd/FD14LIVE.iso \
+            -drive file=abel4-fat.img,format=raw,if=ide,index=1 \
+            -display none \
+            -monitor unix:/tmp/abel4-qemu-monitor,server,nowait \
+            -serial file:freedos-serial.log \
+            -no-reboot -no-shutdown \
+            > qemu-stderr.log 2>&1 &
+          QEMU_PID=$!
+          cleanup() {
+            kill "$QEMU_PID" 2>/dev/null || true
+            wait "$QEMU_PID" 2>/dev/null || true
+          }
+          trap cleanup EXIT
+          for i in $(seq 1 30); do
+            test -S /tmp/abel4-qemu-monitor && break
+            sleep 1
+          done
+          test -S /tmp/abel4-qemu-monitor
+          sleep 75
+          python3 - <<'PY'
+          import socket, time
+          s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+          s.connect("/tmp/abel4-qemu-monitor")
+          s.settimeout(2)
+          try:
+              print(s.recv(4096).decode("latin1", "replace"))
+          except Exception as e:
+              print("monitor greeting:", repr(e))
+          s.sendall(b"screendump freedos-boot.ppm\n")
+          time.sleep(2)
+          try:
+              print(s.recv(4096).decode("latin1", "replace"))
+          except Exception as e:
+              print("monitor response:", repr(e))
+          s.sendall(b"info status\n")
+          time.sleep(1)
+          try:
+              print(s.recv(4096).decode("latin1", "replace"))
+          except Exception as e:
+              print("status response:", repr(e))
+          s.close()
+          PY
+          test -s freedos-boot.ppm
+
+      - name: Upload boot evidence
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: abel4-freedos-qemu-environment
+          name: abel4-freedos-qemu-boot
           path: |
-            qemu-cpu-models.txt
             freedos-archive.sha256
-            freedos-archive-list.txt
-            freedos-file-manifest.txt
-          if-no-files-found: error
+            qemu-cpu-models.txt
+            qemu-stderr.log
+            freedos-serial.log
+            freedos-boot.ppm
+            fat-root-list.txt
+            fat-lib4-list.txt
+            fat-selector-list.txt
+          if-no-files-found: warn
           retention-days: 30
