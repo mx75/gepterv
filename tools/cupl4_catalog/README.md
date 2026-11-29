@@ -121,3 +121,6 @@ CUPL4 RSP-family screen: AMD/MMI documents PAL20RS10/8/4 but no PAL20RS6; its RS
 
 
 CUPL4 'f529' follow-up: Xilinx ABEL 1996 and ABEL-6 6.2 list the device type, but no manufacturer identity, physical orderable part, ordering table or matching fuse map was found. No order code assigned; 'f529' remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+CUPL4 'p64r32' follow-up: MMI documents PAL64R32 in 84-pin LCC and 88-pin PGA; CUPL4's 84-pin target matches the LCC. 'PAL64R32CL' is suggested by the generic order-code key but is not printed as a complete device-specific order code. The exact 'PAL64R32CP' belongs to 88-pin PGA and must not be assigned to this target. No code added; 'p64r32' remains unresolved. See 'CUPL4_order_code_research.md'.
