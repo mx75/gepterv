@@ -34,7 +34,11 @@ jobs:
             work="$RUNNER_TEMP/abel4-$target"
             mkdir -p "$work"
             cp -a apps_extracted/DATAIO "$work/dataio"
-            if [ "$target" = ACTLOW ]; then\n      cp apps_extracted/DATAIO/ACTLOW.ABL "$work/dataio/ACTLOW.ABL"\n    else\n      cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"\n    fi
+            if [ "$target" = ACTLOW ]; then
+              cp apps_extracted/DATAIO/ACTLOW.ABL "$work/dataio/ACTLOW.ABL"
+            else
+              cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"
+            fi
 
             # Keep the generated batch file for audit. All other commands in
             # the original ABEL4BAT wrapper remain unchanged.
