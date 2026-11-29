@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; twenty-two mnemonic rows have manufacturer-backed order codes  
+**Status:** 308 of 340 target mnemonic rows have order-code lists; 32 remain unresolved  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **22 mnemonic rows** with evidence-backed order codes; the remaining **318 targets** have blank order-code fields. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **308 mnemonic rows** with order-code lists; the remaining **32 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -145,3 +145,8 @@ The 1988 Monolithic Memories “Combinatorial PAL10H8 Series” sheet groups nin
 ### MMI PAL10H8 family — DLA SMD 81035 confirmation (2026-11-29)
 
 DLA Standard Microcircuit Drawing 81035 revision G explicitly defines device types 01–09 as PAL10H8, PAL12H6, PAL14H4, PAL16H2, PAL16C1, PAL10L8, PAL12L6, PAL14L4, and PAL16L2. It defines the corresponding 20-lead case outlines R (DIP), S (flat package), and 2 (leadless chip carrier). The DLA approved-sources bulletin lists three exact replacement military PINs for each function: `M38510/50301BRA`, `/50301B2A`, `/50301BSA` through the corresponding 50309 variants. The 1985 MMI LSI Databook cross-reference maps slash-sheet 50301–50309 to the same nine generic PAL names; the 1988 MMI/AMD databook independently lists the same nine combinatorial architectures. CUPL4 `0DEV.LST` has matching 20-pin / 16-Pterm geometry for all nine. Added the three exact DLA-listed M38510 PINs to each row: `p10h8`, `p12h6`, `p14h4`, `p16h2`, `p16c1`, `p10l8`, `p12l6`, `p14l4`, `p16l2`. No commercial speed grades or unlisted suffixes inferred; no per-programmer support claim. Catalogue now has 35 coded rows and 305 unresolved rows. Details and links in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### CUPL 3.2 order-code inheritance (2026-11-29)
+
+Reused the already completed CUPL 3.2 research for common targets rather than repeating physical-device research. Transferred the CUPL32 order-code list verbatim to 273 CUPL4 rows where mnemonic, Pterms, fuse count, and pin count all match across `apps_extracted/CUPL/0.LST`, `apps_extracted/CUPL4/0DEV.LST`, and the respective catalogues. No package/suffix expansion or new code inference was made. The sole same-mnemonic/Pterms/fuses candidate excluded by the pin gate is `p1016rd4lcc`: CUPL32 lists 24 pins, CUPL4 lists 28 pins, so `PAL10016RD4` was not inherited. `f273` and `p7c331` remain excluded due to fuse-count differences; CUPL4-only targets remain unchanged. The research note records source blob SHAs and the complete transfer rule. Current result: **308 coded / 32 unresolved**.

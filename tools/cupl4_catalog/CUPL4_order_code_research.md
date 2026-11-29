@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Current outcome:** twenty-one mnemonic rows have evidence-backed order codes; 319 remain unresolved. Research records below retain their original per-round outcomes.
+**Current outcome:** 308 mnemonic rows have order-code lists (35 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 32 remain unresolved. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
@@ -431,3 +431,14 @@ The M38510 entries above are exact replacement military specification part-ident
 **Catalogue action:** added the three DLA-listed M38510 replacement PINs to each of the nine CUPL4 rows. No commercial speed grades or unlisted suffix variants were extrapolated. The nine rows move from unresolved to coded.
 
 Primary sources: DLA Land and Maritime, [Standard Microcircuit Drawing 81035, revision G](https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Smd/81035.pdf), especially §1.2 and §1.2.2 (device functions and case outlines); DLA [approved-sources bulletin for SMD 81035](https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Smd/81035.pdf?HQS=ti-null-null-manuf_df-manupromo-ds-Datasheets.com-wwe) (replacement M38510 PIN table); MMI, *LSI Databook*, sixth edition (1985), §2 military products and §5 PAL/HAL; AMD, *PAL Device Handbook* (1988), Table 3. CUPL4 target cross-check: `apps_extracted/CUPL4/0DEV.LST`.
+
+
+## CUPL 3.2 → CUPL 4 order-code inheritance (2026-11-29)
+
+The first cross-environment reconciliation reuses the already researched CUPL 3.2 catalogue rather than repeating manufacturer research. The frozen CUPL 3.2 canonical master contains device-specific order-code assignments whose physical identities and orderable part numbers were previously investigated. For each blank CUPL 4 row, the transfer gate required all of the following: exact mnemonic match; exact Pterms and fuse-count match between the CUPL 3.2 and CUPL 4 catalogues; and exact pin-count agreement between the original CUPL 3.2 `apps_extracted/CUPL/0.LST`, CUPL 4 `apps_extracted/CUPL4/0DEV.LST`, and the CUPL 4 master row. The codes were copied verbatim from the CUPL 3.2 coded view; no suffixes, packages, or new part numbers were inferred.
+
+**Result:** 273 previously blank CUPL 4 rows passed all three metadata checks and inherited their existing CUPL 3.2 order-code lists. One additional row, `p1016rd4lcc`, had matching mnemonic/Pterms/fuses but failed the pin-count check: CUPL 3.2 lists 24 pins while CUPL 4 lists 28 pins. Its `PAL10016RD4` code was therefore deliberately not transferred; it remains unresolved pending package-specific evidence. The two Pterms/fuse mismatches (`f273`, `p7c331`) were not eligible, and CUPL4-only targets remain unaffected.
+
+The source snapshots used were `CUPL32_devices.csv` (blob `c2f9a8ad26bb619e4454b1a4e56bc00e79dec718`), CUPL32 coded view (blob `792284d146c07b66152399152710c1f608c654b4`), CUPL32 `0.LST` (blob `870c184a24b9afbdd63c31bd83441dfa70a58172`), and CUPL4 `0DEV.LST` (blob `f4483019ffb113c86f04d975f67030c8316e4285`). This is reuse of prior audited evidence, not a new independent manufacturer validation round.
+
+**Catalogue result:** 308 of 340 CUPL 4 mnemonic rows now have order-code lists; 32 remain unresolved. The 273 inherited rows retain `arch=unclassified`; this update changes only the `order_codes` field.
