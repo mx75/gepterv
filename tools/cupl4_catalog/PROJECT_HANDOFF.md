@@ -260,3 +260,8 @@ A 1993 *Broadcast Engineering* article provides a contemporary F273 compiler exa
 ### PAL1016RD4 LCC follow-up — unresolved
 
 STAG Quasar Plus lists PAL1016RD4 and PAL10016RD4 in DIP/PLCC, 24/28-pin forms, corroborating programmer support for the 28-pin package. The suffix-bearing distributor records found for these names (PAL1016RD4WC/B+ and PAL10016RD4WC/A+) are 24-terminal flatpacks, not PLCC. No exact manufacturer order code for the 28-lead LCC form was established. No CSV change; 'p1016rd4lcc' remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL20RS M-suffixed LCC follow-up — unresolved
+
+Exact-family searches located PAL20RS10MJS/883B and PAL20RS4MJS/883B military order strings; the latter is indexed as CDIP24. These MJS ceramic-DIP variants do not provide the required 28-lead LCC ordering evidence. No MNL order codes were verified for the three CUPL4 M-suffixed LCC targets; no CSV change. See 'CUPL4_order_code_research.md'.
