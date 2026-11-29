@@ -120,3 +120,8 @@ National `p1020rp4` additional archival check: an exact-string search of the com
 
 
 Altera `ep300` follow-up boundary: historical evidence confirms that Altera sold an original 300-gate EP300 EPLD in 1984, separate from EP310 and EP320. This does not prove that the CUPL4 `ep300` library record (20 pins / 74 Pterms / 2720 fuses) maps to that original part or identify an orderable package code. The later 1990 EP300-Series datasheet names EP320 and EP330 as series members and cannot be used to assign their codes to the CUPL4 `ep300` row. Keep `ep300` unresolved; no CSV change. Details in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### F151/F153/F155/F157/F159 identity screening (2026-11-29)
+
+A targeted exact-name search did not find manufacturer primary documentation tying the CUPL4 `f151`, `f153`, `f155`, `f157`, or `f159` mnemonics to physical part numbers. Their library geometries (20 pins; respectively 15/564, 42/1842, and 43/2108 Pterms/fuses) do not establish manufacturer identity or equivalence. No codes or classifications were inferred; all five remain unresolved and the CSV is unchanged. See [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
