@@ -288,3 +288,17 @@ Validate the `ABEL4PLD.DEV` directory offset/length interpretation by extracting
 
 - Follow-up validation: parsed all 328 directory records; names are unique, every nonzero range is in bounds, and no payload ranges overlap. The indexed region ends at byte 252,381, just before the directory region at 252,394. 327 device payloads share signature `4B 50 27 1F`; `VERSION.DEV` is the one exception. Sample target payloads (including P22V10, P16V8HDC, F9804C1, ISPGDS14 and P22V10GC) all resolve to in-bounds binary blocks. This validates the index/range structure, not the payload field schema or successful compilation.
 - The payload blocks are not plain text; do not infer device semantics from printable strings or the common signature. Detailed validation is appended to `tools/abel4_catalog/abel4pld-dev-directory-crosscheck-2026-11-29.md`.
+
+
+## 2026-11-29 — ABEL4PLD.DEV payload first structural comparison
+
+- Starting HEAD: 8bffc90a66d5c9be2a8120e24b4bf6e2308eee46; the payload analysis used the original ABEL4PLD.DEV blob (260,862 bytes).
+- Extracted indexed payloads for P22V10, P16V8HDC, P16Z8C, P20RA10G, P22V10GC, F9804C1 and ISPGDS14/18/22.
+- All sampled payloads begin with signature 4B 50 27 1F and share an 11-byte prefix (4B 50 27 1F 77 20 24 6E 74 1B 60). P22V10 and P22V10GC share 14 initial bytes; ISPGDS14/18/22 share 16 initial bytes while their lengths differ (480/565/652).
+- Payloads are binary, not plain text. No device field schema, compression/encryption algorithm, or semantic byte assignment has been established. These findings prove non-empty indexed data blocks only, not compiler acceptance or JEDEC generation.
+- Detailed report: tools/abel4_catalog/abel4pld-dev-payload-structure-first-pass-2026-11-29.md.
+- QEMU/FreeDOS remains paused; the last QEMU run #6 (46291838314) failed. Wait for DOS622 PATH/environment details before further runtime attempts.
+
+### Next bounded task
+
+Perform differential analysis of same-family payloads, beginning with ISPGDS14/18/22 and P22V10/P22V10GC. Look for repeated byte sequences, length-dependent regions and stable structural boundaries. Do not assign semantics without repeatable evidence. Do not repeat the initial payload-header scan, restart VISTA DBD speculation, or begin order-code research.
