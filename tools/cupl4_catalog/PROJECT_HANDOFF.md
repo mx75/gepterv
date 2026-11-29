@@ -155,3 +155,8 @@ Reused the already completed CUPL 3.2 research for common targets rather than re
 ### PAL1016RD4 LCC pin-count mismatch follow-up (2026-11-29)
 
 The 28-pin CUPL4 target `p1016rd4lcc` remains unresolved. National's May 1986 *Programmable Logic Design Guide* confirms the ECL registered PAL1016RD4/PAL10016RD4 family, and a 2001 STAG Quasar support list recognizes DIP/PLCC package options at 24/28 pins. However, neither source supplies an exact National 28-lead PLCC ordering code. The CUPL3.2 `PAL10016RD4` code belongs to its 24-pin target and was not transferred. No CSV change; do not infer a package suffix. Full assessment and source links are in `CUPL4_order_code_research.md`.
+
+
+### F529 and RSP/SP target screening (2026-11-29)
+
+The 1996 Xilinx ABEL User Guide independently lists `F529` as a supported device type and gives implied clock pin 19 / output-enable pin 1, but does not identify a physical manufacturer part or ordering code. The same guide's `P16RPx` and `P20RSx` identifiers are not exact matches for CUPL4's `p16rspx` / `p20rspx` mnemonics. The 1990 AMD PAL16RP family has a different fuse count from CUPL4 `p16rsp4`; the TI TIBPAL20SP8 preview is only a possible lead for `p20sp8`, without explicit CUPL4 mapping or matching JEDEC fuse evidence. No codes or CSV changes. Keep `f529` and the eight RSP/SP rows unresolved. Full evidence boundary and source links are in `CUPL4_order_code_research.md`.
