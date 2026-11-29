@@ -1,0 +1,14 @@
+MODULE rtunres
+
+TITLE 'ABEL4 runtime target lookup probe - unresolved mnemonic';
+
+rtunres DEVICE 'e1210';
+
+a PIN 2;
+b PIN 3;
+y PIN 19;
+
+EQUATIONS
+y = a & b;
+
+END
