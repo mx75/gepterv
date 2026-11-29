@@ -127,3 +127,6 @@ CUPL4 'p64r32' follow-up: MMI documents PAL64R32 in 84-pin LCC and 88-pin PGA; C
 
 
 CUPL4 'ra5p16' and 'ra6p16' are listed in ABEL-6 6.2's Standard PLD Device Kit, but no manufacturer identity, physical orderable part, package ordering table or matching fuse map was located. No codes assigned; both remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+A 1993 *Broadcast Engineering* example confirms F273 as a compiler device type with programmer-ready JEDEC output, but does not identify a manufacturer or orderable part and does not resolve its fuse-count discrepancy. The target remains unresolved; see 'CUPL4_order_code_research.md'.
