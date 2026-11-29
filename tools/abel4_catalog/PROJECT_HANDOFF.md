@@ -340,3 +340,21 @@ Use shifted sequence alignment and inspect differing intervals after the long sh
 ### Next bounded task
 
 Classify the 40 non-literal targets using existing static evidence: slash-form component payloads, explicit ARCH.BDS aliases, D02/K01 selector names, and related-but-non-exact `.DEV` names. Keep exact, explicit-alias, related-candidate, and unresolved classes separate. Do not start new binary schema speculation or runtime work; QEMU/FreeDOS remains paused pending DOS622 environment details.
+
+## 2026-11-29 — classification of all 40 non-literal .DEV targets
+
+- Starting HEAD: `36b0ca210a0dd62b22d2f1737bc78a35cf0a104b`; latest ABEL4 export run #18 (`46280081531`) completed/success. No workflow/runtime run was required for this static-source task.
+- Reconciled all 40 targets without literal same-name `.DEV` directory basenames against the `*DEVICE` menu section in `ABELSEL.MNU`, `$HARDWIRE` definitions and `$ALIAS` groups in `ARCH.BDS`, and the existing BDS/D02/K01/.DEV evidence.
+- Classification:
+  - 23 exact target names occur in both the selector `*DEVICE` menu and `ARCH.BDS` `$HARDWIRE` definitions: `ACT1`, `E1800`, `E5AC312`, `E5AC324`, `F42VA12`, `F42VA12C`, `FMAPL128`, `FMAPL144`, `LCA2000`, `LCA3000`, `P241`, `P2500`, `P448`, `P448C`, `P464`, `P464C`, `P48N22`, `P5000`, `P5100`, `P750`, `P750C`, `PML501`, `XC727284`.
+  - 10 slash-form targets are backed by explicit ARCH alias groups: six MACH `.../A` variants and `P5016A/S`, `P5024A/S`, `P5032A/S`, `P5032AC/SC`.
+  - `P24V10C/R/S` has all three component payloads `P24V10C/R/S.DEV`, but no matching explicit ARCH alias group was found.
+  - Four are related but non-exact: `F9804CX` (parent `F9804CX_GEN` and C0/C1/C2/C4 payloads), `FPGA2020` (part-name prefix mapped to `XC727284`), `XC727268` (68-pin sibling of represented 84-pin `XC727284`), and `XC7723644` (distinct `XC723644` spelling in BDS/selector data).
+  - Two have no corroborating static evidence in the examined sources: `E1210` and `H2020A84`.
+- Counts total 40. Raw `DEVICES.TXT` status codes remain uninterpreted. Neither selector presence nor alias declarations prove successful compilation or JEDEC generation.
+- Full per-target evidence and source coverage: `tools/abel4_catalog/abel4pld-dev-40-target-classification-2026-11-29.md`.
+- QEMU/FreeDOS and DOSBox runtime work remains paused pending the user's DOS622 PATH/environment/install-layout details. Do not repeat the 40-target static classification, restart opaque .DEV/VISTA schema speculation, or begin order-code web research.
+
+### Next bounded task
+
+Wait for the user's DOS622 environment details, then design one controlled ABEL4 compiler lookup/JEDEC test using an exact menu/HARDWIRE control, an explicit alias candidate, and one unresolved target. If environment details are not yet available, ask for only the specific missing setup facts rather than constructing another arbitrary DOS image.
