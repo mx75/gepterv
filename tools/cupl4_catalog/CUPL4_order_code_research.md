@@ -702,3 +702,15 @@ The spelling is not an exact mnemonic match: AMD's family is 'XRP' (XOR / regist
 Sources:
 - AMD/MMI, *PAL Device Data Book*, 1988: 24-pin registered device overview identifies AmPAL20XRP4 as TTL, XOR-gate-and-polarity architecture, with 30/22/14 ns classes (printed pp. ix-x); product index lists AmPAL20XRP4-20/-30/-30L/-40L (printed pp. xi-xiii); Data I/O programmer support table lists AmPAL20XRP4 products (printed pp. 3-81 to 3-86), [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
 - CUPL4 metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### Exact-name screening: CUPL4 'pc508' remains unresolved (2026-11-29)
+
+CUPL4 'pc508' is listed as 28 pins / 8 Pterms / 256 fuses / library revision 01. Targeted searches for the exact identifier in programmable-logic, PLD, datasheet, JEDEC and historical-device contexts did not locate a manufacturer device sheet, a CUPL/compiler cross-reference, a programmer personality record, a package drawing, or an ordering table. The indexed 'PC508' datasheet-archive results are unrelated/ambiguous (including modern TI MPC508 analog multiplexer results); they do not establish a PLD identity. Generic PAL-family documents and similarly shaped part numbers are not evidence of a match.
+
+**Catalogue action:** no CSV change. Keep 'pc508' unresolved; do not infer a manufacturer or order code from the 'PC' prefix or from the 28/8/256 library geometry alone.
+
+Sources checked:
+- Exact-name search results in PLD/programmable-logic contexts: no relevant manufacturer result.
+- Datasheet Archive PC508 index: [search results](https://www.datasheetarchive.com/?q=pc508), which returns unrelated MPC508 analog multiplexers and no identified PC508 PLD datasheet.
+- CUPL4 source metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
