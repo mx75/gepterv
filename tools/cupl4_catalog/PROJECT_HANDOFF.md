@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** 309 of 340 target mnemonic rows have order-code lists; 31 remain unresolved  
+**Status:** 310 of 340 target mnemonic rows have order-code lists; 30 remain unresolved  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **309 mnemonic rows** with order-code lists; the remaining **31 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **310 mnemonic rows** with order-code lists; the remaining **30 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -172,7 +172,7 @@ Correction: the prior F529/RSP/SP note incorrectly described all eight RSP/SP en
 
 The 28-pin CUPL4 target p29ma16lcc (188 library Pterms / 10460 fuses / rev08) now has the exact manufacturer-listed PLCC code PALCE29MA16H-25JC/4. The Lattice PALCE29MA16 datasheet explicitly lists the 28-pin PLCC package and its valid order combination JC/4. Its 58 x 178 AND-array plus 136 macrocell configuration cells totals 10460 fuses, matching the CUPL4 target. The CUPL library's 188 Pterm count is retained as its own metadata and is not equated to the datasheet's 178 physical array terms. The 24-pin p29ma16 row retains its separate AmPALC29MA16-45PC code. Full source and reasoning: CUPL4_order_code_research.md.
 
-Current expected catalogue count after this addition: 309 coded / 31 unresolved of 340.
+Current expected catalogue count after this addition: 310 coded / 30 unresolved of 340.
 
 
 ### p7c331 — extended Cypress datasheet review (2026-11-29)
