@@ -30,11 +30,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p runtime-artifacts
-          for target in RTEXACT RTSUFFIX RTUNRES; do
+          for target in ACTLOW RTEXACT RTSUFFIX RTUNRES; do
             work="$RUNNER_TEMP/abel4-$target"
             mkdir -p "$work"
             cp -a apps_extracted/DATAIO "$work/dataio"
-            cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"
+            if [ "$target" = ACTLOW ]; then\n      cp apps_extracted/DATAIO/ACTLOW.ABL "$work/dataio/ACTLOW.ABL"\n    else\n      cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"\n    fi
 
             # Keep the generated batch file for audit. All other commands in
             # the original ABEL4BAT wrapper remain unchanged.
@@ -44,7 +44,7 @@ jobs:
             cat > "$work/dataio/RTTEST.BAT" <<EOF
           @echo off
           echo TEST_BEGIN=$target
-          RTWRAP $target
+          CALL RTWRAP $target
           if errorlevel 1 goto failed
           echo ABEL4BAT_ERRORLEVEL=0> $target.STA
           goto done
@@ -67,7 +67,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for target in RTEXACT RTSUFFIX RTUNRES; do
+          for target in ACTLOW RTEXACT RTSUFFIX RTUNRES; do
             work="$RUNNER_TEMP/abel4-$target"
             echo "=== Running $target ==="
             set +e
