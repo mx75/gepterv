@@ -166,3 +166,6 @@ ABEL-6 Version 6.2 lists RA5P16 and RA6P16 as supported device types, but no man
 ### F30K12 re-screen (2026-11-29)
 
 The exact `F30K12` identifier is corroborated in ABEL-6 6.2's January 1996 Standard PLD Device Kit and in an ABEL supported-device appendix, but no manufacturer identity, physical package, device-specific datasheet, order-code table or matching JEDEC fuse map was found. The 28-pin / 72-Pterm / 7424-fuse CUPL4 metadata does not justify an architecture or vendor assignment. No CSV change; `f30k12` remains unresolved. See `CUPL4_order_code_research.md`.
+
+
+The PAL1016RD4 family has stronger package evidence: STAG's Quasar Plus programmer list explicitly supports PAL1016RD4/PAL10016RD4 in 24-pin DIP and 28-pin PLCC forms. However, the programmer list is not a manufacturer ordering table. The exact suffix-bearing RD4 codes located so far are 24-terminal flatpacks, not PLCCs; no 28-lead PLCC order code was verified. \`p1016rd4lcc\` remains unresolved and no code was added. See \`CUPL4_order_code_research.md\`.
