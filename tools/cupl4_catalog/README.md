@@ -199,7 +199,7 @@ AMD/MMI's 1988 handbook and PALASM 2 documentation support the base PAL22RX8 as 
 
 ### ABEL cross-tool check of unresolved targets
 
-Data I/O ABEL-6 Version 6.2's January 1996 support list independently includes the exact base mnemonics `F273`, `F30K12`, `F529`, `P20RS4`, `P20RS8`, `RA5P16`, and `RA6P16`. It also contains family-level near matches `P20RS10` and `P22RX8A`; neither establishes the CUPL4 M-suffix LCC variants or `p22rx8lcc`. `P508` is not equated with `pc508`. This is tool-support corroboration only, not physical-device or order-code evidence. No CSV change; unresolved count remains 30. See `CUPL4_order_code_research.md`.
+Data I/O ABEL-6 Version 6.2's January 1996 support list independently includes the exact base mnemonics `F273`, `F30K12`, `F529`, `P20RS4`, `P20RS8`, `RA5P16`, and `RA6P16`. It also contains family-level near matches `P20RS10` and `P22RX8A`; neither establishes the CUPL4 M-suffix LCC variants or `p22rx8lcc`. `P508` is not equated with `pc508`. This is tool-support corroboration only, not physical-device or order-code evidence. At the time of this screen, the unresolved count was 30; the later documented `p7c331` revision correction brought the current count to 29. See `CUPL4_order_code_research.md`.
 
 
 ### XL78C800 architecture classification
@@ -214,4 +214,24 @@ CUPL4's original 4.0a release notes explicitly say `p7c331 rev 04` “Corrected 
 
 ### CUPL4 binary device-library cross-check (2026-11-29)
 
-The embedded mnemonic records in CUPL4's `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD28SMT.DL`, `PLD40.DL`, `PLD44SMT.DL` and `PROMS.DL` were checked against the unresolved CSV. All **29 of 29** unresolved target mnemonics occur in at least one of these first-party binary device libraries. This corroborates compiler-library presence only; the binary records do not expose manufacturer order codes or a readable JEDEC fuse map. It does not change the authoritative 0DEV.LST inventory or establish physical part equivalence. No CSV change; 311 coded / 29 unresolved remains unchanged. Details and per-library mnemonic list: `PROJECT_HANDOFF.md` and `CUPL4_order_code_research.md`.
+The embedded mnemonic records in CUPL4's `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD28SMT.DL`, `PLD40.DL`, `PLD44SMT.DL` and `PROMS.DL` were checked against the unresolved CSV. All **29 of 29** unresolved target mnemonics occur in at least one of these first-party binary device libraries. This corroborates compiler-library presence only; the binary records do not expose manufacturer order codes or a readable JEDEC fuse map. A subsequent record-level audit found exact one-to-one mnemonic coverage between all seven binary libraries (342 unique records) and all 342 `0DEV.LST` records, including the two excluded generic entries `virtual` and `pld9000`. The 340 physical targets therefore have complete binary-library inventory coverage. No CSV change; 311 coded / 29 unresolved remains unchanged. Details and per-library mnemonic list: `PROJECT_HANDOFF.md` and `CUPL4_order_code_research.md`.
+
+
+### Complete CUPL4 binary-library inventory cross-check (2026-11-29)
+
+A record-level comparison was performed across all seven binary device libraries, not just the unresolved subset. Each library has a 199-byte header followed by fixed 24-byte records: a 16-byte NUL-terminated mnemonic field and an 8-byte opaque descriptor. The descriptor's semantics were not decoded and are not used as device metadata.
+
+| Binary library | Record count |
+|---|---:|
+| `PLD20.DL` | 69 |
+| `PLD24.DL` | 115 |
+| `PLD28.DL` | 18 |
+| `PLD28SMT.DL` | 109 |
+| `PLD40.DL` | 12 |
+| `PLD44SMT.DL` | 5 |
+| `PROMS.DL` | 14 |
+| **Total** | **342** |
+
+All 342 binary-library mnemonic records are unique. Their set matches the 342 device records in `apps_extracted/CUPL4/0DEV.LST` exactly: no missing mnemonic, no extra mnemonic and no duplicate. The two non-physical records are exactly `virtual` and `pld9000`; removing them leaves the catalogue's 340 physical targets.
+
+This establishes that the binary-library inventory and the authoritative text inventory have exact one-to-one mnemonic coverage. It strengthens the compiler-support/inventory audit, but does **not** decode the 8-byte descriptors, prove manufacturer part identity, or supply order codes, package suffixes or a JEDEC fuse map. The CSV inventory and the 311 coded / 29 unresolved decision therefore remain unchanged.

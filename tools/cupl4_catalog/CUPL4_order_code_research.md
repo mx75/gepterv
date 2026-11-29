@@ -1271,3 +1271,23 @@ The binary compiler libraries were inspected directly rather than relying only o
 A mnemonic may occur in multiple files, so the table is a file-membership cross-check, not a unique device count per library. The binary records' surrounding bytes are opaque in this inspection; no manufacturer order strings, package suffixes, complete fuse coordinates or JEDEC QF maps were extracted. The library filenames are not treated as package proof, and no data from them overrides the physical pin/Pterms/fuse/revision fields in `0DEV.LST`.
 
 **Catalogue decision:** no CSV change. This first-party compiler-library check corroborates that the 29 unresolved mnemonic records are embedded in CUPL4's own device libraries, but it does not identify the physical manufacturer part or close any order-code gap. Keep all 29 unresolved. The current count remains **311 coded / 29 unresolved / 340 total**.
+
+
+### Complete CUPL4 binary-library inventory cross-check (2026-11-29)
+
+A record-level comparison was performed across all seven binary device libraries, not just the unresolved subset. Each library has a 199-byte header followed by fixed 24-byte records: a 16-byte NUL-terminated mnemonic field and an 8-byte opaque descriptor. The descriptor's semantics were not decoded and are not used as device metadata.
+
+| Binary library | Record count |
+|---|---:|
+| `PLD20.DL` | 69 |
+| `PLD24.DL` | 115 |
+| `PLD28.DL` | 18 |
+| `PLD28SMT.DL` | 109 |
+| `PLD40.DL` | 12 |
+| `PLD44SMT.DL` | 5 |
+| `PROMS.DL` | 14 |
+| **Total** | **342** |
+
+All 342 binary-library mnemonic records are unique. Their set matches the 342 device records in `apps_extracted/CUPL4/0DEV.LST` exactly: no missing mnemonic, no extra mnemonic and no duplicate. The two non-physical records are exactly `virtual` and `pld9000`; removing them leaves the catalogue's 340 physical targets.
+
+This establishes that the binary-library inventory and the authoritative text inventory have exact one-to-one mnemonic coverage. It strengthens the compiler-support/inventory audit, but does **not** decode the 8-byte descriptors, prove manufacturer part identity, or supply order codes, package suffixes or a JEDEC fuse map. The CSV inventory and the 311 coded / 29 unresolved decision therefore remain unchanged.
