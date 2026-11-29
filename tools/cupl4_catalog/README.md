@@ -64,3 +64,8 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 ## Current evidence count
 
 As of 2026-11-29, **308 of 340** CUPL4 mnemonic rows have order-code lists and **32 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
+
+
+### Latest unresolved-target screening (2026-11-29)
+
+The F529/RSP/SP group received an additional historical-tool and manufacturer-source screen. Xilinx ABEL documentation confirms F529's pin-function semantics, but not a physical order code; similarly named AMD/TI/Xilinx PAL targets were not conflated with CUPL4's exact mnemonics. The TI TIBPAL20SP8 preview remains a lead only. No CSV changes; these targets remain unresolved. See `CUPL4_order_code_research.md`.
