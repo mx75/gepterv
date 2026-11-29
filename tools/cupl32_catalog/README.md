@@ -1944,3 +1944,12 @@ The TI PAL16R4/R6/R8 manufacturer datasheet documents a conventional 20-pin regi
 No order code is assigned to p16rsp4, p16rsp6 or p16rsp8; the CSV remains unchanged. This is a bounded manufacturer-document cross-check, not proof that no other manufacturer ever used a similar name.
 
 Sources: [AMD, 1988 *PAL Device Handbook*, product overview and registered-architecture nomenclature](https://www.scribd.com/document/227303181/1988-AMD-PAL-Device-Handbook); [Texas Instruments, *Standard High-Speed PAL Circuits*, datasheet SRPS016/D2705, especially the PAL16R4/R6/R8 fuse-array and functional diagrams](https://www.ti.com/lit/ds/symlink/pal16r6am.pdf); CUPL 3.2 device library, `0.LST`.
+
+
+#### P16SP8 follow-up: AMD's indexed AmPAL16RS8 is a different named architecture lead
+
+The 1988 AMD *PAL Device Handbook* alphanumeric product index includes **AmPAL16RS8** (datasheet section 5-197), while its architecture summary defines **RS** as registered outputs with product-term steering. The same handbook's registered-device overview lists the AmPAL16RS family, but does not identify a device named PAL16SP8 or AmPAL16SP8. This is a useful naming disambiguation for the unresolved CUPL 3.2 `p16sp8` target: the indexed AmPAL16RS8 must not be silently treated as a match merely because its letters can be rearranged or confused with `SP8`.
+
+The CUPL target is 20-pin / 64 Pterms / 2,168 fuses. The handbook index entry and family-level architecture description do not provide a matching JEDEC `QF2168` declaration or complete fuse-coordinate map for `p16sp8`; no physical order code is assigned. This is a bounded cross-check of one major manufacturer's handbook, not proof that no other vendor used a PAL16SP8 name.
+
+Source: [AMD, 1988 *PAL Device Handbook*, alphanumeric product index and registered-architecture overview](https://www.scribd.com/document/227303181/1988-AMD-PAL-Device-Handbook); [AMD programmable-logic handbook archive index](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/); CUPL 3.2 device library, `0.LST`.
