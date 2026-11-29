@@ -79,6 +79,7 @@ def main() -> None:
     arch_rows: list[dict[str, str]] = []
     hardwire_rows: list[dict[str, str]] = []
     alias_rows: list[dict[str, str]] = []
+    alias_sentinels: list[str] = []
     source_files = sorted(p for p in BDS_DIR.glob("*.BDS") if p.name.upper() != "ARCH.BDS")
 
     for path in source_files:
@@ -100,8 +101,9 @@ def main() -> None:
             })
         elif line.startswith("$ALIAS "):
             parts = tokens(line)
-            if len(parts) < 3:
-                raise ValueError(f"{arch_path}:{line_no}: incomplete $ALIAS")
+            if len(parts) == 2:
+                alias_sentinels.append(parts[1])
+                continue
             for alias in parts[2:]:
                 alias_rows.append({
                     "source_line": str(line_no),
@@ -174,6 +176,7 @@ def main() -> None:
         "architecture_c2_records": len(arch_rows),
         "hardwire_definitions": len(hardwire_rows),
         "alias_directives_expanded_to_pairs": len(alias_rows),
+        "alias_sentinels": alias_sentinels,
         "compiler_targets": len(targets),
         "targets_with_exact_or_normalized_matches": len(targets) - len(unresolved),
         "unmatched_targets": len(unresolved),
