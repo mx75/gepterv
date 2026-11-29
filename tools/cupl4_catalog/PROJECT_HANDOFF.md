@@ -111,3 +111,6 @@ The bundled library records remain:
 The revision difference is a research lead only; no source found states that the p7c331 fuse map changed between revisions. The manufacturer datasheet's 192 × 62 array diagram does not by itself explain the one-fuse difference, and it would be speculative to call the extra cell a security/configuration fuse.
 
 No CSV changes or compatibility claims were made. Keep the one-fuse discrepancy open pending a manufacturer JEDEC/QF specification, a complete fuse-coordinate map, or validated JEDEC outputs from both compiler versions. Full source assessment: [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
+
+
+A later 1996 Cypress CY7C331 datasheet explicitly lists a **security bit** in addition to the 192 × 62 programmable AND array. This makes a one-fuse accounting difference between CUPL library revisions a plausible hypothesis, but the datasheet gives neither a JEDEC QF total nor the security-bit fuse coordinate. The arithmetic alone does not prove that the one extra reported fuse is the security bit. Keep the CUPL 4 (11934) and CUPL 3.2 (11935) values unchanged and the discrepancy unresolved. See the expanded analysis in [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
