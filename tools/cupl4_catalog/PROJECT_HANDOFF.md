@@ -311,3 +311,8 @@ An additional AMD/MMI 1988 handbook check places PAL22RX8 in the 24-pin register
 ### PC508 re-screen (2026-11-29)
 
 CUPL4 `pc508` remains unresolved (28 pins / 8 Pterms / 256 fuses / rev01). A fresh exact-name search found no manufacturer device sheet, PLD compiler cross-reference, programmer support record, package drawing, matching JEDEC fuse map, or ordering table. Search-index hits were unrelated schematic reference designators and MPC508 analog-multiplexer material. No architecture or order code is inferred; no CSV change. See `CUPL4_order_code_research.md`.
+
+
+### F30K12 re-screen (2026-11-29)
+
+CUPL4 `f30k12` remains unresolved (28 pins / 72 Pterms / 7424 fuses / rev02). A fresh exact-name and shortened-name search reconfirmed historical ABEL support: the January 1996 ABEL-6 6.2 Standard PLD Device Kit lists `F30K12`, and *The Art of PCB Reverse Engineering* Appendix E reproduces the name in an ABEL-supported-device list. Neither source identifies a manufacturer, silicon family, physical package, orderable part, or matching JEDEC map. No manufacturer ordering table or device-specific datasheet was located. No CSV change; do not infer a vendor or architecture from the F-prefix or metadata. See `CUPL4_order_code_research.md`.
