@@ -295,3 +295,8 @@ The original MMI 1986 PAL10H20P8 scan is indexed with both 24-pin and 28-pin pac
 ### PAL64R32 — 84-pin LCC established; order code unresolved
 
 The 84-pin LCC physical variant is corroborated by the MMI 1985/1986 LSI Databooks, PALASM 2's explicit 84-pin pinout and programmer-family code 2284, and Data I/O's 1988 programmer-pak listing that distinguishes 84-pin LCC from 88-pin PGA. A distributor listing for 'PAL64R32CP' is specifically the 88-pin ceramic PGA, not the CUPL4 84-pin target. Although 'PAL64R32CL' appears plausible from generic package selectors, no device-specific valid-combination order table was found. No CSV change; p64r32 remains unresolved. See CUPL4_order_code_research.md.
+
+
+### RA5P16 / RA6P16 — ABEL support only; manufacturer identity unresolved
+
+ABEL-6 Version 6.2's January 1996 Standard PLD Device Kit lists exact device types RA5P16 and RA6P16. CUPL4 metadata is 24 pins / 32 Pterms / 512 fuses for ra5p16 and 24 pins / 64 Pterms / 1024 fuses for ra6p16. No manufacturer datasheet, architecture cross-reference, pinout, matching JEDEC QF/fuse map, package drawing, or order-code table was located. A later book appendix merely reproduces the ABEL support names. No CSV change; both remain unresolved. Do not infer a manufacturer or generic PAL mapping from the 'RA' prefix. See CUPL4_order_code_research.md.
