@@ -970,3 +970,24 @@ Sources:
 - Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, separate 84-pin LCC / 88-pin PGA programmer pak entries: [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
 - Distributor-indexed 'PAL64R32CP' 88-pin ceramic PGA listing: [Datasheet Archive search](https://www.datasheetarchive.com/?q=pal64r32).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### RA5P16 / RA6P16 — ABEL support confirmed, silicon identity and order codes unresolved (2026-11-29)
+
+CUPL4 unresolved targets:
+- 'ra5p16': 24 pins / 32 Pterms / 512 fuses / library rev02.
+- 'ra6p16': 24 pins / 64 Pterms / 1024 fuses / library rev02.
+
+Evidence located:
+- The ABEL-6 Version 6.2 device support list, dated January 1996, includes both exact device types 'RA5P16' and 'RA6P16' in the Standard PLD Device Kit. This is a genuine historical compiler/device-library support reference, but it does not identify a manufacturer, underlying silicon family, package drawing, pinout, JEDEC QF/fuse map, or orderable manufacturer part number.
+- The same RA5P16/RA6P16 names appear in a later published appendix reproducing ABEL-supported device types. That is a secondary reproduction of the software support list, not independent manufacturer evidence.
+- Targeted exact-name searches for 'RA5P16' and 'RA6P16' with PLD/PAL/GAL, datasheet, ordering, and manufacturer terms did not locate a manufacturer datasheet, device selector, valid-combination table, package drawing, or matching JEDEC map. Search results were dominated by unrelated modern part-number fragments and copied ABEL lists.
+
+The 24-pin / 32- and 64-Pterm / 512- and 1024-fuse CUPL4 metadata is not enough to assign a generic PAL family: no matching architecture or QF evidence was found. Do not interpret 'RA' as an assumed manufacturer or architecture prefix, and do not manufacture a part number from the mnemonic.
+
+**Catalogue action:** no CSV change. Both targets remain unresolved. The ABEL support listing is retained as historical software support evidence only; it does not satisfy the physical-device/order-code evidence threshold.
+
+Sources:
+- ABEL-6 Version 6.2, *Device Support List as of January, 1996*, Standard PLD Device Kit, exact entries RA5P16 and RA6P16: [transcribed list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+- Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, secondary reproduction of supported-device names: [scan/transcription](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
