@@ -172,3 +172,22 @@ Decode D01 record prefixes and K01 index references against DBD metadata. Begin 
 ### Next task
 
 Decode K01's entry classes and D02 identifiers systematically, using the three proven controls. Determine whether K01 has distinct index entries for D01 part/device records and D02 architecture/chip records. Decode DBD field descriptors only as needed to assign semantics to numeric slots. Do not restart BDS crosswalk work or order-code research.
+
+
+## 2026-11-29 — K01-to-D02 identifier join
+
+- Starting HEAD: `d5f49dda10d2ef8e99ec2201fe61d5a6f468cb49`; run #17 was completed/success.
+- Extended the ABEL4 artifact workflow to include `DEVSEL.D02`, `DEVSEL.DBD`, and `DEVSEL.K01` alongside D01. Run #18 (`46280081531`) completed/success; artifact ID `15317204369`.
+- Demonstrated a K01-to-D02 join: for control names, the 16-bit value at K01 name offset +46 equals the D02 32-bit little-endian identifier located 32 bytes before the D02 name:
+  - P16V8: 0x0099
+  - P16V8HD: 0x009A
+  - P20RA10: 0x00CB
+  - P20RA10C: 0x00CC
+  - XC723644: 0x012E
+- Broader scan found 585 matching K01 name occurrences representing 290 distinct (name, D02 ID) pairs. Duplicated pairs occur in separate K01 regions; their meaning remains open.
+- Together with the previous K01-to-D01 join (32-bit key at K01 name offset +16), this shows at least two distinct K01 index-reference patterns. Do not conflate D01 and D02 identifier spaces.
+- Full evidence: `tools/abel4_catalog/vista-k01-d02-correlation-2026-11-29.md`.
+
+### Next task
+
+Classify K01 regions and repeated 56-byte layouts by D01-key and D02-ID patterns; map names and identifiers systematically to the two data files. Decode DBD descriptors only as needed to verify field semantics. Avoid repeating BDS crosswalk work or starting order-code research.
