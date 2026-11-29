@@ -351,3 +351,12 @@ The CUPL4 library contains five unresolved 20-pin targets with these geometries:
 A targeted exact-name search for these identifiers together with programmable-logic, PLD, fuse-map and CUPL terms did not locate a manufacturer datasheet, device selector, or ordering table that establishes their physical manufacturer/device identities. The short F-number strings are not sufficiently distinctive to identify a manufacturer or part family; search results included unrelated modern product and controller references. The shared geometry of `f155`, `f157` and `f159` is not proof that they are package or speed variants of one physical part.
 
 **Catalogue decision:** no order codes added and no manufacturer/architecture classification inferred. Keep all five rows unresolved. A future pass should begin from the CUPL4 device-library binary records or a source explicitly identifying the F-series family, rather than broad exact-string web searches. No CSV changes were made.
+
+
+## PLD20.DL internal inventory check — F16V8 and F18V8Z (2026-11-29)
+
+The repository's original binary `apps_extracted/CUPL4/PLD20.DL` was re-read as base64 and its printable strings inspected. Its header identifies it as a CUPL device-library file (`libcupl`, `DLIB`) and carries the copyright string “Copyright (C) 1983,1990 Logical Devices, Inc.” Its embedded device-name inventory includes `f16v8`, `f16v8s`, `f16v8d`, `f18v8z`, `f18v8zd`, and `f18v8zs`, alongside other 20-pin targets.
+
+This confirms these mnemonics are present in the 20-pin CUPL4 library file, but the inspected printable strings do not identify a silicon manufacturer, a physical ordering number, or a package/speed ordering table. The `s` and `d` suffixes are compiler target names only; they must not be interpreted as physical package or speed suffixes without a manufacturer mapping. A web search for F16V8/F18V8Z likewise did not produce a manufacturer primary source tying the exact CUPL4 targets to orderable devices. In particular, modern ATF16V8B references are not sufficient to map the legacy `f16v8` target.
+
+**Catalogue decision:** no order codes or architecture assignments added. Keep these six targets unresolved pending an explicit compiler-to-manufacturer mapping or original device datasheet with matching fuse geometry. No CSV changes.
