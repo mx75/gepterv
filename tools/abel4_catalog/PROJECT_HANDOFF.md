@@ -327,3 +327,16 @@ Use shifted sequence alignment and inspect differing intervals after the long sh
 - No field semantics, compiler acceptance, JEDEC success, or order-code conclusions are established.
 - Detailed report: tools/abel4_catalog/abel4pld-dev-shifted-alignment-2026-11-29.md.
 - Stop this narrow binary-differential branch unless a new independent reference appears. Next: reconcile unresolved target names against exact .DEV directory entries and BDS/selector records. QEMU/FreeDOS remains paused pending DOS622 environment details.
+
+
+## 2026-11-29 — full 264-target to .DEV directory census
+
+- Starting HEAD: 19b7b641c1b20138ff479e4232a78882d627e3ca.
+- Compared all 264 unique `DEVICES.TXT` target mnemonics (verified field slice `[52:64]`) against all 328 unique `.DEV` directory basenames in `ABEL4PLD.DEV`.
+- 224/264 (84.8%) have exact same-name `.DEV` directory entries. 40/264 (15.2%) have no literal same-name entry. Exact basename matching only; no suffix/family/slash expansion was counted.
+- The 40 exceptions are listed in `tools/abel4_catalog/abel4pld-dev-full-target-census-2026-11-29.md`. All 15 earlier BDS-unmatched targets are represented in this set, with the P24V10C/R/S slash target having three related component payloads (C/R/S).
+- This is directory-name evidence only, not compile or JEDEC proof. Exact names do not prove compiler success; non-exact names may use selector aliases or slash conventions.
+
+### Next bounded task
+
+Classify the 40 non-literal targets using existing static evidence: slash-form component payloads, explicit ARCH.BDS aliases, D02/K01 selector names, and related-but-non-exact `.DEV` names. Keep exact, explicit-alias, related-candidate, and unresolved classes separate. Do not start new binary schema speculation or runtime work; QEMU/FreeDOS remains paused pending DOS622 environment details.
