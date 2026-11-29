@@ -300,3 +300,9 @@ The 84-pin LCC physical variant is corroborated by the MMI 1985/1986 LSI Databoo
 ### RA5P16 / RA6P16 — ABEL support only; manufacturer identity unresolved
 
 ABEL-6 Version 6.2's January 1996 Standard PLD Device Kit lists exact device types RA5P16 and RA6P16. CUPL4 metadata is 24 pins / 32 Pterms / 512 fuses for ra5p16 and 24 pins / 64 Pterms / 1024 fuses for ra6p16. No manufacturer datasheet, architecture cross-reference, pinout, matching JEDEC QF/fuse map, package drawing, or order-code table was located. A later book appendix merely reproduces the ABEL support names. No CSV change; both remain unresolved. Do not infer a manufacturer or generic PAL mapping from the 'RA' prefix. See CUPL4_order_code_research.md.
+
+
+
+### PAL22RX8A 28-pin target package check (2026-11-29)
+
+An additional AMD/MMI 1988 handbook check places PAL22RX8 in the 24-pin registered PAL product group; its overview does not establish a 28-lead PLCC ordering variant for CUPL4 `p22rx8lcc` (28/82/3616/rev05). The handbook's PAL22RX8A family overview and a secondary ordering-text OCR hit do not provide the required 28-pin package/order row or matching JEDEC fuse map. No code transferred or added; `p22rx8lcc` remains unresolved. See `CUPL4_order_code_research.md`.
