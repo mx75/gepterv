@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Outcome:** three mnemonic rows now have evidence-backed order codes. No Cypress codes are assigned in this round.
+**Current outcome:** twenty mnemonic rows have evidence-backed order codes; 320 remain unresolved. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
@@ -257,3 +257,32 @@ Primary sources:
 - Cypress Semiconductor, *BiCMOS/CMOS Data Book*, published March 1, 1990: PLDC18G8 selector row (20-pin 18G8, 12/12/10 ns, packages D/L/P/Q/V/W, 4Q89), general suffix-code key and package definitions, [manufacturer databook PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf).
 - Bundled CUPL4 4.0a release notes (explicit PLDC18G8 → `p18g8` mapping) and [CUPL4 `0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST) (20 pins / 72 Pterms / 2624 fuses / revision 01).
 - Secondary listings were used only to identify possible examples for further research, not as evidence for catalogue additions: [Datasheet Archive PLDC18G8 search](https://www.datasheetarchive.com/?q=PLDC18G8).
+
+
+## Cypress PLDC18G8 — CUPL4 target `p18g8`: manufacturer ordering table located
+
+The CUPL4 4.0a release notes explicitly map Cypress **PLDC18G8** to mnemonic `p18g8`. The bundled CUPL4 `0DEV.LST` records 20 pins, 72 Pterms, 2624 fuses, library revision 01. The 1993 Cypress *High Performance Data Book*, document 38-00080-E, contains the PLDC18G8 device datasheet and its own **Ordering Information** table. Unlike the earlier product-selector-only evidence, this table directly enumerates order codes and their speed, package and operating range.
+
+The manufacturer table lists these exact order codes for the base **PLDC18G8** device:
+
+| Operating range | Speed | Exact order codes |
+|---|---:|---|
+| Commercial | 12 ns | `PLDC18G8-12JC`, `PLDC18G8-12PC`, `PLDC18G8-12VC`, `PLDC18G8-12WC` |
+| Commercial | 15 ns | `PLDC18G8-15JC`, `PLDC18G8-15PC`, `PLDC18G8-15VC`, `PLDC18G8-15WC` |
+| Industrial | 15 ns | `PLDC18G8-15JI`, `PLDC18G8-15PI`, `PLDC18G8-15WI` |
+| Military | 15 ns | `PLDC18G8-15DMB`, `PLDC18G8-15LMB`, `PLDC18G8-15QMB`, `PLDC18G8-15WMB` |
+| Industrial | 20 ns | `PLDC18G8-20JI`, `PLDC18G8-20PI`, `PLDC18G8-20WI` |
+| Military | 20 ns | `PLDC18G8-20DMB`, `PLDC18G8-20LMB`, `PLDC18G8-20QMB`, `PLDC18G8-20WMB` |
+
+The datasheet's package legend identifies the listed packages as 20-lead physical packages: J = plastic leaded chip carrier, P = molded DIP, V = molded SOJ, W = windowed CerDIP for commercial variants; industrial and military tables further list the D/L/Q/W package families and their 20-lead or 20-pin package descriptions. All listed order codes are for the exact base part number PLDC18G8 and therefore belong to the single 20-pin CUPL4 target `p18g8`.
+
+**Important exclusion:** the same table separately lists `PLDC18G8L-15...` low-power variants. Those have a distinct manufacturer device name, and the CUPL4 release-note mapping names PLDC18G8, not PLDC18G8L. They are deliberately not assigned to `p18g8` without a separate CUPL target mapping. No suffix variants beyond the printed ordering table are inferred.
+
+Cypress's own QuickPro/ToolKit literature and CUPL4's Quick Reference Guide describe JEDEC output workflows generally; this entry does not claim that every specific programmer supports every package. The assignment is based on the exact CUPL4 target mapping plus the manufacturer's direct ordering table.
+
+**Catalogue action:** populated `p18g8` with the 22 exact order codes listed above. This changes the catalogue to 20 coded mnemonic rows and 320 unresolved rows; no other target was changed.
+
+Primary sources:
+- Cypress Semiconductor, *High Performance Data Book*, published August 1, 1993, document 38-00080-E, PLDC18G8 datasheet, “Ordering Information” and package/operating-range table, pp. 4-11 to 4-13, [1993 manufacturer databook scan](https://device.report/m/4b18590746302fd2b95c7225496042fcdf108f113e4190c710c927569f0f5ea0).
+- Cypress Semiconductor, *BiCMOS/CMOS Data Book*, published March 1, 1990, product selector row for PLDC18G8 (20-pin 18G8, package choices), [manufacturer databook scan](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf).
+- Bundled CUPL4 4.0a release notes (PLDC18G8 → `p18g8`) and [CUPL4 `0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST) (20 pins / 72 Pterms / 2624 fuses / revision 01).
