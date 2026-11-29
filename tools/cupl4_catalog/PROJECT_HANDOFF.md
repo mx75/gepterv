@@ -336,3 +336,8 @@ A targeted check of the MMI ordering key, PAL20RS10 Series sheet and later AMD d
 ### PAL64R32 84-pin LCC follow-up (2026-11-29)
 
 MMI's 1985 device selector and PAL64R32 logic diagram confirm the 84-pin LCC variant separately from the 88-pin PGA. PALASM 2 documents the 84-pin pinout and Data I/O programmer family code 2284; Data I/O's 1988 price list has separate programming/test pak models for the 84-pin LCC and 88-pin PGA. The existing `PAL64R32CP` order code is specifically indexed as an 88-pin ceramic PGA and remains only on CUPL4 `p64r32pga`. No manufacturer valid-combination row or authenticated order record for the 84-pin LCC was found; do not construct `PAL64R32CL` from the generic package selector. No CSV change; `p64r32` remains unresolved. See `CUPL4_order_code_research.md`.
+
+
+### CUPL4 p16sp8 follow-up (2026-11-29)
+
+A historical 2005 UNAM PLD comparison table lists a generic 16SP8 architecture (16 inputs, 8 outputs, product-term steering, 1986), but gives no manufacturer, package pinout, fuse map or orderable part number. The CUPL4 row is 20 pins / 64 Pterms / 2168 fuses; no primary source ties those figures to the generic 16SP8 reference. Searches of the 1982 and 1985 MMI databooks and AMD/MMI 1990 valid-combination tables did not identify a matching manufacturer product/order code. No CSV change; keep `p16sp8` unresolved. Do not construct a PAL16SP8 ordering string. See `CUPL4_order_code_research.md`.
