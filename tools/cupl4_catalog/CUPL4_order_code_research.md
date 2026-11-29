@@ -172,3 +172,25 @@ The order-code suffixes above are copied only where the 1991 device-specific tab
 This work does not assign `g16v8as`, `g20v8as`, `g20v8aslcc`, or any G16Z8 target: their precise manufacturer/device mapping has not been independently established by this table. It also does not infer a Lattice manufacturer identity for other CUPL4 targets merely from similar names.
 
 Primary source: Lattice Semiconductor, *GAL Data Book*, 1991, GAL16V8A/B datasheet and ordering table (printed pages 2-1 onward), GAL20V8A/B datasheet and ordering table (printed pages 2-25 onward), [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf).
+
+
+## SGS-Thomson GAL16V8AS / GAL20V8AS — family mapping confirmed; two exact examples
+
+The SGS-Thomson device-specific datasheets identify GAL16V8AS and GAL20V8AS as manufacturer product names. Their array sizes and target pin counts match CUPL4 `0DEV.LST` exactly:
+- GAL16V8AS: 20 pins, 64 product terms, 2194 fuse cells; CUPL4 `g16v8as`: 20 pins, 64 Pterms, 2194 fuses.
+- GAL20V8AS: 24-pin PDIP or 28-pin PLCC, 64 product terms, 2706 fuse cells; CUPL4 `g20v8as`: 24 pins / 64 / 2706; `g20v8aslcc`: 28 pins / 64 / 2706.
+
+The SGS-Thomson GAL16V8AS datasheet explicitly gives the complete example order code `GAL16V8AS-12HB1` for a 12ns, half-power, 20-pin PDIP, commercial-temperature part. This exact manufacturer example is assigned to `g16v8as`.
+
+The SGS-Thomson GAL20V8AS datasheet explicitly gives the complete example order code `GAL20V8AS-12HC1J` for a 12ns, half-power, 28-pin PLCC with JEDEC pinout, commercial-temperature part. This exact manufacturer example is assigned to `g20v8aslcc`, whose CUPL4 target has 28 pins.
+
+The GAL20V8AS datasheet also documents the 24-pin PDIP package and its ordering-code field definitions, but the inspected page's explicit complete example is for the PLCC package. We therefore do **not** manufacture a 24-pin PDIP code by substituting the package letter in the example. `g20v8as` remains unresolved until a complete 24-pin PDIP order code is found in a manufacturer ordering table or a device-specific example.
+
+**Catalogue additions:**
+- `g16v8as`: `GAL16V8AS-12HB1` — exact manufacturer example, 20-pin PDIP.
+- `g20v8aslcc`: `GAL20V8AS-12HC1J` — exact manufacturer example, 28-pin PLCC, JEDEC pinout.
+- `g20v8as`: no code added; 24-pin PDIP order code unresolved.
+
+The SGS-Thomson sheets additionally show that these are electrically erasable EEPROM CMOS GAL devices and describe their programming/architecture details. Their 2194/2706 fuse totals match the CUPL4 target records; this is a strong mapping confirmation, not a claim that every possible package/speed/temperature combination is included.
+
+Sources: SGS-Thomson, *GAL16V8AS E²PROM CMOS Programmable Logic Device*, March 1992, especially array/fuse architecture and ordering information, pp. 30–42, [device datasheet PDF](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_16v8as_sgstd011_29.pdf); SGS-Thomson, *GAL20V8AS E²PROM CMOS Programmable Logic Device*, March 1992, especially array architecture, package data and ordering information, pp. 43–56, [device datasheet PDF](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_20v8as_sgstd011_43.pdf); bundled CUPL4 target inventory, [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
