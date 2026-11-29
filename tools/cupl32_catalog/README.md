@@ -9,6 +9,16 @@ A row belongs here only when its device mnemonic exists in the bundled
 ABEL, later WinCUPL releases, or unrelated programmer support as if those
 were proof of CUPL 3.2 compatibility.
 
+## Project handoff and derived lists
+
+The current state, file roles, validation baseline and instructions for
+starting a separate CUPL 4 project are recorded in
+[`PROJECT_HANDOFF.md`](PROJECT_HANDOFF.md). The two derived CSV views are
+[`CUPL32_devices_with_order_codes.csv`](CUPL32_devices_with_order_codes.csv)
+and [`CUPL32_devices_without_order_codes.csv`](CUPL32_devices_without_order_codes.csv).
+The root `CUPL32_devices.csv` remains the canonical master; these files are
+not independently maintained databases.
+
 ## CSV contract
 
 The file has exactly five columns, in this order:
@@ -62,38 +72,47 @@ CUPL 3.2 mnemonic or ordering suffix.
 
 The current repository snapshot contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 29 rows with an empty ordering-code field;
-- 1,389 nonempty ordering-code entries and 1,185 distinct strings;
-- 98 distinct ordering-code strings shared across more than one mnemonic;
+- 293 rows with at least one ordering code and 30 rows with an empty ordering-code field;
+- 1,388 nonempty ordering-code entries and 1,185 distinct strings;
+- 97 distinct ordering-code strings shared across more than one mnemonic;
 - 0 shared-code strings span different pterms/fuses pairs.
 
 The bundled `0.LST` contains 326 device records: 324 physical records,
 one duplicate `p1016et6` record, and two nonphysical generic targets
 (`VIRTUAL` and `pld9000`). After excluding the two pseudo-targets and
 collapsing the identical duplicate, 323 unique physical mnemonics remain.
-The catalogue contains each physical mnemonic once. The latest CI run for
-the unchanged catalogue completed successfully; its structural checks do
-not independently certify manufacturer ordering-code assignments.
+The catalogue contains each physical mnemonic once. The current baseline
+was checked by GitHub Actions on commit `d9ad2c212892b4bb666ebcb4afc677f3a86210ad`;
+run `46234162712` completed successfully. Structural validation does not
+independently certify manufacturer ordering-code assignments.
+
+Two derived CSV views are maintained under `tools/cupl32_catalog/`:
+- `CUPL32_devices_with_order_codes.csv`: the 293 rows with nonempty order-code fields;
+- `CUPL32_devices_without_order_codes.csv`: the 30 rows still awaiting defensible order-code identification.
+
+The root `CUPL32_devices.csv` remains the canonical master. The two
+derived files must be exact, disjoint partitions of that master and are
+checked by the catalogue validator.
 
 ### Unresolved ordering-code rows
 
-The following 29 rows remain blank because no sufficiently exact code has
+The following 30 rows remain blank because no sufficiently exact code has
 been established:
 
 `f529`, `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8`,
 `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
-`f502`, `ep1200`, `ra5p16`, `ra6p16`, `p1020p8lcc`,
-`p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`, `p22rx8lcc`,
-`p29ma16lcc`, `p20rs4mlcc`, `p20rs10mlcc`,
-`p20rs8mlcc`, `p20sp8lcc`.
+`f502`, `ep1200`, `p64r32`, `ra5p16`, `ra6p16`,
+`p1020p8lcc`, `p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`,
+`p20sp8lcc`, `p22rx8lcc`, `p29ma16lcc`, `p20rs4mlcc`,
+`p20rs10mlcc`, `p20rs8mlcc`.
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
 
 ### Research workflow reset — group questions, not individual rows
 
-The 29 blank rows represent **14 research work packages**, not 29
+The 30 blank rows represent **14 research work packages**, not 29
 independent device hunts. Package variants and closely related CUPL
 mnemonics must be investigated together, and a package-only row must not
 trigger a fresh search for the already-reviewed base architecture.

@@ -16,6 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CSV_PATH = ROOT / "CUPL32_devices.csv"
 LST_PATH = ROOT / "apps_extracted" / "CUPL" / "0.LST"
+CODED_VIEW_PATH = ROOT / "tools" / "cupl32_catalog" / "CUPL32_devices_with_order_codes.csv"
+UNCODED_VIEW_PATH = ROOT / "tools" / "cupl32_catalog" / "CUPL32_devices_without_order_codes.csv"
 EXPECTED_HEADER = ["arch", "tipus", "pterms", "fuses", "rendelesi kod"]
 DEVICE_LINE = re.compile(
     r"^\s*([A-Za-z0-9][A-Za-z0-9_+./-]*)\s+"
@@ -111,6 +113,37 @@ def main() -> None:
     if numeric_mismatches:
         errors.append("Numeric metadata mismatches: " + "; ".join(numeric_mismatches))
 
+    # The two published CSV views are generated partitions of the canonical
+    # master. Check exact row order and contents so they cannot drift apart.
+    split_views_match_master = True
+    expected_views = (
+        (CODED_VIEW_PATH, [row for row in rows if len(row) == 5 and row[4].strip()]),
+        (UNCODED_VIEW_PATH, [row for row in rows if len(row) == 5 and not row[4].strip()]),
+    )
+    for view_path, expected_rows in expected_views:
+        if not view_path.is_file():
+            errors.append(f"Derived CSV view not found: {view_path.relative_to(ROOT)}")
+            split_views_match_master = False
+            continue
+        with view_path.open(encoding="utf-8-sig", newline="") as handle:
+            view_reader = csv.reader(handle)
+            try:
+                view_header = next(view_reader)
+            except StopIteration:
+                view_header = []
+            view_rows = list(view_reader)
+        if view_header != EXPECTED_HEADER:
+            errors.append(
+                f"{view_path.relative_to(ROOT)}: CSV header mismatch: {view_header!r}"
+            )
+            split_views_match_master = False
+        if view_rows != expected_rows:
+            errors.append(
+                f"{view_path.relative_to(ROOT)}: rows do not exactly match "
+                "the corresponding partition of CUPL32_devices.csv"
+            )
+            split_views_match_master = False
+
     shared_codes = sorted(code for code, count in Counter(code_entries).items() if count > 1)
     shared_code_metadata_conflicts = {
         code: [
@@ -129,6 +162,9 @@ def main() -> None:
     }
     summary = {
         "csv_rows": len(rows),
+        "rows_with_order_codes": sum(1 for row in rows if len(row) == 5 and row[4].strip()),
+        "rows_without_order_codes": sum(1 for row in rows if len(row) == 5 and not row[4].strip()),
+        "split_views_match_master": split_views_match_master,
         "unique_catalog_devices": len(catalog),
         "unique_physical_0_lst_devices": len(library),
         "empty_order_code_rows": sum(1 for row in rows if len(row) == 5 and not row[4]),
