@@ -675,3 +675,18 @@ Sources:
 - Exact 'TIBPAL20SP8-30MFK' part and 28-terminal ceramic LCC/FK details: [Partstack listing](https://partstack.com/p/texas-instruments/tibpal20sp8-30mfk/1439673685); also indexed in [AllDatasheet distributor listing](https://www.alldatasheet.com/distributor/view.jsp?Searchword=P830A).
 - Exact 'TIBPAL20SP8-20CFN' part and 28-terminal plastic chip-carrier details: [Partstack listing](https://partstack.com/p/texas-instruments/tibpal20sp8-20cfn/1439673682); also indexed in [AllDatasheet distributor listing](https://www.alldatasheet.com/distributor/view.jsp?Searchword=SP820).
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+### Generic 16SP8 architecture lead — CUPL4 'p16sp8' remains unassigned (2026-11-29)
+
+CUPL4 target 'p16sp8' is listed in 'apps_extracted/CUPL4/0DEV.LST' as 20 pins / 64 Pterms / 2168 fuses / library revision 01.
+
+A targeted search for 'PAL16SP8', 'PAL16SP8A', and 'TIBPAL16SP8' did not locate a manufacturer device sheet, complete ordering table, package drawing, or fuse-map. The available secondary historical reference, a university thesis reproducing a PLD architecture chronology/table, lists '16SP8' as a 1986 device architecture with 10 inputs, 8 outputs, 6 I/Os and a product-term distribution pattern '7, 3(7/7), 7'. Its accompanying text explains product-term steering as the architectural distinction of 16SP8 and 20S10 examples. This is a useful architectural lead, but it does not identify a manufacturer or an exact orderable silicon part. It also does not give a JEDEC fuse count/map or package-specific ordering codes.
+
+The National Semiconductor 1986 *Programmable Logic Design Guide* does not list a 16SP8 family member in its 20-pin PAL device-family tables; it lists its own PAL16R4/R6/R8 architectures and separate PAL families. Therefore the similar product-term steering concept must not be used to assign a National part number. No TI TIBPAL16SP8 exact-name record was found either.
+
+**Catalogue action:** no CSV change. Keep 'p16sp8' unresolved. Do not infer a vendor or an order code from the generic 16SP8 architecture label or from other SP/RSP families.
+
+Sources:
+- CUPL4 device metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+- Secondary historical architecture reference: Universidad Nacional Autónoma de México thesis, *Control de un brazo robótico utilizando un FPGA*, table 1.1.7(a), 16SP8 entry (10 inputs, 8 outputs, 6 I/Os, product-term distribution; 1986) and product-term steering discussion, [PDF](https://tesiunamdocumentos.dgb.unam.mx/pd2005/0602277/0602277.pdf).
+- National Semiconductor, *Programmable Logic Design Guide*, May 1986, 20-pin PAL family selection table, printed pp. iv-v, [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
