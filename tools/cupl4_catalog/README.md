@@ -184,3 +184,6 @@ The unresolved CUPL4 `p16sp8` target received a historical identity screen. A 20
 
 
 CUPL4 `ra5p16` / `ra6p16` architecture clarification: Logical Devices' CUPL Programmer's Reference Guide explicitly defines the `RA` prefix as bipolar PROM and the suffix as address-input count plus data-output width. The CUPL4 rows therefore represent 32 × 16 and 64 × 16 bipolar PROM arrays; their 32/64 Pterms and 512/1024 fuses agree with those capacities. Both rows are now classified as `bipolar-prom`, but no manufacturer-specific device, package pinout or order code has been established. They remain unresolved for ordering purposes. See `CUPL4_order_code_research.md`.
+
+
+Architecture classification update: based on the explicit prefix table in the CUPL Programmer's Reference Guide, the 10 `EP` targets are classified as `epld` and the 33 `G` targets as `gal`. The two `RA` PROM targets remain `bipolar-prom`. Prefixes `F` and `P` are deliberately left unclassified because the same reference assigns each of them multiple family meanings. This changes architecture metadata only; it does not establish new order codes. See `CUPL4_order_code_research.md`.
