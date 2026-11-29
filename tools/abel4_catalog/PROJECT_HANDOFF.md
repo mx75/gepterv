@@ -124,3 +124,20 @@ Investigate the remaining eight unmatched mnemonics (`P16V8HDC`, `P16Z8C`, `P20C
 ### Next task
 
 Move from readable-source crosswalk to selector/compiler evidence: decode or otherwise inspect the binary selector records and/or trace ABEL4's device lookup behavior to establish how these non-literal target names are handled. Then select representative exact-match and unresolved targets for actual JEDEC-generation tests. Do not repeat the two unmatched-target batches or start bulk ordering-code research.
+
+
+## 2026-11-29 — binary selector cross-check
+
+- Rechecked `main` HEAD (`fedc4e27e36ad051ebb42727f7903291fbaa4ef6`) and latest ABEL4 Actions run #16 (completed/success). No new CI run was needed for source inspection.
+- Scanned ABELSEL.MNU, DEVSEL.D02, DEVSEL.K01 and DEVSEL.DBD at byte level.
+- ABELSEL.MNU has a `*DEVICE` section with exactly 316 device-name entries, including `NO_ABEL`.
+- D02 (87,040 bytes) is a VISTA 3.10 structured file containing device names and architecture records, including `F9804C1/C2/C4`, `F9804CX_GEN`, `P16V8HD`, `P16Z8`, `P20CG10`, `P20RA10/C/N`, `P22V10/G/C`, `P24V10`, `XC723644`, `XC727284`, and `NO_ABEL`. `F9804CX_GEN` is followed by `dummy parent`.
+- K01 (1,040,384 bytes) contains repeated 56-byte-stride index-like records with device names and vendor part strings. `FPGA2020` hits are only prefixes of part designations (e.g. `FPGA2020-40C-84PG`), not standalone device-name entries.
+- None of the 15 unmatched target strings is an exact `*DEVICE` menu token or exact standalone name in the extracted D02/K01 strings. Several related names exist without the suffix or spelling in the unmatched target.
+- DBD schema includes ARCH_INFO, CHIP_INFO, MAN_INFO, DEV_NAME, PART_NAME, PART_ID, MAN_ID and relation fields, but the physical table/record layout remains undecoded.
+- DEVSEL.D01 remains unavailable through the GitHub file-fetch endpoint (empty returned payload despite known 1,694,720-byte Git object); do not treat as empty.
+- Full evidence: `tools/abel4_catalog/selector-binary-crosscheck-2026-11-29.md`.
+
+### Next task
+
+Obtain and inspect DEVSEL.D01 through a reliable binary path, then use DBD metadata to decode the VISTA record/index relationships. Extend the D02/K01 analysis from printable strings to explicit field-level joins. If selector database data still cannot explain compiler target resolution, inspect ABEL4.EXE or test the compiler in a DOS-compatible environment. Do not repeat the BDS unmatched-target batches, begin order-code research, or infer JEDEC support from selector/menu presence alone.
