@@ -51,6 +51,8 @@ jobs:
             cat > "$work/dataio/RTTEST.BAT" <<EOF
           @echo off
           echo TEST_BEGIN=$target
+          CONFIG -get "cpu fpu" > FPUCFG.TXT
+          CONFIG -get "cpu cputype" > CPUTYPE.TXT
           CALL RTWRAP $target
           if errorlevel 1 goto failed
           echo ABEL4BAT_ERRORLEVEL=0> $target.STA
@@ -92,7 +94,6 @@ jobs:
             timeout 180s xvfb-run -a dosbox-x -silent -fastlaunch -conf "$work/dosbox-x.conf" \
               -c "mount c $work/dataio" \
               -c "c:" \
-              -c "CONFIG -get \"cpu fpu\" > FPUCFG.TXT" \
               -c "RTTEST $target > $target.LOG"
             rc=$?
             set -e
@@ -100,8 +101,11 @@ jobs:
             if [ -f "$work/dosbox-x.log" ]; then
               cp "$work/dosbox-x.log" "runtime-artifacts/$target/"
             fi
-            for ext in LOG STA BAT LST TT1 TT2 TT3 FIT DOC JED EQ1 SAV FPUCFG; do
+            for ext in LOG STA BAT LST TT1 TT2 TT3 FIT DOC JED EQ1 SAV; do
               [ ! -f "$work/dataio/$target.$ext" ] || cp "$work/dataio/$target.$ext" "runtime-artifacts/$target/"
+            done
+            for diag in FPUCFG.TXT CPUTYPE.TXT; do
+              [ ! -f "$work/dataio/$diag" ] || cp "$work/dataio/$diag" "runtime-artifacts/$target/"
             done
             find "runtime-artifacts/$target" -maxdepth 1 -type f -printf '%f\t%s bytes\n' | sort > "runtime-artifacts/$target/FILE-MANIFEST.txt"
           done
