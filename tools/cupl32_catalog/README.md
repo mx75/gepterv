@@ -1915,3 +1915,12 @@ A further cross-check of Intel document identifiers clarifies the candidate's ac
 Neither source establishes a JEDEC `QF256` declaration or publishes a complete fuse-coordinate map for the 85C508. The apparent pin-count and latch-function similarity is not sufficient to equate its programming representation with CUPL 3.2's 28-pin / 8-Pterm / 256-fuse `pc508` target. No order code is added; CSV remains unchanged.
 
 Sources: [Intel, 1989 *Microcomputer Programmable Logic Handbook*, order no. 296083-004, contents pp. vii–ix and 85C508 datasheet section 3-38](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf); [Datasheet Archive index for Intel datasheet 290175, 85C508/85C509](https://www.datasheetarchive.com/?q=intel+85c508).
+
+
+#### F529 follow-up: a modern FPGA package-name collision is unrelated to the ABEL target
+
+A fresh exact-string search for the unresolved ABEL 6.2 target `F529` returns a potentially misleading modern hit: Efinix uses `F529` as the name of a 529-ball FBGA package option for its Titanium FPGA families (including Ti90 and Ti120). Efinix's own datasheets and product pages make clear that `F529` is a package designation in a modern FPGA package table, not a standalone device type. It has no demonstrated relationship to the legacy ABEL `F529` target (CUPL catalogue row: 20-pin / 8 product terms / 128 fuses).
+
+This is recorded as a search-result disambiguation only. It does not identify the historical F529 silicon, provide an orderable part number, or establish a JEDEC QF128/fuse-coordinate map. The ABEL device-kit entry remains a software-target lead, and no CSV code is assigned.
+
+Sources: [Efinix, Titanium Ti120 datasheet, package-dependent resource table and available package options](https://www.efinixinc.com/docs/titanium120-ds-v2.3.pdf); [Efinix, Titanium Ti90 product page, F529 package option](https://www.efinixinc.com/shop/ti90.php); [ABEL 6.2 January 1996 device support list, including F529](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, `0.LST`.
