@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **308 mnemonic rows** with order-code lists; the remaining **32 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **309 mnemonic rows** with order-code lists; the remaining **31 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -159,7 +159,7 @@ The 28-pin CUPL4 target `p1016rd4lcc` remains unresolved. National's May 1986 *P
 
 ### F529 and RSP/SP target screening (2026-11-29)
 
-The 1996 Xilinx ABEL User Guide independently lists `F529` as a supported device type and gives implied clock pin 19 / output-enable pin 1, but does not identify a physical manufacturer part or ordering code. The same guide's `P16RPx` and `P20RSx` identifiers are not exact matches for CUPL4's `p16rspx` / `p20rspx` mnemonics. The 1990 AMD PAL16RP family has a different fuse count from CUPL4 `p16rsp4`; the TI TIBPAL20SP8 preview is only a possible lead for `p20sp8`, without explicit CUPL4 mapping or matching JEDEC fuse evidence. No codes or CSV changes. Keep `f529` and the eight RSP/SP rows unresolved. Full evidence boundary and source links are in `CUPL4_order_code_research.md`.
+The 1996 Xilinx ABEL User Guide independently lists `F529` as a supported device type and gives implied clock pin 19 / output-enable pin 1, but does not identify a physical manufacturer part or ordering code. The same guide's `P16RPx` and `P20RSx` identifiers are not exact matches for CUPL4's `p16rspx` / `p20rspx` mnemonics. The 1990 AMD PAL16RP family has a different fuse count from CUPL4 `p16rsp4`; the TI TIBPAL20SP8 preview is only a possible lead for `p20sp8`, without explicit CUPL4 mapping or matching JEDEC fuse evidence. No codes or CSV changes. Keep `f529` and these eight RSP/SP targets unresolved: `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, and `p20sp8lcc`. `p20sp8` itself is already coded. Full evidence boundary and source links are in `CUPL4_order_code_research.md`.
 
 ### PAL22RX8A 28-pin LCC follow-up and RSP correction (2026-11-29)
 
@@ -173,3 +173,8 @@ Correction: the prior F529/RSP/SP note incorrectly described all eight RSP/SP en
 The 28-pin CUPL4 target p29ma16lcc (188 library Pterms / 10460 fuses / rev08) now has the exact manufacturer-listed PLCC code PALCE29MA16H-25JC/4. The Lattice PALCE29MA16 datasheet explicitly lists the 28-pin PLCC package and its valid order combination JC/4. Its 58 x 178 AND-array plus 136 macrocell configuration cells totals 10460 fuses, matching the CUPL4 target. The CUPL library's 188 Pterm count is retained as its own metadata and is not equated to the datasheet's 178 physical array terms. The 24-pin p29ma16 row retains its separate AmPALC29MA16-45PC code. Full source and reasoning: CUPL4_order_code_research.md.
 
 Current expected catalogue count after this addition: 309 coded / 31 unresolved of 340.
+
+
+### p7c331 — extended Cypress datasheet review (2026-11-29)
+
+Cypress's 1994/1995 *Programmable Logic Data Book* confirms CY7C331 as a 28-pin asynchronous registered EPLD with twelve I/O macrocells, 192 physical product terms and a security bit; it also supplies exact order-code examples including CY7C331-20JC (28-lead plastic PLCC). However, CUPL4 and CUPL3.2 both report 216 library Pterms and differ by one fuse (11934 vs 11935; library rev04 vs rev03). The manufacturer source does not publish a JEDEC QF total or a complete fuse-coordinate map sufficient to establish that the CUPL target is this device or to attribute the one-fuse difference to the security bit. The order codes remain candidates only; no CSV change. See p7c331_fuse_discrepancy_research.md.
