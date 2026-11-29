@@ -130,3 +130,6 @@ CUPL4 'ra5p16' and 'ra6p16' are listed in ABEL-6 6.2's Standard PLD Device Kit, 
 
 
 A 1993 *Broadcast Engineering* example confirms F273 as a compiler device type with programmer-ready JEDEC output, but does not identify a manufacturer or orderable part and does not resolve its fuse-count discrepancy. The target remains unresolved; see 'CUPL4_order_code_research.md'.
+
+
+The PAL1016RD4 family is listed by a programmer vendor in DIP and PLCC (24/28-pin) forms, but the exact suffix-bearing codes located are 24-terminal flatpacks. No manufacturer PLCC order code was established for 'p1016rd4lcc'; it remains unresolved. See 'CUPL4_order_code_research.md'.
