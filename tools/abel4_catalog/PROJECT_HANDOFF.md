@@ -358,3 +358,13 @@ Classify the 40 non-literal targets using existing static evidence: slash-form c
 ### Next bounded task
 
 Wait for the user's DOS622 environment details, then design one controlled ABEL4 compiler lookup/JEDEC test using an exact menu/HARDWIRE control, an explicit alias candidate, and one unresolved target. If environment details are not yet available, ask for only the specific missing setup facts rather than constructing another arbitrary DOS image.
+
+## 2026-11-29 — concrete DOS setup-variable evidence from ABEL4 scripts
+
+- Examined original `FINDDEV4.BAT`, `ABELPROG.BAT`, `ABEL4BAT.BAT`, `ABELBAT2.BAT`, and `LIB4/ABELPROG.CFG`; no emulation/compile was performed.
+- Direct variable evidence: `ABEL4DEV`. `FINDDEV4.BAT` uses `%ABEL4DEV%\\devices.txt` when defined and falls back to `C:\\DATAIO\\LIB4\\DEVICES.TXT`. `ABELPROG.BAT` uses `%ABEL4DEV%\\ABELPROG.CFG` when set, otherwise a local `ABELPROG.CFG`.
+- The repository `LIB4/ABELPROG.CFG` is a HiTerm programmer-mode config (P, 9600, N, 8, 1, COM1, auto computer type). These terminal settings are not demonstrated to be necessary for compiler/fitter execution.
+- `ABEL4BAT.BAT` launches `AHDL2PLA <basename> -list -batch`, then calls the generated batch; `ABELBAT2.BAT` describes PLAOPT → FUSEASM → JEDSIM. Wrapper scripts are not proof that runtime setup is complete.
+- Only `ABEL4DEV` is confirmed by the inspected scripts as an environment variable. User's actual PATH, variable value, and working directory remain unknown; do not infer them.
+- Report: `tools/abel4_catalog/abel4-dos-environment-variable-evidence-2026-11-29.md`.
+- Runtime remains paused until user supplies DOS622 setup details; don't restart emulator attempts or repeat target static classifications.
