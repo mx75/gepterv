@@ -63,7 +63,7 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 
 ## Current evidence count
 
-As of 2026-11-29, **308 of 340** CUPL4 mnemonic rows have order-code lists and **32 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
+As of 2026-11-29, **309 of 340** CUPL4 mnemonic rows have order-code lists and **31 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
 
 
 ### Latest unresolved-target screening (2026-11-29)
@@ -83,3 +83,8 @@ CUPL4 p29ma16lcc now includes the exact manufacturer-listed 28-pin PLCC order co
 ### p7c331 fuse discrepancy remains open (2026-11-29)
 
 The 1994/1995 Cypress data book confirms CY7C331 package options and order-code examples, but states 192 physical product terms and does not provide a complete JEDEC QF/fuse-coordinate map. CUPL4 and CUPL3.2 each report 216 library Pterms and differ by one fuse. The security-bit existence is not enough to explain that delta. No code added; see p7c331_fuse_discrepancy_research.md.
+
+
+### Altera EP1200 target identity confirmed; order code still unresolved (2026-11-29)
+
+Altera's US Patent 4,609,986 describes EP1200 as a 40-pin device with 236 P-terms, matching CUPL4 `ep1200` metadata. The period Altera databook and STAG programmer list corroborate the historical device and package availability but do not provide a complete manufacturer order code for the 40-pin CUPL4 target. No suffix was inferred and no CSV change was made. See `CUPL4_order_code_research.md`.
