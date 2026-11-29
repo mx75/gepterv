@@ -136,3 +136,6 @@ The PAL1016RD4 family is listed by a programmer vendor in DIP and PLCC (24/28-pi
 
 
 Military PAL20RS MJS/883B order strings were found, but the PAL20RS4 example is CDIP24, not the 28-lead LCC required by CUPL4's M-suffixed rows. No MNL order code was verified; those rows remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+The PAL16RSP4 mnemonic remains unresolved: available MMI/CUPL references identify PAL16RP4 or PAL16RP4A, not an equivalent RSP4 device, and no matching manufacturer fuse map/order table was found. No suffix or device identity is inferred. See 'CUPL4_order_code_research.md'.
