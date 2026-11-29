@@ -216,3 +216,7 @@ CUPL4 'p20sp8lcc' (28 pins / 64 Pterms / 2680 fuses / rev01) is now coded with '
 ### Generic 16SP8 architecture lead — CUPL4 'p16sp8' remains unresolved (2026-11-29)
 
 CUPL4 'p16sp8' is 20 pins / 64 Pterms / 2168 fuses / rev01. A targeted exact-name search for PAL16SP8/PAL16SP8A/TIBPAL16SP8 found no manufacturer device sheet, ordering table, package drawing, or fuse map. A secondary historical architecture table lists 16SP8 as a 1986 architecture with 10 inputs, 8 outputs, 6 I/Os and product-term steering, but does not identify a vendor or orderable part. National's 1986 guide does not list 16SP8 in its own 20-pin PAL family. No CSV change; do not map by architecture-name resemblance. See 'CUPL4_order_code_research.md'.
+
+### AMD AmPAL20XRP4 near-name candidate — 'p20rsp4' remains unresolved (2026-11-29)
+
+The 1988 AMD/MMI PAL Device Data Book lists 24-pin AmPAL20XRP4 devices (TTL, XOR-gate-and-polarity architecture, 30/22/14 ns classes) and programmer support/order variants. However, the family mnemonic is XRP, not CUPL4's RSP; the same book separately identifies PAL20RS4 as a product-term-sharing architecture. No CUPL4 cross-reference or matching fuse map/QF ties AmPAL20XRP4 to CUPL4 'p20rsp4' (24/64/2688/rev01). No codes assigned; keep unresolved. See 'CUPL4_order_code_research.md'.
