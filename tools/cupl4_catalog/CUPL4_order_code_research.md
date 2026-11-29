@@ -1198,3 +1198,25 @@ Sources:
 - AMD/MMI, *PAL Device Handbook*, 1988, 24-pin device selector and Programmer Reference Guide, [Bitsavers-hosted manufacturer handbook](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf).
 - MMI, *PALASM 2 Software*, July 1987, device support table, PAL22RX8 special syntax, and Data I/O family pin-code table, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### ABEL 6.2 cross-tool screen of unresolved CUPL4 targets (2026-11-29)
+
+A cross-check was made against the published Data I/O *ABEL-6 Version 6.2 PLD and CPLD* device-support list (dated January 1996). The list distinguishes its Standard PLD Device Kit from separate Atmel and Altera device kits. It is a compiler/device-library support inventory, not a semiconductor manufacturer's ordering catalogue.
+
+Exact mnemonic overlaps with the current CUPL4 unresolved inventory include:
+- `f273` / `F273`
+- `f30k12` / `F30K12`
+- `f529` / `F529`
+- `p20rs4` / `P20RS4`
+- `p20rs8` / `P20RS8`
+- `ra5p16` / `RA5P16`
+- `ra6p16` / `RA6P16`
+
+The ABEL list also contains `P20RS10`, which is relevant family-level corroboration for the MMI PAL20RS family, but is not an exact match for the three CUPL4 M-suffixed LCC rows (`p20rs10mlcc`, `p20rs8mlcc`, `p20rs4mlcc`). It contains `P22RX8A`, but that is not an exact match for CUPL4's `p22rx8lcc`; the suffix and package cannot be discarded. Similarly, `P508` is not an exact mnemonic match for `pc508` and is not treated as an alias.
+
+This cross-tool list adds historical evidence that the exact base mnemonics above appeared in another programmable-logic development environment. It does **not** identify manufacturers, package variants, fuse-map totals, or orderable part numbers. In particular, it does not resolve any of the CUPL4 package-specific or fuse-count discrepancies. No order codes are inferred from this list.
+
+**Catalogue decision:** no CSV change. The 30 unresolved rows remain unresolved. Record this as cross-tool corroboration only; do not convert ABEL mnemonic similarity into manufacturer identity or package equivalence.
+
+Source: Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, “Device Support List as of January, 1996,” [published reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php). The source is a reprint rather than a manufacturer-hosted original, so its evidentiary use is limited to the displayed tool-support list.
