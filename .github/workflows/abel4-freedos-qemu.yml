@@ -6,7 +6,7 @@ on:
     paths:
       - ".github/workflows/abel4-freedos-qemu.yml"
       - "apps_extracted/DATAIO/**"
-      - "runtime-tests/**"
+      - "tools/abel4_catalog/runtime-tests/**"
 
 permissions:
   contents: read
@@ -45,7 +45,7 @@ jobs:
           truncate -s 128M abel4-fat.img
           mkfs.fat -F 16 -n ABEL4TEST abel4-fat.img
           mcopy -s -i abel4-fat.img apps_extracted/DATAIO/* ::/
-          mcopy -s -i abel4-fat.img runtime-tests ::/
+          mcopy -i abel4-fat.img tools/abel4_catalog/runtime-tests/*.ABL ::/
           mdir -i abel4-fat.img ::/ > fat-root-list.txt
           mdir -i abel4-fat.img ::/LIB4 > fat-lib4-list.txt
           mdir -i abel4-fat.img ::/LIB4/DEVICES > fat-selector-list.txt
