@@ -653,3 +653,25 @@ Sources:
 - Monolithic Memories, *LSI Databook*, Sixth Edition, 1985, PAL/HAL selection chart, PAL20RS10/RS8/RS4 24(28)-pin package options (printed p. 5-18), [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
 - Monolithic Memories, *PALASM 2 Software User Documentation*, July 1987, PAL20RS10/RS8/RS4 device family pin-code and programming notes, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); CUPL32 canonical target/code records: [CUPL32_devices.csv](../../CUPL32_devices.csv).
+
+### TI TIBPAL20SP8 28-pin chip-carrier variants — CUPL4 'p20sp8lcc' (2026-11-29)
+
+CUPL4 target 'p20sp8lcc' is 28 pins / 64 Pterms / 2680 fuses / library revision 01. Its 24-pin counterpart 'p20sp8' was already coded with 'TIBPAL20SP8-20CJT' and 'TIBPAL20SP8-30MJT'.
+
+**Manufacturer device and architecture evidence.** Texas Instruments' December 1987 TIBPAL20SP8 data sheet (D3088), reproduced in the 1988 TI *Programmable Logic Data Book*, identifies the exact TIBPAL20SP8-20C and TIBPAL20SP8-30M devices. It describes 56 shared product terms plus eight output-enable terms, yielding 64 terms total, and a 40 × 64 logic array. This is a strong architectural match for the CUPL4 library's 64-Pterm, 2680-fuse target. The datasheet identifies both 24-pin and 28-pin chip-carrier package drawings:
+- M suffix: FK package, the ceramic leadless chip carrier (28 terminals).
+- C suffix: FN package, the plastic leaded chip carrier / PLCC (28 terminals).
+The 24-pin M/JT and C/JT-or-NT variants remain assigned only to the existing 'p20sp8' row.
+
+**Exact order-code corroboration.** Exact complete 28-pin part strings are independently listed in distributor catalog records:
+- 'TIBPAL20SP8-30MFK' — 30 ns, military-temperature M variant, 28-pin ceramic leadless chip carrier (FK).
+- 'TIBPAL20SP8-20CFN' — 20 ns, commercial-temperature C variant, 28-pin plastic leaded chip carrier (FN).
+The distributor records identify the exact device strings and terminal/package details; the TI data sheet independently confirms the suffix-to-package mapping. The 1987 TI sheet is marked PRODUCT PREVIEW, so this combination of manufacturer package/architecture documentation and exact distributor orderable-part records is recorded explicitly rather than presented as a fully printed TI ordering table.
+
+**Catalogue action:** added 'TIBPAL20SP8-30MFK;TIBPAL20SP8-20CFN' to CUPL4 'p20sp8lcc'. No codes were copied from the 24-pin row; the 28-pin package suffixes are explicitly confirmed by the TI data sheet. The master and both derived views were updated as an exact partition.
+
+Sources:
+- Texas Instruments, *TIBPAL20SP8-30M, TIBPAL20SP8-20C — High-Performance IMPACT PAL Circuits with Product-Term Sharing*, D3088, December 1987, reproduced in *The Programmable Logic Data Book*, 1988, printed pp. 2-139 to 2-143. Device identity, 56 shared terms + 8 enable terms, 40×64 array, and 24/28-pin FK/FN package drawings: [archival PDF](https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf); [text-extracted copy](https://device.report/m/d27471fc77f5c05f4820290e1cf5be7e06652ab8dc7aa98773d8465e6ddfe531).
+- Exact 'TIBPAL20SP8-30MFK' part and 28-terminal ceramic LCC/FK details: [Partstack listing](https://partstack.com/p/texas-instruments/tibpal20sp8-30mfk/1439673685); also indexed in [AllDatasheet distributor listing](https://www.alldatasheet.com/distributor/view.jsp?Searchword=P830A).
+- Exact 'TIBPAL20SP8-20CFN' part and 28-terminal plastic chip-carrier details: [Partstack listing](https://partstack.com/p/texas-instruments/tibpal20sp8-20cfn/1439673682); also indexed in [AllDatasheet distributor listing](https://www.alldatasheet.com/distributor/view.jsp?Searchword=SP820).
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
