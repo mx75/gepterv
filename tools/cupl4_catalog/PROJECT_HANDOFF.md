@@ -130,3 +130,8 @@ A targeted exact-name search did not find manufacturer primary documentation tyi
 ### PLD20.DL internal inventory check — F16V8/F18V8Z
 
 The binary `apps_extracted/CUPL4/PLD20.DL` identifies itself as a Logical Devices CUPL device-library file and its embedded device-name inventory contains `f16v8`, `f16v8s`, `f16v8d`, `f18v8z`, `f18v8zd`, and `f18v8zs`. This confirms 20-pin library membership, not manufacturer identity or orderable part numbers. No exact compiler-to-manufacturer mapping was found; do not infer that the suffixes represent packages/speed grades or map legacy `f16v8` to modern ATF16V8B based on name similarity. All six remain unresolved; CSV unchanged. See [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### Lattice ispGAL16Z8 24-pin DIP order-code extension (2026-11-29)
+
+The 1991 Lattice *GAL Data Book* explicitly maps CUPL device types `G16V8`, `G16V8S`, `G16V8MA`, and `G16V8MS` to automatic, simple, complex, and registered ispGAL16Z8 modes. The same datasheet's 2195-cell fuse map matches the CUPL4 library records. Its commercial ordering table explicitly lists `ispGAL16Z8-20LP` and `ispGAL16Z8-25LP` as 24-pin plastic DIP parts. Added both exact codes to the four 24-pin mode rows `g16z8`, `g16z8s`, `g16z8ma`, and `g16z8ms`. The two previously recorded `-20LJ`/`-25LJ` codes remain on the 28-pin LCC rows only. No package or mode was inferred from fuse-count equality alone; the manufacturer compiler-mode table supplies the mapping. Catalogue now has 26 coded mnemonic rows and 314 unresolved rows. Research detail: [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
