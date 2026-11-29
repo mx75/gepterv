@@ -9,6 +9,9 @@ on:
       - "apps_extracted/DATAIO/LIB4/BDS/**"
       - "apps_extracted/DATAIO/LIB4/DEVICES.TXT"
       - "apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.D01"
+      - "apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.D02"
+      - "apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.DBD"
+      - "apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.K01"
   workflow_dispatch:
   schedule:
     # GitHub Actions cron is UTC. 06:15 UTC is 07:15 in Budapest during CET;
@@ -46,5 +49,8 @@ jobs:
             build/abel4_bds/*.csv
             build/abel4_bds/summary.json
             apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.D01
+            apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.D02
+            apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.DBD
+            apps_extracted/DATAIO/LIB4/DEVICES/DEVSEL.K01
           if-no-files-found: error
           retention-days: 30
