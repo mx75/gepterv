@@ -334,3 +334,20 @@ The historical Altera EP300 name is confirmed independently as an original 1984 
 The 1988 Altera databook's selector and EP320 datasheet do establish `EP320D` and `EP320P`, but do not supply a matching EP300 order-code row. The 1986 profile is historical product evidence, not ordering evidence. Therefore the exact physical ordering codes for CUPL4 `ep300` remain unproven. No catalogue change; keep the target unresolved and do not infer package suffixes or inherit EP320 codes.
 
 Source: Computer History Museum, *IC Start-ups 1987*, Altera profile, p. 72, [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf).
+
+
+## F151/F153/F155/F157/F159 exact-name screening — no defensible mapping (2026-11-29)
+
+The CUPL4 library contains five unresolved 20-pin targets with these geometries:
+
+| CUPL4 mnemonic | Pterms | Fuses | Library revision |
+|---|---:|---:|---:|
+| `f151` | 15 | 564 | 13 |
+| `f153` | 42 | 1842 | 11 |
+| `f155` | 43 | 2108 | 14 |
+| `f157` | 43 | 2108 | 15 |
+| `f159` | 43 | 2108 | 19 |
+
+A targeted exact-name search for these identifiers together with programmable-logic, PLD, fuse-map and CUPL terms did not locate a manufacturer datasheet, device selector, or ordering table that establishes their physical manufacturer/device identities. The short F-number strings are not sufficiently distinctive to identify a manufacturer or part family; search results included unrelated modern product and controller references. The shared geometry of `f155`, `f157` and `f159` is not proof that they are package or speed variants of one physical part.
+
+**Catalogue decision:** no order codes added and no manufacturer/architecture classification inferred. Keep all five rows unresolved. A future pass should begin from the CUPL4 device-library binary records or a source explicitly identifying the F-series family, rather than broad exact-string web searches. No CSV changes were made.
