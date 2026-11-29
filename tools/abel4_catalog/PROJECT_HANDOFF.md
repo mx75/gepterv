@@ -317,3 +317,13 @@ Perform differential analysis of same-family payloads, beginning with ISPGDS14/1
 ### Next bounded task
 
 Use shifted sequence alignment and inspect differing intervals after the long shared regions, looking for repeated internal blocks/constant strides. Do not infer field semantics from length deltas alone. If this yields no stable structure, stop this reverse-engineering branch and return to other static ABEL4 evidence.
+
+
+## 2026-11-29 — shifted .DEV payload alignment
+
+- Starting HEAD: edc114a6715b33e240dd841c8f462b24b3a94534.
+- Pairwise exact-substring alignment of ISPGDS14/18/22 payloads confirms long common blocks at identical offsets: 92 bytes at offset 69 in all pairs; 69/69/90-byte common blocks beginning at offset 162; plus shorter shared blocks. Later matches shift by only 1–2 bytes inconsistently; no fixed-width repeated record structure demonstrated.
+- P22V10 vs P22V10GC share only a 17-byte initial prefix among exact matching blocks of at least 8 bytes. Treat their bodies as distinct opaque payloads.
+- No field semantics, compiler acceptance, JEDEC success, or order-code conclusions are established.
+- Detailed report: tools/abel4_catalog/abel4pld-dev-shifted-alignment-2026-11-29.md.
+- Stop this narrow binary-differential branch unless a new independent reference appears. Next: reconcile unresolved target names against exact .DEV directory entries and BDS/selector records. QEMU/FreeDOS remains paused pending DOS622 environment details.
