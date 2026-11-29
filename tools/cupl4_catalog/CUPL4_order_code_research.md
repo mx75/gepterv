@@ -856,3 +856,18 @@ Sources:
 - AMD/MMI, *PAL Device Data Book*, 1988, Programmer Reference Guide lists PAL20RS10/8/4 as a shared-product-term family, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
 - Datasheet Archive PAL20RS4 results identify 'PAL20RS4MJS/883B' as CDIP24; PAL20RS10 results list 'PAL20RS10MJS/883B', [PAL20RS4](https://www.datasheetarchive.com/?q=pal20rs4), [PAL20RS10](https://www.datasheetarchive.com/?q=pal20rs10).
 - CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL16RSP4 exact-name and architecture screen — unresolved (2026-11-29)
+
+CUPL4 target metadata: 'p16rsp4' = 20 pins / 64 Pterms / 2176 fuses / library revision 01. The mnemonic must not be silently normalized to PAL16RP4 or PAL16RP4A.
+
+A fresh exact-name search for 'PAL16RSP4' and 'P16RSP4' with manufacturer, datasheet, JEDEC and ordering terms did not locate a manufacturer device sheet, valid-combination table, package drawing, or fuse map. The strongest nearby primary-source evidence is MMI's 1985 *LSI Databook*, which lists PAL16RP4A as a 20-pin registered AND-OR array with programmable polarity and package options N, J, L and NL. That is a distinct printed device name ('RP4A'), not 'RSP4'; the databook's architecture description alone does not establish that CUPL4's 'p16rsp4' is the same silicon. Separately, the CUPL Programmer's Reference Guide uses 'PAL16RP4' in an example target-device list, again without an RSP4 spelling or a fuse-map equivalence. The standard PAL16RP4 family also appears in MMI/AMD documentation, but its identity cannot be promoted to the CUPL4 RSP mnemonic without a direct compiler cross-reference or matching fuse geometry.
+
+**Catalogue action:** no CSV change. Keep 'p16rsp4' unresolved. Do not copy PAL16RP4/PAL16RP4A ordering codes or construct an 'RSP4' order number by analogy.
+
+Sources:
+- MMI, *LSI Databook*, 1985, PAL I/O/function/performance chart lists PAL16RP4A and its 20-pin package options, [reproduced scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- Logical Devices, *CUPL Programmer's Reference Guide*, example target list names PAL16RP4 (not PAL16RSP4), [reference scan](https://www.scribd.com/document/432728307/CUPL-Reference-pdf).
+- AMD/MMI, *PAL Device Data Book*, 1990, PAL16RP4 family/order-code context, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/_dataBooks/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
