@@ -109,3 +109,6 @@ TI TIBPAL20SP8 follow-up: the 28-pin 'p20sp8lcc' target is now coded with 'TIBPA
 CUPL4 'p16sp8' follow-up: a secondary historical architecture table identifies 16SP8 as a 1986 product-term-steering architecture (10 inputs, 8 outputs, 6 I/Os), but no manufacturer-specific device sheet, package/order table or fuse map was found. National's 1986 20-pin PAL guide does not list 16SP8 as one of its own devices. No mapping or order code is assigned; 'p16sp8' remains unresolved. See 'CUPL4_order_code_research.md'.
 
 CUPL4 'p20rsp4' follow-up: AMD's 1988 databook documents AmPAL20XRP4 as a 24-pin XOR/polarity architecture, distinct from its PAL20RS4 shared-product-term family. The XRP spelling is not the CUPL RSP mnemonic, and no fuse-map or CUPL mapping was found. No order codes assigned; target remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+CUPL4 'pc508' exact-name screening found no manufacturer datasheet, compiler cross-reference, programmer record, package drawing or ordering table. Search results were unrelated/ambiguous (including MPC508 analog multiplexers); no mapping is assigned and 'pc508' remains unresolved. See 'CUPL4_order_code_research.md'.
