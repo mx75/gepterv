@@ -161,3 +161,8 @@ ABEL-6 Version 6.2 lists RA5P16 and RA6P16 as supported device types, but no man
 
 
 - **`p22rx8lcc` remains unresolved:** AMD/MMI's 1988 handbook places PAL22RX8 in its 24-pin registered PAL group and does not establish a 28-lead PLCC order code or matching fuse map for the 28-pin CUPL4 target. Do not transfer a 24-pin PAL22RX8A code. See `CUPL4_order_code_research.md`.
+
+
+### F30K12 re-screen (2026-11-29)
+
+The exact `F30K12` identifier is corroborated in ABEL-6 6.2's January 1996 Standard PLD Device Kit and in an ABEL supported-device appendix, but no manufacturer identity, physical package, device-specific datasheet, order-code table or matching JEDEC fuse map was found. The 28-pin / 72-Pterm / 7424-fuse CUPL4 metadata does not justify an architecture or vendor assignment. No CSV change; `f30k12` remains unresolved. See `CUPL4_order_code_research.md`.
