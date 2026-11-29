@@ -1,0 +1,14 @@
+MODULE rtexact
+
+TITLE 'ABEL4 runtime target lookup control - literal exact target';
+
+rtexact DEVICE 'p22v10';
+
+a PIN 2;
+b PIN 3;
+y PIN 23;
+
+EQUATIONS
+y = a & b;
+
+END
