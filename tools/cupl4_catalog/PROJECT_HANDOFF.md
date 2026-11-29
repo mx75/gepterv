@@ -235,3 +235,8 @@ MMI 1985 databook and 1986 device-sheet indexes establish real 20-pin PAL16RP6A/
 ### PAL20RS near-family screen — CUPL4 RSP targets remain unresolved (2026-11-29)
 
 AMD/MMI 1988 documents PAL20RS10/8/4 (registered product-term steering), but no PAL20RS6; it separately lists AmPAL20XRP and AmPAL20RP families. CUPL4 'p20rsp8' is 24/64/2696, unlike the distinct 'p20rs8lcc' target (28/80/3338/rev21), already coded as PAL20RS8CNL. Therefore that code is not transferable to 'p20rsp8' or 'p20rsp8lcc'. No exact PAL20RSP6/RSP8 compiler mapping, manufacturer order table or matching fuse map was found. No CSV change; keep 'p20rsp6', 'p20rsp6lcc', 'p20rsp8' and 'p20rsp8lcc' unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### F529 follow-up screening — remains unresolved (2026-11-29)
+
+Xilinx's 1996 ABEL guide lists F529 (implied clock pin 19, OE pin 1), and the January 1996 ABEL-6 Standard PLD Device Kit also includes it. These establish tool-level device support, not manufacturer identity or a physical orderable part. Fresh exact-name searches found no manufacturer datasheet, ordering table or matching fuse map. No CSV change; keep 'f529' unresolved. See 'CUPL4_order_code_research.md'.
