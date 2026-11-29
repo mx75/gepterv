@@ -543,3 +543,16 @@ Sources:
 - STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf) (programmer/package corroboration only).
 - Altera corporate profile, *IC Start-Ups 1987*, [archival scan](https://device.report/m/29bc1d6aeed7123f436bb7b24879b3a27afe973aa21c96a47026216e43b8cb6a.pdf) (historical product evidence only).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+## F30K12 — ABEL target corroboration; physical identity and order code unresolved (2026-11-29)
+
+The CUPL4 unresolved target `f30k12` is listed in `0DEV.LST` as 28 pins / 72 Pterms / 7424 fuses / library revision 02. A separately published copy of the Data I/O ABEL-6 Version 6.2 device-support list (dated January 1996) includes the exact mnemonic `F30K12` in the Standard PLD Device Kit. This confirms that the exact target string was also recognized by the ABEL toolchain, independently of CUPL4.
+
+This is a tool-support cross-reference only. The located ABEL list does not name a silicon manufacturer, identify a physical base part, give pinout/fuse geometry, or provide an orderable part number. Exact-string web searches did not locate a manufacturer device datasheet, ordering table, or primary package drawing for F30K12. The ABEL support-list appearance therefore cannot be used to infer a manufacturer or to establish that a specific 28-pin commercial device is equivalent to CUPL4's 28-pin / 72-Pterm / 7424-fuse record.
+
+**Catalogue decision:** no CSV change. Keep `f30k12` unresolved. Do not treat the mnemonic's F-prefix or ABEL inclusion as a manufacturer identity, and do not assign an order code without a manufacturer source tying a physical part and package to the target.
+
+Sources:
+- Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996 (accessible reprint; exact `F30K12` entry in Standard PLD Device Kit), [document](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+- CUPL4 target inventory: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
