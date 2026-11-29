@@ -250,3 +250,8 @@ MMI's databook identifies PAL64R32 in 84-pin LCC ('L') and 88-pin PGA ('P') pack
 ### RA5P16 / RA6P16 exact-name screen — remains unresolved (2026-11-29)
 
 ABEL-6 6.2's January 1996 Standard PLD Device Kit includes both device types. Exact-name searches found no manufacturer datasheet, physical orderable part mapping, package/order table or fuse map. CUPL4 metadata is 24/32/512 for 'ra5p16' and 24/64/1024 for 'ra6p16'. No CSV change; both remain unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### F273 follow-up — unresolved
+
+A 1993 *Broadcast Engineering* article provides a contemporary F273 compiler example with JEDEC ('J') output suitable for an IC programmer, but no manufacturer/base-part identity or ordering table. It does not resolve the 2714-versus-2698 fuse discrepancy. No CSV change; 'f273' remains unresolved. Details in 'CUPL4_order_code_research.md'.
