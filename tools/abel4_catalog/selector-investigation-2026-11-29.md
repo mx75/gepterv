@@ -29,3 +29,15 @@ The selector database appears to be a DataFlex/VISTA-style proprietary binary da
 ## Concrete next step
 
 Reverse/identify the selector database format and recover records from `DEVICES/DEVSEL.D02`, `D03`, and `K01`, using the `DEVSEL.DBD` dictionary as the schema. In parallel, identify the encoding/container format of `ABEL4PLD.DEV`. Then compare decoded selector device names and part/manufacturer fields against the 264 `DEVICES.TXT` target mnemonics. Until that is possible, label GUI selectability as unresolved; do not infer it from `DEVICES.TXT` alone.
+
+
+## Correction from subsequent BDS-source investigation (2026-11-29)
+
+The earlier binary-size observations in this note were affected by a large-file fetch issue and must not be relied on:
+- `DEVICES/DEVSEL.D01` is 1,694,720 bytes in the Git tree; it is not an empty file. The file-fetch connector returned an empty payload for this large binary.
+- `DEVICES/DEVSEL.D02` is 87,040 bytes.
+- `DEVICES/DEVSEL.D03` is 5,120 bytes.
+- `DEVICES/DEVSEL.K01` is 1,040,384 bytes.
+- `ABEL4PLD.DEV` is 260,862 bytes.
+
+The readable original build inputs have now been found under `LIB4/BDS/`. See `bds-source-investigation-2026-11-29.md` for the stronger source-level evidence and next steps. The earlier conclusion that the VISTA database must first be reverse-engineered is superseded: parse the BDS sources first.
