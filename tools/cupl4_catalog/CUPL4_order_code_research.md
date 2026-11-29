@@ -772,3 +772,19 @@ Sources:
 - Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, January 1996 device support list: F529 in the Standard PLD Device Kit, [reproduced list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 - Exact-name F529 search index returned unrelated/ambiguous documents, [Datasheet Archive](https://www.datasheetarchive.com/?q=f529).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL64R32 package/order-code follow-up — CUPL4 'p64r32' remains unresolved (2026-11-29)
+
+CUPL4 lists 'p64r32' as 84 pins / 256 Pterms / 33316 fuses / library revision 16. The MMI *LSI Databook* PAL/HAL selection table identifies the physical PAL64R32 as an 84-pin device in package 'L' (leadless chip carrier) or an 88-pin device in package 'P' (pin-grid array). Its logic diagram separately labels the 84-pin LCC and 88-pin PGA packages and shows a 32K-fuse array. The PALASM 2 manual states that the PAL64R32 pinout is specified for the 84-pin package. These manufacturer/compiler records make the 84-pin LCC physical form a strong fit for the CUPL4 target.
+
+The MMI databook's generic ordering-code key defines 'C' as commercial temperature and 'L' as leadless chip carrier, and its example shows the field order after the device designation. Combining the PAL64R32 base designation, commercial temperature and LCC package suggests 'PAL64R32CL'. However, the device-specific PAL64R32 selection row prints only the base part number 'PAL64R32' and package options 'L,(P)'; no device-specific full ordering row explicitly prints 'PAL64R32CL'. The only separately observed exact suffix-bearing order code is 'PAL64R32CP', which is for the 88-pin PGA and therefore does not match the CUPL4 84-pin target. The Data I/O 1988 price list confirms programmer support for PAL64R32 in an 84-pin LCC programming pak, but is not a manufacturer order-code source.
+
+**Catalogue action:** no CSV change. Keep 'p64r32' unresolved. Record 'PAL64R32CL' as a plausible code-key construction only, not as a verified order code. Do not assign 'PAL64R32CP' to the 84-pin CUPL target; it denotes the 88-pin PGA package.
+
+Sources:
+- MMI, *LSI Databook*, PAL/HAL ordering-code key (printed p. 5-16), PAL64R32 selection row (p. 5-20), PAL64R32 electrical data (pp. 5-38–5-39), and 84-pin LCC / 88-pin PGA logic diagram (p. 5-79), [scanned databook pages](https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf).
+- MMI, *PALASM 2 Software*, July 1987, states PAL64R32 pinout is for the 84-pin package and lists Data I/O family pin code 2284, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, lists a dedicated MMI PAL64R32 84-pin LCC programming pak, [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
+- Datasheet Archive PAL64R32 result shows exact distributor-listed 'PAL64R32CP' as an 88-pin ceramic PGA, [search result](https://www.datasheetarchive.com/?q=pal64r32).
+- CUPL4 target metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
