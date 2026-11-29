@@ -188,3 +188,7 @@ The unresolved CUPL4 `ep1200` target (40 pins / 236 Pterms / 15146 fuses / revis
 ### F30K12 cross-tool screening (2026-11-29)
 
 CUPL4 `f30k12` is 28 pins / 72 Pterms / 7424 fuses / revision 02. The January 1996 Data I/O ABEL-6 Version 6.2 Standard PLD Device Kit list also includes exact mnemonic `F30K12`, confirming cross-tool target-name recognition. The accessible list does not identify a silicon manufacturer or order code, and no manufacturer datasheet/order table was located in this bounded pass. No catalogue code was added; `f30k12` remains unresolved. See `CUPL4_order_code_research.md`.
+
+### F501/F502 Signetics PML cross-check (2026-11-29)
+
+A CUPL reference guide names F501 and F502 as the only devices supporting the `.CA` complementary-array-node extension. Signetics' 1987 PLD manual documents PLHS501/PLHS502 PML devices, while the 1991 Data I/O wall chart lists PLHS502 as a 68-pin PLCC with device file F502 and PLHS501 as a 52-pin PLCC with device file PML501. The latter distinction matters: the Data I/O PLHS501 file name is not an exact F501 match, and its 72 internal NAND terms do not reconcile with CUPL4 F501's 112 Pterms / 15780 fuses. Do not assign the tempting PLHS501A order code to `f501` without stronger CUPL target mapping and fuse evidence. The 68-pin PLHS502 evidence corroborates the already-coded `f502lcc` / `PLHS502A-T` row. It does not resolve the 64-pin `f502` target; the 1987 PLHS502 preliminary sheet describes 52 pins. No CSV changes; `f501` and `f502` remain unresolved. See `CUPL4_order_code_research.md`.
