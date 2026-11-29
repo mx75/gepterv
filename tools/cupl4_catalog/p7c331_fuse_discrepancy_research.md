@@ -55,3 +55,25 @@ The manufacturer document also does not provide a JEDEC `QF` value; a text searc
 **Updated conclusion:** keep both library values as recorded and keep the compatibility question open. Do not normalize either fuse count or claim that the one-count difference is explained by the security bit without a complete fuse map or explicit manufacturer programming specification.
 
 Additional source: Cypress Semiconductor, *Programmable Logic Data Book*, 1996, CY7C331 datasheet, printed page 2-69, especially the Features list and 192 × 62 array diagram, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1996_Cypress_Programmable_Logic_Data_Book.pdf).
+
+
+## Additional manufacturer-source review — Cypress 1994/1995 data book (2026-11-29)
+
+A later primary Cypress source was inspected: *1994/1995 Programmable Logic Data Book*, document 38-00066-D, CY7C331 section, printed pages 2-112 through 2-125. It confirms the family identity and provides a device-specific ordering table.
+
+Manufacturer-confirmed facts:
+- CY7C331 is an asynchronous registered EPLD with twelve I/O macrocells and a security bit.
+- The datasheet states **192 product terms** and a 28-pin slim-line DIP, also available in 28-pin PLCC.
+- Its I/O/macrocell arrangement, pin descriptions, and 28-pin package are consistent with the previously identified likely CY7C331 family.
+- The ordering table lists exact commercial codes `CY7C331-20HC`, `CY7C331-20JC`, `CY7C331-20PC`, `CY7C331-20WC`, and `CY7C331-25HC`, `-25JC`, `-25PC`, `-25WC`; it also lists military -25/-30/-40 variants with package suffixes. The table identifies `J64` as 28-lead plastic PLCC, `H64` as windowed leaded chip carrier, `L64` as square leadless chip carrier, and other package classes.
+
+This source does **not** close the CUPL discrepancy:
+- CUPL4 `p7c331` is 28 pins / 216 Pterms / 11934 fuses / library rev04.
+- CUPL3.2 `p7c331` is 28 pins / 216 Pterms / 11935 fuses / library rev03.
+- Cypress specifies 192 physical product terms, not CUPL's 216 library Pterms. The two counts must not be treated as identical fields.
+- The 1994 data book confirms the existence of a security bit, but does not publish an explicit JEDEC QF count or a complete fuse-coordinate map that locates the security bit relative to the 11934/11935 compiler totals. Therefore the one-fuse delta cannot responsibly be attributed to the security bit.
+- The CY7C331 ordering codes are valid manufacturer order codes for the device family, but the CUPL4 mnemonic-to-device mapping remains unproven at the required fuse-map level. They are retained here as candidates only and are **not** added to the catalogue.
+
+**Decision:** no CSV changes. Keep `p7c331` unresolved until an exact manufacturer JEDEC/QF specification, a complete programming map, or validated JEDEC output from each compiler revision is available.
+
+Primary source: Cypress Semiconductor, *1994/1995 Programmable Logic Data Book*, document 38-00066-D, CY7C331 device description, architecture, logic diagrams and Ordering Information, printed pp. 2-112–2-125, [PDF](https://device.report/m/dc9f3bfae52a411e636281888fd89d421efc876ad8cbf993ac9aa2c69a8b51f7). In particular, the device description and security-bit statement are on p. 2-112; macrocell/product-term structure is on pp. 2-113–2-114; ordering codes and package classes are on p. 2-124.
