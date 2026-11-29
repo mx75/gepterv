@@ -38,7 +38,7 @@ Compared against the complete, frozen CUPL 3.2 master (323 mnemonics):
 | Common mnemonics | 317 |
 | CUPL 4-only mnemonics | 23 |
 | CUPL 3.2-only mnemonics | 6 |
-| Common mnemonics with Pterms/fuse mismatch | 2 |
+| Common mnemonics with raw Pterms/fuse metadata difference | 2 (1 unresolved) |
 
 CUPL 4-only mnemonics:
 `g16v8a`, `g16v8as`, `p18g8`, `g20v8a`, `g20v8as`, `p16p4c`, `p16p8c`, `pc224`, `xl78c800`, `p1016c4`, `p1016pe8`, `p1020rp4`, `f48n22`, `g16z8lcc`, `g16z8malcc`, `g16z8mslcc`, `g16z8slcc`, `g20v8alcc`, `g20v8aslcc`, `g22v10lcc`, `p16p4clcc`, `p16p8clcc`, `pc224lcc`.
@@ -49,7 +49,7 @@ Common metadata differences:
 - `f273`: CUPL 4 = 42 Pterms / 2714 fuses; CUPL 3.2 = 42 / 2698.
 - `p7c331`: CUPL 4 = 216 / 11934; CUPL 3.2 = 216 / 11935.
 
-Do not infer compatibility from a shared mnemonic or equal aggregate fuse count. The two metadata mismatches remain unresolved and must be investigated independently.
+Do not infer compatibility from a shared mnemonic or equal aggregate fuse count. The `f273` mismatch remains unresolved. The `p7c331` one-fuse difference is resolved as a documented CUPL4 rev04 correction, not as a device-identity mismatch.
 
 ## Operating rules
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **311 mnemonic rows** with order-code lists; the remaining **29 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Most architecture fields remain `unclassified`; `ra5p16` and `ra6p16` are classified as `bipolar-prom` from the CUPL Programmer's Reference Guide. Their exact physical manufacturers and order codes remain unresolved. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **311 mnemonic rows** with order-code lists; the remaining **29 targets** have blank order-code fields. This includes 274 lists inherited from the previously audited CUPL 3.2 catalogue: 273 passed the strict exact-metadata gate, and `p7c331` is the single documented exception because CUPL4 release notes explicitly identify rev04 as a fuse-count correction. Most architecture fields remain `unclassified`; `ra5p16` and `ra6p16` are classified as `bipolar-prom` from the CUPL Programmer's Reference Guide. Their exact physical manufacturers and order codes remain unresolved. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -378,3 +378,20 @@ The 1991 Data I/O Wall Chart lists EXEL 78C800 as ERASIC in 24-pin DIP and 28-pi
 ### p7c331 fuse-count revision correction and order-code inheritance (2026-11-29)
 
 CUPL4 4.0a's own release notes explicitly say `p7c331 rev 04` “Corrected total number of fuses.” The source lists show CUPL3.2 rev03 at 28 pins / 216 Pterms / 11935 fuses and CUPL4 rev04 at 28 / 216 / 11934. The release-note statement resolves the one-fuse mismatch as a library correction. Therefore the exact, previously audited 26-code CUPL32 `p7c331` list is now inherited verbatim; no suffixes or new part numbers were inferred. Architecture is set to `epld` from the exact CUPL32 mnemonic classification. CUPL4's corrected 11934 fuse metadata and rev04 remain unchanged. The separate `f273` fuse mismatch remains unresolved. Current result: **311 coded / 29 unresolved**. Details: [CUPL4_order_code_research.md](CUPL4_order_code_research.md) and [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
+
+
+### CUPL4 binary device-library cross-check (2026-11-29)
+
+The six binary `PLD*.DL` libraries and `PROMS.DL` were inspected in addition to the authoritative `0DEV.LST`. Their embedded device records contain the exact mnemonic strings for **all 29 currently unresolved targets**. The target names are distributed as follows (a mnemonic can occur in more than one library):
+
+| Binary library | Unresolved mnemonics found |
+|---|---|
+| `PLD20.DL` | `f529`, `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8` |
+| `PLD24.DL` | `f273`, `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `xl78c800` |
+| `PLD28.DL` | `f30k12`, `p1020rp4`, `pc508` |
+| `PLD28SMT.DL` | `p1016rd4lcc`, `p1020p8lcc`, `p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`, `p22rx8lcc`, `p20rs10mlcc`, `p20rs4mlcc`, `p20rs8mlcc` |
+| `PLD40.DL` | `f501`, `f502`, `ep1200`, `p64r32` |
+| `PLD44SMT.DL` | `f502`, `p64r32` |
+| `PROMS.DL` | `ra5p16`, `ra6p16` |
+
+This is a first-party compiler-library cross-check that these unresolved mnemonic records are present in CUPL4's package-grouped binary libraries; it is not an independent physical-part identification. The records contain opaque binary fields and mnemonic strings, not manufacturer order codes or readable JEDEC fuse maps. The binary-library names are not used to override `0DEV.LST` pin counts or to infer package/order-code suffixes. No catalogue CSV changed, and all 29 targets remain unresolved for order-code purposes.

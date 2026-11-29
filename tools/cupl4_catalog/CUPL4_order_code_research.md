@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-11-29  
 **Scope:** first manufacturer-datasheet-backed order-code assignments among the CUPL4-only target set.  
-**Current outcome:** 310 mnemonic rows have order-code lists (37 directly evidenced in CUPL4 research plus 273 inherited from the audited CUPL32 catalogue); 30 remain unresolved. Research records below retain their original per-round outcomes.
+**Current outcome:** 311 mnemonic rows have order-code lists (37 directly evidenced in CUPL4 research plus 274 inherited from the audited CUPL32 catalogue); 29 remain unresolved. Of the 274 inherited rows, 273 passed the strict exact-metadata gate and `p7c331` is the documented CUPL4 rev04 fuse-correction exception. Research records below retain their original per-round outcomes.
 
 ## Intel 85C224 — CUPL4 targets `pc224` and `pc224lcc`
 
@@ -1252,3 +1252,22 @@ The CUPL32 canonical master contains the already audited EPLD order-code list fo
 **Updated catalogue count:** 311 coded / 29 unresolved (340 total). The initial transfer report of 273 inherited rows and the earlier 310/30 status remain historical snapshots; this update adds one justified inherited row.
 
 Sources: CUPL4 release notes and device inventory in this repository; CUPL32 canonical master and source inventory in this repository. The historical CY7C331 device-specific ordering evidence is retained in the CUPL32 catalogue research record and is reused verbatim, not re-asserted as a new CUPL4 manufacturer discovery.
+
+
+## CUPL4 binary device-library cross-check of unresolved mnemonics (2026-11-29)
+
+The binary compiler libraries were inspected directly rather than relying only on their file names or the text target listing. Each library begins with a Logical Devices library header/copyright string and contains repeated opaque binary records with embedded device mnemonic strings. Matching those strings against the current `CUPL4_devices_without_order_codes.csv` shows that **all 29 unresolved mnemonics occur in at least one CUPL4 binary device library**:
+
+| Library | Exact unresolved mnemonic strings |
+|---|---|
+| `PLD20.DL` | `f529`, `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8` |
+| `PLD24.DL` | `f273`, `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `xl78c800` |
+| `PLD28.DL` | `f30k12`, `p1020rp4`, `pc508` |
+| `PLD28SMT.DL` | `p1016rd4lcc`, `p1020p8lcc`, `p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`, `p22rx8lcc`, `p20rs10mlcc`, `p20rs4mlcc`, `p20rs8mlcc` |
+| `PLD40.DL` | `f501`, `f502`, `ep1200`, `p64r32` |
+| `PLD44SMT.DL` | `f502`, `p64r32` |
+| `PROMS.DL` | `ra5p16`, `ra6p16` |
+
+A mnemonic may occur in multiple files, so the table is a file-membership cross-check, not a unique device count per library. The binary records' surrounding bytes are opaque in this inspection; no manufacturer order strings, package suffixes, complete fuse coordinates or JEDEC QF maps were extracted. The library filenames are not treated as package proof, and no data from them overrides the physical pin/Pterms/fuse/revision fields in `0DEV.LST`.
+
+**Catalogue decision:** no CSV change. This first-party compiler-library check corroborates that the 29 unresolved mnemonic records are embedded in CUPL4's own device libraries, but it does not identify the physical manufacturer part or close any order-code gap. Keep all 29 unresolved. The current count remains **311 coded / 29 unresolved / 340 total**.

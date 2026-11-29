@@ -35,7 +35,7 @@ Schema:
 - 317 mnemonics also occur in the frozen CUPL 3.2 master.
 - 23 mnemonics are CUPL 4-only relative to CUPL 3.2.
 - 6 CUPL 3.2 mnemonics are absent from the CUPL 4 list.
-- Two common mnemonics have Pterms/fuse metadata differences: `f273` (42 / 2714 vs 42 / 2698) and `p7c331` (216 / 11934 vs 216 / 11935).
+- Two common mnemonics have raw Pterms/fuse metadata differences: `f273` (42 / 2714 vs 42 / 2698) and `p7c331` (216 / 11934 vs 216 / 11935). The `p7c331` delta is explicitly documented in CUPL4 release notes as a rev04 fuse-count correction; `f273` remains the only unresolved mismatch.
 
 These are inventory comparisons, not claims of JEDEC-map compatibility. Equal Pterms/fuse totals do not prove equal fuse coordinates or programming algorithms. Different totals must remain explicitly unresolved.
 
@@ -63,7 +63,7 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 
 ## Current evidence count
 
-As of 2026-11-29, **311 of 340** CUPL4 mnemonic rows have order-code lists and **29 remain unresolved**. The total comprises 37 rows researched directly in this CUPL4 project and 274 rows whose previously audited CUPL32 order-code lists were inherited. The p7c331 inheritance is a documented exception to exact fuse-count equality because CUPL4's own release notes explicitly say revision 04 corrected its fuse total; mnemonic, Pterms and physical pin count are unchanged. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
+As of 2026-11-29, **311 of 340** CUPL4 mnemonic rows have order-code lists and **29 remain unresolved**. The total comprises 37 rows researched directly in this CUPL4 project and 274 rows whose previously audited CUPL32 order-code lists were inherited. The p7c331 inheritance is a documented exception to exact fuse-count equality because CUPL4's own release notes explicitly say revision 04 corrected its fuse total; mnemonic, Pterms and physical pin count are unchanged. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The `f273` fuse-count mismatch and some CUPL4-only target order codes remain unresolved; the `p7c331` difference is resolved by the documented CUPL4 rev04 correction. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
 
 
 ### Latest unresolved-target screening (2026-11-29)
@@ -210,3 +210,8 @@ CUPL4 release notes explicitly map Exel XL78C800 to `xl78c800`; Data I/O's 1991 
 ### p7c331 revision-04 correction resolves one-fuse discrepancy
 
 CUPL4's original 4.0a release notes explicitly say `p7c331 rev 04` “Corrected total number of fuses.” CUPL3.2 lists rev03, 28 pins / 216 Pterms / 11935 fuses; CUPL4 lists rev04, 28 / 216 / 11934. This establishes the one-fuse difference as a compiler-library correction. The 26 already audited CUPL32 CY7C331 order codes have therefore been copied verbatim to CUPL4, and the target architecture is classified `epld`. CUPL4's own 11934/rev04 metadata is preserved. No new code was extrapolated. The unrelated `f273` fuse discrepancy remains unresolved. Catalogue status: **311 coded / 29 unresolved**. See the detailed research and handoff notes.
+
+
+### CUPL4 binary device-library cross-check (2026-11-29)
+
+The embedded mnemonic records in CUPL4's `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD28SMT.DL`, `PLD40.DL`, `PLD44SMT.DL` and `PROMS.DL` were checked against the unresolved CSV. All **29 of 29** unresolved target mnemonics occur in at least one of these first-party binary device libraries. This corroborates compiler-library presence only; the binary records do not expose manufacturer order codes or a readable JEDEC fuse map. It does not change the authoritative 0DEV.LST inventory or establish physical part equivalence. No CSV change; 311 coded / 29 unresolved remains unchanged. Details and per-library mnemonic list: `PROJECT_HANDOFF.md` and `CUPL4_order_code_research.md`.
