@@ -455,3 +455,41 @@ A later STAG Quasar Plus 1044/1084 programmer compatibility list (Q2 2001, revis
 **Catalogue decision:** no order code added. Keep `p1016rd4lcc` unresolved. Do not copy `PAL10016RD4` from the 24-pin CUPL3.2 row, and do not synthesize a PLCC suffix from generic National package conventions. A device-specific National ordering table or primary order-code record explicitly pairing the RD4 family with a 28-lead PLCC is still required.
 
 Sources: National Semiconductor, *Programmable Logic Design Guide*, May 1986, document 320100 Rev. 1, ECL registered PAL selection table, [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf); STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, p. 46, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf); secondary component record for `PAL1016RD4WC/B+`, [Vyrian](https://www.vyrian.com/p/national-semiconductor/pal1016rd4wc-b/100127160) (24-terminal flatpack only; excluded from assignment).
+
+
+## F529 and RSP/SP target screening — exact-name evidence boundary (2026-11-29)
+
+This pass screened the unresolved CUPL4 group `f529`, `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, and `p20sp8` against historical tool-vendor and manufacturer material. No new order codes were established.
+
+### F529
+
+CUPL4 `0DEV.LST` identifies `f529` as a 20-pin target with 8 Pterms and 128 fuses (library revision 01). Xilinx's 1996 *ABEL User Guide*, Appendix C, includes the exact device type `F529` in its supported-device table and specifies implied clock pin 19 and output-enable pin 1, with buffer/invert output attributes. This is independent confirmation that F529 was a recognized PLD tool target with a defined pin-function model. It does **not** identify a silicon manufacturer, a physical orderable base part, a package/speed suffix, or an exact JEDEC fuse map. The guide's role is ABEL language/device semantics, not manufacturer ordering evidence.
+
+The 1996 guide also lists other target names such as `P16RP4`, `P16RP6`, `P16RP8`, and `P20RS4`; these are not identical strings to CUPL4's `p16rsp4/6/8` or `p20rsp4/6/8`. No alias relationship is asserted. Likewise, the standard AMD `PAL16RP4` family documented in the 1990 AMD PAL databook has a different published fuse geometry from CUPL4's `p16rsp4` (CUPL4: 20 pins / 64 Pterms / 2176 fuses; AMD PAL16RP4: 20 pins / 64 Pterms / 2056 fuses). It is not a valid substitute.
+
+### RSP/SP group
+
+The unresolved CUPL4 entries are:
+
+| CUPL4 mnemonic | Pins | Pterms | Fuses | Revision |
+|---|---:|---:|---:|---:|
+| `p16rsp4` | 20 | 64 | 2176 | 01 |
+| `p16rsp6` | 20 | 64 | 2180 | 01 |
+| `p16rsp8` | 20 | 64 | 2184 | 01 |
+| `p16sp8` | 20 | 64 | 2168 | 01 |
+| `p20rsp4` | 24 | 64 | 2688 | 01 |
+| `p20rsp6` | 24 | 64 | 2692 | 01 |
+| `p20rsp8` | 24 | 64 | 2696 | 01 |
+| `p20sp8` | 24 | 64 | 2680 | 01 |
+
+Exact-string searches for the RSP mnemonic forms did not locate a manufacturer device sheet or complete ordering table. Xilinx's ABEL list contains superficially similar but non-identical types (`P16RPx`, `P20RSx`); the names alone do not authorize mapping. TI's 1987 *TIBPAL20SP8* preliminary datasheet does establish a real 20-input product-term-sharing device with 56 shared logic terms plus 8 enable terms, and provides 24-pin and 28-pin package drawings. However, the CUPL4 `p20sp8` record is 24 pins / 64 Pterms / 2680 fuses; the datasheet is marked PRODUCT PREVIEW and the inspected material does not supply a fuse total or explicit CUPL4 mapping. Treat it as a plausible lead only, not a confirmed match. Do not assign the TI codes or expand it to the distinct `p20rsp*` records.
+
+AMD's 1990 PAL databook documents ordinary `PAL16RP4/6/8` valid combinations and the generic order-code structure, but its `PAL16RP4` fuse geometry (2056) does not match the CUPL4 `p16rsp4` 2176-fuse record. Similarly, no evidence found ties the CUPL4 `p16sp8` or `p20rsp*` names to the TI device or to a particular manufacturer family.
+
+**Catalogue decision:** no CSV changes. Keep `f529` and all eight RSP/SP rows unresolved. Further progress requires a CUPL4 release-note mapping, original manufacturer device sheet with matching pin/fuse map, or exact order-code table tied to the compiler target. Do not infer identity from abbreviated mnemonic similarity or aggregate Pterm count.
+
+Primary/tool-vendor sources:
+- Xilinx, *ABEL User Guide*, document 0401317-01 (1996), Appendix C, Table C-1, printed pp. C-1 to C-7, [text-accessible copy](https://studylib.net/doc/8290409/xilinx-abel-user-guide).
+- AMD, *PAL Device Data Book: Bipolar and CMOS* (1990), PAL16RP4 ordering information and valid combinations, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
+- Texas Instruments, *TIBPAL20SP8-30M, TIBPAL20SP8-20C*, document D3088 (December 1987), PRODUCT PREVIEW, [1988 TI Programmable Logic Data Book scan](https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf).
+- CUPL4 target geometries: bundled [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
