@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** 309 of 340 physical target mnemonics have order-code lists; 31 remain unresolved  
+**Status:** 310 of 340 physical target mnemonics have order-code lists; 30 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 
 ## Current evidence count
 
-As of 2026-11-29, **309 of 340** CUPL4 mnemonic rows have order-code lists and **31 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
+As of 2026-11-29, **310 of 340** CUPL4 mnemonic rows have order-code lists and **30 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
 
 
 ### Latest unresolved-target screening (2026-11-29)
@@ -77,7 +77,7 @@ The 28-pin p22rx8lcc row remains unresolved: AMD/MMI's 1988 handbook documents P
 
 ### PALCE29MA16 PLCC target resolved (2026-11-29)
 
-CUPL4 p29ma16lcc now includes the exact manufacturer-listed 28-pin PLCC order code PALCE29MA16H-25JC/4. The 24-pin p29ma16 code remains separate. The manufacturer fuse geometry matches 10460 cells; see CUPL4_order_code_research.md for the Pterm-count distinction and source details. Catalogue status: 309 coded / 31 unresolved.
+CUPL4 p29ma16lcc now includes the exact manufacturer-listed 28-pin PLCC order code PALCE29MA16H-25JC/4. The 24-pin p29ma16 code remains separate. The manufacturer fuse geometry matches 10460 cells; see CUPL4_order_code_research.md for the Pterm-count distinction and source details. Catalogue status: 310 coded / 30 unresolved.
 
 
 ### p7c331 fuse discrepancy remains open (2026-11-29)
