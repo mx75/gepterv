@@ -302,3 +302,18 @@ Validate the `ABEL4PLD.DEV` directory offset/length interpretation by extracting
 ### Next bounded task
 
 Perform differential analysis of same-family payloads, beginning with ISPGDS14/18/22 and P22V10/P22V10GC. Look for repeated byte sequences, length-dependent regions and stable structural boundaries. Do not assign semantics without repeatable evidence. Do not repeat the initial payload-header scan, restart VISTA DBD speculation, or begin order-code research.
+
+
+## 2026-11-29 — ISPGDS14/18/22 .DEV differential
+
+- Starting HEAD: d89b1818bb76ff21210a9deb548d680045c0cc2e.
+- Compared raw payload bytes at identical offsets for ISPGDS14 (480 B), ISPGDS18 (565 B), and ISPGDS22 (652 B).
+- Within the common 480-byte span, five maximal identical runs of 3+ bytes occur across all three: offsets/lengths 0/17, 19/17, 49/18, 69/92, and 162/69; total 213 positions are identical at the same offsets.
+- Payload lengths grow by +85 and +87 bytes. This is only correlation; no pin/term/fuse interpretation or per-pin record size is established.
+- The payloads contain dense binary data (123/125/128 distinct byte values; 4/4/5 zero bytes). Printable fragments do not identify reliable field names.
+- Detailed report: tools/abel4_catalog/abel4pld-dev-ispgds-differential-2026-11-29.md.
+- No compiler/runtime or JEDEC claims. QEMU/FreeDOS remains paused pending DOS622 environment details.
+
+### Next bounded task
+
+Use shifted sequence alignment and inspect differing intervals after the long shared regions, looking for repeated internal blocks/constant strides. Do not infer field semantics from length deltas alone. If this yields no stable structure, stop this reverse-engineering branch and return to other static ABEL4 evidence.
