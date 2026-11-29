@@ -325,3 +325,12 @@ Primary sources:
 - Altera, *Altera, the Logical Alternative* / 1990 Data Book: EP300-Series datasheet states the series includes EP330 and EP320 and that they are JEDEC-file-compatible, [Bitsavers PDF](https://bitsavers.org/components/altera/_dataBooks/1990_Altera_Data_Book.pdf).
 - Computer History Museum, *IC Start-ups 1987*, Altera profile: original EP300 introduced in 1984, [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf).
 - CUPL4 target geometry: bundled `apps_extracted/CUPL4/0DEV.LST` (`ep320` 20/72/2916; `ep300` 20/74/2720).
+
+
+### EP300 original-device identity — follow-up boundary (2026-11-29)
+
+The historical Altera EP300 name is confirmed independently as an original 1984 EPLD product: the Computer History Museum's 1986 Altera profile lists EP300, EP310 and EP320 as separate product names and describes EP300 as a 300-gate EPLD. This does not establish that CUPL4's `ep300` device-library record is the same implementation or a later alias. In particular, the CUPL4 record is 20 pins / 74 Pterms / 2720 fuses, whereas the documented later EP300-Series datasheet describes EP320 and EP330 and explicitly identifies those as the series members; it is not an EP300 ordering table.
+
+The 1988 Altera databook's selector and EP320 datasheet do establish `EP320D` and `EP320P`, but do not supply a matching EP300 order-code row. The 1986 profile is historical product evidence, not ordering evidence. Therefore the exact physical ordering codes for CUPL4 `ep300` remain unproven. No catalogue change; keep the target unresolved and do not infer package suffixes or inherit EP320 codes.
+
+Source: Computer History Museum, *IC Start-ups 1987*, Altera profile, p. 72, [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf).
