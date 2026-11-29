@@ -239,3 +239,21 @@ The ordering key defines J as PLCC. These 28-lead PLCC order codes map to the fo
 **Catalogue additions:** each of `g16z8lcc`, `g16z8slcc`, `g16z8malcc`, and `g16z8mslcc` now lists the two exact manufacturer PLCC order codes `ispGAL16Z8-20LJ` and `ispGAL16Z8-25LJ`. No temperature-grade or unlisted variants were inferred.
 
 Primary source: Lattice Semiconductor, *GAL Data Book*, 1991, ispGAL16Z8 device datasheet, especially fuse map, package configuration, compiler device-type table and commercial ordering information, printed pp. 2-121 to 2-123, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf). CUPL4 target pin/Pterms/fuse values are cross-checked against the bundled `apps_extracted/CUPL4/0DEV.LST`.
+
+
+## Cypress PLDC18G8 — CUPL4 target `p18g8` (investigated; order code unresolved)
+
+The CUPL4 release notes explicitly add the Cypress **PLDC18G8** device under mnemonic `p18g8`. The bundled CUPL4 `0DEV.LST` gives `p18g8` 20 pins, 72 Pterms, 2624 fuses, library revision 01. This establishes the CUPL4 target and its library geometry.
+
+The Cypress *BiCMOS/CMOS Data Book* (published March 1, 1990) independently identifies PLDC18G8 as a **20-pin CMOS generic PLD**, with selector-guide organization 18G8, speed characteristics 12/12/10 ns, and package codes D, L, P, Q, V, W. The selector says it became available in 4Q89. The same databook's package key identifies those package classes (including CERDIP, leadless/windowed leadless carrier, plastic, SOIC/J-lead SOIC and windowed CERDIP). Its general ordering section explains the suffix positions (low-power/revision, speed, package, temperature and processing) and package-code meanings.
+
+The databook's table is a family/product selector, **not an exact PLDC18G8 ordering matrix**: it does not enumerate the actual speed/package/temperature combinations or complete order strings for this part. The accessible manufacturer book text also does not provide a PLDC18G8-specific ordering table. Secondary component listings expose examples such as `PLDC18G8-15JC`, `PLDC18G8-15PC`, and `PLDC18G8-15WC`, but these are not accepted as manufacturer-primary evidence. Nor should the suffix pattern be used to manufacture a complete list of codes from generic suffix definitions.
+
+The 1990 databook further documents Cypress's QuickPro PLD programming system and PLD ToolKit, and states that the ToolKit generates JEDEC files. This is general family/tool support context, not a per-device programmer compatibility table. The CUPL4 target's presence in `0DEV.LST` remains the direct evidence that CUPL4 itself knows the target.
+
+**Catalogue action:** none. `p18g8` remains unresolved with a blank `order_codes` field. Do not infer speed/package/grade combinations from the product selector or reseller listings.
+
+Primary sources:
+- Cypress Semiconductor, *BiCMOS/CMOS Data Book*, published March 1, 1990: PLDC18G8 selector row (20-pin 18G8, 12/12/10 ns, packages D/L/P/Q/V/W, 4Q89), general suffix-code key and package definitions, [manufacturer databook PDF](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf).
+- Bundled CUPL4 4.0a release notes (explicit PLDC18G8 → `p18g8` mapping) and [CUPL4 `0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST) (20 pins / 72 Pterms / 2624 fuses / revision 01).
+- Secondary listings were used only to identify possible examples for further research, not as evidence for catalogue additions: [Datasheet Archive PLDC18G8 search](https://www.datasheetarchive.com/?q=PLDC18G8).
