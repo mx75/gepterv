@@ -1440,11 +1440,6 @@ pp. 2-95–2-107](https://www.bitsavers.org/components/national/_dataBooks/1990_
 
 
 
-A later Altera portfolio cross-check adds a useful date boundary but does not resolve the programming map. The September 1991 Altera *Data Book* describes itself as covering the company's complete Classic, MAX, STG, SAM and Micro Channel EPLD product lines; its product index and contents list the then-current Classic devices (EP330, EP610-family, EP630, EP910-family, EP1810-family and EP1830), but do not list EP1200. A text search of the full book likewise returns no EP1200 entry. This is consistent with EP1200 being an earlier-generation device outside that 1991 catalogue, but the omission alone does not establish a formal end-of-life date or negate its earlier existence. The same 1991 book's generic EPLD programming-cycle description is not an EP1200-specific programming specification and cannot be used to assign its 15,146 CUPL fuse positions. The 42 positions beyond the two 64 × 118 arrays therefore remain unmapped; no ordering code is assigned.
-
-Source: [Altera, September 1991 *Data Book*, About this Data Book, product index and contents, printed pp. iii–viii](https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1991_Altera_Data_Book.pdf); CUPL 3.2 device library, 0.LST.
-
-
 #### PAL20RS8MLCC follow-up: primary-source package and architecture evidence
 
 A second pass against the complete 1988 AMD/MMI *PAL Device Data Book*
@@ -1835,6 +1830,11 @@ Sources: [Lattice/AMD PALCE29MA16H-25 datasheet, publication 08811G, pp. 2-349�
 Altera's August 1985 *Digital Design* article, “Erasable Programmable Logic Devices Simplify Logic Design,” is contemporary manufacturer-authored material describing the EP1200-class erasable programmable logic approach and its programmable logic array/register organization. Read alongside Altera patent US4609986A, it supports the broad architectural identification of the CUPL ep1200 target as an early Altera EPLD candidate. It does not publish a JEDEC QF15146 declaration or the complete fuse-coordinate assignment for the 15,146-position CUPL target. The patent-derived two 64-by-118 arrays account for 15,104 array cells; the remaining 42 positions are still not mapped to verified configuration bits. The application article does not close that gap, so no commercial ordering code is assigned.
 
 Sources: [Altera, “Erasable Programmable Logic Devices Simplify Logic Design,” *Digital Design*, August 1985, pp. 45–50](https://bitsavers.trailing-edge.com/magazines/Digital_Design/Digital_Design_V15_N08_198508.pdf); [Altera patent US4609986A](https://patents.google.com/patent/US4609986A/en); CUPL 3.2 device library, 0.LST.
+
+
+A later Altera portfolio cross-check adds a useful date boundary but does not resolve the programming map. The September 1991 Altera *Data Book* describes itself as covering the company's complete Classic, MAX, STG, SAM and Micro Channel EPLD product lines; its product index and contents list the then-current Classic devices (EP330, EP610-family, EP630, EP910-family, EP1810-family and EP1830), but do not list EP1200. A text search of the full book likewise returns no EP1200 entry. This is consistent with EP1200 being an earlier-generation device outside that 1991 catalogue, but the omission alone does not establish a formal end-of-life date or negate its earlier existence. The same 1991 book's generic EPLD programming-cycle description is not an EP1200-specific programming specification and cannot be used to assign its 15,146 CUPL fuse positions. The 42 positions beyond the two 64 × 118 arrays therefore remain unmapped; no ordering code is assigned.
+
+Source: [Altera, September 1991 *Data Book*, About this Data Book, product index and contents, printed pp. iii–viii](https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1991_Altera_Data_Book.pdf); CUPL 3.2 device library, 0.LST.
 
 
 #### PAL20RS8MLCC follow-up: military LCC suffix is documented generically, but not as a valid PAL20RS8 combination
