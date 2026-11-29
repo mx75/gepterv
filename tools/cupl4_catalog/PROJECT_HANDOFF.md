@@ -225,3 +225,8 @@ The 1988 AMD/MMI PAL Device Data Book lists 24-pin AmPAL20XRP4 devices (TTL, XOR
 ### CUPL4 'pc508' exact-name screening — unresolved (2026-11-29)
 
 Target metadata: 28 pins / 8 Pterms / 256 fuses / rev01. Exact-name searches across PLD, programmable-logic, datasheet, JEDEC and historical-device contexts found no manufacturer device sheet, compiler mapping, programmer personality, package drawing or ordering table. Search-index PC508 results were unrelated/ambiguous (notably TI MPC508 analog multiplexers). No CSV change; do not infer a device or order code from the mnemonic or geometry. Details in 'CUPL4_order_code_research.md'.
+
+
+### PAL16RP6/PAL16RP8 candidate check — CUPL4 'p16rsp6' and 'p16rsp8' remain unresolved (2026-11-29)
+
+MMI 1985 databook and 1986 device-sheet indexes establish real 20-pin PAL16RP6A/PAL16RP8A registered programmable-polarity devices; National's 20AP-series datasheet also lists the A variants. But these are near-name candidates, not an exact CUPL4 mnemonic mapping. MAME's JEDEC type table gives standard PAL16RP6/RP8 QP20/QF2056, while CUPL4 'p16rsp6' is 20/64/2180/rev01 and 'p16rsp8' is 20/64/2184/rev01 (differences +124/+128 fuses). No manufacturer QF/fuse map or CUPL cross-reference reconciles the gap. No codes transferred; both remain unresolved. See 'CUPL4_order_code_research.md'.
