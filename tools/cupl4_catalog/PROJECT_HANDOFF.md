@@ -26,7 +26,7 @@ The 0DEV.LST is the authoritative CUPL 4 target source. The generic `VIRTUAL` an
 - Order-code evidence: [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md)
 - Validator: [`validate_cupl4_catalog.py`](validate_cupl4_catalog.py)
 
-Schema: `arch,mnemonic,pins,pterms,fuses,library_rev,order_codes`. The master is authoritative; derived views must exactly partition it. The initial architecture field is deliberately `unclassified`; order-code fields are populated only where primary-source evidence is documented.
+Schema: `arch,mnemonic,pins,pterms,fuses,library_rev,order_codes`. The master is authoritative; derived views must exactly partition it. Architecture is `unclassified` unless a compiler reference directly identifies the family; the `ra5p16` and `ra6p16` rows are classified as `bipolar-prom` from CUPL's explicit RA-prefix definition. Order-code fields are populated only where physical part-number evidence is documented.
 
 ## Cross-environment comparison
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **310 mnemonic rows** with order-code lists; the remaining **30 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **310 mnemonic rows** with order-code lists; the remaining **30 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Most architecture fields remain `unclassified`; `ra5p16` and `ra6p16` are classified as `bipolar-prom` from the CUPL Programmer's Reference Guide. Their exact physical manufacturers and order codes remain unresolved. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -341,3 +341,8 @@ MMI's 1985 device selector and PAL64R32 logic diagram confirm the 84-pin LCC var
 ### CUPL4 p16sp8 follow-up (2026-11-29)
 
 A historical 2005 UNAM PLD comparison table lists a generic 16SP8 architecture (16 inputs, 8 outputs, product-term steering, 1986), but gives no manufacturer, package pinout, fuse map or orderable part number. The CUPL4 row is 20 pins / 64 Pterms / 2168 fuses; no primary source ties those figures to the generic 16SP8 reference. Searches of the 1982 and 1985 MMI databooks and AMD/MMI 1990 valid-combination tables did not identify a matching manufacturer product/order code. No CSV change; keep `p16sp8` unresolved. Do not construct a PAL16SP8 ordering string. See `CUPL4_order_code_research.md`.
+
+
+### RA5P16 / RA6P16 architecture clarification (2026-11-29)
+
+Logical Devices' *CUPL Programmer's Reference Guide* explicitly defines the `RA` mnemonic prefix as Bipolar PROM and explains that the numeric suffix gives the address-input count and data-output width. Thus `ra5p16` is a 32 × 16 (512-bit) bipolar PROM target and `ra6p16` is a 64 × 16 (1024-bit) bipolar PROM target. CUPL4 `0DEV.LST` agrees: 32/64 Pterms and 512/1024 fuses, respectively, with 24 pins for each. The `arch` field is now `bipolar-prom` for these two rows. This establishes architecture and array geometry only; no manufacturer, package pinout, exact physical part number, or order code was found. Both remain in the unresolved-order-code view; no order codes were added. Source: [CUPL Programmer's Reference Guide, section 2.1](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
