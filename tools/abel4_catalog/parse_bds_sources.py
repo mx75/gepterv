@@ -190,7 +190,7 @@ def main() -> None:
             "no_abel": "excluded from vendor device-name index, retained in source CSV",
         },
     }
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\\n", encoding="utf-8")
+    (OUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
     if len(vendor_rows) != EXPECTED_VENDOR_C2:
         raise SystemExit("BDS record-count validation failed")
