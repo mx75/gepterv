@@ -1181,3 +1181,20 @@ Sources:
 - AMD, *PAL10H20P8 Combinatorial ECL PAL Device*, device-specific sheet/order-code OCR (`PAL10H20P8 NS STD`, 32 product terms with term sharing), [archived scan index](https://www.datasheetarchive.com/?q=pal10h).
 - AMD-attributed exact part record `PAL10H20P8NSSTD`, listed as 28-pin plastic skinny DIP, [archived manufacturer record](https://www.datasheetarchive.com/datasheet/PAL10H20P8NSSTD/Advanced-Micro-Devices).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL22RX8 28-pin LCC target screen (2026-11-29)
+
+The CUPL4 unresolved target `p22rx8lcc` is 28 pins / 82 Pterms / 3616 fuses / library revision 05. The relevant historical device is PAL22RX8 / PAL22RX8A, but the available manufacturer and programming references do not establish the 28-lead LCC variant:
+
+- AMD/MMI's 1988 *PAL Device Handbook* explicitly lists PAL22RX8 as a **24-pin TTL registered-XOR PAL** (28.5 MHz, 210 mA) in its 24-pin device table. The Programmer Reference Guide lists PAL22RX8A in the 24-pin/MegaPAL device family. These are positive evidence for the 24-pin device family, not a 28-pin package.
+- PALASM 2 (July 1987) explicitly supports PAL22RX8 and gives it Data I/O programmer family pin code 2278. Its device support list and pin-code table do not identify a 28-pin LCC variant. This demonstrates historical programming-tool support for the base 24-pin PAL22RX8, not for the CUPL4 LCC row.
+- The 1988 AMD device handbook's registered-XOR entry is PAL22RX8A; the available ordering/programmer excerpts do not provide a valid manufacturer order-code row for a 28-lead PLCC/LCC package.
+- CUPL4's 28-pin / 82-Pterm / 3616-fuse metadata is not a manufacturer fuse-map match. No manufacturer QF=3616 statement, 28-lead package drawing, or exact LCC ordering table was found in this screen.
+
+**Catalogue decision:** no CSV change. Keep `p22rx8lcc` unresolved. Do not copy a 24-pin PAL22RX8/PAL22RX8A code into the 28-pin row, and do not synthesize an LCC suffix from the base family name. Reopen only if a manufacturer datasheet or valid-combination table explicitly ties a 28-lead LCC part to the matching CUPL4 fuse map.
+
+Sources:
+- AMD/MMI, *PAL Device Handbook*, 1988, 24-pin device selector and Programmer Reference Guide, [Bitsavers-hosted manufacturer handbook](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf).
+- MMI, *PALASM 2 Software*, July 1987, device support table, PAL22RX8 special syntax, and Data I/O family pin-code table, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
