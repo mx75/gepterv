@@ -43,6 +43,5 @@ jobs:
             freedos-archive.sha256
             freedos-archive-list.txt
             freedos-file-manifest.txt
-            FD14-LiveCD.zip
           if-no-files-found: error
           retention-days: 30
