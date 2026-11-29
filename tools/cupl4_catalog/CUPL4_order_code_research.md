@@ -757,3 +757,18 @@ Sources:
 - AMD/MMI, *PAL Device Data Book*, 1988, contents and programmer support index for PAL20RS10/8/4, [PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
 - MMI, *LSI Databook*, 1985, printed pp. 5-18 onward: PAL20RS8 24(28)-pin product-term-sharing family and N/J/W/(L)/(NL) packages, [reproduced scan/OCR](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); existing distinct 'p20rs8lcc' coded row is in [CUPL4_devices.csv](CUPL4_devices.csv).
+
+
+### F529 follow-up screening — CUPL4 'f529' remains unresolved (2026-11-29)
+
+CUPL4 lists 'f529' as 20 pins / 8 Pterms / 128 fuses / library revision 01. The Xilinx 1996 *ABEL User Guide* includes F529 in its supported-device table and gives implied clock pin 19 and implied output-enable pin 1. The ABEL-6 6.2 Standard PLD Device Kit list (January 1996) also includes F529. These records establish that F529 was a real programmable-logic device type supported by multiple development tools, but neither source identifies a manufacturer, a physical base part number, a package/order suffix, or a manufacturer JEDEC fuse map.
+
+A fresh exact-name screen for 'F529' in PLD/programmable-logic, PAL, JEDEC and programmer contexts produced no relevant manufacturer datasheet or ordering table. Datasheet-archive exact-name results were unrelated or ambiguous. A separate exact search for 'PAL16RSP4' did not return a credible manufacturer device record, so it provides no basis to revisit the earlier near-name PAL16RP4 candidate for CUPL4 'p16rsp4'.
+
+**Catalogue action:** no CSV change. Keep 'f529' unresolved. Do not treat ABEL/Xilinx device-type support as proof of silicon identity or use the 20/8/128 geometry to infer an order code.
+
+Sources:
+- Xilinx, *ABEL User Guide*, 1996, Appendix C, supported device types: F529, implied clock pin 19 and implied OE pin 1, [reproduced manual](https://manualzilla.com/doc/6865783/xilinx-abel-user-guide).
+- Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, January 1996 device support list: F529 in the Standard PLD Device Kit, [reproduced list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
+- Exact-name F529 search index returned unrelated/ambiguous documents, [Datasheet Archive](https://www.datasheetarchive.com/?q=f529).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
