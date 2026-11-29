@@ -285,3 +285,6 @@ Boot the official FreeDOS 1.4 LiveCD under QEMU with a writable FAT volume conta
 ### Next bounded task
 
 Validate the `ABEL4PLD.DEV` directory offset/length interpretation by extracting a few referenced `.DEV` payloads (including exact target `P22V10`, unmatched exact entry `P16V8HDC`, and related `F9804C1`). Compare payload headers and structural consistency. Keep QEMU/FreeDOS paused until the DOS622 PATH/environment details arrive. Do not repeat the 15-target BDS review, do not restart VISTA DBD speculation, and do not begin order-code web research.
+
+- Follow-up validation: parsed all 328 directory records; names are unique, every nonzero range is in bounds, and no payload ranges overlap. The indexed region ends at byte 252,381, just before the directory region at 252,394. 327 device payloads share signature `4B 50 27 1F`; `VERSION.DEV` is the one exception. Sample target payloads (including P22V10, P16V8HDC, F9804C1, ISPGDS14 and P22V10GC) all resolve to in-bounds binary blocks. This validates the index/range structure, not the payload field schema or successful compilation.
+- The payload blocks are not plain text; do not infer device semantics from printable strings or the common signature. Detailed validation is appended to `tools/abel4_catalog/abel4pld-dev-directory-crosscheck-2026-11-29.md`.
