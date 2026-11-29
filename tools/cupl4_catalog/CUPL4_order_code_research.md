@@ -807,3 +807,14 @@ Sources:
 - A separate reproduced ABEL device-list appendix also includes both RA5P16 and RA6P16, [The Art of PCB Reverse Engineering, Appendix E](https://it.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
 - Exact-name searches: no relevant manufacturer datasheet/order table located; indexed results largely reproduce the ABEL support list.
 - CUPL4 metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### F273 historical compiler/J EDEC evidence — orderable identity still unresolved (2026-11-29)
+
+A newly located contemporary article, John T. McGaughey, “PLD basics: Circuit design,” *Broadcast Engineering*, April 1993, p. 16, prints a sample CUPL-like logic-description header selecting device type 'F273' and output format 'J'. The accompanying explanation explicitly says the selected type is F273, the output is JEDEC format, and the compiled result is suitable for an IC programmer. This is independent period evidence that F273 was used as a physical PLD device type in a compiler workflow that generated programmer-ready JEDEC output. It does not name the semiconductor manufacturer, a base silicon part number, package, ordering code, or fuse-map geometry. It therefore does not explain the CUPL4/CUPL32 fuse-count difference (CUPL4 2714 versus CUPL32 2698).
+
+**Catalogue action:** no CSV change. Keep 'f273' unresolved. Treat this article as compiler/JEDEC workflow evidence only, not as manufacturer identity or an order-code source.
+
+Source:
+- John T. McGaughey, “PLD basics: Circuit design,” *Broadcast Engineering*, vol. 35, no. 4, April 1993, p. 16; F273 device selection and JEDEC ('J') output example, [full issue scan](https://www.worldradiohistory.com/Archive-Broadcast-Engineering/BE/90s/BE-1993-04.pdf).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); CUPL32 comparator: [CUPL32_devices.csv](../../CUPL32_devices.csv).
