@@ -818,3 +818,20 @@ A newly located contemporary article, John T. McGaughey, “PLD basics: Circuit 
 Source:
 - John T. McGaughey, “PLD basics: Circuit design,” *Broadcast Engineering*, vol. 35, no. 4, April 1993, p. 16; F273 device selection and JEDEC ('J') output example, [full issue scan](https://www.worldradiohistory.com/Archive-Broadcast-Engineering/BE/90s/BE-1993-04.pdf).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); CUPL32 comparator: [CUPL32_devices.csv](../../CUPL32_devices.csv).
+
+
+### PAL1016RD4 / PAL10016RD4 package-code distinction — LCC target remains unresolved (2026-11-29)
+
+A fresh cross-check found two different kinds of evidence that must not be conflated for CUPL4 'p1016rd4lcc' (28 pins / 64 Pterms / 2056 fuses / revision 01):
+
+- The STAG Quasar Plus 1044/1084 device-support list (Q2 2001, rev. C) explicitly lists both 'PAL1016RD4' and 'PAL10016RD4' as supported in DIP/PLCC packages, with 24/28 pin choices. This corroborates programmer support for the PLCC physical form, but the list contains only base device names and no manufacturer order-code suffix.
+- Distributor-indexed records expose exact suffix-bearing strings 'PAL1016RD4WC/B+' and 'PAL10016RD4WC/A+'. Their specifications identify 24 terminals and a flatpack (QFF) package, not the 28-lead PLCC required by this CUPL4 LCC row. They cannot be assigned to 'p1016rd4lcc'.
+- National's 1986 *Programmable Logic Design Guide* lists the PAL1016RD4 and PAL10016RD4 family types, but the reviewed listing does not supply a 28-lead PLCC ordering code. Previously reviewed National documentation and programmer lists likewise did not expose a manufacturer order string for that PLCC variant.
+
+**Catalogue action:** no CSV change. Keep 'p1016rd4lcc' unresolved. In particular, do not treat the suffix-bearing 24-terminal flatpack codes as LCC codes, and do not construct a suffix for the programmer-supported PLCC form from the generic package evidence.
+
+Sources:
+- STAG, *Quasar Plus 1044 & 1084 Device Support List*, Q2 2001 Rev. C, lists PAL1016RD4 and PAL10016RD4 as DIP/PLCC, 24/28-pin devices, [PDF](https://www.darlas.gr/products/stag/dsl/quasar_p.pdf).
+- National Semiconductor, *Programmable Logic Design Guide*, 1986, ECL Registered PAL family table lists PAL1016RD4 and PAL10016RD4, [PDF](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf).
+- Distributor-indexed PAL1016RD4WC/B+ and PAL10016RD4WC/A+ records identify 24-terminal flatpack versions, [Vyrian PAL1016RD4WC/B+](https://www.vyrian.com/p/national-semiconductor/pal1016rd4wc-b/100127160), [Vyrian PAL10016RD4WC/A+](https://www.vyrian.com/p/national-semiconductor/pal10016rd4wc-a/100127331).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
