@@ -590,3 +590,24 @@ Sources:
 - Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996, Standard PLD Device Kit (exact `RA5P16` and `RA6P16` entries), [accessible reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 - Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, reproduced ABEL supported-device list (corroborating tool-name inventory only), [accessible copy](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+### PAL64R32 / CUPL4 'p64r32' — target identity strongly corroborated; 84-pin LCC order code unresolved (2026-11-29)
+
+The unresolved CUPL4 target 'p64r32' is listed as 84 pins / 256 Pterms / 33316 fuses / library revision 16.
+
+**Manufacturer architecture and package evidence.** Monolithic Memories' 1985 *LSI Databook*, sixth edition, identifies the MegaPAL 64R32 as a 64-input / 32-registered-output device. Its PAL/HAL selection chart lists the physical package choices as 84(88) pins, with package codes L and P. The same databook's package-code legend defines L as leadless-ceramic (leadless chip carrier) and P as pin-grid array. The package-information section specifically says that the MegaPAL 64R32 is offered in an 84-square LCC and an 88-pin PGA. This is an exact physical package match for the 84-pin CUPL4 target, not a basis for moving the 88-pin PGA into the same row.
+
+The 1985 MMI device sheet and logic diagram describe the PAL64R32's 64-input / 32-registered-output MegaPAL architecture and an 84-pin LCC (88-pin PGA alternate). The diagram labels the programmable AND array as 32K fuses. CUPL4's 33316-fuse library count is consistent with the large 32K-array implementation, although the databook's abbreviated 32K label is not a full JEDEC QF declaration and is not treated as an exact fuse-map proof by itself.
+
+**Independent programming-tool evidence.** MMI's July 1987 *PALASM 2 Software User Documentation* explicitly says the PAL64R32 pinout is specified for an 84-pin package. Its Data I/O programmer family-pin-code table assigns PAL64R32 the device family pin code 2284, and its programming instructions describe generating a .JED file for the PAL64R32. This independently corroborates the 84-pin programming target and JEDEC workflow.
+
+**Order-code limitation.** The 1985 MMI databook defines the package suffixes L (leadless-ceramic/LCC) and P (PGA), and its PAL64R32 selector row gives 84(88) pins with L,(P). A 1986 MMI databook scan indexed by Datasheet Archive and a distributor aggregation show the exact string 'PAL64R32CP' as an 88-pin ceramic PGA. That is the PGA package and cannot be assigned to CUPL4's 84-pin 'p64r32' row. The reviewed manufacturer material does not expose a device-specific valid-combinations/order-number table for the 84-pin LCC, nor a primary source explicitly printing a complete 'PAL64R32CL' order code. The suffix construction makes that string plausible, but it is not promoted from a plausible construction to a verified manufacturer order code.
+
+**Catalogue action:** no CSV change. Keep 'p64r32' unresolved for order-code purposes. Do not copy 'PAL64R32CP' (88-pin PGA) into the 84-pin row, and do not synthesize 'PAL64R32CL' from the generic suffix key. The physical target identity is strongly corroborated as MMI PAL64R32 in the 84-pin LCC package; the exact orderable LCC code remains unverified.
+
+Sources:
+- Monolithic Memories, *LSI Databook*, Sixth Edition, 1985, PAL/HAL ordering key and package-code legend (printed pp. 1-3 to 1-4), PAL64R32 selection/package row (p. 5-20), PAL64R32 device data and logic diagram (pp. 5-38 to 5-39), [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- Monolithic Memories, *PALASM 2 Software User Documentation*, July 1987, 84-pin PAL64R32 pinout note, Data I/O family-pin code 2284, and .JED programming workflow, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf) (also available as an accessible [Scribd scan](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87)).
+- Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, lists programming/test support packs for MMI PAL64R32 84-pin LCC and 88-pin PGA, [archival copy](https://manuals.plus/m/1deb13801c33a7a3b0a1b131880512ac3ac48421b9929218ab8c7d18f756b597).
+- PAL64R32CP as an 88-pin ceramic PGA is independently indexed in the [Datasheet Archive PAL64R32 listing](https://www.datasheetarchive.com/?q=pal64r32); this is distributor/catalog corroboration, not the basis for the unresolved 84-pin order code.
+- CUPL4 target metadata: ['apps_extracted/CUPL4/0DEV.LST'](../../apps_extracted/CUPL4/0DEV.LST).
