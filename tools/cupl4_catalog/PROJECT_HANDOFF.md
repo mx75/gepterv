@@ -240,3 +240,8 @@ AMD/MMI 1988 documents PAL20RS10/8/4 (registered product-term steering), but no 
 ### F529 follow-up screening — remains unresolved (2026-11-29)
 
 Xilinx's 1996 ABEL guide lists F529 (implied clock pin 19, OE pin 1), and the January 1996 ABEL-6 Standard PLD Device Kit also includes it. These establish tool-level device support, not manufacturer identity or a physical orderable part. Fresh exact-name searches found no manufacturer datasheet, ordering table or matching fuse map. No CSV change; keep 'f529' unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### PAL64R32 package/order-code follow-up — remains unresolved (2026-11-29)
+
+MMI's databook identifies PAL64R32 in 84-pin LCC ('L') and 88-pin PGA ('P') packages; PALASM documents the 84-pin pinout. CUPL4 'p64r32' is the 84-pin target. The generic MMI ordering key makes 'PAL64R32CL' a plausible commercial-LCC construction, but the device-specific table does not print that complete string. The exact observed 'PAL64R32CP' is the 88-pin PGA variant, not the CUPL target. No CSV change; keep 'p64r32' unresolved. See 'CUPL4_order_code_research.md'.
