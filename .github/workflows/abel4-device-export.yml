@@ -1,6 +1,13 @@
 name: Export ABEL4 device database
 
 on:
+  push:
+    paths:
+      - ".github/workflows/abel4-device-export.yml"
+      - "tools/abel4_catalog/parse_bds_sources.py"
+      - "tools/abel4_export/**"
+      - "apps_extracted/DATAIO/LIB4/BDS/**"
+      - "apps_extracted/DATAIO/LIB4/DEVICES.TXT"
   workflow_dispatch:
   schedule:
     # GitHub Actions cron is UTC. 06:15 UTC is 07:15 in Budapest during CET;
