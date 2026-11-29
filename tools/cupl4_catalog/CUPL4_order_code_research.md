@@ -736,3 +736,24 @@ Sources:
 - MAME 'jedutil.cpp', known JEDEC type table: PAL16RP4/RP6/RP8 = QP20 QF2056, [source lines](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp#L2182-L2217). This is secondary implementation evidence, not a manufacturer datasheet.
 - Data I/O PALASM 2 programmer manual: device-family pin-code table includes PAL16RP6 and PAL16RP8, [reproduced manual](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL20RS family screening — CUPL4 'p20rsp6' and 'p20rsp8' remain unresolved (2026-11-29)
+
+CUPL4 target metadata:
+- 'p20rsp6': 24 pins / 64 Pterms / 2692 fuses / rev01; its 28-pin counterpart 'p20rsp6lcc' has the same logic/fuse geometry.
+- 'p20rsp8': 24 pins / 64 Pterms / 2696 fuses / rev01; its 28-pin counterpart 'p20rsp8lcc' has the same logic/fuse geometry.
+
+The AMD/MMI 1988 PAL Device Data Book identifies a real PAL20RS family, but the family consists of PAL20RS10, PAL20RS8 and PAL20RS4 — no PAL20RS6. It classifies these as registered, product-term-steering devices, distinct from the separate AmPAL20XRP10/8/6/4 XOR-and-polarity family and from the AmPAL20RP10/8/6/4 programmable-polarity family. This is a useful identity screen, not proof that the CUPL 'RSP' targets are aliases for the manufacturer's 'RS' family.
+
+The MMI 1985 LSI databook lists PAL20RS8 as a 24(28)-pin registered device with product-term sharing and package options N/J/W/(L)/(NL). But the corresponding CUPL4 target geometries are not equal: CUPL4 'p20rsp8' is 64 Pterms / 2696 fuses, whereas the separate CUPL4 'p20rs8lcc' target is 80 Pterms / 3338 fuses (library rev21); the latter is already coded as PAL20RS8CNL. Thus the PAL20RS8 identity and its NL package order code cannot be transferred to the 64-Pterm 'p20rsp8' target. The same warning applies to 'p20rsp8lcc'.
+
+No PAL20RS6 manufacturer device was found in the reviewed AMD/MMI family tables. Exact searches for PAL20RSP6/PAL20RSP8 did not return a manufacturer data sheet or ordering table. The existence of PAL20RS8 therefore does not identify either CUPL4 RSP target, and no exact order code or matching JEDEC fuse map has been established.
+
+**Catalogue action:** no CSV change. Keep 'p20rsp6', 'p20rsp6lcc', 'p20rsp8' and 'p20rsp8lcc' unresolved. Do not copy the PAL20RS8 code from 'p20rs8lcc' or confuse the RSP targets with the RS, XRP or RP families.
+
+Sources:
+- AMD/MMI, *PAL Device Data Book*, 1988, product overview: PAL20RS10/8/4 are product-term-steering devices, while AmPAL20XRP and AmPAL20RP are separately listed architectures, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- AMD/MMI, *PAL Device Data Book*, 1988, contents and programmer support index for PAL20RS10/8/4, [PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- MMI, *LSI Databook*, 1985, printed pp. 5-18 onward: PAL20RS8 24(28)-pin product-term-sharing family and N/J/W/(L)/(NL) packages, [reproduced scan/OCR](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); existing distinct 'p20rs8lcc' coded row is in [CUPL4_devices.csv](CUPL4_devices.csv).
