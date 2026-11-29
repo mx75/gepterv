@@ -178,3 +178,6 @@ The M-suffixed PAL20RS LCC rows received a military-ordering cross-check. The MM
 
 
 PAL64R32 has confirmed manufacturer documentation for its 84-pin LCC and separate 88-pin PGA variants. PALASM 2 and Data I/O documentation confirm historical programming support for the 84-pin LCC. The already-recorded `PAL64R32CP` is the 88-pin ceramic PGA code and must remain only on `p64r32pga`; no manufacturer ordering evidence for the 84-pin LCC string was found. Do not construct `PAL64R32CL` from the generic package selector. `p64r32` remains unresolved; no CSV change. See `CUPL4_order_code_research.md`.
+
+
+The unresolved CUPL4 `p16sp8` target received a historical identity screen. A 2005 UNAM thesis mentions a generic 16SP8 product-term-steering architecture, but no manufacturer, package pinout, fuse map or order code is established, and the historical data do not match the CUPL4 row closely enough to assign a device. No CSV change; `p16sp8` remains unresolved. Do not construct a PAL16SP8 order string. See `CUPL4_order_code_research.md`.
