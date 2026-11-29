@@ -40,3 +40,18 @@ Initial check of the latest 30 repository Actions runs did not reveal a run for 
 ### Next concrete task
 
 Identify/decode the VISTA selector database and the ABEL4PLD.DEV binary format, then crosswalk decoded selector records to DEVICES.TXT's 264 target mnemonics. Do not repeat initial source-tree discovery, DEVICES.TXT parser inspection, or the selector-file header inventory. Do not begin bulk manufacturer ordering-code searches yet.
+
+
+## 2026-11-29 — BDS source discovery
+
+- Found the readable original selector build inputs under `apps_extracted/DATAIO/LIB4/BDS/`: `ARCH.BDS` plus 22 manufacturer BDS files.
+- `DEVICES/DEVSEL.D03` contains explicit `DEVBLD.EXE` / `DEVMRG.EXE` build-log references to `LIB4\BDS\ARCH.BDS` and manufacturer BDS files, targeting `LIB4\DEVICES`.
+- Manufacturer `$C2` records provide part, type, technology, package, internal `devname`, pin count, family/pinout and other data. First-pass count: 4,635 `$C2` records across 22 manufacturer files.
+- `ARCH.BDS` provides `$HARDWIRE` definitions, architecture `$C2` records and 13 `$ALIAS` directives. Example: `$ALIAS MACH110_GEN MACH110A MACH110`.
+- BDS internal device names and architecture aliases are not always literal matches for the 264 compiler mnemonics in `DEVICES.TXT`; a real crosswalk is required.
+- Corrected earlier binary size interpretation: `DEVICES/DEVSEL.D01` is 1,694,720 bytes in the Git tree, not empty. The fetch endpoint returned an empty payload for this large binary file. Other corrected sizes: D02 87,040; D03 5,120; K01 1,040,384; ABEL4PLD.DEV 260,862 bytes.
+- Detailed evidence: `tools/abel4_catalog/bds-source-investigation-2026-11-29.md`.
+
+### Next task
+
+Implement a parser for manufacturer `$C2` rows and `ARCH.BDS` `$HARDWIRE`, `$ALIAS`, and architecture `$C2` records, then create a target-to-device crosswalk report against `DEVICES.TXT`. Preserve unresolved aliases and `NO_ABEL` records. Do not repeat initial tree discovery, VISTA header inspection, or the initial fixed-width parser inspection. Do not bulk-search ordering codes yet.
