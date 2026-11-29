@@ -195,3 +195,8 @@ PAL10H20P8 follow-up: AMD/MMI's 1988 handbook identifies PAL10H20P8 as a 10KH EC
 ### PAL22RX8 28-pin LCC target screen (2026-11-29)
 
 AMD/MMI's 1988 handbook and PALASM 2 documentation support the base PAL22RX8 as a 24-pin registered-XOR PAL (Data I/O family pin code 2278). They do not establish a 28-lead LCC package, a manufacturer QF=3616 fuse map, or an exact LCC order code for CUPL4 `p22rx8lcc` (28 pins / 82 Pterms / 3616 fuses). No CSV change; the LCC target remains unresolved. Do not copy a 24-pin part number or invent an LCC suffix. See `CUPL4_order_code_research.md`.
+
+
+### ABEL cross-tool check of unresolved targets
+
+Data I/O ABEL-6 Version 6.2's January 1996 support list independently includes the exact base mnemonics `F273`, `F30K12`, `F529`, `P20RS4`, `P20RS8`, `RA5P16`, and `RA6P16`. It also contains family-level near matches `P20RS10` and `P22RX8A`; neither establishes the CUPL4 M-suffix LCC variants or `p22rx8lcc`. `P508` is not equated with `pc508`. This is tool-support corroboration only, not physical-device or order-code evidence. No CSV change; unresolved count remains 30. See `CUPL4_order_code_research.md`.
