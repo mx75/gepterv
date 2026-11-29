@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** 15 of 340 physical target mnemonics have evidence-backed manufacturer order codes; 325 remain unresolved  
+**Status:** 19 of 340 physical target mnemonics have evidence-backed manufacturer order codes; 321 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -64,3 +64,6 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 ## Current evidence count
 
 As of 2026-11-29, 15 mnemonic rows have at least one evidence-backed manufacturer order code; 325 remain unresolved. The latest addition is `ATF22V10C-10JC` for `g22v10lcc`, supported by the Atmel ATF22V10C(Q) datasheet's 5892-fuse GAL-mode mapping, explicit WinCUPL `G22V10LCC` selection, and 28-lead PLCC ordering entry. See the handoff and order-code research note for the evidence and limitations.
+
+
+Lattice ispGAL16Z8 follow-up: four 28-pin LCC mode targets now carry the exact commercial PLCC order codes `ispGAL16Z8-20LJ` and `ispGAL16Z8-25LJ`. The Lattice 1991 databook maps the CUPL G16V8/G16V8S/G16V8MA/G16V8MS compiler modes and confirms the 2195-fuse ispGAL16Z8 architecture. See `CUPL4_order_code_research.md`.
