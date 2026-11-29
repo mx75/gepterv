@@ -220,3 +220,8 @@ CUPL4 'p16sp8' is 20 pins / 64 Pterms / 2168 fuses / rev01. A targeted exact-nam
 ### AMD AmPAL20XRP4 near-name candidate — 'p20rsp4' remains unresolved (2026-11-29)
 
 The 1988 AMD/MMI PAL Device Data Book lists 24-pin AmPAL20XRP4 devices (TTL, XOR-gate-and-polarity architecture, 30/22/14 ns classes) and programmer support/order variants. However, the family mnemonic is XRP, not CUPL4's RSP; the same book separately identifies PAL20RS4 as a product-term-sharing architecture. No CUPL4 cross-reference or matching fuse map/QF ties AmPAL20XRP4 to CUPL4 'p20rsp4' (24/64/2688/rev01). No codes assigned; keep unresolved. See 'CUPL4_order_code_research.md'.
+
+
+### CUPL4 'pc508' exact-name screening — unresolved (2026-11-29)
+
+Target metadata: 28 pins / 8 Pterms / 256 fuses / rev01. Exact-name searches across PLD, programmable-logic, datasheet, JEDEC and historical-device contexts found no manufacturer device sheet, compiler mapping, programmer personality, package drawing or ordering table. Search-index PC508 results were unrelated/ambiguous (notably TI MPC508 analog multiplexers). No CSV change; do not infer a device or order code from the mnemonic or geometry. Details in 'CUPL4_order_code_research.md'.
