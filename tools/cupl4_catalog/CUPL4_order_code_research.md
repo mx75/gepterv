@@ -306,3 +306,22 @@ Combined with the earlier 1993 databook cross-check, this leaves no manufacturer
 **Catalogue action:** none. Keep `p1020rp4` unresolved; do not borrow PAL20RP4B order strings or infer PAL10/10020RP4 suffixes.
 
 Source: National Semiconductor, *Programmable Logic Devices Data Book and Design Guide*, 1990 edition, complete scan and product-family index, [Bitsavers PDF](https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf). Exact-string search for PAL1020 returned no match.
+
+
+## Altera EP320 and EP300 — 20-pin EPLD distinction (2026-11-29)
+
+The Altera *User-Configurable Logic Databook*, September 1988, provides a manufacturer device selector that lists the physical 20-pin EP320 packages explicitly:
+- `EP320D` — windowed ceramic DIP (CerDIP), 20 pins.
+- `EP320P` — one-time-programmable plastic DIP (OTP DIP), 20 pins.
+
+The same selector identifies EP320 as an 8-macrocell EPLD. Its individual device datasheet lists EP320, EP320-1 and EP320-2 speed variants. The CUPL4 `0DEV.LST` target `ep320` is 20 pins / 72 Pterms / 2916 fuses, matching the exact manufacturer device name and physical pin count. The 1988 Altera design-flow diagram shows `.JED` output for the EP series and routes it to Altera or third-party programmers. This is general EP-series JEDEC workflow evidence, not a claim that every programmer supports every package.
+
+**Catalogue action:** added only the two exact package designations printed in Altera's selector, `EP320D` and `EP320P`, to CUPL4 target `ep320`. The speed suffixes `-1` and `-2` are datasheet variants, but no combined speed/package strings were synthesized from separate tables.
+
+The similarly named CUPL4 target `ep300` is deliberately not merged with EP320. The 1986 Computer History Center profile identifies EP300 as Altera's original 1984 EPLD product. The September 1988 Altera databook's alphanumeric product index lists EP310 and EP320 but not EP300; the 1990 databook's EP300-Series datasheet explicitly says that the later EP300 series consists of EP330 and EP320. CUPL4's `ep300` library record (20 pins / 74 Pterms / 2720 fuses) is also distinct from `ep320` (20 / 72 / 2916). No current manufacturer ordering table or device-specific fuse-map evidence for the original EP300 was found in this pass. Keep `ep300` unresolved; do not assign EP320 codes to it.
+
+Primary sources:
+- Altera, *User-Configurable Logic Databook*, September 1988: device selector guide (EP320D/EP320P, package and pin count), EP320 datasheet and .JED design-flow diagram, [PDF scan](https://www.rsp-italy.it/Electronics/Databooks/Altera/_contents/Altera%20Data%20Book%201988.pdf).
+- Altera, *Altera, the Logical Alternative* / 1990 Data Book: EP300-Series datasheet states the series includes EP330 and EP320 and that they are JEDEC-file-compatible, [Bitsavers PDF](https://bitsavers.org/components/altera/_dataBooks/1990_Altera_Data_Book.pdf).
+- Computer History Museum, *IC Start-ups 1987*, Altera profile: original EP300 introduced in 1984, [PDF](https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf).
+- CUPL4 target geometry: bundled `apps_extracted/CUPL4/0DEV.LST` (`ep320` 20/72/2916; `ep300` 20/74/2720).
