@@ -183,3 +183,8 @@ Cypress's 1994/1995 *Programmable Logic Data Book* confirms CY7C331 as a 28-pin 
 ### Altera EP1200 identity and ordering follow-up (2026-11-29)
 
 The unresolved CUPL4 `ep1200` target (40 pins / 236 Pterms / 15146 fuses / revision 03) is strongly identified as Altera EP1200: Altera's US Patent 4,609,986 explicitly describes a 40-pin EP1200 with 236 P-terms, matching the target's pin and Pterms metadata. However, the inspected 1988 Altera databook names EP1200 historically but omits an EP1200 datasheet/order table from its selector/index; the 1990 databook's listed EP-series datasheets likewise do not include EP1200. A STAG programmer list recognizes DIP/PLCC 40/44-pin package options, but supplies no manufacturer order code. No code was added. Keep `ep1200` unresolved; do not infer EP1200D/P suffixes from other Altera families. See `CUPL4_order_code_research.md`.
+
+
+### F30K12 cross-tool screening (2026-11-29)
+
+CUPL4 `f30k12` is 28 pins / 72 Pterms / 7424 fuses / revision 02. The January 1996 Data I/O ABEL-6 Version 6.2 Standard PLD Device Kit list also includes exact mnemonic `F30K12`, confirming cross-tool target-name recognition. The accessible list does not identify a silicon manufacturer or order code, and no manufacturer datasheet/order table was located in this bounded pass. No catalogue code was added; `f30k12` remains unresolved. See `CUPL4_order_code_research.md`.
