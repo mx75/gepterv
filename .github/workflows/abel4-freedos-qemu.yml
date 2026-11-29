@@ -1,0 +1,48 @@
+name: ABEL4 FreeDOS and QEMU runtime validation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/abel4-freedos-qemu.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-environment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Install QEMU and image tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes qemu-system-x86 mtools unzip
+          qemu-system-i386 --version
+          qemu-system-i386 -cpu help > qemu-cpu-models.txt
+          grep -Ei '(^|[[:space:]])(486|pentium|pentium2|qemu32)([[:space:]]|$)' qemu-cpu-models.txt || true
+
+      - name: Retrieve official FreeDOS 1.4 floppy edition
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 \
+            https://download.freedos.org/1.4/FD14-FloppyEdition.zip \
+            --output FD14-FloppyEdition.zip
+          sha256sum FD14-FloppyEdition.zip | tee freedos-archive.sha256
+          unzip -l FD14-FloppyEdition.zip | tee freedos-archive-list.txt
+          mkdir freedos-floppy
+          unzip -q FD14-FloppyEdition.zip -d freedos-floppy
+          find freedos-floppy -type f -printf '%P\t%s bytes\n' | sort > freedos-file-manifest.txt
+
+      - name: Upload environment inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: abel4-freedos-qemu-environment
+          path: |
+            qemu-cpu-models.txt
+            freedos-archive.sha256
+            freedos-archive-list.txt
+            freedos-file-manifest.txt
+            FD14-FloppyEdition.zip
+          if-no-files-found: error
+          retention-days: 30
