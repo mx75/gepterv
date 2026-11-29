@@ -212,3 +212,7 @@ The unresolved CUPL4 rows 'p20rs10mlcc' (28/80/3338/rev20), 'p20rs8mlcc' (28/80/
 ### TI TIBPAL20SP8 28-pin carrier target coded (2026-11-29)
 
 CUPL4 'p20sp8lcc' (28 pins / 64 Pterms / 2680 fuses / rev01) is now coded with 'TIBPAL20SP8-30MFK' and 'TIBPAL20SP8-20CFN'. TI's 1987 D3088 data sheet (in the 1988 Programmable Logic Data Book) documents 56 shared product terms + 8 enable terms, a 40×64 array, and the 28-pin carrier package split: M suffix/FK ceramic LCC and C suffix/FN plastic PLCC. Exact complete order strings and terminal/package details are independently corroborated by distributor catalog listings. The sheet is marked PRODUCT PREVIEW; this limitation is documented in the research note. Existing 24-pin 'p20sp8' codes remain unchanged. Master and both derived views updated; unresolved count reduced by one. See 'CUPL4_order_code_research.md'.
+
+### Generic 16SP8 architecture lead — CUPL4 'p16sp8' remains unresolved (2026-11-29)
+
+CUPL4 'p16sp8' is 20 pins / 64 Pterms / 2168 fuses / rev01. A targeted exact-name search for PAL16SP8/PAL16SP8A/TIBPAL16SP8 found no manufacturer device sheet, ordering table, package drawing, or fuse map. A secondary historical architecture table lists 16SP8 as a 1986 architecture with 10 inputs, 8 outputs, 6 I/Os and product-term steering, but does not identify a vendor or orderable part. National's 1986 guide does not list 16SP8 in its own 20-pin PAL family. No CSV change; do not map by architecture-name resemblance. See 'CUPL4_order_code_research.md'.
