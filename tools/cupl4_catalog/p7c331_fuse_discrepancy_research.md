@@ -77,3 +77,12 @@ This source does **not** close the CUPL discrepancy:
 **Decision:** no CSV changes. Keep `p7c331` unresolved until an exact manufacturer JEDEC/QF specification, a complete programming map, or validated JEDEC output from each compiler revision is available.
 
 Primary source: Cypress Semiconductor, *1994/1995 Programmable Logic Data Book*, document 38-00066-D, CY7C331 device description, architecture, logic diagrams and Ordering Information, printed pp. 2-112–2-125, [PDF](https://device.report/m/dc9f3bfae52a411e636281888fd89d421efc876ad8cbf993ac9aa2c69a8b51f7). In particular, the device description and security-bit statement are on p. 2-112; macrocell/product-term structure is on pp. 2-113–2-114; ordering codes and package classes are on p. 2-124.
+
+
+## Resolution via CUPL4 revision history (2026-11-29)
+
+The CUPL4 4.0a release notes explicitly state that `p7c331` revision 04 **corrected the total number of fuses**. The source lists confirm the before/after: CUPL3.2 rev03 = 28 pins / 216 Pterms / 11935 fuses; CUPL4 rev04 = 28 / 216 / 11934. This establishes that the one-fuse delta is a compiler-library correction, not evidence of a different physical target. The exact mnemonic, pins and Pterms are unchanged.
+
+Accordingly, the previously audited 26-code CUPL32 `p7c331` list is now inherited verbatim into CUPL4, and architecture is classified `epld` from the exact CUPL32 target classification. CUPL4 metadata stays at its corrected 11934 fuse count and rev04. This resolves the transfer exception; it does not prove a specific JEDEC fuse-coordinate explanation and does not justify ignoring unexplained fuse mismatches on other targets. The other mismatch `f273` remains unresolved.
+
+No new order code was inferred: all 26 exact CY7C331 strings come from the already audited CUPL32 canonical master. Current CUPL4 result after this change: 311 coded / 29 unresolved.

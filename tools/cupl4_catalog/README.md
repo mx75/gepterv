@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** 310 of 340 physical target mnemonics have order-code lists; 30 remain unresolved  
+**Status:** 311 of 340 physical target mnemonics have order-code lists; 29 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ The validator checks the canonical schema, unique mnemonic set, exact metadata a
 
 ## Current evidence count
 
-As of 2026-11-29, **310 of 340** CUPL4 mnemonic rows have order-code lists and **30 remain unresolved**. The total comprises 35 rows researched directly in this CUPL4 project and 273 rows whose previously audited CUPL32 order-code lists were inherited after exact mnemonic, Pterms, fuse-count and pin-count agreement. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
+As of 2026-11-29, **311 of 340** CUPL4 mnemonic rows have order-code lists and **29 remain unresolved**. The total comprises 37 rows researched directly in this CUPL4 project and 274 rows whose previously audited CUPL32 order-code lists were inherited. The p7c331 inheritance is a documented exception to exact fuse-count equality because CUPL4's own release notes explicitly say revision 04 corrected its fuse total; mnemonic, Pterms and physical pin count are unchanged. No fresh manufacturer claims were created for the inherited rows; the existing CUPL32 evidence is reused. One candidate, `p1016rd4lcc`, was withheld because CUPL32 lists 24 pins while CUPL4 lists 28. The two fuse-count mismatches and CUPL4-only targets remain unresolved. Full transfer rule, source snapshots and exclusion are documented in `CUPL4_order_code_research.md` and `PROJECT_HANDOFF.md`.
 
 
 ### Latest unresolved-target screening (2026-11-29)
@@ -205,3 +205,8 @@ Data I/O ABEL-6 Version 6.2's January 1996 support list independently includes t
 ### XL78C800 architecture classification
 
 CUPL4 release notes explicitly map Exel XL78C800 to `xl78c800`; Data I/O's 1991 device wall chart identifies EXEL 78C800 as an ERASIC and lists the 24-pin DIP package. The CUPL4 target is therefore classified as `erasic`. The wall chart does not supply a manufacturer ordering code, so `xl78c800` remains unresolved for order-code purposes. See `XL78C800_followup_research.md`.
+
+
+### p7c331 revision-04 correction resolves one-fuse discrepancy
+
+CUPL4's original 4.0a release notes explicitly say `p7c331 rev 04` “Corrected total number of fuses.” CUPL3.2 lists rev03, 28 pins / 216 Pterms / 11935 fuses; CUPL4 lists rev04, 28 / 216 / 11934. This establishes the one-fuse difference as a compiler-library correction. The 26 already audited CUPL32 CY7C331 order codes have therefore been copied verbatim to CUPL4, and the target architecture is classified `epld`. CUPL4's own 11934/rev04 metadata is preserved. No new code was extrapolated. The unrelated `f273` fuse discrepancy remains unresolved. Catalogue status: **311 coded / 29 unresolved**. See the detailed research and handoff notes.

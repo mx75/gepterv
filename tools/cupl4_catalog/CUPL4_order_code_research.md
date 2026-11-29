@@ -1234,3 +1234,21 @@ Sources:
 - Data I/O, *The 1991 Wall Chart of Programmable Devices*, table rows for EXEL 78C800, ERASIC, 24-pin DIP and 28-pin PLCC, [Bitsavers mirror PDF](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf), table around printed pp. 30–31; searchable extract at [lines 2201–2236](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
 - CUPL4 release notes, “New Device Architectures”: Exel XL78C800 -> `xl78c800` (repository source).
 - CUPL4 device metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+## p7c331 revision-04 fuse-count correction resolves CUPL32 inheritance gate (2026-11-29)
+
+The original CUPL4 4.0a release notes (`apps_extracted/CUPL4/README`, “Mnemonic Revision Changes”) explicitly state: **“p7c331 rev 04 — Corrected total number of fuses.”** The two source inventories show the exact revision transition:
+
+- CUPL 3.2 `apps_extracted/CUPL/0.LST`: `p7c331`, rev03, 28 pins, 11935 fuses, 216 Pterms.
+- CUPL 4 `apps_extracted/CUPL4/0DEV.LST`: `p7c331`, rev04, 28 pins, 11934 fuses, 216 Pterms.
+
+This is not an unexplained difference between two device identities: CUPL4's own release notes explicitly identify the rev04 change as a correction to the fuse total. Mnemonic, physical pin count and Pterms remain identical. The previous one-fuse discrepancy investigation had no such release-note evidence available and therefore correctly withheld inheritance at that time; the new primary compiler-source statement now resolves why the strict fuse-equality transfer gate failed.
+
+The CUPL32 canonical master contains the already audited EPLD order-code list for the exact `p7c331` mnemonic: 26 codes, copied verbatim to CUPL4. This includes CY7C331-20HC/-20JC/-20PC/-20WC; commercial and military 25 ns variants; and the documented 30 ns and 40 ns military variants. No new suffix or part number was generated. CUPL32 classifies the exact same target mnemonic as `EPLD`, so CUPL4's architecture field is also set to `epld`.
+
+**Catalogue action:** `p7c331` now has `arch=epld` and the 26 exact inherited codes. Its CUPL4 physical/library metadata remains unchanged at 28 pins / 216 Pterms / 11934 fuses / revision 04. This is a documented revision-correction exception to the initial exact-fuse transfer gate, not a general permission to ignore fuse mismatches. Other mismatched targets, notably `f273`, remain excluded absent comparable compiler-source evidence.
+
+**Updated catalogue count:** 311 coded / 29 unresolved (340 total). The initial transfer report of 273 inherited rows and the earlier 310/30 status remain historical snapshots; this update adds one justified inherited row.
+
+Sources: CUPL4 release notes and device inventory in this repository; CUPL32 canonical master and source inventory in this repository. The historical CY7C331 device-specific ordering evidence is retained in the CUPL32 catalogue research record and is reused verbatim, not re-asserted as a new CUPL4 manufacturer discovery.

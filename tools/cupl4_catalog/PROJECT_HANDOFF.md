@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** 310 of 340 target mnemonic rows have order-code lists; 30 remain unresolved  
+**Status:** 311 of 340 target mnemonic rows have order-code lists; 29 remain unresolved  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has **310 mnemonic rows** with order-code lists; the remaining **30 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Most architecture fields remain `unclassified`; `ra5p16` and `ra6p16` are classified as `bipolar-prom` from the CUPL Programmer's Reference Guide. Their exact physical manufacturers and order codes remain unresolved. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
+The catalogue now has **311 mnemonic rows** with order-code lists; the remaining **29 targets** have blank order-code fields. This includes 273 lists inherited from the previously audited CUPL 3.2 catalogue after exact mnemonic, Pterms, fuse and pin-count comparison. Most architecture fields remain `unclassified`; `ra5p16` and `ra6p16` are classified as `bipolar-prom` from the CUPL Programmer's Reference Guide. Their exact physical manufacturers and order codes remain unresolved. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Unresolved research includes Cypress `p18g8` and National `p1020rp4`; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -373,3 +373,8 @@ The published Data I/O ABEL-6 Version 6.2 device-support list (January 1996) con
 ### XL78C800 ERASIC classification update (2026-11-29)
 
 The 1991 Data I/O Wall Chart lists EXEL 78C800 as ERASIC in 24-pin DIP and 28-pin PLCC packages. CUPL4 release notes explicitly map Exel XL78C800 to mnemonic `xl78c800`. Together these sources support `xl78c800.arch = erasic`; the CUPL4 target is the 24-pin variant (66 Pterms / 6400 fuses / rev01). The chart does not provide a manufacturer orderable part number. No order code added; `xl78c800` remains in the unresolved-order-code view. Details: [XL78C800 follow-up](XL78C800_followup_research.md) and [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### p7c331 fuse-count revision correction and order-code inheritance (2026-11-29)
+
+CUPL4 4.0a's own release notes explicitly say `p7c331 rev 04` “Corrected total number of fuses.” The source lists show CUPL3.2 rev03 at 28 pins / 216 Pterms / 11935 fuses and CUPL4 rev04 at 28 / 216 / 11934. The release-note statement resolves the one-fuse mismatch as a library correction. Therefore the exact, previously audited 26-code CUPL32 `p7c331` list is now inherited verbatim; no suffixes or new part numbers were inferred. Architecture is set to `epld` from the exact CUPL32 mnemonic classification. CUPL4's corrected 11934 fuse metadata and rev04 remain unchanged. The separate `f273` fuse mismatch remains unresolved. Current result: **311 coded / 29 unresolved**. Details: [CUPL4_order_code_research.md](CUPL4_order_code_research.md) and [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
