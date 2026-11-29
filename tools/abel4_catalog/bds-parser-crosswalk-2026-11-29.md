@@ -54,3 +54,33 @@ The existing `abel4-device-export.yml` workflow was updated to run the parser af
 ## Next step
 
 Run the updated workflow and inspect its artifacts. Fix parser exceptions if any. Then analyze exact vs normalized vs unresolved target rows, and build an explicit evidence-backed mapping from each compiler mnemonic to architecture definition, alias chain, manufacturer part rows, package and pin count. Only after that should actual JEDEC generation be tested on representative targets.
+
+
+## CI execution and first measured crosswalk (2026-11-29)
+
+The first CI attempt exposed 11 exceptional 20-token `$C2` rows in `ATM.BDS`; the other 4,624 manufacturer rows have 19 tokens. The parser was changed to preserve any extra tokens in `extra_pre_timing_fields` and anchor the five documented trailing timing/cost fields from the right. The extra token is not assigned a semantic meaning. All 11 exceptional rows are in `ATM.BDS`.
+
+A further explicit-alias pass was added for slash-form compiler mnemonics. It resolves a slash target only when every slash component is represented by members of one explicit `ARCH.BDS` alias group. This resolves forms such as `MACH110/A`, `P5016A/S` and `P5032AC/SC` without guessing from family names.
+
+Final CI run:
+- Run 14: [Export ABEL4 device database](https://github.com/mx75/gepterv/actions/runs/46277601644) — completed/success.
+- The existing DEVICES.TXT exporter also passed with its established 2,521 / 1,247 / 829 / 26 / 264 / 42 counts.
+- Artifact `abel4-device-export` uploaded successfully and was inspected.
+
+Measured BDS parser output:
+- 22 manufacturer BDS files.
+- 4,635 manufacturer `$C2` rows: 4,624 with 19 tokens and 11 with 20 tokens.
+- 302 architecture `$C2` rows.
+- 321 `$HARDWIRE` definitions.
+- 25 expanded alias member pairs plus the `NO_ABEL` sentinel.
+- 318 manufacturer rows whose device name is `NO_ABEL`.
+- 264 compiler target mnemonics.
+- 239 targets with literal exact name matches.
+- 10 targets with explicit alias-group slash-form matches.
+- 15 targets remain unmatched.
+- 946 crosswalk output rows (multiple evidence/name matches can exist per compiler target).
+
+The 15 currently unmatched compiler target strings are:
+`E1210`, `F9804Cx`, `FPGA2020`, `H2020A84`, `ISPGDS14`, `ISPGDS18`, `ISPGDS22`, `P16V8HDC`, `P16Z8C`, `P20CG10C`, `P20RA10G`, `P22V10GC`, `P24V10C/R/S`, `XC727268`, `XC7723644`.
+
+These 249 matched target mnemonics are selector-source crosswalk results only. They are not yet evidence that ABEL4 successfully compiles each target or emits a valid JEDEC file. The 15 unmatched strings likewise are not yet proof of lack of compiler support; they require targeted source investigation.
