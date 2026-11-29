@@ -815,12 +815,26 @@ address decoder/latch with 16 dedicated inputs, eight latched outputs and
 one global latch-enable input. The same index's OCR text exposes the
 28-pin 300-mil speed-grade marking `85C508-7`; this is a useful exact-part
 lead, but the available extract is not a manufacturer ordering table and
-does not establish every suffix/package combination. The architecture is
-suggestive but does not match the CUPL library's terse “8 product terms”
-field in any demonstrated way; the handbook's searchable text does not
-expose a QF declaration or the fuse-coordinate map. Therefore the matching
-device identity and JEDEC map are not yet proven, and no Intel ordering
-code is assigned. The bare
+does not establish every suffix/package combination.
+
+A new architectural cross-check makes the CUPL target's array size
+substantially less arbitrary. The technical handout *A Tour of PLDs*
+describes the Intel 85C508 as an AND-array architecture in which the AND
+gates directly drive its latched outputs, without the conventional OR
+stage. Combined with the 16 dedicated inputs and eight latched outputs
+reported for the device, the conventional true/complement input rails give
+a plausible 32 × 8 programmable AND matrix: 256 crosspoints. This exactly
+matches CUPL 3.2's `pc508` metadata of eight Pterms and 256 fuses. It is
+strong structural corroboration for Intel 85C508 as the likely target
+identity, rather than a mere pin-count coincidence.
+
+This arithmetic is still an architectural inference, not a manufacturer
+programming specification: the handout does not publish the 85C508's
+JEDEC `QF256` declaration, the fuse-coordinate order, or a validated
+CUPL-to-Intel programming-map comparison. It therefore does not meet the
+catalogue's programming-evidence gate. The matching device identity is now
+a strong candidate, but no Intel ordering code is assigned until that final
+programming correspondence is established. The bare
 identifier PC508 also collides with the unrelated Burr-Brown/Texas
 Instruments MPC508 analog multiplexer; that part is excluded. The Xilinx
 ABEL-6 V6.2 support list's distinct `P508` entry, without the leading C,
@@ -830,6 +844,7 @@ proof of CUPL JEDEC compatibility.
 Sources: [Intel 1989 Microcomputer Programmable Logic Handbook, 85C508 data-sheet entry](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf),
 [1991 Data I/O wall chart, Intel 85C508 / P508 programmer support](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf),
 [85C508 datasheet index and architectural summary](https://www.datasheetarchive.com/?q=intel+85c508),
+[*A Tour of PLDs*, Intel 85C508 AND-array / latched-output architecture](https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/misc/A%20Tour%20of%20PLDs.pdf),
 [Xilinx ABEL-6 V6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php),
 [PC508 search results showing the unrelated MPC508 analog multiplexer](https://www.datasheetarchive.com/?q=pc508).
 
