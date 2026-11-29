@@ -286,3 +286,12 @@ Primary sources:
 - Cypress Semiconductor, *High Performance Data Book*, published August 1, 1993, document 38-00080-E, PLDC18G8 datasheet, “Ordering Information” and package/operating-range table, pp. 4-11 to 4-13, [1993 manufacturer databook scan](https://device.report/m/4b18590746302fd2b95c7225496042fcdf108f113e4190c710c927569f0f5ea0).
 - Cypress Semiconductor, *BiCMOS/CMOS Data Book*, published March 1, 1990, product selector row for PLDC18G8 (20-pin 18G8, package choices), [manufacturer databook scan](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf).
 - Bundled CUPL4 4.0a release notes (PLDC18G8 → `p18g8`) and [CUPL4 `0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST) (20 pins / 72 Pterms / 2624 fuses / revision 01).
+
+
+## SGS-Thomson GAL20V8AS — 24-pin PDIP example located
+
+CUPL4 mnemonic `g20v8as` corresponds to the 24-pin GAL20V8AS target (0DEV.LST: 24 pins, 64 Pterms, 2706 fuses). The SGS-Thomson device-specific datasheet gives the ordering-code structure and identifies package code B as 24-pin PDIP and package code C as 28-pin PLCC. A complete commercial order code, `GAL20V8AS-15HB1`, is independently listed by a component supplier as a 15 ns, half-power, commercial 24-pin PDIP device. The code structure is consistent with the manufacturer's documented fields: speed 15, half-power H, PDIP package B, commercial temperature 1.
+
+Catalogue action: added the exact code `GAL20V8AS-15HB1` to CUPL4 mnemonic `g20v8as`. This is a single corroborated order-code example, not an exhaustive listing of available variants. No additional codes or package suffixes were inferred.
+
+Sources: SGS-Thomson, *GAL20V8AS E²PROM CMOS Programmable Logic Device*, ordering-code field definitions and package information, [datasheet](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_20v8as_sgstd011_43.pdf); supplier listing of the exact commercial order code [GAL20V8AS-15HB1](https://www.datasheetarchive.com/?q=GAL20V8AS).
