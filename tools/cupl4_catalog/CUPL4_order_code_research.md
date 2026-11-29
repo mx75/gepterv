@@ -929,3 +929,22 @@ Sources:
 - MMI, *PALASM 2 Software User Documentation*, July 1987, Table 1-1, example CHIP declaration, Data I/O family-pin table and Octal Latch design example, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
 - AMD-attributed exact part record 'PAL10H20P8NSSTD': 6 ns, -4.94 V, 28-pin plastic skinny DIP, [Datasheet Archive PAL10H search](https://www.datasheetarchive.com/?q=pal10h).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL10H20P8 package-variant screen — 24/28-pin evidence is not an LCC order-code proof (2026-11-29)
+
+A targeted pass over the MMI/AMD PAL10H20P8 source records clarifies the package evidence, but does not close either CUPL4 row:
+
+- The Datasheet Archive index exposes an original MMI *LSI Data Book 1986* PAL10H20P8 scan (2 pages) and a separate AMD-attributed exact-part record for **PAL10H20P8NSSTD**, described as 6 ns, -4.94 V, **28-pin plastic skinny DIP**. The MMI record's OCR is tagged with both 24-pin and 28-pin PAL10H20P8 package searches; this corroborates that multiple physical package drawings/variants were in circulation, but the searchable index does not expose a complete device-specific order matrix distinguishing them.
+- The 28-pin AMD record is explicitly skinny DIP, not a leaded chip carrier. It must not be assigned to CUPL4 mnemonic 'p1020p8lcc'. The existence of a 28-pin physical version does not mean every 28-pin target is LCC.
+- The 1988 AMD programmer reference lists PAL10H20P8 under the ECL combinatorial family with programmer family 303A-ECL. The 1987 PALASM 2 manual identifies PAL10H20P8 as an exact supported device type and includes an Octal Latch example. These prove historical software/programmer recognition, not CUPL4's exact mapping or a JEDEC QF.
+- No complete manufacturer fuse map/QF value has been located to reconcile the CUPL4 1352-fuse count. The 32 product-term architecture is consistent, but is not sufficient to prove the fuse-map identity.
+
+**Catalogue action:** no CSV change. Both 'p1020p8' (24 pins) and 'p1020p8lcc' (28 pins) remain unresolved. 'PAL10H20P8NSSTD' is recorded only as a 28-pin skinny-DIP candidate string and explicitly excluded from the LCC row. No suffix/package extrapolation is permitted.
+
+Sources:
+- MMI, *LSI Data Book*, 1986, PAL10H20P8, 2-page manufacturer scan and OCR package references: [Datasheet Archive record](https://www.datasheetarchive.com/?q=pal10h).
+- AMD, PAL10H20P8NSSTD, manufacturer-attributed 5-page record, 28-pin plastic skinny DIP: [Datasheet Archive exact-part listing](https://www.datasheetarchive.com/?q=pal10h).
+- AMD/MMI, *PAL Device Data Book*, 1988, Programmer Reference Guide, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- MMI, *PALASM 2 Software User Documentation*, July 1987, supported-device table and Octal Latch example: [Scribd scan](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
