@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** initial inventory scaffold; no manufacturer order codes have yet been established  
+**Status:** 15 of 340 physical target mnemonics have evidence-backed manufacturer order codes; 325 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -59,3 +59,8 @@ python tools/cupl4_catalog/validate_cupl4_catalog.py
 ```
 
 The validator checks the canonical schema, unique mnemonic set, exact metadata against `apps_extracted/CUPL4/0DEV.LST`, and exact derived-view partitions. Structural CI success does not certify manufacturer order-code validity or JEDEC fuse-map equivalence.
+
+
+## Current evidence count
+
+As of 2026-11-29, 15 mnemonic rows have at least one evidence-backed manufacturer order code; 325 remain unresolved. The latest addition is `ATF22V10C-10JC` for `g22v10lcc`, supported by the Atmel ATF22V10C(Q) datasheet's 5892-fuse GAL-mode mapping, explicit WinCUPL `G22V10LCC` selection, and 28-lead PLCC ordering entry. See the handoff and order-code research note for the evidence and limitations.
