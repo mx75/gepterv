@@ -360,3 +360,24 @@ The repository's original binary `apps_extracted/CUPL4/PLD20.DL` was re-read as 
 This confirms these mnemonics are present in the 20-pin CUPL4 library file, but the inspected printable strings do not identify a silicon manufacturer, a physical ordering number, or a package/speed ordering table. The `s` and `d` suffixes are compiler target names only; they must not be interpreted as physical package or speed suffixes without a manufacturer mapping. A web search for F16V8/F18V8Z likewise did not produce a manufacturer primary source tying the exact CUPL4 targets to orderable devices. In particular, modern ATF16V8B references are not sufficient to map the legacy `f16v8` target.
 
 **Catalogue decision:** no order codes or architecture assignments added. Keep these six targets unresolved pending an explicit compiler-to-manufacturer mapping or original device datasheet with matching fuse geometry. No CSV changes.
+
+
+## Lattice ispGAL16Z8 — 24-pin DIP target modes (2026-11-29)
+
+The earlier ispGAL16Z8 review established that CUPL's four mode mnemonics correspond to one physical ispGAL16Z8 family: `G16V8` (automatic mode), `G16V8S` (simple), `G16V8MA` (complex), and `G16V8MS` (registered). The 1991 Lattice *GAL Data Book* compiler-mode table supplies these explicit CUPL device-type names. Its ispGAL16Z8 fuse map totals 2195 cells, matching the CUPL4 records.
+
+The same manufacturer's device-specific commercial ordering table explicitly lists:
+- `ispGAL16Z8-20LP` — 24-pin plastic DIP, 20 ns.
+- `ispGAL16Z8-25LP` — 24-pin plastic DIP, 25 ns.
+
+The part-number key defines `L` as low power and `P` as plastic DIP; the commercial grade is unmarked. CUPL4 has four matching 24-pin target rows, each 64 Pterms / 2195 fuses / library revision 03:
+- `g16z8` (automatic mode)
+- `g16z8s` (simple mode)
+- `g16z8ma` (complex mode)
+- `g16z8ms` (registered mode)
+
+These are compiler mode selections for the same physical device, not four different silicon order codes. The two exact DIP codes have therefore been added to all four 24-pin rows. The previously documented `-20LJ` and `-25LJ` PLCC codes remain confined to the four 28-pin LCC rows; no package crossover was made.
+
+**Catalogue action:** added `ispGAL16Z8-20LP;ispGAL16Z8-25LP` to `g16z8`, `g16z8s`, `g16z8ma`, and `g16z8ms`. No speed/package variants beyond the manufacturer's explicit table were inferred.
+
+Primary source: Lattice Semiconductor, *GAL Data Book*, April 1991, ispGAL16Z8 compiler-mode table, fuse map, and commercial ordering information, printed pp. 2-121 to 2-123, [manufacturer databook scan](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf). CUPL4 target geometry is cross-checked against `apps_extracted/CUPL4/0DEV.LST`.
