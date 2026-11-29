@@ -1070,3 +1070,27 @@ Sources:
 - Altera, *User-Configurable Logic Databook*, September 1988, front-matter index and device selector guide: [Bitsavers PDF](https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf).
 - Secondary reseller listing for EP1200-ES (candidate only, not accepted as manufacturer evidence): [Electronics Surplus](https://www.electronicsurplus.com/altera-ep1200-es-programmable-logic-device-pulls-clean).
 - CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### MMI PAL20RS M-suffix / military-ordering cross-check — LCC variants remain unresolved (2026-11-29)
+
+A targeted follow-up examined whether CUPL4's three unresolved M-suffixed targets could safely inherit the commercial PAL20RS LCC order codes with a military temperature/package suffix:
+
+- `p20rs10mlcc`: 28 pins / 80 Pterms / 3338 fuses / library revision 20.
+- `p20rs8mlcc`: 28 pins / 80 Pterms / 3338 fuses / library revision 20.
+- `p20rs4mlcc`: 28 pins / 80 Pterms / 3330 fuses / library revision 22.
+
+The MMI 1985 *LSI Databook* general ordering key defines `C` as commercial and `M` as military, and its PAL20RS10/RS8/RS4 product table lists 24(28)-pin variants with L/NL package options. The later MMI 1988 PAL20RS10 Series device sheet gives a commercial ordering example (`PAL20RS10CNS`) and documents the NL 28-pin plastic leadless-chip-carrier package. These sources establish that commercial `CNL` codes exist for the family; they do not print a military `MNL` valid-combination row for these three devices.
+
+A search-indexed distributor catalogue does show `PAL20RS10MJS/883B`, a military-screened ceramic skinny-DIP variant, while the exact-string searches for `PAL20RS10MNL`, `PAL20RS8MNL`, and `PAL20RS4MNL` returned no corroborating manufacturer ordering record. The MJS item cannot be reassigned to the 28-pin LCC package. In addition, the 1990 AMD *PAL Device Data Book* (which incorporates former MMI products) has no PAL20RS10/RS8/RS4 device-sheet entry in its complete alphanumeric contents; it therefore supplies no later manufacturer confirmation of military LCC combinations.
+
+This evidence does not establish that the CUPL mnemonic's embedded `M` means military grade, nor that an `MNL` string is a valid orderable combination. Even if that interpretation is plausible, constructing it from a generic suffix key would exceed the project's evidence threshold.
+
+**Catalogue action:** no CSV change. Keep all three M-suffixed LCC rows unresolved. Do not copy the existing commercial `PAL20RSxCNL` codes or synthesize `PAL20RSxMNL`. Reopen only if a manufacturer valid-combinations table or manufacturer-authenticated order record explicitly ties the military PAL20RS device to the NL LCC package and the CUPL M-suffixed target.
+
+Sources:
+- MMI, *LSI Databook*, Sixth Edition, 1985, PAL ordering key and PAL20RS10/RS8/RS4 package selection table: [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- MMI, *PAL Device Data Book*, 1988, PAL20RS10 Series ordering information and NL package definition: [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- Search-indexed distributor listing for `PAL20RS10MJS/883B` and family order-code results: [Datasheet Archive PAL20RS10](https://www.datasheetarchive.com/?q=PAL20RS10).
+- AMD, *PAL Device Data Book*, 1990, complete contents/index (no PAL20RS10/RS8/RS4 device-sheet entry): [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
+- CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
