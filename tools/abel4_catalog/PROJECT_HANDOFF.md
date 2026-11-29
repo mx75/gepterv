@@ -240,3 +240,19 @@ Stop manual VISTA descriptor speculation for now. Move to a controlled ABEL4.EXE
 ### Next task
 
 Run the three fixtures in a DOS-compatible environment using a clean copy of the complete DATAIO installation tree. Capture console diagnostics, generated batch contents, intermediate outputs, final JEDEC files and checksum validation. Do not infer success from target recognition alone. If a DOS-compatible execution host is not available, obtain one before proceeding; do not resume VISTA byte speculation or start order-code research.
+
+
+## 2026-11-29 — DOSBox-X runtime probe outcome
+
+- A dedicated workflow now exists: `.github/workflows/abel4-runtime-tests.yml`. It installs DOSBox-X on Ubuntu 24.04, creates an isolated DATAIO copy for each input, preserves the generated batch file, records DOS batch status and uploads the raw evidence.
+- The DOSBox-X command shell supports the original wrapper's `COMMAND /C` call. The test-specific wrapper changes only the final deletion of the generated batch file; the compiler command path is otherwise retained.
+- Known-source control `ACTLOW.ABL` and all three fixtures (`RTEXACT`, `RTSUFFIX`, `RTUNRES`) were attempted. The final workflow run #6 (`46282873704`) completed/success and uploaded artifact `abel4-dosbox-x-runtime-probes` (artifact ID `15319170507`).
+- The effective DOSBox-X CPU/FPU profile was independently queried inside DOSBox-X: `cputype=386`, `fpu=387`, `core=normal`. DOSBox-X version: `2024.03.01 SDL2`.
+- All four inputs stop at the `DEVICE` declaration with the same diagnostic: `ERROR FPU:8087 only fpu code used esc 3: group 4: subfunction :1`. The wrapper records `ABEL4BAT_ERRORLEVEL_GE_1`; the generated per-target batch is only 11 bytes (`@echo off`); the listing ends at the device declaration; no new FIT/DOC/TT1/TT2/TT3/JED output is emitted.
+- The known-source ACTLOW control fails identically, so these results do **not** establish any target-specific supported/unsupported status. DOSBox-X host process exit 0 is not the compiler's status. Do not interpret these as device lookup failures.
+- Detailed report: `tools/abel4_catalog/abel4-dosbox-x-runtime-results-2026-11-29.md`.
+- Preserve the raw artifact and do not repeat the same DOSBox-X profile.
+
+### Next task
+
+Find and validate a second DOS execution environment, preferably a booted FreeDOS image under QEMU or a PC emulator with a configurable 386/387 pair. First rerun the known ACTLOW control. Only if it passes beyond the DEVICE declaration should the three target probes be repeated. Do not change target mnemonics or infer order codes from the DOSBox-X failures. Do not resume VISTA binary speculation or begin order-code research.
