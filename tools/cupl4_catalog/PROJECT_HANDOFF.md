@@ -285,3 +285,8 @@ A stronger ECL candidate for 'p1020p8'/'p1020p8lcc' is MMI/AMD PAL10H20P8: sourc
 ### PAL10H20P8 primary-source follow-up — candidate strengthened, mapping unresolved
 
 MMI's 1986 manufacturer sheet and AMD/MMI's 1988 handbook identify PAL10H20P8 as a combinatorial 10KH ECL PAL with 20 logic inputs (12 external + 8 feedback), 8 programmable-polarity outputs, and 32 shared/steered product terms. The 1988 AMD programmer guide lists the ECL device family (303A-ECL), and PALASM 2 supports the exact device type and provides an example design. An AMD-attributed exact order record 'PAL10H20P8NSSTD' is described as 28-pin plastic skinny DIP, not LCC. These facts strengthen the candidate but do not yet establish CUPL4's 1352-fuse map, direct compiler mnemonic mapping, or the required 28-pin LCC order code. No CSV change; 'p1020p8' and 'p1020p8lcc' remain unresolved pending fuse-map and package-specific proof. See 'CUPL4_order_code_research.md'.
+
+
+### PAL10H20P8 package-variant check — unresolved
+
+The original MMI 1986 PAL10H20P8 scan is indexed with both 24-pin and 28-pin package references. A separate AMD-attributed exact-part record 'PAL10H20P8NSSTD' specifies a 28-pin plastic skinny DIP, not a leaded chip carrier. This does not establish a 28-pin LCC order code or a complete 24-pin ordering row. The 32-term architecture and PALASM/programmer support remain useful candidate evidence, but no matching 1352-fuse JEDEC map or direct CUPL4 mnemonic cross-reference was found. No CSV change; 'p1020p8' and 'p1020p8lcc' remain unresolved. See 'CUPL4_order_code_research.md'.
