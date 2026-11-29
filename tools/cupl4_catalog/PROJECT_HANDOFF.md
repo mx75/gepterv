@@ -265,3 +265,8 @@ STAG Quasar Plus lists PAL1016RD4 and PAL10016RD4 in DIP/PLCC, 24/28-pin forms, 
 ### PAL20RS M-suffixed LCC follow-up — unresolved
 
 Exact-family searches located PAL20RS10MJS/883B and PAL20RS4MJS/883B military order strings; the latter is indexed as CDIP24. These MJS ceramic-DIP variants do not provide the required 28-lead LCC ordering evidence. No MNL order codes were verified for the three CUPL4 M-suffixed LCC targets; no CSV change. See 'CUPL4_order_code_research.md'.
+
+
+### PAL16RSP4 follow-up — unresolved
+
+The exact 'PAL16RSP4' identity/order-code search found no manufacturer datasheet, package ordering table, or fuse map. MMI documentation lists nearby but differently named PAL16RP4/PAL16RP4A devices; the CUPL Programmer's Reference Guide likewise names PAL16RP4, not RSP4. No architecture or order-code equivalence is established. No CSV change; keep 'p16rsp4' unresolved. See 'CUPL4_order_code_research.md'.
