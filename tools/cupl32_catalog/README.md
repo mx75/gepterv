@@ -1783,3 +1783,12 @@ The July 1987 MMI *PALASM 2 Software* manual independently lists PAL10H20P8 in t
 The PALASM manual documents source-level device support and example design use, not the physical fuse-coordinate encoding. It supplies neither an explicit JEDEC QF1352 declaration nor a complete fuse map. Accordingly, PAL10H20P8NSSTD remains a candidate for p1020p8 only; it is not added to the CSV, and no package variant is inferred for p1020p8lcc.
 
 Sources: [MMI, *PALASM 2 Software*, July 1987, Table 1-1 and PAL Design File Library, Appendix D](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87); [AMD/MMI, 1988 *PAL Device Data Book*, PAL10H20P8 architecture and ordering information](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf); CUPL 3.2 device library, 0.LST.
+
+
+#### F30K12 / F529 follow-up: MAME JEDEC known-type table has no matching entries
+
+A cross-check of MAME's `src/tools/jedutil.cpp` known JEDEC device table finds no entries named F30K12 or F529. The table does include a range of historical PAL, EPL and PROM types, so this is a useful independent software-reference check, but its scope is explicitly a list of types that this utility knows how to decode. It is not a comprehensive PLD catalogue and does not establish that either device did not exist, nor that its fuse map is incompatible with CUPL.
+
+This negative result adds no manufacturer, package, JEDEC QF declaration or fuse-coordinate evidence to the existing ABEL/programmer-list leads. The CUPL targets remain unresolved: f30k12 is 28-pin / 72 product terms / 7,424 fuses; f529 is 20-pin / 8 product terms / 128 fuses. No ordering codes are assigned and the CSV remains unchanged.
+
+Source: [MAME, `src/tools/jedutil.cpp`, “Known types” table](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp); [Xilinx ABEL-6 Version 6.2 device support list](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); CUPL 3.2 device library, 0.LST.
