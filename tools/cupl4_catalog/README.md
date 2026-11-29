@@ -172,3 +172,6 @@ The PAL1016RD4 family has stronger package evidence: STAG's Quasar Plus programm
 
 
 CUPL4 EP1200 (40 pins / 236 Pterms / 15146 fuses) is corroborated by Altera patent 4,609,986, which describes a 40-pin EP1200 with 236 product terms. The 1988 Altera databook does not list EP1200 in its device index/selector, and the reseller-listed EP1200-ES has not been verified by an Altera ordering table. No code added; EP1200 remains unresolved. See CUPL4_order_code_research.md.
+
+
+The M-suffixed PAL20RS LCC rows received a military-ordering cross-check. The MMI sources define the generic military-temperature and NL-package suffixes, but no manufacturer valid-combination record for the combined military LCC variants was found. The indexed `PAL20RS10MJS/883B` is a ceramic skinny-DIP, not the 28-pin LCC target. Do not construct `PAL20RSxMNL`; `p20rs10mlcc`, `p20rs8mlcc` and `p20rs4mlcc` remain unresolved. No CSV changes. See `CUPL4_order_code_research.md`.
