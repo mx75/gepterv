@@ -714,3 +714,25 @@ Sources checked:
 - Exact-name search results in PLD/programmable-logic contexts: no relevant manufacturer result.
 - Datasheet Archive PC508 index: [search results](https://www.datasheetarchive.com/?q=pc508), which returns unrelated MPC508 analog multiplexers and no identified PC508 PLD datasheet.
 - CUPL4 source metadata: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL16RP6/PAL16RP8 near-match screening — CUPL4 'p16rsp6' and 'p16rsp8' remain unresolved (2026-11-29)
+
+CUPL4 target metadata:
+- 'p16rsp6': 20 pins / 64 Pterms / 2180 fuses / rev01.
+- 'p16rsp8': 20 pins / 64 Pterms / 2184 fuses / rev01.
+
+The 1985 MMI LSI databook lists PAL16RP6A and PAL16RP8A as 20-pin registered AND-OR PALs with programmable polarity, with N/J/L/NL package options. A 1986 MMI device-sheet search index identifies manufacturer-specific PAL16RP6A/PAL16RP8A documentation; a separate National Semiconductor 20AP-series datasheet also lists PAL16RP6A/PAL16RP8A. Thus there are genuine, physically plausible near-name products and the family is not merely an invented mnemonic.
+
+However, the candidate names are 'PAL16RP6/8' (or 'PAL16RP6A/8A'), not the exact CUPL4 mnemonics 'p16rsp6/8'. More importantly, the secondary JEDEC implementation reference in MAME's jedutil.cpp assigns the standard PAL16RP4, PAL16RP6 and PAL16RP8 devices QP20/QF2056. That differs from CUPL4 by 124 fuses for p16rsp6 and 128 fuses for p16rsp8. No reviewed manufacturer document supplies a matching 2180/2184 QF, a CUPL4 cross-reference, or a JEDEC map that reconciles this difference. The National 20AP datasheet search index confirms the family exists but does not establish that it is the CUPL target or resolve the fuse discrepancy.
+
+The programmer manuals and device-list sources that name PAL16RP6/8 are corroboration of those candidate devices only; they do not prove CUPL4 target equivalence. Do not copy MMI/AMD/National PAL16RP6/8 ordering codes to the CUPL4 RSP targets, and do not infer package suffixes.
+
+**Catalogue action:** no CSV change. Keep both 'p16rsp6' and 'p16rsp8' unresolved pending an exact compiler mapping or manufacturer JEDEC/fuse-map evidence matching the CUPL4 library geometry.
+
+Sources:
+- MMI, *LSI Databook*, 1985, printed pp. 5-18 onward: PAL16RP8A/PAL16RP6A family and 20-pin N/J/L/NL package options, [reproduced scan/OCR](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- Datasheet Archive PAL16RP6A search index: identifies separate MMI 1986 LSI Data Book and National Semiconductor 20AP-series documents; [search results](https://www.datasheetarchive.com/?q=pal16rp6a).
+- MAME 'jedutil.cpp', known JEDEC type table: PAL16RP4/RP6/RP8 = QP20 QF2056, [source lines](https://github.com/mamedev/mame/blob/master/src/tools/jedutil.cpp#L2182-L2217). This is secondary implementation evidence, not a manufacturer datasheet.
+- Data I/O PALASM 2 programmer manual: device-family pin-code table includes PAL16RP6 and PAL16RP8, [reproduced manual](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
