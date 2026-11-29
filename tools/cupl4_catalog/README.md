@@ -169,3 +169,6 @@ The exact `F30K12` identifier is corroborated in ABEL-6 6.2's January 1996 Stand
 
 
 The PAL1016RD4 family has stronger package evidence: STAG's Quasar Plus programmer list explicitly supports PAL1016RD4/PAL10016RD4 in 24-pin DIP and 28-pin PLCC forms. However, the programmer list is not a manufacturer ordering table. The exact suffix-bearing RD4 codes located so far are 24-terminal flatpacks, not PLCCs; no 28-lead PLCC order code was verified. \`p1016rd4lcc\` remains unresolved and no code was added. See \`CUPL4_order_code_research.md\`.
+
+
+CUPL4 EP1200 (40 pins / 236 Pterms / 15146 fuses) is corroborated by Altera patent 4,609,986, which describes a 40-pin EP1200 with 236 product terms. The 1988 Altera databook does not list EP1200 in its device index/selector, and the reseller-listed EP1200-ES has not been verified by an Altera ordering table. No code added; EP1200 remains unresolved. See CUPL4_order_code_research.md.
