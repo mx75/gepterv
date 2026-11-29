@@ -256,3 +256,18 @@ Run the three fixtures in a DOS-compatible environment using a clean copy of the
 ### Next task
 
 Find and validate a second DOS execution environment, preferably a booted FreeDOS image under QEMU or a PC emulator with a configurable 386/387 pair. First rerun the known ACTLOW control. Only if it passes beyond the DEVICE declaration should the three target probes be repeated. Do not change target mnemonics or infer order codes from the DOSBox-X failures. Do not resume VISTA binary speculation or begin order-code research.
+
+
+## 2026-11-29 — FreeDOS / QEMU environment investigation
+
+- Rechecked `main` and the latest ABEL4 runtime/export workflow state before the task. Initial HEAD was `ebace8c32b0e5cedb2890dce40cc9a0a3eddaabb`; prior DOSBox-X run #7 (`46282873704`) completed/success.
+- Added `.github/workflows/abel4-freedos-qemu.yml` to validate QEMU installation and retrieve official FreeDOS media.
+- Run #1 (`46287800569`) completed/success: Ubuntu 24.04 installed `qemu-system-x86`, `mtools`, and `unzip`; QEMU exposes `486` and `pentium` CPU models. The official FreeDOS 1.4 Floppy Edition was downloaded, but its README identifies the floppy images as installation media, not a preconfigured Live DOS environment.
+- Switched to the official FreeDOS 1.4 LiveCD. Run #2 (`46287929453`) completed/success and confirmed the archive contains `FD14LIVE.iso` (316,557,312 bytes) and `FD14BOOT.img` (1,474,560 bytes). Archive SHA-256: `2020ff6bb681967fd6eff8f51ad2e5cd5ab4421165948cef4246e4f7fcaf6339`.
+- Removed the 316 MB ISO archive from the uploaded evidence list; run #3 (`46288001971`) completed/success with a 4,234-byte metadata artifact (`15321086944`).
+- The LiveCD has not yet been booted under QEMU. No ABEL4 runtime or target result is claimed.
+- Detailed evidence: `tools/abel4_catalog/abel4-freedos-qemu-environment-2026-11-29.md`.
+
+### Next bounded task
+
+Boot the official FreeDOS 1.4 LiveCD under QEMU with a writable FAT volume containing a clean DATAIO copy. Capture boot diagnostics and verify access to the data volume. Run only the known-source `ACTLOW` control first. Repeat the three target fixtures only if ACTLOW passes beyond the `DEVICE` declaration. Do not repeat the DOSBox-X 386/387 setup, infer target support from the previous FPU error, resume VISTA binary speculation, or begin order-code research.
