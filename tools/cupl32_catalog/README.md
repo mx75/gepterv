@@ -1906,3 +1906,12 @@ Intel's October 1993 *85C220/85C224* datasheet (order no. 290224-005) is direct 
 This is unusually strong evidence: manufacturer-documented CUPL support, package-specific order codes and term architecture all align. However, the datasheet does not explicitly declare JEDEC `QF2918` or provide the complete fuse-coordinate map for the CUPL 3.2 target. Therefore this follow-up records a strong supported-device/package match, not a fully proven programming-array identity; the existing CSV codes are retained without expansion.
 
 Sources: [Intel, October 1993 *85C220/85C224-100, -80 and -66*, order no. 290224-005, especially pp. 2-74–2-80](https://www.cpu-galaxy.at/CPU/Ram%20Rom/Eprom/Other_Intel_chips/other_intel-Dateien/D85C220-66.pdf); [Intel 85C220/85C224 datasheet mirror, product and ordering information](https://www.cpu-galaxy.at/CPU/Ram%20Rom/Eprom/Other_Intel_chips/other_intel-Dateien/D85C224-66.pdf).
+
+
+#### PC508 follow-up: the 85C508/85C509 datasheet family is a 28-pin decoder/latch, not a generic PAL
+
+A further cross-check of Intel document identifiers clarifies the candidate's actual product family. Intel's 1989 *Microcomputer Programmable Logic Handbook* (order no. 296083-004) places the 85C508 datasheet in Chapter 3, section 3-38, under “Fast 1-Micron CHMOS EPLD.” A separate indexed copy of Intel datasheet 290175 identifies the paired 85C508/85C509 as a 28-pin, 300-mil decoder/latch family: the 85C508 has active-low outputs and the 85C509 active-high outputs; the listing describes 16 dedicated inputs, eight latched outputs and a global latch enable. This makes the 85C508 a concrete architectural candidate for the CUPL `pc508` entry, rather than a name-only lead. The latter listing is OCR-derived secondary evidence, so it is used only as corroboration of the Intel handbook entry.
+
+Neither source establishes a JEDEC `QF256` declaration or publishes a complete fuse-coordinate map for the 85C508. The apparent pin-count and latch-function similarity is not sufficient to equate its programming representation with CUPL 3.2's 28-pin / 8-Pterm / 256-fuse `pc508` target. No order code is added; CSV remains unchanged.
+
+Sources: [Intel, 1989 *Microcomputer Programmable Logic Handbook*, order no. 296083-004, contents pp. vii–ix and 85C508 datasheet section 3-38](https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf); [Datasheet Archive index for Intel datasheet 290175, 85C508/85C509](https://www.datasheetarchive.com/?q=intel+85c508).
