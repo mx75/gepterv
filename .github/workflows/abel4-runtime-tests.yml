@@ -35,6 +35,9 @@ jobs:
             mkdir -p "$work"
             cp -a apps_extracted/DATAIO "$work/dataio"
             if [ "$target" = ACTLOW ]; then
+              rm -f "$work/dataio"/ACTLOW.{BAT,DOC,EQ1,FIT,JED,LST,SAV,TT1,TT2,TT3}
+            fi
+            if [ "$target" = ACTLOW ]; then
               cp apps_extracted/DATAIO/ACTLOW.ABL "$work/dataio/ACTLOW.ABL"
             else
               cp "tools/abel4_catalog/runtime-tests/$target.ABL" "$work/dataio/$target.ABL"
@@ -57,12 +60,23 @@ jobs:
           :done
           echo TEST_END=$target
           EOF
+            cat > "$work/dosbox-x.conf" <<CONF
+          [cpu]
+          cputype=386
+          fpu=387
+          core=normal
+          [log]
+          logfile=$work/dosbox-x.log
+          [dosbox]
+          log console=quiet
+          CONF
             printf 'target=%s\ncommand=RTTEST %s\n' "$target" "$target" > "$work/HOST-INFO.txt"
             dosbox-x -help > "$work/DOSBOX-X-HELP.txt" 2>&1 || true
             grep -m1 -E 'DOSBox-X version|DOSBox-X' "$work/DOSBOX-X-HELP.txt" >> "$work/HOST-INFO.txt" || true
 
             mkdir -p "runtime-artifacts/$target"
             cp "$work/dataio/$target.ABL" "runtime-artifacts/$target/"
+            cp "$work/dosbox-x.conf" "runtime-artifacts/$target/"
             cp "$work/dataio/ABEL4BAT.BAT" "$work/dataio/RTWRAP.BAT" "$work/dataio/RTTEST.BAT" "runtime-artifacts/$target/"
             cp "$work/HOST-INFO.txt" "runtime-artifacts/$target/"
           done
@@ -75,12 +89,7 @@ jobs:
             work="$RUNNER_TEMP/abel4-$target"
             echo "=== Running $target ==="
             set +e
-            timeout 180s xvfb-run -a dosbox-x -silent -fastlaunch -defaultconf \
-              -set "log logfile=$work/dosbox-x.log" \
-              -set "dosbox log console=quiet" \
-              -set "cpu cputype=386" \
-              -set "cpu fpu=387" \
-              -set "cpu core=normal" \
+            timeout 180s xvfb-run -a dosbox-x -silent -fastlaunch -conf "$work/dosbox-x.conf" \
               -c "mount c $work/dataio" \
               -c "c:" \
               -c "RTTEST $target > $target.LOG"
