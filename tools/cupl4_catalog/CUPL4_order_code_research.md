@@ -1118,3 +1118,23 @@ Sources:
 - Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, models 350A-023-A+ (84-pin LCC) and 350A-023-B+ (88-pin PGA), [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
 - Distributor-indexed MMI `PAL64R32CP` listing, identified as 88-pin ceramic PGA, [Datasheet Archive search](https://www.datasheetarchive.com/?q=pal64r32).
 - CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); current CUPL4 master row: [CUPL4_devices.csv](CUPL4_devices.csv).
+
+
+### CUPL4 `p16sp8` — historical 16SP8 name found; manufacturer and order code remain unverified (2026-11-29)
+
+CUPL4 master target metadata: `p16sp8` = 20 pins / 64 Pterms / 2168 fuses / library revision 01.
+
+A targeted search for `PAL16SP8`, `16SP8`, manufacturer, datasheet, JEDEC and fuse-count variants did not locate a manufacturer-authenticated device sheet, ordering table, package drawing, or JEDEC QF/fuse map tied to the CUPL4 record.
+
+A 2005 UNAM engineering thesis includes a historical PLD comparison table that lists a device simply as `16SP8`, with 16 maximum inputs, eight outputs, programmable product-term distribution, a product-term distribution pattern shown as `7, 3(7/7), 7`, and a 1986 introduction year. The thesis text also describes product-term steering as a feature of some PALs, using 16SP8 and 20S10 as examples. This is a useful historical architecture lead, but it does not identify a manufacturer or commercial ordering code, and it does not provide a package pinout or fuse map. Its tabulated term distribution cannot be equated to CUPL's 64-Pterm / 2168-fuse library record without a primary device sheet.
+
+The 1981/1982 MMI Bipolar LSI Databook's PAL product-selection table includes PAL16P8, PAL16R8, PAL16R6, PAL16R4, PAL16X4 and PAL16A4, but no 16SP8 entry. The 1985 MMI LSI Databook full-text search likewise returned no 16SP8 occurrence. This does not exclude a later product or another manufacturer; it only means those MMI editions do not supply the required identification. AMD/MMI 1990 PAL ordering documentation covers PAL16L8/R8/R6/R4, not a 16SP8 valid-combination row, and cannot be used to manufacture a suffix pattern for this target.
+
+**Catalogue action:** no CSV change. Keep `p16sp8` unresolved. Do not equate the historical generic 16SP8 architecture reference with a manufacturer part, and do not synthesize a `PAL16SP8...` order code from the generic PAL suffix rules. Reopen if a manufacturer datasheet, device-specific order table, exact JEDEC fuse map, or compiler cross-reference connects the CUPL4 20-pin / 64-Pterm / 2168-fuse target to a physical device.
+
+Sources:
+- UNAM, *Control de un brazo robótico utilizando un FPGA*, 2005, historical PLD comparison table and product-term steering discussion, [institutional thesis PDF](https://tesiunamdocumentos.dgb.unam.mx/pd2005/0602277/0602277.pdf).
+- MMI, *Bipolar LSI Databook*, Fourth Edition (1982), PAL product selection and ordering conventions, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf).
+- MMI, *LSI Databook*, Sixth Edition (1985), PAL ordering key and product index, [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- AMD/MMI, *PAL Device Data Book*, 1990, commercial valid-combination tables for PAL16L8/R8/R6/R4, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
+- CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
