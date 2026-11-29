@@ -74,6 +74,9 @@ jobs:
             timeout 180s xvfb-run -a dosbox-x -silent -fastlaunch -defaultconf \
               -set "log logfile=$work/dosbox-x.log" \
               -set "dosbox log console=quiet" \
+              -set "cpu cputype=386" \
+              -set "cpu fpu=387" \
+              -set "cpu core=normal" \
               -c "mount c $work/dataio" \
               -c "c:" \
               -c "RTTEST $target > $target.LOG"
