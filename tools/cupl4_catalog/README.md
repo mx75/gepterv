@@ -190,3 +190,8 @@ Architecture classification update: based on the explicit prefix table in the CU
 
 
 PAL10H20P8 follow-up: AMD/MMI's 1988 handbook identifies PAL10H20P8 as a 10KH ECL combinatorial, programmable-polarity PAL with 20 inputs, 8 outputs and product-term steering; the programmer-reference section places it in the 24-pin family. The only exact AMD-attributed order string found, `PAL10H20P8NSSTD`, is described as a 28-pin plastic skinny DIP, not a 24-pin package or an LCC. No manufacturer QF=1352 map or exact 28-pin LCC ordering row was found. Consequently neither `p1020p8` nor `p1020p8lcc` receives an order code; both remain unresolved and the CSV is unchanged. See `CUPL4_order_code_research.md`.
+
+
+### PAL22RX8 28-pin LCC target screen (2026-11-29)
+
+AMD/MMI's 1988 handbook and PALASM 2 documentation support the base PAL22RX8 as a 24-pin registered-XOR PAL (Data I/O family pin code 2278). They do not establish a 28-lead LCC package, a manufacturer QF=3616 fuse map, or an exact LCC order code for CUPL4 `p22rx8lcc` (28 pins / 82 Pterms / 3616 fuses). No CSV change; the LCC target remains unresolved. Do not copy a 24-pin part number or invent an LCC suffix. See `CUPL4_order_code_research.md`.
