@@ -1,6 +1,6 @@
 # CUPL 4 device catalogue
 
-**Status:** 22 of 340 physical target mnemonics have evidence-backed manufacturer order codes; 318 remain unresolved  
+**Status:** 26 of 340 physical target mnemonics have evidence-backed manufacturer order codes; 314 remain unresolved  
 **Source environment:** Logical Devices, Inc. CUPL 4.0a  
 **Repository:** `mx75/gepterv`, branch `main`
 
