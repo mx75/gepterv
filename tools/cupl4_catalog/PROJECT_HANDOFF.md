@@ -1,6 +1,6 @@
 # CUPL 4 project handoff
 
-**Status:** initial target inventory established; twelve mnemonic rows have manufacturer-backed order codes  
+**Status:** initial target inventory established; fourteen mnemonic rows have manufacturer-backed order codes  
 **Snapshot:** 2026-11-29  
 **Repository:** `mx75/gepterv`, branch `main`
 
@@ -63,7 +63,7 @@ Do not infer compatibility from a shared mnemonic or equal aggregate fuse count.
 
 ## Current state
 
-The catalogue now has twelve mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, `p1016c4`, `p16p8c`, `p16p8clcc`, `p16p4c`, and `p16p4clcc`, `g16v8a`, `g20v8a`, and `g20v8alcc`. The remaining 328 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
+The catalogue now has fourteen mnemonic rows with evidence-backed order codes: `pc224`, `pc224lcc`, `f48n22`, `p1016pe8`, `p1016c4`, `p16p8c`, `p16p8clcc`, `p16p4c`, and `p16p4clcc`, `g16v8a`, `g20v8a`, and `g20v8alcc`, `g16v8as`, and `g20v8aslcc`. The remaining 326 targets have blank order-code fields; architecture remains `unclassified` throughout. See [`CUPL4_order_code_research.md`](CUPL4_order_code_research.md) for primary-source evidence and explicit limits. Cypress ECL package/family information and National `p1020rp4` research remain unresolved; no guessed codes were added.
 
 
 Latest research update: Exel `xl78c800` is confirmed as a 24-pin P3-package ERASIC device, but no authoritative complete ordering suffix was found; it remains unresolved. The secondary `XLS78C800P3-35` listing is not accepted as manufacturer evidence. See `CUPL4_order_code_research.md`.
@@ -75,3 +75,6 @@ Cypress ECL follow-up: four exact CY10-family order codes were matched to the fo
 
 
 Lattice GAL follow-up: the 1991 Lattice GAL Data Book's explicit ordering tables support three further CUPL4 rows: `g16v8a` (20-pin GAL16V8A variants), `g20v8a` (24-pin DIP GAL20V8A variants), and `g20v8alcc` (28-lead PLCC GAL20V8A variants). Exact listed commercial order codes and the package-to-target distinction are recorded in `CUPL4_order_code_research.md`. Similar-looking `AS` targets remain unresolved.
+
+
+SGS-Thomson GAL AS follow-up: the manufacturer GAL16V8AS and GAL20V8AS datasheets match the CUPL4 fuse counts and package pin counts. Two exact complete example order codes were added: `GAL16V8AS-12HB1` → `g16v8as` (20-pin PDIP) and `GAL20V8AS-12HC1J` → `g20v8aslcc` (28-pin PLCC, JEDEC pinout). The 24-pin PDIP target `g20v8as` remains unresolved because no complete DIP order code was explicitly shown; do not infer one by editing the package letter. See `CUPL4_order_code_research.md`.
