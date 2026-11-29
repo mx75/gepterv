@@ -114,3 +114,6 @@ No CSV changes or compatibility claims were made. Keep the one-fuse discrepancy 
 
 
 A later 1996 Cypress CY7C331 datasheet explicitly lists a **security bit** in addition to the 192 × 62 programmable AND array. This makes a one-fuse accounting difference between CUPL library revisions a plausible hypothesis, but the datasheet gives neither a JEDEC QF total nor the security-bit fuse coordinate. The arithmetic alone does not prove that the one extra reported fuse is the security bit. Keep the CUPL 4 (11934) and CUPL 3.2 (11935) values unchanged and the discrepancy unresolved. See the expanded analysis in [p7c331_fuse_discrepancy_research.md](p7c331_fuse_discrepancy_research.md).
+
+
+National `p1020rp4` additional archival check: an exact-string search of the complete 1990 National PLD databook found no PAL1020RP4 entry or individual ordering table. The similarly named PAL20RP4B is a different Series-B TTL device and remains excluded (2566 fuses versus CUPL4's 2568). Together with the 1993 ECL databook review, `p1020rp4` remains unresolved; no order code or CSV change was made. See the added 1990 cross-check in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
