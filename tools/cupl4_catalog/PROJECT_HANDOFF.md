@@ -306,3 +306,8 @@ ABEL-6 Version 6.2's January 1996 Standard PLD Device Kit lists exact device typ
 ### PAL22RX8A 28-pin target package check (2026-11-29)
 
 An additional AMD/MMI 1988 handbook check places PAL22RX8 in the 24-pin registered PAL product group; its overview does not establish a 28-lead PLCC ordering variant for CUPL4 `p22rx8lcc` (28/82/3616/rev05). The handbook's PAL22RX8A family overview and a secondary ordering-text OCR hit do not provide the required 28-pin package/order row or matching JEDEC fuse map. No code transferred or added; `p22rx8lcc` remains unresolved. See `CUPL4_order_code_research.md`.
+
+
+### PC508 re-screen (2026-11-29)
+
+CUPL4 `pc508` remains unresolved (28 pins / 8 Pterms / 256 fuses / rev01). A fresh exact-name search found no manufacturer device sheet, PLD compiler cross-reference, programmer support record, package drawing, matching JEDEC fuse map, or ordering table. Search-index hits were unrelated schematic reference designators and MPC508 analog-multiplexer material. No architecture or order code is inferred; no CSV change. See `CUPL4_order_code_research.md`.
