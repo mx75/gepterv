@@ -1001,3 +1001,16 @@ A further check of AMD/MMI's 1988 *PAL Device Handbook* does not establish a 28-
 This reinforces the earlier distinction between the 24-pin PAL22RX8/PAL22RX8A family evidence and the CUPL4 28-pin `p22rx8lcc` library entry. Neither the device-family name nor the fact that a programmer list mentions generic PLCC support proves that this exact target's JEDEC map is the 28-pin variant. No matching manufacturer 28-lead ordering row, package drawing, or fuse-map/QF evidence was found in this pass. No code was added; keep `p22rx8lcc` unresolved and do not transfer a 24-pin PAL22RX8A order string.
 
 Sources: AMD/MMI, *PAL Device Handbook*, 1988, product overview (24-pin registered PAL group) and state-machine device table, [PDF](https://xdevs.com/doc/HP_Agilent_Keysight/3458A/pdf/1988_AMD_PAL_Device_Handbook.pdf); DatasheetArchive OCR index for PAL22RX8A ordering text (secondary index only), [search](https://www.datasheetarchive.com/?q=pal22r).
+
+
+### PC508 exact-name re-screen — no physical PLD identity established (2026-11-29)
+
+CUPL4 unresolved target: `pc508` = 28 pins / 8 Pterms / 256 fuses / library revision 01.
+
+A fresh exact-name pass searched the literal identifier with programmable-logic, PLD/PAL, manufacturer, datasheet, JEDEC and ordering terms. The indexed results did not produce a manufacturer device sheet, compiler cross-reference, programmer device-list entry, package drawing, fuse-map/QF record, or valid ordering table. The DatasheetArchive exact-name context search returned unrelated schematic references to a PC508 capacitor designator and unrelated part-number material; nearby search hits such as MPC508 concern an analog multiplexer, not a programmable logic device. These are false positives, not candidate mappings.
+
+The 28-pin / 8-Pterm / 256-fuse CUPL4 metadata alone is not enough to assign a generic PROM/PAL architecture or manufacturer. No physical silicon identity or complete orderable part string is established by this pass.
+
+**Catalogue action:** none. Keep `pc508` unresolved; no CSV change and no order-code inference. Reopen only if a primary device sheet, an exact compiler cross-reference, or a programmer record tied to a manufacturer package/order table emerges.
+
+Sources: CUPL4 target inventory, [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); exact-name DatasheetArchive context search [PC508](https://www.datasheetarchive.com/?q=pc508) (results reviewed as false positives only).
