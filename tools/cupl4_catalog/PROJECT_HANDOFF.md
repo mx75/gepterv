@@ -93,3 +93,8 @@ Cypress PLDC18G8 follow-up: the 1993 Cypress *High Performance Data Book* (docum
 
 
 SGS-Thomson GAL20V8AS follow-up: the 24-pin PDIP order code `GAL20V8AS-15HB1` was corroborated against the manufacturer datasheet's ordering-code structure/package definition and a component listing for the exact part. Added to `g20v8as`; see `CUPL4_order_code_research.md`.
+
+
+### Common-target metadata discrepancy follow-up — f273 (2026-11-29)
+
+A targeted web search for device-specific `f273` fuse-map documentation did not locate an authoritative primary source that reconciles the CUPL 3.2 value (42 Pterms / 2698 fuses) with CUPL 4 (42 / 2714). The mismatch remains open. Equal Pterms and the mnemonic alone do not establish device equivalence, nor do the fuse totals identify the specific extra configuration cells. No CSV changes or compatibility claims were made. Continue by locating the individual manufacturer datasheet or inspecting both environment's library records beyond aggregate listing data.
