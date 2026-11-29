@@ -907,3 +907,25 @@ Sources:
 - MMI, *PALASM 2 Software*, July 1987, supported-device list and CHIP example name PAL10H20P8: [manual scan](https://www.scribd.com/document/521300944/PALASM-2-Software-Jul87).
 - National Semiconductor, *Programmable Logic Devices Databook and Design Guide*, 1990, lines 1100–1116 and 9220–9265 place PAL20P8 in the separate 24-pin TTL polarity family and show its DIP/PLCC conversion: [Bitsavers PDF](https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf).
 - CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL10H20P8 — primary-source confirmation, but CUPL fuse/package mapping still open (2026-11-29)
+
+This round strengthened the previously recorded candidate with primary manufacturer documentation:
+
+- MMI's 1986 *LSI Databook* PAL10H20P8 advance-information sheet identifies the device as a **combinatorial ECL PAL**. It specifies 20 logic inputs (12 external, 8 feedback), 8 outputs with programmable polarity, and 32 product terms with term sharing. Its ordering-information heading prints the base designation with the selector string 'NS STD'.
+- AMD/MMI's 1988 *PAL Device Handbook* independently describes PAL10H20P8 as the 10KH-compatible combinatorial programmable-polarity device, with product-term steering and 0–8 terms/output. The architecture table records 20 inputs (including feedback), 8 outputs, no flip-flops, and 6 ns propagation delay.
+- The 1988 AMD *PAL Device Data Book* programmer reference groups PAL10H20P8 under ECL combinatorial devices and assigns programmer family code 303A-ECL. The 1987 MMI PALASM 2 manual lists the exact device type as supported, includes a PAL10H20P8 example CHIP declaration and an Octal Latch design example. Its Data I/O family-pin appendix lists PAL10H20PB under family code 2242; retain the manual's printed PB spelling rather than silently treating that pin-code entry as a full orderable part number.
+- A manufacturer-attributed AMD datasheet record for exact order string 'PAL10H20P8NSSTD' describes a 6 ns, -4.94 V, 28-lead plastic skinny-DIP part. This is **not** a PLCC/LCC package. It therefore cannot be assigned to CUPL4's 28-pin LCC row. It also does not by itself establish the specific 24-pin physical package variant represented by CUPL4 'p1020p8'.
+
+The 32-term architecture is consistent with both CUPL4 targets' 32-Pterm metadata. However, the evidence still does **not** provide (a) a complete manufacturer fuse map/QF value that can be compared with CUPL4's 1352 fuses, (b) a direct CUPL4 release-note/compiler cross-reference from 'p1020p8' to PAL10H20P8, or (c) a manufacturer ordering row for the 28-lead LCC package. The 24-pin and 28-pin CUPL target rows must remain distinct; package count and term count alone do not prove the mapping.
+
+**Catalogue action:** no CSV change. PAL10H20P8 is now a well-supported primary-source candidate for 'p1020p8' and 'p1020p8lcc', but neither CUPL4 row is promoted to a confirmed device/order-code mapping. Do not assign 'PAL10H20P8NSSTD' to the LCC row: the documented package is skinny DIP. Do not synthesize a 24-pin suffix from the 'NS STD' selector key.
+
+Sources:
+- MMI, *LSI Databook*, 1986, PAL10H20P8 advance-information sheet, device features and ordering-information heading; indexed manufacturer scan: [Datasheet Archive PAL10H20P8](https://www.datasheetarchive.com/?q=pal10h).
+- AMD/MMI, *PAL Device Handbook*, 1988, ECL PAL overview and architecture tables, [Bitsavers PDF](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf), especially the ECL overview and Tables 12–15.
+- AMD/MMI, *PAL Device Data Book*, 1988, Programmer Reference Guide, [Bitsavers PDF](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+- MMI, *PALASM 2 Software User Documentation*, July 1987, Table 1-1, example CHIP declaration, Data I/O family-pin table and Octal Latch design example, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- AMD-attributed exact part record 'PAL10H20P8NSSTD': 6 ns, -4.94 V, 28-pin plastic skinny DIP, [Datasheet Archive PAL10H search](https://www.datasheetarchive.com/?q=pal10h).
+- CUPL4 target geometry: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
