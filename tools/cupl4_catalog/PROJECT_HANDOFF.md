@@ -326,3 +326,8 @@ STAG's Quasar Plus 1044/1084 programmer list (Q2 2001 Rev C, p.46) explicitly su
 ### Altera EP1200 follow-up — architecture confirmed; order code unresolved
 
 Altera patent 4,609,986 identifies EP1200 as a 40-pin device with 236 Pterms, matching CUPL4's 40/236 target metadata. Altera's September 1988 databook index/device selector does not include EP1200 as a current datasheet entry (EP1210 is listed). A reseller advertises EP1200-ES in a 40-pin ceramic DIP, but no Altera manufacturer ordering table or device-specific valid-combination row was found to verify that exact suffix. Existing programmer evidence does not establish the order code or a matching 15146-fuse JEDEC map. No CSV change; EP1200 remains unresolved. See CUPL4_order_code_research.md.
+
+
+### MMI PAL20RS military LCC suffix follow-up (2026-11-29)
+
+A targeted check of the MMI ordering key, PAL20RS10 Series sheet and later AMD databook did not verify military NL-package order codes for the three CUPL4 M-suffixed rows. `PAL20RS10MJS/883B` appears as a military ceramic skinny-DIP listing, not an LCC part; exact `MNL` searches found no manufacturer valid-combination evidence. The generic `M` temperature and `NL` package keys do not justify constructing `PAL20RSxMNL`. No CSV change; `p20rs10mlcc`, `p20rs8mlcc` and `p20rs4mlcc` remain unresolved. See `CUPL4_order_code_research.md`.
