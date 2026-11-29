@@ -223,3 +223,20 @@ Inspect DBD descriptor structures and determine whether D01/D02 physical record 
 ### Next task
 
 Stop manual VISTA descriptor speculation for now. Move to a controlled ABEL4.EXE runtime/device-lookup test in a DOS-compatible environment. Test one exact-match target, one unresolved target and one suffix/alias candidate. Preserve command lines, diagnostics, return status and JEDEC output evidence. Successful lookup alone is not proof of valid JEDEC generation. Do not repeat BDS crosswalk work, unmatched-target batches, or start ordering-code research.
+
+
+## 2026-11-29 — ABEL4 runtime test preparation
+
+- Starting HEAD: `174acbc08811d68047d146f2cff68bc7b0d97e8e`. Latest known ABEL4 export run remains #18 (`46280081531`), completed/success; the five newest repository-wide runs did not include a newer ABEL4 run.
+- Inspected the original `ABEL4BAT.BAT`: it invokes `AHDL2PLA <basename> -list -batch`, then runs the generated `<basename>.BAT` through `COMMAND /C` and deletes that generated batch. `ABELBAT2.BAT` documents the downstream PLAOPT → FUSEASM → JEDSIM chain.
+- Added three minimal, same-logic ABL test fixtures:
+  - `runtime-tests/RTEXACT.ABL`: `p22v10` literal exact-match control.
+  - `runtime-tests/RTSUFFIX.ABL`: `p16v8hdc` suffix/family candidate (not a confirmed alias).
+  - `runtime-tests/RTUNRES.ABL`: `e1210` unresolved target.
+- Existing `ACTLOW.ABL` and output files are not a fresh test. Its FIT identifies `p22v10`, but its JEDEC header says EZ-ABEL 4.32 while the inspected ABEL4LIB.INC says 4.30. Do not treat it as a validated current ABEL4 run.
+- The current Linux x86_64 analysis container has none of `dosbox`, `dosbox-x`, `dosemu`, `wine`, or `qemu-system-i386`. Runtime execution was not possible; no test result is claimed.
+- Detailed test protocol, output capture requirements and interpretation rules: `tools/abel4_catalog/abel4-runtime-test-preparation-2026-11-29.md`.
+
+### Next task
+
+Run the three fixtures in a DOS-compatible environment using a clean copy of the complete DATAIO installation tree. Capture console diagnostics, generated batch contents, intermediate outputs, final JEDEC files and checksum validation. Do not infer success from target recognition alone. If a DOS-compatible execution host is not available, obtain one before proceeding; do not resume VISTA byte speculation or start order-code research.
