@@ -133,3 +133,6 @@ A 1993 *Broadcast Engineering* example confirms F273 as a compiler device type w
 
 
 The PAL1016RD4 family is listed by a programmer vendor in DIP and PLCC (24/28-pin) forms, but the exact suffix-bearing codes located are 24-terminal flatpacks. No manufacturer PLCC order code was established for 'p1016rd4lcc'; it remains unresolved. See 'CUPL4_order_code_research.md'.
+
+
+Military PAL20RS MJS/883B order strings were found, but the PAL20RS4 example is CDIP24, not the 28-lead LCC required by CUPL4's M-suffixed rows. No MNL order code was verified; those rows remain unresolved. See 'CUPL4_order_code_research.md'.
