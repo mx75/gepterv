@@ -406,3 +406,28 @@ The document also states the family is 20-pin and describes 16 total product ter
 **Catalogue decision:** no CSV or order-code changes. Keep all nine targets unresolved for ordering purposes; do not expand the example `PAL10H8 C N STD` into guessed suffix permutations.
 
 Primary source: Monolithic Memories, *ADV MICRO PLA/PLE/ARRAYS*, “Combinatorial PAL10H8 Series,” document 0257526, January 1988, printed pp. 5-56 to 5-60, [digitized device sheet](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal10h8cj.pdf). Cross-check: CUPL4 `apps_extracted/CUPL4/0DEV.LST`.
+
+
+## MMI PAL10H8 family — DLA Standard Microcircuit Drawing 81035 (2026-11-29)
+
+The nine 20-pin MMI combinatorial PAL targets previously screened against the 1988 MMI/AMD family sheet now have a decisive government-standard mapping and explicit replacement military part numbers. DLA Standard Microcircuit Drawing 81035, revision G, identifies device types 01–09 (and later compatible device-type aliases) as PAL10H8, PAL12H6, PAL14H4, PAL16H2, PAL16C1, PAL10L8, PAL12L6, PAL14L4, and PAL16L2, respectively. It defines case outlines R = 20-lead dual-in-line, S = 20-lead flat package, and 2 = 20-lead leadless chip carrier. The DLA drawing's approved-sources bulletin explicitly lists the replacement military specification PINs for all nine functions and all three package/lead-finish variants:
+
+| CUPL4 mnemonic | DLA generic PAL | M38510 replacement PINs |
+|---|---|---|
+| `p10h8` | PAL10H8 | `M38510/50301BRA`; `M38510/50301B2A`; `M38510/50301BSA` |
+| `p12h6` | PAL12H6 | `M38510/50302BRA`; `M38510/50302B2A`; `M38510/50302BSA` |
+| `p14h4` | PAL14H4 | `M38510/50303BRA`; `M38510/50303B2A`; `M38510/50303BSA` |
+| `p16h2` | PAL16H2 | `M38510/50304BRA`; `M38510/50304B2A`; `M38510/50304BSA` |
+| `p16c1` | PAL16C1 | `M38510/50305BRA`; `M38510/50305B2A`; `M38510/50305BSA` |
+| `p10l8` | PAL10L8 | `M38510/50306BRA`; `M38510/50306B2A`; `M38510/50306BSA` |
+| `p12l6` | PAL12L6 | `M38510/50307BRA`; `M38510/50307B2A`; `M38510/50307BSA` |
+| `p14l4` | PAL14L4 | `M38510/50308BRA`; `M38510/50308B2A`; `M38510/50308BSA` |
+| `p16l2` | PAL16L2 | `M38510/50309BRA`; `M38510/50309B2A`; `M38510/50309BSA` |
+
+The CUPL4 `0DEV.LST` records for these nine mnemonics are all 20 pins / 16 Pterms, with fuse totals 320, 384, 448, 512, 512, 320, 384, 448, and 512 in the same order. Their mnemonic architecture names and geometry agree with the nine generic functions in DLA 81035. The 1985 MMI LSI Databook independently maps M38510 slash-sheet numbers 50301–50309 to the same nine PAL functions and describes the MMI military numbering/package conventions. The 1988 MMI/AMD databook lists the same nine as the simple combinatorial PAL family. This cross-source chain is materially stronger than fuse-count similarity alone.
+
+The M38510 entries above are exact replacement military specification part-identifying numbers, not a claim that every possible commercial speed/package variant is listed. DLA 81035 is a government standard for MIL-STD-883 class-level B devices; its PIN's final case/lead-finish characters distinguish the documented package variants. CUPL4's documented JEDEC `.JED` output establishes compiler output capability; no per-programmer support list is inferred.
+
+**Catalogue action:** added the three DLA-listed M38510 replacement PINs to each of the nine CUPL4 rows. No commercial speed grades or unlisted suffix variants were extrapolated. The nine rows move from unresolved to coded.
+
+Primary sources: DLA Land and Maritime, [Standard Microcircuit Drawing 81035, revision G](https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Smd/81035.pdf), especially §1.2 and §1.2.2 (device functions and case outlines); DLA [approved-sources bulletin for SMD 81035](https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Smd/81035.pdf?HQS=ti-null-null-manuf_df-manupromo-ds-Datasheets.com-wwe) (replacement M38510 PIN table); MMI, *LSI Databook*, sixth edition (1985), §2 military products and §5 PAL/HAL; AMD, *PAL Device Handbook* (1988), Table 3. CUPL4 target cross-check: `apps_extracted/CUPL4/0DEV.LST`.
