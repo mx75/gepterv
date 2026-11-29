@@ -1,6 +1,6 @@
 arch,mnemonic,pins,pterms,fuses,library_rev,order_codes
 unclassified,ep300,20,74,2720,21,
-unclassified,ep320,20,72,2916,02,
+unclassified,ep320,20,72,2916,02,EP320D;EP320P
 unclassified,f151,20,15,564,13,
 unclassified,f153,20,42,1842,11,
 unclassified,f155,20,43,2108,14,
