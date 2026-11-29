@@ -1094,3 +1094,27 @@ Sources:
 - Search-indexed distributor listing for `PAL20RS10MJS/883B` and family order-code results: [Datasheet Archive PAL20RS10](https://www.datasheetarchive.com/?q=PAL20RS10).
 - AMD, *PAL Device Data Book*, 1990, complete contents/index (no PAL20RS10/RS8/RS4 device-sheet entry): [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
 - CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+### PAL64R32 84-pin LCC — manufacturer package/programming cross-check; order code unresolved (2026-11-29)
+
+A focused follow-up compared the 84-pin CUPL4 target against the MMI PAL64R32 device literature and the already-coded 88-pin PGA sibling:
+
+- CUPL4 `p64r32`: 84 pins / 256 Pterms / 33316 fuses / library revision 16.
+- CUPL4 `p64r32pga`: 88 pins / 256 Pterms / 33316 fuses / library revision 16; existing code `PAL64R32CP`.
+
+**Manufacturer device/package evidence.** MMI's 1985 *LSI Databook*, sixth edition, lists PAL64R32 as an 84(88)-pin device with package selectors `L,(P)`; the package section separately identifies the 84-square-LCC class and the 88-pin PGA alternative. Its PAL64R32 logic diagram is explicitly captioned 84 PIN LCC (88 PGA). This is a device-specific manufacturer source for the physical package split, not merely a generic programmer capability. The 1986 MMI LSI Data Book PAL64R32 scan is separately indexed under Monolithic Memories and confirms that a device-specific manufacturer sheet exists.
+
+**Programming/tool corroboration.** MMI's July 1987 *PALASM 2 Software User Documentation* states that the PAL64R32 pinout is specified for an 84-pin package, gives the MMI Data I/O programmer family pin code 2284, and documents transfer of generated JEDEC `.JED` files to the programmer. Data I/O's July 1988 price list separately identifies advanced programming/test pak model `350A-023-A+` for “MMI PAL64R32, 84-pin LCC” and `350A-023-B+` for “MMI PAL64R32, 88-pin PGA”. Together these sources establish that the 84-pin LCC was a real, distinct and historically programmable physical variant.
+
+**Order-code boundary.** The exact distributor-indexed part `PAL64R32CP` is described as an 88-pin ceramic PGA and agrees with the already-coded CUPL4 `p64r32pga` row. No manufacturer valid-combination table or manufacturer-authenticated order record was located for the 84-pin LCC. The MMI selection table's generic `L` package selector is not itself a complete orderable part string; `PAL64R32CL` would be a constructed candidate, not an evidenced manufacturer order code. It is therefore not added to `p64r32`.
+
+**Catalogue action:** no CSV change. Keep `p64r32` unresolved. Preserve the existing `PAL64R32CP` only on the 88-pin `p64r32pga` row. Do not copy the PGA code to the LCC row or synthesize an `L` suffix into a full order code. The physical LCC identity and programmer support are well established; the exact LCC orderable string remains open.
+
+Sources:
+- MMI, *LSI Databook*, Sixth Edition, 1985, PAL64R32 selector/package information and 84-pin LCC logic diagram, [archival scan](https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf).
+- MMI, *LSI Data Book*, 1986, PAL64R32 device-specific scan, [Datasheet Archive manufacturer record](https://www.datasheetarchive.com/?q=pal64r32).
+- MMI, *PALASM 2 Software User Documentation*, July 1987, 84-pin pinout and Data I/O family pin code 2284, [Bitsavers PDF](https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf).
+- Data I/O, *U.S. Programmer Price List & Delivery Guide*, July 1, 1988, models 350A-023-A+ (84-pin LCC) and 350A-023-B+ (88-pin PGA), [PDF](https://bitsavers.trailing-edge.com/test_equipment/dataIO/brochures/Data_IO_Price_List_1988.pdf).
+- Distributor-indexed MMI `PAL64R32CP` listing, identified as 88-pin ceramic PGA, [Datasheet Archive search](https://www.datasheetarchive.com/?q=pal64r32).
+- CUPL4 target inventory: [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); current CUPL4 master row: [CUPL4_devices.csv](CUPL4_devices.csv).
