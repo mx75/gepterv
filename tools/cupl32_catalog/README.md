@@ -58,14 +58,12 @@ or ordering tables, with programmer support lists used only as corroboration.
 A programmer's support for a family does not by itself prove a particular
 CUPL 3.2 mnemonic or ordering suffix.
 
-## Audit snapshot — 2026-11-28
+## Audit snapshot — 2026-11-29
 
-The catalogue snapshot currently contains:
+The current repository snapshot contains:
 - 323 data rows and 323 unique physical CUPL mnemonics;
-- 27 rows with an intentionally empty ordering-code field;
-- 1,391 nonempty ordering-code entries and 1,187 distinct strings;
-- 0 structural errors and 0 numeric metadata mismatches in the latest
-  successful GitHub Actions run;
+- 29 rows with an empty ordering-code field;
+- 1,389 nonempty ordering-code entries and 1,185 distinct strings;
 - 98 distinct ordering-code strings shared across more than one mnemonic;
 - 0 shared-code strings span different pterms/fuses pairs.
 
@@ -73,27 +71,77 @@ The bundled `0.LST` contains 326 device records: 324 physical records,
 one duplicate `p1016et6` record, and two nonphysical generic targets
 (`VIRTUAL` and `pld9000`). After excluding the two pseudo-targets and
 collapsing the identical duplicate, 323 unique physical mnemonics remain.
-The catalogue contains each physical mnemonic once.
+The catalogue contains each physical mnemonic once. The latest CI run for
+the unchanged catalogue completed successfully; its structural checks do
+not independently certify manufacturer ordering-code assignments.
 
 ### Unresolved ordering-code rows
 
-The following 27 rows remain blank because no sufficiently exact code has
-been established yet:
+The following 29 rows remain blank because no sufficiently exact code has
+been established:
 
-`f529`, `p16sp8`, `p16rsp4`, `p16rsp6`, `p16rsp8`,
+`f529`, `p16rsp4`, `p16rsp6`, `p16rsp8`, `p16sp8`,
 `p1020p8`, `p20rsp4`, `p20rsp6`, `p20rsp8`, `f30k12`,
 `f22v8z`, `f22v8zd`, `f22v8zs`, `pc508`, `f501`,
-`f502`, `ep1200`, `ra5p16`, `ra6p16`,
-`p1020p8lcc`, `p20rsp4lcc`, `p20rsp6lcc`,
-`p20rsp8lcc`, `p22rx8lcc`, `p29ma16lcc`,
-`p20rs10mlcc`, `p20rs8mlcc`.
+`f502`, `ep1200`, `ra5p16`, `ra6p16`, `p1020p8lcc`,
+`p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`, `p22rx8lcc`,
+`p29ma16lcc`, `p20rs4mlcc`, `p20rs10mlcc`,
+`p20rs8mlcc`, `p20sp8lcc`.
 
 Blank means unresolved, not unsupported. Do not fill a blank merely to make
 the catalogue look complete.
 
+### Research workflow reset — group questions, not individual rows
 
+The 29 blank rows represent **14 research work packages**, not 29
+independent device hunts. Package variants and closely related CUPL
+mnemonics must be investigated together, and a package-only row must not
+trigger a fresh search for the already-reviewed base architecture.
 
+| Work package | CUPL rows | Shared question / next decisive evidence |
+|---|---|---|
+| PAL16SP/RSP | `p16sp8`, `p16rsp4/6/8` | Exact manufacturer architecture and JEDEC fuse layout for 2168–2184 fuses; keep SP, RP and RS naming distinct. |
+| PAL20RSP | `p20rsp4/6/8`, corresponding `lcc` rows | One 24-pin family-level identity and QF/fuse-map comparison first; only then assess 28-pin LCC variants. |
+| PAL10H20P8 / P1020P8 | `p1020p8`, `p1020p8lcc` | The known 24-pin ECL PAL lead still lacks the 1352-fuse CUPL map; do not infer a 28-pin LCC version. |
+| PAL20SP8 LCC | `p20sp8lcc` | Resolve ceramic LCC ordering and package-specific fuse mapping; the known JT codes do not establish LCC. |
+| PAL20RS military LCC | `p20rs4mlcc`, `p20rs8mlcc`, `p20rs10mlcc` | Find valid manufacturer military LCC ordering combinations and exact per-device fuse maps; generic family package legends are insufficient. |
+| PAL22RX8 LCC | `p22rx8lcc` | Establish a 28-pin LCC implementation and 3616-fuse map; the documented 24-pin part is not enough. |
+| PALCE29MA16 LCC | `p29ma16lcc` | Resolve the 178-versus-188 product-term discrepancy and package construction before any mapping. |
+| F22V8Z family | `f22v8z`, `f22v8zd`, `f22v8zs` | Identify the exact 22V8Z silicon family and distinguish the three target variants by fuse layout, not name similarity. |
+| F501/F502 | `f501`, `f502` | Identify the exact historical FPLA family and match the 52-/64-pin CUPL target arrays and fuse counts. |
+| F529 | `f529` | Find a physical device identity, not another software-target or unrelated modern package-name hit. |
+| F30K12 | `f30k12` | Find a manufacturer device and a 7424-fuse JEDEC map; ABEL/Link support lists alone are not sufficient. |
+| PC508 | `pc508` | Compare the Intel 85C508 candidate against the 256-fuse CUPL target using an actual JEDEC declaration or complete map. |
+| EP1200 | `ep1200` | Resolve the 42 additional fuse bits beyond the known 15104 array cells with a manufacturer programming specification or exact JEDEC map. |
+| RA5P16 / RA6P16 | `ra5p16`, `ra6p16` | Identify the device family and exact 32×16 / 64×16 bipolar PROM programming organization. |
 
+#### Evidence gates and stop rules
+
+1. **Identity gate:** a manufacturer source must identify the actual device and
+   relevant package/orderable variant. A software support list is a lead only.
+2. **Architecture gate:** pin count, logical architecture, product-term
+   organization and polarity/register behavior must agree. Similar names
+   or a shared Pterm count are not sufficient.
+3. **Programming gate:** require an explicit matching JEDEC `QF` value and,
+   where the format does not fully specify the map, a complete manufacturer
+   fuse-coordinate/programming map or a byte-for-byte validated JEDEC
+   comparison. Matching only the total fuse count is not enough.
+4. **Ordering gate:** add only manufacturer-valid orderable codes whose
+   package and speed/temperature/military suffixes are actually documented.
+5. **Stop rule:** once the available primary sources have been checked for
+   the specific missing gate, record the bounded result once and park that
+   work package. Do not append another negative README note merely because
+   another general databook or programmer list also omits the part.
+6. **Reopen rule:** revisit a parked package only when a genuinely new
+   primary source, JEDEC file, programming algorithm, or exact physical
+   specimen becomes available. A repeated search result or another generic
+   support list is not new evidence.
+
+The next work item should be selected by the strongest new evidence lead
+across a whole package, not by cycling mechanically through the blank rows.
+A README-only investigation is not automatically progress: prefer a
+verified CSV correction or a newly closed evidence gate; otherwise leave
+the catalogue untouched and report the package as parked.
 
 ### Ricoh EPL16 Group-II devices: four 2072-fuse matches
 
