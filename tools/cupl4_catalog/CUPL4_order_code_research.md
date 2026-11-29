@@ -1014,3 +1014,19 @@ The 28-pin / 8-Pterm / 256-fuse CUPL4 metadata alone is not enough to assign a g
 **Catalogue action:** none. Keep `pc508` unresolved; no CSV change and no order-code inference. Reopen only if a primary device sheet, an exact compiler cross-reference, or a programmer record tied to a manufacturer package/order table emerges.
 
 Sources: CUPL4 target inventory, [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST); exact-name DatasheetArchive context search [PC508](https://www.datasheetarchive.com/?q=pc508) (results reviewed as false positives only).
+
+
+## F30K12 — cross-tool support reconfirmed; manufacturer identity unresolved (2026-11-29)
+
+CUPL4 target `f30k12`: 28 pins / 72 Pterms / 7424 fuses / library revision 02.
+
+A fresh search of the exact identifier and the shortened form `30K12` with PLD, programmable logic, semiconductor, manufacturer, datasheet, JEDEC and ordering terms returned no manufacturer device sheet, package drawing, valid-ordering table, or matching JEDEC QF/fuse-coordinate record. The useful hits resolve to historical tool-support references only:
+
+- Data I/O ABEL-6 Version 6.2's January 1996 Standard PLD Device Kit explicitly lists `F30K12`.
+- Keng Tiong Ng's *The Art of PCB Reverse Engineering*, Appendix E, reproduces `F30K12` in a list titled “Devices Supported by [ABEL]”; the book's surrounding explanation identifies ABEL 6.00 / JED2AHDL and Data I/O. This is corroboration of tool vocabulary/support, not independent manufacturer identification.
+
+The searches did not connect `F30K12` to a silicon vendor, device family, physical package, or commercial orderable part. The CUPL4 metadata (28/72/7424) is not sufficient to infer an architecture or a vendor from the F-prefix. No candidate with a matching fuse map was established.
+
+**Catalogue action:** none. Keep `f30k12` unresolved; no CSV change and no order-code inference. Reopen only on a manufacturer datasheet/ordering table, a direct compiler cross-reference tied to a physical device, or a matching JEDEC map.
+
+Sources: Data I/O ABEL-6 Version 6.2 device support list, January 1996 [indexed copy](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php); Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E and ABEL 6.00 JED2AHDL context [indexed copy](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1); CUPL4 target inventory [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
