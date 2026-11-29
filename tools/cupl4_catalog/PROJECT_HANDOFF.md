@@ -117,3 +117,6 @@ A later 1996 Cypress CY7C331 datasheet explicitly lists a **security bit** in ad
 
 
 National `p1020rp4` additional archival check: an exact-string search of the complete 1990 National PLD databook found no PAL1020RP4 entry or individual ordering table. The similarly named PAL20RP4B is a different Series-B TTL device and remains excluded (2566 fuses versus CUPL4's 2568). Together with the 1993 ECL databook review, `p1020rp4` remains unresolved; no order code or CSV change was made. See the added 1990 cross-check in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+Altera `ep300` follow-up boundary: historical evidence confirms that Altera sold an original 300-gate EP300 EPLD in 1984, separate from EP310 and EP320. This does not prove that the CUPL4 `ep300` library record (20 pins / 74 Pterms / 2720 fuses) maps to that original part or identify an orderable package code. The later 1990 EP300-Series datasheet names EP320 and EP330 as series members and cannot be used to assign their codes to the CUPL4 `ep300` row. Keep `ep300` unresolved; no CSV change. Details in [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
