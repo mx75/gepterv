@@ -125,3 +125,8 @@ Altera `ep300` follow-up boundary: historical evidence confirms that Altera sold
 ### F151/F153/F155/F157/F159 identity screening (2026-11-29)
 
 A targeted exact-name search did not find manufacturer primary documentation tying the CUPL4 `f151`, `f153`, `f155`, `f157`, or `f159` mnemonics to physical part numbers. Their library geometries (20 pins; respectively 15/564, 42/1842, and 43/2108 Pterms/fuses) do not establish manufacturer identity or equivalence. No codes or classifications were inferred; all five remain unresolved and the CSV is unchanged. See [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
+
+
+### PLD20.DL internal inventory check — F16V8/F18V8Z
+
+The binary `apps_extracted/CUPL4/PLD20.DL` identifies itself as a Logical Devices CUPL device-library file and its embedded device-name inventory contains `f16v8`, `f16v8s`, `f16v8d`, `f18v8z`, `f18v8zd`, and `f18v8zs`. This confirms 20-pin library membership, not manufacturer identity or orderable part numbers. No exact compiler-to-manufacturer mapping was found; do not infer that the suffixes represent packages/speed grades or map legacy `f16v8` to modern ATF16V8B based on name similarity. All six remain unresolved; CSV unchanged. See [CUPL4_order_code_research.md](CUPL4_order_code_research.md).
