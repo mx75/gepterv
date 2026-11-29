@@ -583,8 +583,6 @@ The CUPL4 target inventory lists:
 
 The January 1996 Data I/O ABEL-6 Version 6.2 device-support list includes the exact device identifiers `RA5P16` and `RA6P16` in its Standard PLD Device Kit. The same identifiers also appear in a later reproduced ABEL supported-device appendix. This independently confirms that both names were recognized by the ABEL toolchain, but it does not identify a silicon manufacturer or provide a physical package drawing, pinout, fuse-map definition, JEDEC QF, or orderable part number.
 
-The January 1996 Data I/O ABEL-6 Version 6.2 device-support list includes the exact device identifiers `RA5P16` and `RA6P16` in its Standard PLD Device Kit. This confirms cross-tool recognition, but the ABEL list itself does not identify a silicon manufacturer or supply a package drawing, pinout, JEDEC QF, or orderable part number.
-
 **New compiler-documentation finding.** Logical Devices' *CUPL Programmer's Reference Guide* explicitly defines the `RA` device-mnemonic prefix as **Bipolar Programmable Read-Only Memory (PROM)**. It states that for bipolar PROMs the suffix describes the array size and gives `RA10P8` as a 1024 × 8 example, explaining that the number before `P` is the address-input count and the number after `P` is the data-output width. Applied to the two CUPL4 targets:
 - `RA5P16` = 5 address bits × 16 data outputs = **32 × 16** (512-bit array).
 - `RA6P16` = 6 address bits × 16 data outputs = **64 × 16** (1024-bit array).
@@ -596,6 +594,7 @@ This interpretation agrees with CUPL4 `0DEV.LST`: `ra5p16` is 24 pins / 32 Pterm
 Sources:
 - Data I/O, *ABEL-6 Version 6.2 PLD and CPLD*, device support list as of January 1996, Standard PLD Device Kit (exact `RA5P16` and `RA6P16` entries), [accessible reprint](https://www.scritub.com/limba/engleza/software/ABEL-Version-PLD-and-CPLD1222141810.php).
 - Keng Tiong Ng, *The Art of PCB Reverse Engineering*, Appendix E, reproduced ABEL supported-device list (corroborating tool-name inventory only), [accessible copy](https://www.scribd.com/document/838078373/The-Art-of-PCB-Reverse-Engineering-Keng-Tiong-Ng-Z-Library-1).
+- Logical Devices, *CUPL Programmer's Reference Guide*, section 2.1, device-mnemonic prefix table and RA10P8 array-size example: [USC-hosted PDF](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf).
 - CUPL4 target metadata: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST).
 
 ### PAL64R32 / CUPL4 'p64r32' — target identity strongly corroborated; 84-pin LCC order code unresolved (2026-11-29)
