@@ -194,3 +194,21 @@ The GAL20V8AS datasheet also documents the 24-pin PDIP package and its ordering-
 The SGS-Thomson sheets additionally show that these are electrically erasable EEPROM CMOS GAL devices and describe their programming/architecture details. Their 2194/2706 fuse totals match the CUPL4 target records; this is a strong mapping confirmation, not a claim that every possible package/speed/temperature combination is included.
 
 Sources: SGS-Thomson, *GAL16V8AS E²PROM CMOS Programmable Logic Device*, March 1992, especially array/fuse architecture and ordering information, pp. 30–42, [device datasheet PDF](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_16v8as_sgstd011_29.pdf); SGS-Thomson, *GAL20V8AS E²PROM CMOS Programmable Logic Device*, March 1992, especially array architecture, package data and ordering information, pp. 43–56, [device datasheet PDF](https://www.amigawiki.org/lib/exe/fetch.php?media=de%3Aparts%3Agal_st_20v8as_sgstd011_43.pdf); bundled CUPL4 target inventory, [0DEV.LST](../../apps_extracted/CUPL4/0DEV.LST).
+
+
+## Atmel ATF22V10C — CUPL4 target `g22v10lcc`
+
+The CUPL4 target inventory lists `g22v10lcc` as a 28-pin target with 132 Pterms, 5892 fuses, and library revision 02. The bundled CUPL4 release notes identify the G22V10 LCC mnemonic as an added device target, but do not name a manufacturer part.
+
+The Atmel ATF22V10C(Q) manufacturer datasheet provides a strong device/mode match:
+- Its compiler-mode table defines GAL mode as **5892 fuses** and explicitly assigns the WinCUPL mnemonic `G22V10LCC` to that mode.
+- The same table distinguishes the 5828-fuse PAL mode (`P22V10LCC`) and 5893-fuse power-down mode (`G22V10CPLCC`); these are not interchangeable with the CUPL4 5892-fuse target.
+- The manufacturer ordering table explicitly lists `ATF22V10C-10JC` as a 10 ns commercial device in package 28J. The datasheet defines 28J as a 28-lead plastic J-leaded chip carrier (PLCC).
+- CUPL4's `g22v10lcc` has 28 pins and 5892 fuses, matching the package pin count and GAL-mode fuse total. The CUPL4 release note's LCC target naming and the Atmel WinCUPL mapping are consistent with the same 28-lead PLCC package class; Atmel's later WinCUPL documentation also explicitly maps `g22v10lcc` to ATF22V10C PLCC.
+
+**Catalogue action:** added the exact manufacturer order code `ATF22V10C-10JC` to `g22v10lcc`. This is one directly listed commercial speed/package example, not an exhaustive list of every ATF22V10C orderable variant. The 5892-fuse GAL mode is selected; do not confuse it with PAL mode or the extra-fuse power-down mode.
+
+Primary sources:
+- Atmel, *ATF22V10C(Q)* datasheet, Rev. 0735P–PLD–01/02: compiler mode table (GAL mode / 5892 fuses / WINCUPL `G22V10LCC`), ordering table (`ATF22V10C-10JC`), and package definition (28J PLCC), [manufacturer datasheet PDF](https://media.digikey.com/pdf/Data%20Sheets/Atmel%20PDFs/ATF22V10C%2C%20CQ.pdf).
+- Atmel, *WinCUPL V5.216 Release Notes*, device-specific notes: `g22v10lcc` selects ATF22V10C with power-down disabled and identifies the package as PLCC, [release notes PDF](https://www.mikrocontroller.net/attachment/596806/Release_Notes2.pdf). This is a later WinCUPL reference used as corroboration, not as the CUPL4 target source.
+- Bundled CUPL4 `0DEV.LST` and CUPL4 4.0a release notes, which establish the actual CUPL4 target and its LCC addition.
