@@ -1,0 +1,65 @@
+# CUPL 4 project handoff
+
+**Status:** initial target inventory established; order-code research not yet started  
+**Snapshot:** 2026-11-29  
+**Repository:** `mx75/gepterv`, branch `main`
+
+## Purpose and boundary
+
+This project maps the physical target support of the bundled Logical Devices CUPL 4.0a development environment only. It is separate from the CUPL 3.2 project. Do not broaden this into a general manufacturer catalogue: only physical devices represented in CUPL 4.0a's device library and specific order codes with defensible evidence belong here.
+
+## Primary source and baseline
+
+- CUPL 4 library listing: [`apps_extracted/CUPL4/0DEV.LST`](../../apps_extracted/CUPL4/0DEV.LST)
+- CUPL 4 extracted environment: [`apps_extracted/CUPL4/`](../../apps_extracted/CUPL4/)
+- Frozen CUPL 3.2 handoff: [`tools/cupl32_catalog/PROJECT_HANDOFF.md`](../cupl32_catalog/PROJECT_HANDOFF.md)
+- CUPL 3.2 canonical master: [`CUPL32_devices.csv`](../../CUPL32_devices.csv)
+
+The 0DEV.LST is the authoritative CUPL 4 target source. The generic `VIRTUAL` and `pld9000` entries are excluded. The initial physical inventory contains 340 unique mnemonics.
+
+## Canonical catalogue and schema
+
+- Master: [`CUPL4_devices.csv`](CUPL4_devices.csv)
+- Coded view: [`CUPL4_devices_with_order_codes.csv`](CUPL4_devices_with_order_codes.csv)
+- Unresolved view: [`CUPL4_devices_without_order_codes.csv`](CUPL4_devices_without_order_codes.csv)
+- Research notes: [`README.md`](README.md)
+- Validator: [`validate_cupl4_catalog.py`](validate_cupl4_catalog.py)
+
+Schema: `arch,mnemonic,pins,pterms,fuses,library_rev,order_codes`. The master is authoritative; derived views must exactly partition it. The initial architecture field is deliberately `unclassified`, and all order-code fields are blank pending evidence.
+
+## Cross-environment comparison
+
+Compared against the complete, frozen CUPL 3.2 master (323 mnemonics):
+
+| Result | Count |
+|---|---:|
+| CUPL 4 physical mnemonics | 340 |
+| Common mnemonics | 317 |
+| CUPL 4-only mnemonics | 23 |
+| CUPL 3.2-only mnemonics | 6 |
+| Common mnemonics with Pterms/fuse mismatch | 2 |
+
+CUPL 4-only mnemonics:
+`g16v8a`, `g16v8as`, `p18g8`, `g20v8a`, `g20v8as`, `p16p4c`, `p16p8c`, `pc224`, `xl78c800`, `p1016c4`, `p1016pe8`, `p1020rp4`, `f48n22`, `g16z8lcc`, `g16z8malcc`, `g16z8mslcc`, `g16z8slcc`, `g20v8alcc`, `g20v8aslcc`, `g22v10lcc`, `p16p4clcc`, `p16p8clcc`, `pc224lcc`.
+
+CUPL 3.2-only mnemonics: `pc220`, `f22v8z`, `f22v8zd`, `f22v8zs`, `pa7024`, `pc220lcc`.
+
+Common metadata differences:
+- `f273`: CUPL 4 = 42 Pterms / 2714 fuses; CUPL 3.2 = 42 / 2698.
+- `p7c331`: CUPL 4 = 216 / 11934; CUPL 3.2 = 216 / 11935.
+
+Do not infer compatibility from a shared mnemonic or equal aggregate fuse count. The two metadata mismatches remain unresolved and must be investigated independently.
+
+## Operating rules
+
+1. At the start of every work round, inspect the current GitHub `main` state.
+2. Build the CUPL 4 target list only from CUPL 4 files.
+3. Prioritize CUPL 4-only mnemonics, then investigate common-target metadata differences.
+4. Do not transfer CUPL 3.2 order codes without independent CUPL 4 evidence.
+5. Keep unresolved targets in the unresolved view; never fill blanks for completeness.
+6. After CSV changes, wait for the CUPL 4 GitHub Actions validation to complete successfully before treating the update as accepted.
+7. Preserve the CUPL 3.2 project and its frozen files unchanged.
+
+## Current state
+
+The initial catalogue is an inventory scaffold, not a researched order-code catalogue. All 340 rows are currently unresolved and architecture is unclassified. No manufacturer order codes have been asserted. The next research round should establish the target grouping and architecture of the 23 CUPL 4-only mnemonics from primary sources, then investigate exact JEDEC capability and orderable part codes.
