@@ -321,3 +321,8 @@ CUPL4 `f30k12` remains unresolved (28 pins / 72 Pterms / 7424 fuses / rev02). A 
 ### PAL1016RD4 28-pin PLCC follow-up — unresolved
 
 STAG's Quasar Plus 1044/1084 programmer list (Q2 2001 Rev C, p.46) explicitly supports PAL1016RD4 and PAL10016RD4 in DIP/PLCC packages with 24/28 pins. This corroborates the 28-pin physical package variant, but the list supplies no manufacturer order code. National's 1986 guide identifies the RD4 family; the reviewed 1993 National databook does not list RD4. Previously located suffix-bearing RD4 strings are 24-terminal flatpacks, not PLCC. No manufacturer-confirmed 28-lead PLCC order code or full CUPL4 fuse-map match was established. No CSV change; \`p1016rd4lcc\` remains unresolved. See \`CUPL4_order_code_research.md\`.
+
+
+### Altera EP1200 follow-up — architecture confirmed; order code unresolved
+
+Altera patent 4,609,986 identifies EP1200 as a 40-pin device with 236 Pterms, matching CUPL4's 40/236 target metadata. Altera's September 1988 databook index/device selector does not include EP1200 as a current datasheet entry (EP1210 is listed). A reseller advertises EP1200-ES in a 40-pin ceramic DIP, but no Altera manufacturer ordering table or device-specific valid-combination row was found to verify that exact suffix. Existing programmer evidence does not establish the order code or a matching 15146-fuse JEDEC map. No CSV change; EP1200 remains unresolved. See CUPL4_order_code_research.md.
