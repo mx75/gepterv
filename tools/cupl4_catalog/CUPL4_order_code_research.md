@@ -212,3 +212,30 @@ Primary sources:
 - Atmel, *ATF22V10C(Q)* datasheet, Rev. 0735P–PLD–01/02: compiler mode table (GAL mode / 5892 fuses / WINCUPL `G22V10LCC`), ordering table (`ATF22V10C-10JC`), and package definition (28J PLCC), [manufacturer datasheet PDF](https://media.digikey.com/pdf/Data%20Sheets/Atmel%20PDFs/ATF22V10C%2C%20CQ.pdf).
 - Atmel, *WinCUPL V5.216 Release Notes*, device-specific notes: `g22v10lcc` selects ATF22V10C with power-down disabled and identifies the package as PLCC, [release notes PDF](https://www.mikrocontroller.net/attachment/596806/Release_Notes2.pdf). This is a later WinCUPL reference used as corroboration, not as the CUPL4 target source.
 - Bundled CUPL4 `0DEV.LST` and CUPL4 4.0a release notes, which establish the actual CUPL4 target and its LCC addition.
+
+
+## Lattice ispGAL16Z8 — four CUPL mode targets, one PLCC device family
+
+The CUPL4-only target set contains four 28-pin, 64-Pterm, 2195-fuse LCC mnemonics:
+- `g16z8lcc`
+- `g16z8slcc`
+- `g16z8malcc`
+- `g16z8mslcc`
+
+The Lattice 1991 *GAL Data Book* provides a direct compiler-mode mapping for the underlying ispGAL16Z8. Its compiler table explicitly lists CUPL device types:
+- `G16V8` = automatic mode selection
+- `G16V8S` = simple mode
+- `G16V8MA` = complex mode
+- `G16V8MS` = registered mode
+
+The same datasheet states that the ispGAL16Z8 is a 24-pin DIP device with four extra programming/diagnostic pins compared with GAL16V8, and shows its PLCC package drawing. Its fuse diagram enumerates the 64 user-signature fuses through 2191, then SYN 2192, ACO 2193 and TC 2194: a total of 2195 fuse cells, matching the CUPL4 library. The datasheet also states that the ispGAL16Z8 can be treated as a GAL16V8 and that Lattice tools use GAL16V8 JEDEC files to program it. This supports the CUPL mode-target relationship and the JEDEC workflow, rather than relying on fuse-count coincidence alone.
+
+The manufacturer ordering table explicitly lists the commercial 28-lead PLCC order codes:
+- `ispGAL16Z8-20LJ` — 20 ns, low-power, PLCC
+- `ispGAL16Z8-25LJ` — 25 ns, low-power, PLCC
+
+The ordering key defines J as PLCC. These 28-lead PLCC order codes map to the four CUPL4 LCC mode mnemonics; the four mnemonics are compiler configuration modes of the same physical ispGAL16Z8, not four different silicon part numbers. The 24-pin DIP order codes (`ispGAL16Z8-20LP`, `ispGAL16Z8-25LP`) are not included in the LCC rows.
+
+**Catalogue additions:** each of `g16z8lcc`, `g16z8slcc`, `g16z8malcc`, and `g16z8mslcc` now lists the two exact manufacturer PLCC order codes `ispGAL16Z8-20LJ` and `ispGAL16Z8-25LJ`. No temperature-grade or unlisted variants were inferred.
+
+Primary source: Lattice Semiconductor, *GAL Data Book*, 1991, ispGAL16Z8 device datasheet, especially fuse map, package configuration, compiler device-type table and commercial ordering information, printed pp. 2-121 to 2-123, [Bitsavers PDF](https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf). CUPL4 target pin/Pterms/fuse values are cross-checked against the bundled `apps_extracted/CUPL4/0DEV.LST`.
