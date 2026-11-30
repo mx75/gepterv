@@ -1,0 +1,20 @@
+device=c:\system\himem.sys /v /testmem:off
+rem DEVICE=c:\system\emm386.exe RAM highscan VERBOSE X=E200 I=B000-B7FF I=C900-E100 I=E300-EFFF FRAME=CC00
+device=c:\system\emm386.exe ram highscan verbose
+dos=high,umb
+DEVICEHIGH=C:\SYSTEM\SETVER.EXE
+FILES=40
+FCBS=16,8
+LASTDRIVE=T
+STACKS=9,256
+rem BUFFERS=30
+
+rem SHELL=C:\SYSTEM\COMMAND.COM C:\SYSTEM\  /p
+rem SHELL=C:\COMMAND.COM C:\ /e:2048 /p
+SHELL=C:\COMMAND.COM C:\ /e:4096 /p
+rem DEVICE=c:\util\cd1.SYS /D:banana
+rem DEVICE=c:\util\cdrom.sys /D:banana
+rem devicehigh=C:\system\display.sys con=(ega,,1)
+rem Country=036,852,C:\system\country.sys
+rem DEVICE=C:\WINDOWS\IFSHLP.SYS
+DEVICEHIGH=D:\APPS\PLDSHELL\STDWOUT.SYS
