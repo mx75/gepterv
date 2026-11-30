@@ -1,0 +1,3 @@
+@echo off
+SET PATH=%PATH%;d:\apps\pldshell
+SET PLDSHELL=D:\APPS\PLDSHELL\PLDSHELL.CFG
