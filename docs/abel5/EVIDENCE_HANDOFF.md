@@ -359,3 +359,7 @@ Forrás: [AMD 1990 PAL Device Data Book, pp. 2-7 and 2-188](https://bitsavers.tr
 Új keresőindex-lekérdezések a `8412906LA/KA/XA`, `Table I`, `Approved Sources`, `PAL20X8A` és `Valid Combinations` kifejezésekre nem hoztak elő új, független, teljes elsődleges rajzpéldányt vagy PAL20X8A-specifikus AMD/MMI ordering táblát. Az MMI 1986 LSI Data Book PAL20X8A bejegyzése új indexelt archív találatként látszik, de a dokumentum nem nyitható/ellenőrizhető; ne hivatkozzunk rá tartalmi bizonyítékként.
 
 Változatlan döntés: `PAL20X8AMJS/883B` nem confirmed OPN; a 8412906 Table I és Approved Sources oldala hiányzik. Ne ismételd a már vizsgált archívumokat és kereszthivatkozásokat. Nincs másik nyitott ABEL5 EDU target; a kilenc lezárt targetet új bizonyíték nélkül ne nyisd újra. DOS 6.22/runtime nincs az aktív feladatok között.
+
+## 2026-12-04 23:16 – P20X8: MMI 1986 archív indexrekord, tartalmi bizonyíték nélkül
+
+2026-12-04 23:16 CET – A PAL20X8A keresés újra megerősítette, hogy az MMI 1986 LSI Data Book külön, 3 oldalas (134.27 KB) PAL20X8A-szkennelésként szerepel az archív keresőindexben. A dokumentum maga továbbra sem hozzáférhető/ellenőrizhető; a találat nem ad kiolvasható ordering sort vagy valid kombinációt. Új, független 8412906 teljes rajz, Table I/Approved Sources, illetve PAL20X8A-specifikus AMD/MMI valid ordering tábla nem került elő. A korábban ismert 1981 MMI PAL20X8 / PAL20X8CJ 883B adat nem PAL20X8A-bizonyíték. Státusz változatlan: PAL20X8A OPN nincs igazolva, PAL20X8AMJS/883B nem megerősített; a kilenc lezárt EDU targetet nem nyitjuk újra.
