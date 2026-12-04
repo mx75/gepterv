@@ -269,3 +269,10 @@ DLA Quicksearch/landandmaritimeapps, ASSIST, Bitsavers és Internet Archive irá
 A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített; az OCR szövegtoken nem bizonyít Table I sor/oszlop kapcsolatot és approved source státuszt.
 
 A `CATALOG.md` új DOS 6.22 runtime ellenőrzőlistát tartalmaz a környezet rögzítéséről, tiszta tesztkönyvtárról, PAL kontrolltesztről, MACH215A SmartPart/Fitter láncról, JEDEC hitelesítésről és reprodukálhatóságról. Fontos különbség: a MACH215A teszt útvonala Compile → Optimize → SmartPart Fit → PartMap/PLDmap → JEDEC; a sima `ABEL5BAT.BAT` batch-láncból nem következik a MACH Fit automatikus meghívása. A jelen kutatási körben runtime futtatás nem történt.
+
+
+## 17. NSNLookup 8412906KA keresőindex-nyom (2026-12-04)
+
+Új, a korábbi archívumoktól különálló másodlagos indexforrásként az NSNLookup FSG 59/44 keresőtalálata `8412906KA` karakterláncot mutat a `5962-01-228-8087` digitális mikroáramkör-NSN rekordnál, 1986-03-21 dátummal. A rekordoldal megnyitása a webes lekérőn keresztül nem sikerült, ezért a táblázat oszlopai és a forrásadatok nem ellenőrizhetők. Ezt nem kezeljük a rajz teljes példányaként, Table I-bizonyítékként, Approved Sources-adatként vagy gyártói rendelési kódként.
+
+NARA/Library of Congress/WorldCat irányú célzott keresések sem adtak önálló 8412906 scan-t. A `PAL20X8AMJS/883B` továbbra is nem megerősített. A runtime-próba előző körben rögzített checklistje változatlan; futtatás nem történt.
