@@ -352,3 +352,10 @@ A 1990-es könyv PAL20R8 commercial és APL ordering táblái nem tartalmazzák 
 A tíz EDU targetből jelenleg csak P20X8 részben lezárt. A többi target feldolgozott; új, konkrét bizonyíték nélkül nem nyitjuk újra. Nincs másik nyitott target, amelyre érdemi bizonyíték nélkül át lehetne lépni. A DOS 6.22 futtatás nem feltétele a statikus katalógusmunkának, ezért nem része az aktív kutatási sorrendnek.
 
 Forrás: [AMD 1990 PAL Device Data Book, pp. 2-7 and 2-188](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42).
+
+
+## 2026-12-04 – P20X8: új keresési kör negatív eredménye
+
+Új keresőindex-lekérdezések a `8412906LA/KA/XA`, `Table I`, `Approved Sources`, `PAL20X8A` és `Valid Combinations` kifejezésekre nem hoztak elő új, független, teljes elsődleges rajzpéldányt vagy PAL20X8A-specifikus AMD/MMI ordering táblát. Az MMI 1986 LSI Data Book PAL20X8A bejegyzése új indexelt archív találatként látszik, de a dokumentum nem nyitható/ellenőrizhető; ne hivatkozzunk rá tartalmi bizonyítékként.
+
+Változatlan döntés: `PAL20X8AMJS/883B` nem confirmed OPN; a 8412906 Table I és Approved Sources oldala hiányzik. Ne ismételd a már vizsgált archívumokat és kereszthivatkozásokat. Nincs másik nyitott ABEL5 EDU target; a kilenc lezárt targetet új bizonyíték nélkül ne nyisd újra. DOS 6.22/runtime nincs az aktív feladatok között.
