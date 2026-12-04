@@ -407,3 +407,30 @@ Státusz: a három TI rendelési alak a TI 1990 elsődleges katalógusában szer
 A TI 1990 Master Selection Guide indexében a 8412906XA és 8412906LA a TIBPAL20X8 military rendelési alakok csoportja mellett szerepel; a következő sorban OCR-rel TIBPAL20XS-25MWB-ként olvasható alak nagy valószínűséggel TIBPAL20X8-25MWB (8/S karaktertévesztés), mellette 8412906KA referenciával. A TI hivatalos obsolete devices newsbrief 8412906 sorában a TIBPAL20X8-25M csomagokat JT, FK és W alakban sorolja fel. A két TI forrás együtt erősen támogatja a csomagcsalád megfeleltetést: FK ↔ 8412906XA, JT ↔ 8412906LA, W ↔ 8412906KA. Az első két kapcsolat a Guide közvetlen indexcsoportjával, a harmadik az OCR-ben X8/XS karakterbizonytalanságot hordozó sorral és a newsbrief W-csomag felsorolásával támasztható alá. Ezt package-level mappingként rögzítjük, de a teljes Table I képi ellenőrzése nélkül a pontos vendor part-number cellák/valid-source státusz továbbra sem véglegesíthető. A -20C commercial rendelési alakhoz nem rendelünk katonai rajz-PIN-t.
 
 Források: TI 1990 Master Selection Guide (független archív példány) https://ftpmirror.your.org/pub/misc/bitsavers/components/ti/_dataBooks/1990_TI_Semiconductor_Products_Master_Selection_Guide.pdf#page=82; TI Obsolete Military Devices Newsbrief https://www.ti.com/pdfs/hirel/mltry/obsolete.pdf#page=25. Ez a kiegészítés nem igazol AMD/MMI PAL20X8A OPN-t és nem teszi confirmed státuszúvá a PAL20X8AMJS/883B-t.
+
+
+## 2026-12-04 – Új TI elsődleges D2920 és közvetlen 8412906 rendelési sorok
+
+### TI 1988 Programmable Logic Data Book – D2920
+
+A Bitsavers/Computer History archívum különálló TI-kiadványként őrzi a *1988 Programmable Logic Data Book*-ot (copyright 1988, Texas Instruments). A D2920 adatlap a 2-115–2-125. oldalakon található; a fejlécek explicit módon tartalmazzák a TIBPAL20X8-25M és TIBPAL20X8-20C rendelési alakokat. A dokumentum dátuma: D2920, October 1985 – revised December 1987. A 2-117. oldalon a típuscsalád, 2-120. oldalon a logikai rajz/pin assignment, 2-123–2-124. oldalakon a switching adatok és programming information olvasható. Forrás: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=136
+
+### TI 1990 Master Selection Guide – teljesen olvasható táblázatsorok
+
+A független ftpmirror.your.org archív példányban a nyomtatott 1-75. oldal táblázata közvetlenül soronként olvasható:
+- parsed line 13431: TIBPAL20X8-20C – commercial; reference üres.
+- parsed line 13432: TIBPAL20X8-25MFKB – 8412906XA.
+- parsed line 13433: TIBPAL20X8-25MJTB – 8412906LA.
+- parsed line 13434: TIBPAL20X8-25MWB – 8412906KA.
+- parsed line 13435: TIBPAL20X8-30C – commercial; reference üres.
+
+Forrás: https://ftpmirror.your.org/pub/misc/bitsavers/components/ti/_dataBooks/1990_TI_Semiconductor_Products_Master_Selection_Guide.pdf#page=82
+
+**Korrekció a korábbi handoffhoz:** a korábbi OCR-sorcsoport-értelmezés a 8412906KA → TIBPAL20X8-25MWB kapcsolatot még csak valószínűnek tekintette, mert az OCR TIBPAL20XS alakot mutatott. A most ellenőrzött teljes HTML-táblázat közvetlen sora egyértelműen TIBPAL20X8-25MWB-t mutat, így mindhárom package/PIN kapcsolat megerősített TI katalógusadat.
+
+### Nyitott bizonyítékok
+
+- A teljes 8412906 katonai rajz Table I és Approved Sources oldala nem került elő.
+- Az AMD/MMI PAL20X8A saját valid ordering táblája nem került elő. A régi MMI PAL20X8 rendelési példa és a PAL20X8A típus nem vonható össze.
+- PAL20X8AMJS/883B nem confirmed OPN; a korábbi NSN/MCRL és OCR tokenek nem valid ordering bizonyítékok.
+- A 1990-es TI Guide dokumentumazonosítója SRPD001, és az 1990 TI Programmable Logic Data Book 714 oldalas kiadványként szerepel a TI szakirodalmi jegyzékben. Ebben a körben a teljes 1990 SRPD001 PDF közvetlen megnyitása nem sikerült; a D2920 teljes adatlapját az 1988-as TI Programmable Logic Data Bookból ellenőriztük.
