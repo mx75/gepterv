@@ -104,3 +104,10 @@ Források: [AMD 1994 MACH 1 and 2 Family Data Book, pp. 154–155](https://www.b
 - A Sprague 20XC8 rendelési suffix keresési ága továbbra is lezárt, mert nincs új elsődleges Sprague ordering-forrás.
 - **Kutatási sorrend:** a tíz ABEL5 EDU target közül P20X8 az egyetlen részben lezárt target. P16L8/P16H8/P16P8/P16R4/R6/R8/P18CV8/E0320/MACH215A feldolgozott státuszú; új, konkrét bizonyíték nélkül nem nyitjuk újra őket. Ezért jelenleg nincs másik nyitott EDU target, amelyre egyszerűen át lehetne lépni; a következő releváns P20X8-alág a 8412906 teljes elsődleges rajzának új, független lelőhelye, vagy a PAL20X8A új, kifejezetten típushoz rendelt ordering-táblája.
 - A DOS 6.22 runtime nem katalóguskutatási előfeltétel és nem aktív következő feladat; a statikus ABEL5 targettámogatás és gyártói ordering-bizonyíték alapján folytatjuk a katalógust.
+
+
+## 2026-12-04 – P20X8 új forráshelyek: nincs új elsődleges ordering-bizonyíték
+
+Új célzott keresések a `8412906` rajz/PIN változatokra, Table I, Approved Sources, valamint PAL20X8A valid ordering kombinációkra nem adtak függetlenül hozzáférhető teljes rajzscant vagy gyártói valid-combinations táblát. Az MMI 1986 LSI Data Book PAL20X8A archív indexrekordja új lelőhelynyom, de a dokumentumtartalom nem volt elérhető, ezért nem számít ellenőrzött bizonyítéknak.
+
+P20X8 marad részben lezárt/nyitott: `PAL20X8CJ 883B` csak a régi MMI PAL20X8 base típusra igazolt; PAL20X8A OPN és a 8412906 Table I/Approved Sources hiányzik. `PAL20X8AMJS/883B` továbbra sem megerősített. A többi kilenc EDU target lezárt; nem nyitjuk újra őket. DOS/runtime nem része az aktív kutatásnak.
