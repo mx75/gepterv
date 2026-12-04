@@ -60,3 +60,7 @@ Minden új kutatási kör végén ezt a fájlt frissítsük, ha a státusz vált
 - NSNLookup keresőindexe `8412906KA` elemet társít egy 1986-03-21 dátumú `5962-01-228-8087` NSN-rekord környezetéhez. Az oldal nem volt közvetlenül megnyitható, ezért a rekord eredete és mezőkapcsolatai nem ellenőrizhetők.
 - Ez legfeljebb másodlagos rajz-PIN/index-nyom; nem elsődleges rajz, nem Table I, nem approved-source bizonyíték, és nem gyártói OPN.
 - A 8412906 teljes scanje továbbra sincs meg. A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített.
+
+## 2026-12-04 – 8412906KA FLIS/MCRL pontosítás
+
+A 8412906KA referenciát a 5962-01-228-8087 NSN MCRL rekordja RNCC 5 / RNVC 9 státusszal mutatja: lecserélt/megszüntetett hivatkozás, már nem használt. A rekordhoz tartozó CAGE 67268 a DLA Land and Maritime, nem a 8412906 OCR-ben szereplő 01295 vendor CAGE. Ez történeti rajz-PIN/logisztikai referencia, nem gyártói OPN vagy Table I bizonyíték. PAL20X8AMJS/883B továbbra is nem megerősített.
