@@ -76,3 +76,7 @@ A külön 1988 AMD PAL Device Data Book a PAL20X8A-t a PAL20X10A Series tagjaké
 ## 2026-12-04 – külön archív AMD Data Book példány
 
 A ftpmirror.your.org külön archív példányában ellenőrizve a 1988 AMD PAL Device Data Book Programmer Reference Guide 24-pin PAL20X10A Exclusive OR táblázatát. PAL20X8A: 303A-002-V08 P/T adapter, 303A-011A/B-V01 generic adapter, Data I/O code 22-36. Ez a programozói támogatást igazolja, nem valid rendelési kombinációt. A 8412906 teljes rajzához új, ellenőrizhető elsődleges scan nem került elő. PAL20X8AMJS/883B nem megerősített.
+
+## 2026-12-04 – 8412906 TI Military Obsolete Devices Newsbrief
+
+A TI-hostolt Military Obsolete Devices Newsbrief 36. oldalán a 8412906 bejegyzés: LA, KA, XA PIN/package variánsok; „20X8-25”; AMD/MMI; 900601. Ez a korábbi TI Master Selection Guide-tól különálló TI-dokumentum. Három 8412906 rajz-PIN variánst és a lehetséges AMD/MMI forrásmegjelölést támasztja alá, de nem ad teljes gyártói OPN-t vagy Table I/Approved Sources tartalmat. PAL20X8A valid ordering továbbra sincs; PAL20X8AMJS/883B nem megerősített. A teljes 8412906 rajz továbbra sem került elő.
