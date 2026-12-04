@@ -426,3 +426,13 @@ Az NSN Depot részletes FLIS/MCRL rekordja a 5962-01-228-8087 NSN alatt felsorol
 Ez a rekord a rajz-PIN hivatkozás történeti logisztikai használatát támasztja alá, nem gyártói OPN-t, nem a Table I sorait és nem Approved Sources listát. Nem szabad összekeverni a DLA CAGE 67268-at az OCR-ben szereplő 01295 gyártói CAGE-dzsel. A PAL20X8AMJS/883B változatlanul nem megerősített.
 
 Források: [NSN Depot – 5962-01-228-8087, MCRL/FLIS](https://www.nsndepot.com/NSN/5962-01-228-8087); [NSNLookup – FSG 59/44 index](https://www.nsnlookup.com/fsg-59/44).
+
+## 19. PAL20X8A – AMD 1988 Handbook és ordering-korlát (2026-12-04)
+
+Az AMD 1988 PAL Device Handbook Bitsavers-példányában a PAL20X10A Series tartalomjegyzéke a PAL20X8A-t külön adatlapként sorolja (5-113). A handbook architektúra-összefoglalója 24-pin TTL típusként, 8 regiszterrel, XOR kimeneti logikával, 22,2 MHz fMAX és 180 mA standby ICC értékkel mutatja. Ez gyártói típus-/architektúra-bizonyíték, nem rendelési kombináció.
+
+Külön ellenőrzött AMD ordering adatlap (PAL20R8 Family, Publication 16490D, 1996-02) Valid Combinations táblája csak PAL20L8, PAL20R8, PAL20R6 és PAL20R4 típusokat tartalmaz. Ez a tábla nem alkalmazható a PAL20X8A-ra; a PAL20R8 család suffixei/package kombinációi nem vihetők át.
+
+A PAL20X8A gyártói valid-combinations rendelési táblája továbbra sincs meg. A PAL20X8AMJS/883B nem megerősített marad. A 8412906 teljes rajz, Table I és Approved Sources oldal sem került elő ebben a körben.
+
+Források: [AMD 1988 PAL Device Handbook, Bitsavers](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf); [AMD PAL20R8 Family ordering data sheet, Publication 16490D](https://docs.rs-online.com/0824/0900766b80020d25.pdf).
