@@ -1,0 +1,47 @@
+# ABEL5 targetkutatási státusz
+
+**Repo:** `mx75/gepterv`, branch: `main`  
+**Forráskörnyezet:** `apps_extracted/ABEL/`  
+**Frissítve:** 2026-12-04  
+**Cél:** ez a fájl a kutatási munkanapló rövid, kanonikus állapotjelzője. A részletes rendelési kódokat és bizonyítékokat a [CATALOG.md](CATALOG.md), a belső ABEL5-fájlok elemzését az [EVIDENCE_HANDOFF.md](EVIDENCE_HANDOFF.md) tartalmazza.
+
+## Státuszjelölések
+
+- **Feldolgozva:** a targetet már kutattuk; újra csak új, konkrét bizonyíték vagy ellentmondás miatt nyissuk meg.
+- **Részben lezárt:** a fizikai család azonosított, de legalább egy lényeges rendelésikód- vagy gyártói megfeleltetés nyitott.
+- **Nyitott:** érdemi kutatási feladat maradt.
+- **Runtime nincs igazolva:** egyik statikus státusz sem jelenti önmagában a futtatott ABEL5 JEDEC-generálás bizonyítását.
+
+## A tíz ABEL5 EDU target állapota
+
+| ABEL5 target | Fizikai család / gyártói megfeleltetés | Kutatási státusz | Következő lépés |
+|---|---|---|---|
+| `P16L8` | AMD PAL16L8; MMI PAL16L8; Philips/Signetics PLUS16L8 | **Feldolgozva** – AMD és MMI rendelési kombinációk, valamint Philips DN/DA változatok kutatva | Csak új gyártói bizonyíték esetén újranyitni |
+| `P16H8` | Harris HPL-77215/16H8; AMD AmPAL16H8; MMI PAL16H8 | **Feldolgozva** – Harris változatok és AMD/MMI családszintű rendelési struktúra vizsgálva; a közvetlen Data I/O–Harris mapping korlátozott | Ne kezdjük újra; csak konkrét új mapping vagy valid OPN esetén |
+| `P16P8` | MMI PAL16P8A; Harris HPL-77216/16P8 külön kezelendő | **Feldolgozva** – MMI csomagolási/rendelési forma és Harris családmegfeleltetés kutatva; a két család nem vonható össze | Ne kezdjük újra; csak új, közvetlen Data I/O vagy gyártói fusemap-bizonyíték esetén |
+| `P16R4` | AMD PAL16R4; MMI PAL16R4; Philips/Signetics PLUS16R4 | **Feldolgozva** – AMD saját jelölésű és MMI-marked valid kombinációk, Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
+| `P16R6` | AMD PAL16R6; MMI PAL16R6; Philips/Signetics PLUS16R6 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek; a PALC16R6 külön családként kezelendő | Csak új bizonyíték esetén újranyitni |
+| `P16R8` | AMD PAL16R8; MMI PAL16R8; Philips/Signetics PLUS16R8 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
+| `P20X8` | Sprague 20XC8 Data I/O mapping; AMD PAL20X8/PAL20X8A; MMI PAL20X8 család | **Részben lezárt / nyitott** – a 24-lábú ABEL target és a Sprague 20XC8 mapping ismert; az AMD/MMI konkrét valid OPN-kombinációk nem bizonyítottak | Eredeti MMI PAL20X8A és AMD PAL20X10A Series ordering táblázatot keresni; másodlagos OPN-eket nem megerősítettként tartani |
+| `P18CV8` | Hyundai HY18CV8; ICT PEEL18CV8 | **Feldolgozva** – történeti HY18CV8 megfeleltetés és gyártói rendelési változatok, valamint ICT PEEL alternatíva dokumentálva | Csak új, közvetlen ABEL5-specifikus bizonyíték esetén újranyitni |
+| `E0320` | Intel 85C220; Altera EP320 családmegfeleltetés | **Feldolgozva** – Data I/O/Synario E0320 említés és a 20-lábú EP320 fizikai családadatok dokumentálva; az Intel és Altera OPN-ek külön kezelendők | Csak új, közvetlen gyártói cross-reference esetén újranyitni |
+| `MACH215A` | Data I/O target MACH215A; fizikai AMD/Lattice MACH215 | **Feldolgozva, rendelési rész részben lezárt** – MACH215 fitter ABEL-5-höz és JEDEC-kimenethez kapcsolódása dokumentálva; a MACH215 valid order code család ismert | Az „A” target-utótag eredetét csak közvetlen bizonyíték esetén vizsgálni; ne terjesszük ki más MACH típusokra |
+
+## Rendelési kódok és bizonyítékok – fontos elkülönítések
+
+1. A targetnév nem feltétlenül azonos a fizikai gyártói rendelési kód első részével.
+2. A hasonló családnevek nem automatikusan kompatibilisek: például `PAL16R6`, `PALC16R6`, `PAL16RP6`; illetve a Harris HPL-77216 és az MMI PAL16P8A külön kezelendő.
+3. A gyártói valid-combinations táblázat erősebb bizonyíték, mint egy disztribútori adatbázis vagy általános rendelésikód-formátum.
+4. A P20X8-hoz talált `PAL20X8ACN`, `PAL20X8ACNS` és `PAL20X8AML883B` jelölések jelenleg **nem megerősített** rendelési kombinációk.
+5. A MACH215A belső ABEL5 targetnév; az AMD fitter dokumentáció MACH215 eszköznevet használ. Az „A” utótag pontos történeti jelentése nincs bizonyítva.
+6. A statikus ABEL5 targetlista, a gyártói fizikai megfeleltetés, a valid rendelési kód és a futtatott JEDEC-kimenet négy külön bizonyítékréteg.
+
+## Kutatási sorrend
+
+1. **P20X8:** csak az eredeti gyártói ordering táblákból származó új bizonyítékot keressük; a már sikertelen, azonos kereséseket ne ismételjük.
+2. **Runtime-próba:** ha a DOS/ABEL5 környezet rendelkezésre áll, legalább egy PAL targeten és a MACH215A-n rögzítsük a tényleges JEDEC-generálás eredményét.
+3. **Egyéb targetek:** a már feldolgozott targeteket ne nyissuk újra pusztán azért, mert több gyártói változat lehetséges; csak új, célzott bizonyíték indokolja.
+
+## Módosítási szabály
+
+Minden új kutatási kör végén ezt a fájlt frissítsük, ha a státusz változott vagy új gyártói rendelési kód igazolódott. A már feldolgozott targeteket ne kutassuk újra változatlan kérdéssel. A részletes kódlistákat a `CATALOG.md` fájlban kell karbantartani; ez a fájl elsősorban az ismétlések elkerülésére szolgál.
