@@ -220,3 +220,31 @@ A Data I/O 1991 Wall Chart Bipolar PLD táblájában a Harris sorok a következ�
 - A 1991-es Wall Chart ABEL 1.0 támogatási jelölése nem bizonyít ABEL5 EDU runtime/JEDEC kimenetet.
 
 Források: [Data I/O 1991 Wall Chart, Bipolar PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=25); [Harris 1984 Bipolar Data Book, HPL-77215/16H8 és HPL-77216/16P8](https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=134).
+
+
+## 8. Fontos korrekció – a Data I/O Harris sorok nem a HPL-77216-et azonosítják (2026-12-04)
+
+A korábban hivatkozott Data I/O 1991 Wall Chart Harris `16LC8L` és `16RC8L` sorai **a CMOS PLD fejezetben** vannak (a 18. oldal / CMOS PLDs), nem a Bipolar PLD fejezetben. Ezek Harris CMOS HPL családjelölések; a Harris 1986 Products Guide külön tárgyalja a HPL-16LC8 és HPL-16RC8 CMOS eszközöket. Ezért ezeket a sorokat nem szabad a bipoláris `HPL-77216/16P8` vagy `HPL-77215/16H8` eszközök közvetlen Data I/O programozói megfeleltetéseként idézni.
+
+A Data I/O táblázat tényleges tartalma:
+- Harris `16LC8L` (HPL, DIP20) → Device File `P16P8`, ABEL 1.0.
+- Harris `16RC8L` (HPL, DIP20) → Device File `P16P8`, ABEL 1.0.
+- A chart a CMOS PLD kategóriában szerepelteti ezeket, Family/Pinout Code: 24/17 és 24/30.
+- A táblázat külön bipolar PLD folytató oldala nem ad Harris `HPL-77216` vagy `HPL-77215` Device File sort; `16H8` keresésre nincs ilyen közvetlen Harris mapping.
+
+**Következmény:** a korábbi 2026-12-04 bejegyzésben szereplő megfogalmazás, amely a Harris `16RC8L` → `P16P8` sort a bipoláris HPL-77216 összehasonlításának közvetlen bizonyítékaként kezelte, túl erős volt. A CMOS sorok ABEL 1.0 Device File támogatást bizonyítanak a megnevezett CMOS HPL eszközökhöz, nem a bipoláris HPL-77216-hoz.
+
+### HPL-77216 gyártói programozási struktúra
+
+A Harris 1984 Bipolar Data Book saját programozási leírása a HPL-77215/216/209 közös programozási mátrixát dokumentálja:
+- 8 kimeneti blokk; blokkonként 8 háromállapotú term + egy invert/polaritás sor.
+- 2 dedikált kimenet (F0–F1) és 6 kétirányú kimenet (B0–B5).
+- 1–7 logikai product term kimenetenként, plusz külön high-impedance vezérlőterm.
+- 32 logikai bemeneti változósor (I0–I9 és B0–B5 valódi/komplementer alakjai), valamint a 32. sor az EX-OR/polaritás kiválasztására.
+- A HPL-77216 számára külön 64–71 oszlopok vannak fenntartva a 8 kimeneti polaritásfuse számára; a 32. sor csak a HPL-77216 programozásakor használható.
+- A polarity fuse ép állapotban nem invertáló kimenetet ad; a fuse kiolvasztása invertál.
+- Programozás: 8.5 V tipikus VCCP, 16.5 V tipikus forced output voltage, 100 µs tipikus programming pulse; a gyártói eljárás fuse-onként verify lépést ír elő.
+
+Ez egy jól definiált HPL-77216 programozási mátrix, de az ABEL5 `P16P8.DEV` rekord belső adatszerkezete jelenleg nincs dekódolva, és nincs olyan Data I/O bipolar Wall Chart sor, amely ezt a HPL-77216-tal közvetlenül összekötné. A .DEV fájl rekordhossza önmagában nem bizonyít fuse count-ot vagy kompatibilitást.
+
+Források: [Data I/O 1991 Wall Chart, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=18); [Data I/O 1991 Wall Chart, Bipolar PLDs folytatás](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=20); [Harris 1986 Products Guide, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/components/harris/1986_Harris_Products_Guide.pdf#page=20); [Harris 1984 Bipolar Data Book, HPL-77216 programozási táblák](https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=138).
