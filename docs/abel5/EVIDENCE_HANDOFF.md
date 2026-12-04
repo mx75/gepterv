@@ -207,3 +207,12 @@ Források: Data I/O 1991 Wall Chart, Bipolar PLDs; Harris 1984 Bipolar Data Book
 A fenti gyártói mátrix erős referencia az összevetéshez. Ugyanakkor az ABEL5 `P16P8.DEV` rekord bináris tartalma továbbra sincs dekódolva, és a Data I/O Wall Chart nem bizonyítja, hogy az ABEL P16P8 Device File a bipoláris HPL-77216-hoz készült. A bináris rekord hossza önmagában nem használható fuse-count következtetésre.
 
 Források: Data I/O 1991 Wall Chart CMOS PLDs és Bipolar PLDs folytatás; Harris 1986 Products Guide; Harris 1984 Bipolar Data Book, pp. 5-19–5-22.
+
+
+## 11. P20X8 MMI ordering-eredmény (2026-12-04)
+
+Az MMI 1981/1982 Bipolar LSI Databook PAL Series 24 része közvetlenül felsorolja a PAL20X8-at, 20 array input / 8 registered XOR output architektúrával és J/N package opcióval. A gyártói ordering-ábra konkrét példája: `PAL20X8CJ 883B` (commercial, ceramic DIP, MIL-STD-883 Class B screening). Az MMI 1983 PAL Handbook a 20X8 architektúrát 10 input, 8 output, 2 programmable I/O, 8 feedback register formában részletezi, és a 24-pin family package opciókat NS/JS/F/L kódokkal sorolja fel.
+
+Az AMD PAL20X8A külön típus marad. A 1988 AMD programmer guide PAL20X8A és PAL20X8 családot külön listázza; a PAL20X8A valid ordering kombinációs táblája nem került elő. A Sprague 20XC8 → Data I/O P20X8 mapping a 1991 Wall Chartban szerepel, de a Sprague saját rendelési suffix nem ismert.
+
+Részletes kódstátusz és források: [CATALOG.md – P20X8](CATALOG.md#9-p20x8--mmi-pal20x8-gyártói-ordering-bizonyíték-2026-12-04).
