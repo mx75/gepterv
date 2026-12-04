@@ -461,3 +461,11 @@ Ez erős, közvetlen programozói támogatási bizonyíték. Nem fizikai valid-c
 A 8412906 teljes rajzához a mostani keresési körben új, ellenőrizhető teljes elsődleges példány vagy új, független Table I/Approved Sources scan nem került elő.
 
 Forrás: [AMD 1988 PAL Device Data Book – külön archív tükörpéldány, Programmer Reference Guide, 3-86](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
+
+## 22. 8412906 – TI military obsolete-device bulletin (2026-12-04)
+
+Új, a korábban ellenőrzött 1990-es TI Master Selection Guide-tól különálló TI-hostolt dokumentum: a TI Military Obsolete Devices Newsbrief listája (ti.com.cn/pdfs/hirel/mltry/obsolete.pdf, PDF 36. oldal / kereshető szöveg 3449–3452. sor). A 8412906 sort így adja meg: package/PIN variánsok LA, KA, XA; eszközmegjelölés „20X8-25”; lehetséges beszállítók AMD/MMI; dátumkód 900601.
+
+Ez hasznos, független TI-dokumentumbeli megerősítés arra, hogy a 8412906-hoz három rajz-PIN variáns (LA/KA/XA) és AMD/MMI beszerzési forrásmegjelölés társult. Nem közli a teljes gyártói ordering suffixet, nem helyettesíti a 8412906 Table I vagy Approved Sources oldalát, és nem bizonyít konkrét PAL20X8AMJS/883B OPN-t. A PAL20X8A valid gyártói ordering kombinációi továbbra sincsenek meg; PAL20X8AMJS/883B nem megerősített.
+
+Forrás: [Texas Instruments – Military Obsolete Devices Newsbrief, 36. oldal](https://www.ti.com.cn/pdfs/hirel/mltry/obsolete.pdf#page=36).
