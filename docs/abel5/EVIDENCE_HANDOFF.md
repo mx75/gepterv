@@ -294,3 +294,16 @@ DOS 6.22 runtime ellenőrzőlista pontosítva:
 6. Negatív teszt esetén megőrizni a képernyőkimenetet, hibaüzenetet, hiányzó fájllistát és a futtatási parancssort.
 
 Ez előkészítés, nem futtatási eredmény.
+
+## 2026-12-04 – Runtime próba végrehajtási kontrollok és új PAL20X8A forrás
+
+Új, külön 1988 AMD PAL Device Data Book-példány ellenőrizve. A PAL20X8A a PAL20X10A Series alatt szerepel (5-113); Data I/O programozói adapter 303A-002-V08, generic adapter 303A-011A/B-V01, kód 22-36. Ez a programozói kompatibilitás bizonyítéka, nem rendelési kód és nem valid-combinations lista. PAL20X8AMJS/883B továbbra sem megerősített.
+
+DOS 6.22 teszt végrehajtási kontrollok:
+- A VM indítás után külön rögzíteni a DOS verziót, szabad conventional memory-t, PATH/SET kimenetet és az ABEL.BAT utáni ABEL5DEV változót.
+- Minden teszt külön, tiszta munkakönyvtárban fusson; a forrásfájlok változatlan példányát és hash-ét meg kell őrizni.
+- P16L8 kontrollnál a batch-lánc egyes komponenseit (AHDL2PLA, PLAOPT, FUSEASM, JEDSIM) külön-külön is naplózni kell; a köztes TT1/TT2 és a JED csak a megfelelő lépés után fogadható el.
+- MACH215A-nál ne a sima PAL batch-utat tekintsük bizonyítéknak: a SmartPart Fit és PartMap/PLDmap menüpontokat külön futtatási eseményként dokumentáljuk. A FITMACHA/MACH Fitter betöltését a képernyőüzenetből vagy létrejövő fitter-specifikus kimenetből kell igazolni.
+- A végén ellenőrizni a JED fejlécet, QF/QP/QV értékeket, checksumot, fájlméretet és hash-t; hiba esetén a teljes képernyőszöveget és a megmaradt fájllistát meg kell őrizni.
+
+Ez kizárólag tesztterv; DOS-futtatás és sikeres JEDEC-kimenet ebben a körben nem történt.
