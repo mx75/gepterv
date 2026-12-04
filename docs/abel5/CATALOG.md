@@ -351,3 +351,36 @@ Forrás: [AMD 1995 MACH 1/2/3/4 Family Data Book, MACH215 industrial ordering](h
 A Data I/O ABEL5 belső targetje `MACH215A`, a fizikai modell `MACH215`, a gyártói ordering dokumentumok pedig `MACH215`-öt használnak. Az új keresés a pontos `MACH215A` alakra nem talált AMD/Lattice gyártói rendelési változatot vagy dokumentált „A” suffix-magyarázatot. Ezért az „A” továbbra is **Data I/O targetnév része**, nem toldjuk hozzá a fizikai rendelési kódhoz. A hat fenti MACH215 order code megerősített gyártói valid-combination marad; `MACH215A-...` alakot nem képezünk.
 
 A további MACH110/111/130/131/210/211/220/221/230/231 típusok a MACH család külső családi referenciái, de nem szerepelnek az ABEL5 saját tíz EDU targetje között, ezért nem kerülnek az ABEL5 targetkatalógusba.
+
+
+## 11. 8412906 PAL20X8A katonai rajz – új archív/OCR nyom (2026-12-04)
+
+### Az eredeti rajz archív rekordja
+
+A Datasheet Archive PAL20X8A keresőoldalán két külön, „Original” OCR rekord található, amelyek a PAL20X8A-hoz tartozó katonai rajz revíziótörténetet indexelik. A kinyert szöveg alapján a rajz revíziói többek között a következőket tartalmazzák:
+- „Convert to military drawing format”;
+- „Add vendor CAGE 01295”;
+- „Changes to Table I”;
+- „Delete subgroup 9 from final electrical test parameters”;
+- „Add case outline X”;
+- „Added four devices 09 to 12”;
+- 1987-07-06 dátummal: „Update part numbers for vendor CAGE number 01295”.
+
+Az OCR index a PAL20X8A környezetében együtt említi a `PAL20X8AMJS`, `8412906LA`, `8412906KA`, `TIBPAL20X8-25MJTB` és más PAL20X8A-családbeli azonosítókat. Ez erős nyom arra, hogy a 8412906 rajz Table I-je tartalmazott vendor/device part-number és case-outline információkat. **A teljes PDF-et és az oldal képeit a Supplyframe/Datasheet Archive tracking átirányítási hibája miatt nem sikerült megnyitni**, így az OCR tokenek oszlopkapcsolata és az Approved Sources tábla tényleges tartalma nem ellenőrizhető. Emiatt a `PAL20X8AMJS/883B` továbbra sem kerül confirmed OPN státuszba.
+
+Forrás: [Datasheet Archive – PAL20X8A dokumentumtalálatok és OCR-részletek](https://www.datasheetarchive.com/?q=pal20x8a); [Datasheet Archive – PAL20X8AMJS találatok](https://www.datasheetarchive.com/?q=pal20x8amjs).
+
+### DLA MIL-HDBK-103 – SMD PIN és approved-source állapot
+
+A DLA MIL-HDBK-103H Appendix Section 1 Part I-je három 8412906 variánst sorol fel `PAL20X8A (GEN)` megnevezéssel: `84129063A`, `8412906KA`, `8412906LA`, továbbá a package X változatot `8412906XA` alakban. A táblázat e soraihoz „(NONE)” approved source szerepel, nem TI/AMD vendor.
+
+A 2007-es MIL-HDBK-103AA hivatalos leírása kimondja, hogy a handbook a korábbi SMD/drawing approved-source listát felülírja, és az approved sources list a dokumentum Appendix Section 1 Part I-ben található. A 2011-es MIL-HDBK-103AJ OCR keresési találataiban a 8412906 család továbbra is PAL20X8A (GEN) és „(NONE)” forrással jelenik meg. Ez azt jelenti, hogy a 8412906 variánsokhoz a későbbi DLA listában nem látszik jóváhagyott beszállító; ez **nem cáfolja**, hogy a korábbi rajz revízió Table I-je vendor part-number cross-reference-et tartalmazhatott, de nem bizonyít jelenlegi approved source-t.
+
+Források: [MIL-HDBK-103H, Appendix, PAL20X8A PIN-ek](https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Crane/SD-18/Test%20Methods/MILHDBK103.pdf#page=48); [MIL-HDBK-103AA, 4.4 Approved sources of supply](https://quicksearch.dla.mil/Transient/BBB6CD603B1E4188A8F35FF130F92334.pdf#page=104); [MIL-HDBK-103AJ OCR találat](https://www.datasheetarchive.com/?q=pal20x8a).
+
+### Eredmény és korlát
+
+- **Megtaláltuk a 8412906 eredeti katonai rajz OCR-archív nyomát és revíziótörténetének részleteit**, de a teljes eredeti rajzlapok továbbra sem hozzáférhetők.
+- A Table I létezésére és változására közvetlen OCR-bizonyíték van; a teljes Table I sorai és az Approved Sources oldal tartalma nem olvasható ki megbízhatóan.
+- A `PAL20X8AMJS` / `PAL20X8AMJS/883B` továbbra is **nem megerősített rendelési jelölt**: a korábban látott advisory/incomplete MCRL rekordot az OCR index önmagában nem emeli gyártói validációvá.
+- A `8412906KA/LA/XA` rajz-PIN variánsok nem azonosak AMD kereskedelmi OPN-ekkel; ezeket rajz-PIN-ként kell kezelni.
