@@ -2,7 +2,7 @@
 
 **Repo:** `mx75/gepterv`, branch: `main`  
 **Forráskörnyezet:** `apps_extracted/ABEL/`  
-**Frissítve:** 2026-12-04 – P20X8 MMI ordering-kiegészítés  
+**Frissítve:** 2026-12-04 – P20X8 AMD/Sprague keresési kör  
 **Cél:** ez a fájl a kutatási munkanapló rövid, kanonikus állapotjelzője. A részletes rendelési kódokat és bizonyítékokat a [CATALOG.md](CATALOG.md), a belső ABEL5-fájlok elemzését az [EVIDENCE_HANDOFF.md](EVIDENCE_HANDOFF.md) tartalmazza.
 
 ## Státuszjelölések
@@ -22,7 +22,7 @@
 | `P16R4` | AMD PAL16R4; MMI PAL16R4; Philips/Signetics PLUS16R4 | **Feldolgozva** – AMD saját jelölésű és MMI-marked valid kombinációk, Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
 | `P16R6` | AMD PAL16R6; MMI PAL16R6; Philips/Signetics PLUS16R6 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek; a PALC16R6 külön családként kezelendő | Csak új bizonyíték esetén újranyitni |
 | `P16R8` | AMD PAL16R8; MMI PAL16R8; Philips/Signetics PLUS16R8 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
-| `P20X8` | Sprague 20XC8 Data I/O mapping; MMI PAL20X8; AMD PAL20X8A külön család | **Részben lezárt / nyitott** – MMI gyártói ordering-példa igazolt: `PAL20X8CJ 883B`; AMD A-változat és Sprague suffix még nyitott | AMD PAL20X8A valid-combinations tábla vagy Sprague 20XC8 gyártói ordering-forrás keresése; MMI PAL20X8 régi és AMD PAL20X8A külön tartása |
+| `P20X8` | Sprague 20XC8 Data I/O mapping; MMI PAL20X8; AMD PAL20X8A külön család | **Részben lezárt / nyitott** – MMI gyártói ordering-példa: `PAL20X8CJ 883B`; AMD PAL20X8A típus és Data I/O családtámogatás bizonyított, de konkrét OPN nincs validálva; Sprague `20XC8` mapping igazolt, suffix nem található | Sprague ág elsődleges ordering bizonyíték hiányában lezárva; AMD `PAL20X8AMJS/883B` csak hiányos/advisory nyom, a 8412906 rajz ordering/Approved Sources lapja maradt nyitva |
 | `P18CV8` | Hyundai HY18CV8; ICT PEEL18CV8 | **Feldolgozva** – történeti HY18CV8 megfeleltetés és gyártói rendelési változatok, valamint ICT PEEL alternatíva dokumentálva | Csak új, közvetlen ABEL5-specifikus bizonyíték esetén újranyitni |
 | `E0320` | Intel 85C220; Altera EP320 családmegfeleltetés | **Feldolgozva** – Data I/O/Synario E0320 említés és a 20-lábú EP320 fizikai családadatok dokumentálva; az Intel és Altera OPN-ek külön kezelendők | Csak új, közvetlen gyártói cross-reference esetén újranyitni |
 | `MACH215A` | Data I/O target MACH215A; fizikai AMD/Lattice MACH215 | **Feldolgozva, rendelési rész részben lezárt** – MACH215 fitter ABEL-5-höz és JEDEC-kimenethez kapcsolódása dokumentálva; a MACH215 valid order code család ismert | Az „A” target-utótag eredetét csak közvetlen bizonyíték esetén vizsgálni; ne terjesszük ki más MACH típusokra |
@@ -38,7 +38,7 @@
 
 ## Kutatási sorrend
 
-1. **P20X8:** csak az eredeti gyártói ordering táblákból származó új bizonyítékot keressük; a már sikertelen, azonos kereséseket ne ismételjük.
+1. **P20X8:** a Sprague 20XC8 rendelési suffix keresését elsődleges bizonyíték hiányában lezártuk. AMD PAL20X8A esetén csak a 8412906 rajz ordering/Approved Sources lapja vagy eredeti AMD military ordering tábla indokol újranyitást; a `PAL20X8AMJS/883B` jelenleg nem megerősített.
 2. **Runtime-próba:** ha a DOS/ABEL5 környezet rendelkezésre áll, legalább egy PAL targeten és a MACH215A-n rögzítsük a tényleges JEDEC-generálás eredményét.
 3. **Egyéb targetek:** a már feldolgozott targeteket ne nyissuk újra pusztán azért, mert több gyártói változat lehetséges; csak új, célzott bizonyíték indokolja.
 
