@@ -171,3 +171,21 @@ Forrás: [Harris 1984 Bipolar Data Book](https://ftpmirror.your.org/pub/misc/bit
 
 ### Következő ellenőrzés
 A Harris HPL-77215/HPL-77216 programozási/fusemap leírását kell összevetni a Data I/O device file mappinggel. A P16P8, PAL16P8A és Harris HPL-77216 családneveket külön rekordként kell megtartani mindaddig, amíg azonos JEDEC/fusemap struktúra nincs bizonyítva.
+
+
+## 9. Data I/O Wall Chart és Harris HPL – ellenőrzés (2026-12-04)
+
+A Data I/O 1991 Wall Chart Bipolar PLD táblájában:
+- Harris `16RC8L` → `P16P8`, HPL, DIP20, ABEL 1.0.
+- Harris `16RC6` / `16RC6L` → `P16RP6`.
+- Harris `16RC8` → `P16RP8`.
+- Harris `16RC4L` → `P16RP4`.
+
+Nem találtam közvetlen Harris `16H8` → `P16H8` sort, és a `16RC8L` sor sem azonosítja külön a Harris `HPL-77216` rendelési típust. A Harris saját 1984 adatkönyve szerint a HPL-77216 egy saját architektúrájú, 8 kimeneti XOR/polaritásfuse megoldást tartalmazó eszköz; a HPL-77215/16H8 család 20-pin Slimline DIP.
+
+**Státusz:**
+- P16P8: történeti Data I/O mapping megerősítve Harris 16RC8L-re, ABEL 1.0-val; konkrét HPL-77216 azonosság nyitott.
+- P16H8: Harris gyártói családmegfeleltetés megvan, de közvetlen Data I/O P16H8 sor nincs igazolva.
+- ABEL 1.0 Wall Chart támogatás nem bizonyít ABEL5 runtime/JED generálást.
+
+Források: Data I/O 1991 Wall Chart, Bipolar PLDs; Harris 1984 Bipolar Data Book, HPL-77215/16H8 és HPL-77216/16P8.
