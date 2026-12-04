@@ -174,3 +174,12 @@ A közvetlen bizonyíték a TI 1990 Master Selection Guide index táblázata, ny
 A TI 1988 Programmable Logic Data Book D2920 adatlapja a 2-115–2-125. oldalakon elérhető, a TIBPAL20X8-25M és -20C típusokkal. Ez teljes gyártói műszaki adatlap-bizonyíték.
 
 **Még nyitott:** a 8412906 eredeti katonai rajz teljes példánya, különösen a teljes Table I és Approved Sources; továbbá AMD/MMI PAL20X8A-specifikus valid ordering tábla. A PAL20X8AMJS/883B továbbra sem confirmed. A kilenc másik ABEL5 EDU target lezárt marad.
+
+
+## 2026-12-04 – P20X8: DLA 103D/103E és AMD/MMI ordering kontroll
+
+A DLA ASSIST/Quick Search hivatalos HB103D és HB103E kiadásaiban a négy 8412906 PIN (84129063A, 8412906KA, 8412906LA, 8412906XA) PAL20X8A (GEN) néven szerepel, mindegyiknél Approved Source (NONE). Ez két további történeti DLA indexkiadásban megerősíti az approved-source hiányt, de nem az eredeti 8412906 rajz Table I-je.
+
+Az AMD 1990 adatkönyv PAL20X8A sora csak a PAL20X10A Series termékválasztó táblájában található meg; a látható MMI APL Valid Combinations táblázat a PAL20R8 Family-hez tartozik, nem PAL20X8A-hoz. A PAL20X8A saját valid ordering táblája ebben a kiadványban nem igazolt. PAL20X8AMJS/883B továbbra sem confirmed.
+
+Nyitott marad: az eredeti 8412906 teljes rajz, különösen Table I és Approved Sources; PAL20X8A-specifikus AMD/MMI valid ordering táblázat. A kilenc lezárt ABEL5 EDU target változatlanul lezárt.
