@@ -446,3 +446,18 @@ Az 1988 Data Book általános termékáttekintő táblázata a PAL20X8 (A nélk�
 A 1990 AMD PAL Device Data Book PAL20R8 APL ordering táblája nem alkalmazható a PAL20X8A-ra. A PAL20X8A valid-combinations gyártói táblázatát ebben a körben sem találtuk. A PAL20X8AMJS/883B nem megerősített marad.
 
 Források: [AMD 1988 PAL Device Data Book, Bitsavers](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf); [AMD 1988 PAL Device Handbook](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf); [AMD 1990 PAL Device Data Book](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf).
+
+## 21. PAL20X8A – 1988 AMD Data Book független archív példány (2026-12-04)
+
+A külön 1988 AMD PAL Device Data Book egy másik archív tárolási helyen is ellenőrizve: ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf. Ez nem új gyártói kiadás, hanem az AMD eredeti kötetének külön archív tükörpéldánya.
+
+A Programmer Reference Guide 24-pin PAL20X10A Exclusive OR család táblázata a PAL20X8A sort is tartalmazza:
+- P/T adapter: 303A-002-V08
+- Generic adapter: 303A-011A/B-V01
+- Data I/O code: 22-36
+
+Ez erős, közvetlen programozói támogatási bizonyíték. Nem fizikai valid-combinations/ordering tábla, ezért nem alapoz meg új OPN-t. A PAL20X8A gyártói valid ordering kombinációi továbbra sincsenek igazolva; a PAL20R8 APL kombinációi nem alkalmazhatók. A PAL20X8AMJS/883B nem megerősített.
+
+A 8412906 teljes rajzához a mostani keresési körben új, ellenőrizhető teljes elsődleges példány vagy új, független Table I/Approved Sources scan nem került elő.
+
+Forrás: [AMD 1988 PAL Device Data Book – külön archív tükörpéldány, Programmer Reference Guide, 3-86](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf).
