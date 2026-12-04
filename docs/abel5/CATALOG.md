@@ -202,3 +202,21 @@ A Harris 16P8 leírása 20 lábú Slimline DIP fizikai családot, nyolc kimenete
 **Bizonyítéki korlát:** ez a gyártói keresztmegfeleltetés a funkcionális/fizikai családazonosítást erősíti, de nem bizonyítja önmagában, hogy a Harris alkatrész az ABEL5 P16H8/P16P8 targetjével minden fusemap- és programozási részletben kompatibilis. A Data I/O konkrét Harris Device File mapping és a futtatott JED/próba továbbra is nyitott.
 
 Forrás: [Harris 1984 Bipolar Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/harris/_dataBooks/1984_Harris_Bipolar.pdf) (a 16H8/16P8 család- és kereszthivatkozási táblák).
+
+
+## 7. Data I/O 1991 Wall Chart – Harris HPL programozói megfeleltetés (2026-12-04)
+
+A Data I/O 1991 Wall Chart Bipolar PLD táblájában a Harris sorok a következők:
+- Harris `16RC8L` → Device File `P16P8`, 20-pin DIP, HPL; az ABEL oszlopban 1.0 szerepel.
+- Harris `16RC6` és `16RC6L` → `P16RP6`, nem `P16R6`.
+- Harris `16RC8` → `P16RP8`.
+- Harris `16RC4L` → `P16RP4`.
+
+**Lényeges korlát:** a táblázat nem nevezi meg külön a `HPL-77216` vagy `HPL-77215` típust, és nem ad Harris `16H8` → `P16H8` sort. Ezért a `16RC8L` → `P16P8` közvetlen Data I/O megfeleltetés nem azonosítható automatikusan a Harris saját `HPL-77216/16P8` termékével. A gyártói Harris adatkönyv a HPL-77216-ot saját, Harris-architektúrájú enhanced PAL-ként írja le; nyolc kimeneti polaritásválasztó XOR-t és nyolc extra fuset említ. A HPL-77215/16H8 családot 20-pin Slimline DIP-ként dokumentálja.
+
+**Következtetés:**
+- `P16P8`: Data I/O által támogatott ABEL Device File, és van hozzá Harris `16RC8L` gyártó-/eszközsor (ABEL 1.0). Ez erős történeti Data I/O mapping, de a konkrét HPL-77216 típusazonosság még nincs bizonyítva.
+- `P16H8`: a Harris `HPL-77215/16H8` gyártói családmegfeleltetés erős, de a vizsgált 1991-es Data I/O Wall Chart nem ad hozzá közvetlen `P16H8` Device File sort.
+- A 1991-es Wall Chart ABEL 1.0 támogatási jelölése nem bizonyít ABEL5 EDU runtime/JEDEC kimenetet.
+
+Források: [Data I/O 1991 Wall Chart, Bipolar PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=25); [Harris 1984 Bipolar Data Book, HPL-77215/16H8 és HPL-77216/16P8](https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=134).
