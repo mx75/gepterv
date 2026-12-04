@@ -618,3 +618,10 @@ Források:
 - DLA ASSIST/Quick Search hivatalos kereső: https://quicksearch.dla.mil/qsSearch.aspx ; DLA MilSpec lista és letöltési index: https://landandmaritimeapps.dla.mil/programs/MilSpec/ListDocs.aspx?BasicDoc=MIL-HDBK-103
 
 Következtetés: új, független, hivatalos DLA indexkiadások megerősítik a 8412906 generic PIN-ek approved-source hiányát, de az eredeti rajz Table I-t nem pótolják. PAL20X8A AMD/MMI valid OPN továbbra sincs igazolva; a PAL20X8AMJS/883B nem megerősített.
+
+
+## 2026-12-04 – P20X8: új keresési útvonalak, új elsődleges ordering-bizonyíték nélkül
+
+A mostani, új keresési körben külön exact-string keresésekkel vizsgáltam a 8412906 teljes rajzát (Table I, Approved Sources), valamint a PAL20X8A-specifikus AMD/MMI valid ordering táblát. Nem került elő olyan új, függetlenül hozzáférhető elsődleges dokumentum, amely a teljes 8412906 rajzoldalt vagy PAL20X8A saját valid-combinations/ordering sorát olvashatóan tartalmazná. A keresőindex ismét felmutatja az MMI 1986 LSI Data Book háromoldalas PAL20X8A rekordját, de ez továbbra is csak katalógus-/keresőindex-rekord; a dokumentum tartalma és ordering táblája nem ellenőrizhető. Ezt nem kezeljük bizonyítékként.
+
+A találatok között látható AMD 1990 PAL20X10A Series adatlap és a korábban ellenőrzött DLA/TI kereszthivatkozások nem jelentenek új PAL20X8A ordering bizonyítékot; a PAL20R8 family táblája továbbra sem alkalmazható a PAL20X8A-ra. Nem keletkezett új megerősített OPN, a PAL20X8AMJS/883B státusza változatlanul nem confirmed. A kilenc lezárt ABEL5 EDU target nem nyílt újra.
