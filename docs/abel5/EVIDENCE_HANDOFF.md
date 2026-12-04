@@ -434,3 +434,24 @@ Forrás: https://ftpmirror.your.org/pub/misc/bitsavers/components/ti/_dataBooks/
 - Az AMD/MMI PAL20X8A saját valid ordering táblája nem került elő. A régi MMI PAL20X8 rendelési példa és a PAL20X8A típus nem vonható össze.
 - PAL20X8AMJS/883B nem confirmed OPN; a korábbi NSN/MCRL és OCR tokenek nem valid ordering bizonyítékok.
 - A 1990-es TI Guide dokumentumazonosítója SRPD001, és az 1990 TI Programmable Logic Data Book 714 oldalas kiadványként szerepel a TI szakirodalmi jegyzékben. Ebben a körben a teljes 1990 SRPD001 PDF közvetlen megnyitása nem sikerült; a D2920 teljes adatlapját az 1988-as TI Programmable Logic Data Bookból ellenőriztük.
+
+
+## 2026-12-04 – P20X8: hivatalos DLA Quick Search kiadások és AMD ordering-határ
+
+### DLA HB103D / HB103E
+
+Két további hivatalos DLA ASSIST/Quick Search kiadásban ellenőrizve a 8412906:
+- HB103D, DLA Quick Search PDF: https://quicksearch.dla.mil/Transient/ED7C3CF1451F4FF9B095187A8809EF5A.pdf#page=63
+- HB103E, DLA Quick Search PDF: https://quicksearch.dla.mil/Transient/BBB6CD603B1E4188A8F35FF130F92334.pdf#page=104
+
+Mindkettőben a 84129063A, 8412906KA, 8412906LA, 8412906XA PIN-ek PAL20X8A (GEN) megnevezéssel és (NONE) Approved Source mezővel szerepelnek. Ezek hivatalos DLA indexek, nem az eredeti 8412906 rajz; nem tartalmazzák annak teljes Table I-jét és nem helyettesítik az Approved Sources eredeti rajzoldalát.
+
+A DLA Quick Search nyilvános felülete: https://quicksearch.dla.mil/qsSearch.aspx . A DLA MilSpec index a MIL-HDBK-103 dokumentumcsalád letöltéseit listázza: https://landandmaritimeapps.dla.mil/programs/MilSpec/ListDocs.aspx?BasicDoc=MIL-HDBK-103 . A jelen körben az eredeti 8412906 teljes rajz-PDF-jét nem sikerült a nyilvános DLA indexből előhívni.
+
+### AMD/MMI PAL20X8A ordering-kontroll
+
+Az AMD 1990 PAL Device Data Book tartalomjegyzéke a PAL20X8A-t a PAL20X10A Series alá teszi (nyomtatott p. 2-188), a termékválasztó pedig 10 array inputot, 2 combinatorial I/O-t, 8 registered XOR outputot, 3/4 pterm/output értéket és 24NS/JS, 28NL sorozat-tokozásokat mutat. Ez nem valid-combinations tábla.
+
+A könyv MMI APL ordering szakasza a nyomtatott 2-114–2-115. oldalon PAL20R8 Family-ként van címkézve, és PAL20L8/R8/R6/R4 sorokat tartalmaz. Ezt nem lehet PAL20X8A-ra alkalmazni. A PAL20X8A saját valid kombinációs táblája vagy konkrét AMD/MMI OPN sora ebben a könyvben nem igazolt. A PAL20X8AMJS/883B továbbra sem confirmed.
+
+A korábbi MMI 1986 LSI Data Book keresőindexrekordja továbbra sem hozzáférhető tartalmú elsődleges dokumentum; nem emeljük bizonyítékká. A 8412906 teljes rajz/Table I és a PAL20X8A-specifikus valid ordering továbbra is nyitott.
