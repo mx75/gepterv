@@ -183,3 +183,8 @@ A DLA ASSIST/Quick Search hivatalos HB103D és HB103E kiadásaiban a négy 84129
 Az AMD 1990 adatkönyv PAL20X8A sora csak a PAL20X10A Series termékválasztó táblájában található meg; a látható MMI APL Valid Combinations táblázat a PAL20R8 Family-hez tartozik, nem PAL20X8A-hoz. A PAL20X8A saját valid ordering táblája ebben a kiadványban nem igazolt. PAL20X8AMJS/883B továbbra sem confirmed.
 
 Nyitott marad: az eredeti 8412906 teljes rajz, különösen Table I és Approved Sources; PAL20X8A-specifikus AMD/MMI valid ordering táblázat. A kilenc lezárt ABEL5 EDU target változatlanul lezárt.
+
+
+## 2026-12-04 – P20X8: új keresési kör státusza
+
+Új, külön keresési útvonalak nem adtak hozzáférhető 8412906 teljes rajzot/Table I/Approved Sources oldalt, és nem adtak PAL20X8A-specifikus AMD/MMI valid ordering táblát. Az MMI 1986 LSI Data Book PAL20X8A rekordja csak indexszinten látszik, a dokumentum tartalma nem ellenőrizhető. Új OPN nem került confirmed státuszba; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc másik ABEL5 EDU target lezárt marad.
