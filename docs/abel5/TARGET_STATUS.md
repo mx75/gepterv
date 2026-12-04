@@ -188,3 +188,7 @@ Nyitott marad: az eredeti 8412906 teljes rajz, különösen Table I és Approved
 ## 2026-12-04 – P20X8: új keresési kör státusza
 
 Új, külön keresési útvonalak nem adtak hozzáférhető 8412906 teljes rajzot/Table I/Approved Sources oldalt, és nem adtak PAL20X8A-specifikus AMD/MMI valid ordering táblát. Az MMI 1986 LSI Data Book PAL20X8A rekordja csak indexszinten látszik, a dokumentum tartalma nem ellenőrizhető. Új OPN nem került confirmed státuszba; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc másik ABEL5 EDU target lezárt marad.
+
+## 2026-12-04 – P20X8: új archívumkeresés, nincs státuszváltozás
+
+Új, korábban nem használt archívum-orientált keresési útvonalakon sem került elő ellenőrizhető teljes 8412906 rajz (Table I/Approved Sources), illetve az MMI 1986 LSI Data Book PAL20X8A-adatlapja. Az MMI dokumentum csak indexrekordként látszik; rendelési táblázat tartalma nem ellenőrizhető. Új confirmed OPN nincs. PAL20X8AMJS/883B továbbra sem confirmed; a kilenc másik ABEL5 EDU target lezárt.
