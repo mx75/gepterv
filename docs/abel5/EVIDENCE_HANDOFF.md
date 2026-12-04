@@ -330,3 +330,14 @@ DOS 6.22 runtime-előkészítés – végrehajtáskor rögzítendő:
 - JED esetén teljes fejléc, QF/QP/QV, checksum, méret és hash archiválása. Sikertelen esetben képernyőkimenet és hibalista megőrzése.
 
 Tényleges DOS 6.22 futtatás ebben a körben nem történt. PAL20X8AMJS/883B továbbra sem megerősített.
+
+
+## 2026-12-04 – MACH215 két AMD kiadás szerinti valid OPN megerősítés
+
+Az AMD 1994-es MACH 1/2 adatkönyv és az 1995-ös MACH 1/2/3/4 adatkönyv külön kiadásként is ellenőrizve. Mindkettő külön ordering táblában sorolja fel a MACH215 commercial és industrial valid kombinációit; a hat kód változatlan: `MACH215-12JC`, `MACH215-15JC`, `MACH215-20JC`, `MACH215-14JI`, `MACH215-18JI`, `MACH215-24JI`.
+
+A 1994-es kiadás a commercial hőmérsékleti tartományt 0…+75 °C-ra, az 1995-ös 0…+70 °C-ra adja meg; industrial mindkettőben −40…+85 °C. A J package mindkét dokumentumban 44-pin PLCC. A 215 device number 32 asynchronous output macrocells / 44 pins.
+
+Katalógusszabály: a kereskedői adatbázisokban látható kombinált címkéket (pl. `MACH215-12JC-14JI`) nem szabad új valid OPN-ként felvenni; a gyártói ordering táblák külön commercial és industrial kódokat adnak. A `MACH215A` kizárólag az ABEL5 targetnévben szerepel; a fizikai gyártói OPN-ekből az A suffix hiányzik. Más MACH családtag továbbra sem EDU target.
+
+Források: [AMD 1994 MACH 1 and 2 Family Data Book](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
