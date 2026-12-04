@@ -227,3 +227,14 @@ A PAL20X8AMJS/883B alak megjelent egy 1993-as NSN/MCRL rekordban, de csak PRGD-P
 A Sprague 20XC8 → Data I/O P20X8, SPL, DIP24 mapping a Data I/O 1991 Wall Chartban közvetlen. Új keresési körben nem került elő Sprague saját datasheet vagy suffix/ordering tábla; ezért a Sprague ordering-ágat elsődleges bizonyíték hiányában lezártnak jelöljük, és nem gyártunk belőle hipotetikus kódot.
 
 Részletek: [CATALOG.md – P20X8](CATALOG.md#9-p20x8--mmi-pal20x8-gyártói-ordering-bizonyíték-2026-12-04).
+
+
+## 13. MACH215A – AMD ordering és target suffix ellenőrzés (2026-12-04)
+
+Az AMD 1995 MACH 1/2/3/4 Family Data Book MACH215 ordering táblája megerősíti a következő valid kombinációkat: commercial `MACH215-12JC`, `MACH215-15JC`, `MACH215-20JC`; industrial `MACH215-14JI`, `MACH215-18JI`, `MACH215-24JI`. A 215 device number 32 asynchronous output macrocells / 44 pins. A J package 44-pin PLCC; C commercial, I industrial.
+
+A Data I/O ABEL5 targetnév `MACH215A`, de a fizikai modell és a gyártói ordering dokumentumok `MACH215`-öt használnak. Az új pontos névkeresés nem talált gyártói `MACH215A` ordering változatot vagy az A suffix történeti magyarázatát. Az A-t nem szabad a rendelési kódhoz hozzáfűzni. Más MACH családtagok nem szerepelnek az ABEL5 EDU saját targetlistájában.
+
+Forrás: [AMD 1995 MACH family data book](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=173); [Lattice MACH215 Data Sheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MACH/MACH215DataSheet.ashx?la=en#page=4).
+
+A következő, statikus vizsgálaton túli feladat a DOS/ABEL5 runtime-próba: PAL targeten és MACH215A-n Compile → Optimize → SmartPart Fit → PartMap/PLDmap → JEDEC. Ez a próbafutás továbbra sincs dokumentáltan elvégezve.
