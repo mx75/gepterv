@@ -72,3 +72,7 @@ Az AMD 1988 PAL Device Handbook a PAL20X8A-t külön, 24-pin XOR-regiszteres tí
 ## 2026-12-04 – 1988 AMD Data Book programmer-reference pontosítás
 
 A külön 1988 AMD PAL Device Data Book a PAL20X8A-t a PAL20X10A Series tagjaként sorolja a 5-113. oldalon. Data I/O programmer-reference táblája: adapter 303A-002-V08, generic adapter 303A-011A/B-V01, code 22-36. Ez a programozói támogatást támasztja alá, nem gyártói ordering combinationt. A 1990-es PAL20R8 APL Valid Combinations táblázat továbbra sem alkalmazható a PAL20X8A-ra. PAL20X8AMJS/883B nem megerősített; 8412906 teljes rajzhoz új elsődleges scan nem került elő.
+
+## 2026-12-04 – külön archív AMD Data Book példány
+
+A ftpmirror.your.org külön archív példányában ellenőrizve a 1988 AMD PAL Device Data Book Programmer Reference Guide 24-pin PAL20X10A Exclusive OR táblázatát. PAL20X8A: 303A-002-V08 P/T adapter, 303A-011A/B-V01 generic adapter, Data I/O code 22-36. Ez a programozói támogatást igazolja, nem valid rendelési kombinációt. A 8412906 teljes rajzához új, ellenőrizhető elsődleges scan nem került elő. PAL20X8AMJS/883B nem megerősített.
