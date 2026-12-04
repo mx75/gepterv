@@ -45,3 +45,11 @@
 ## Módosítási szabály
 
 Minden új kutatási kör végén ezt a fájlt frissítsük, ha a státusz változott vagy új gyártói rendelési kód igazolódott. A már feldolgozott targeteket ne kutassuk újra változatlan kérdéssel. A részletes kódlistákat a `CATALOG.md` fájlban kell karbantartani; ez a fájl elsősorban az ismétlések elkerülésére szolgál.
+
+
+## 2026-12-04 – 8412906 alternatív archívumkeresés és runtime státusz
+
+- DTIC, HathiTrust/WorldCat/Google Books katalógusnyomok, Navy/DLA domain-szűkített keresések és új 8412906/CAGE 01295/PAL20X8A keresések nem adtak független, teljes rajzpéldányt vagy olvasható Table I/Approved Sources oldalt.
+- A korábbi OCR rekordokon és kereszthivatkozásokon túli új elsődleges bizonyíték nincs. A `PAL20X8AMJS/883B` továbbra is **nem megerősített**.
+- ABEL5 runtime státusz: **nem tesztelt**. A `CATALOG.md` tartalmazza a DOS 6.22 ellenőrzőlistát; futtatási eredményt csak tényleges VM-próba után szabad rögzíteni.
+- Következő érdemi lépés: új, független 8412906 rajzpéldány csak konkrét archív/könyvtári lelőhely alapján; egyébként a DOS-os PAL kontrollteszt és MACH215A SmartPart/Fitter útvonal végrehajtása, amint a VM elérhető.
