@@ -363,3 +363,8 @@ Változatlan döntés: `PAL20X8AMJS/883B` nem confirmed OPN; a 8412906 Table I �
 ## 2026-12-04 23:16 – P20X8: MMI 1986 archív indexrekord, tartalmi bizonyíték nélkül
 
 2026-12-04 23:16 CET – A PAL20X8A keresés újra megerősítette, hogy az MMI 1986 LSI Data Book külön, 3 oldalas (134.27 KB) PAL20X8A-szkennelésként szerepel az archív keresőindexben. A dokumentum maga továbbra sem hozzáférhető/ellenőrizhető; a találat nem ad kiolvasható ordering sort vagy valid kombinációt. Új, független 8412906 teljes rajz, Table I/Approved Sources, illetve PAL20X8A-specifikus AMD/MMI valid ordering tábla nem került elő. A korábban ismert 1981 MMI PAL20X8 / PAL20X8CJ 883B adat nem PAL20X8A-bizonyíték. Státusz változatlan: PAL20X8A OPN nincs igazolva, PAL20X8AMJS/883B nem megerősített; a kilenc lezárt EDU targetet nem nyitjuk újra.
+
+
+## 2026-12-04 – P20X8 új dokumentumtárak: nincs hozzáférhető elsődleges bizonyíték
+
+2026-12-04 23:16 CET – Újabb, korábban nem használt elsődleges dokumentumtárakra és exact-string keresésekre kiterjesztett P20X8 kör: nem került elő hozzáférhető, hiteles MMI 1986 LSI Data Book PAL20X8A-példány, 8412906 teljes rajz, Table I/Approved Sources oldal vagy PAL20X8A-specifikus AMD/MMI valid ordering tábla. A találati indexben megjelenő MMI 1986 PAL20X8A scan továbbra is csak indexrekord; a tartalom nem vizsgálható, így rendelési kód nem vezethető le belőle. A régi PAL20X8-ra vonatkozó MMI példa nem vihető át az A-változatra. P20X8 státusza változatlan; a kilenc lezárt ABEL5 EDU target nem került újranyitásra.
