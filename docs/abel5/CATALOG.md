@@ -589,3 +589,32 @@ Források:
 - TI, *1990 Semiconductor Products Master Selection Guide*, alfanumerikus index, p. 1-75: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Semiconductor_Products_Master_Selection_Guide.pdf#page=82
 
 Korlát: ez a TI D2920 adatlap és a TI saját ordering-indexe megerősíti a három TIBPAL20X8 rendelési kódot és rajz-PIN kapcsolatot. Nem bizonyít AMD/MMI PAL20X8A rendelési kombinációt, és nem helyettesíti a 8412906 katonai rajz teljes Table I / Approved Sources oldalát.
+
+
+## 2026-12-04 – P20X8: DLA Quick Search és AMD/MMI ordering-kontroll
+
+### 8412906 – új, hivatalos DLA indexpéldányok
+
+A DLA ASSIST/Quick Search nyilvános, hivatalos tárából két, a korábban vizsgált 103H/103AA kiadásoktól eltérő történeti MIL-HDBK-103 példányban ellenőrizhető a 8412906 PIN-család:
+- MIL-HDBK-103D (2002 körüli kiadás): 84129063A, 8412906KA, 8412906LA, 8412906XA mindegyike PAL20X8A (GEN); Approved Source mező (NONE).
+- MIL-HDBK-103E (2004-es kiadás): ugyanez a négy PIN PAL20X8A (GEN) megnevezéssel, Approved Source (NONE) értékkel.
+Források: DLA ASSIST Quick Search, HB103D: https://quicksearch.dla.mil/Transient/ED7C3CF1451F4FF9B095187A8809EF5A.pdf#page=63 ; HB103E: https://quicksearch.dla.mil/Transient/BBB6CD603B1E4188A8F35FF130F92334.pdf#page=104
+
+Ezek hivatalos DLA index-/approved-source listák, nem az eredeti 8412906 rajz. Megerősítik, hogy ezekben a kiadásokban nincs felsorolt approved source a PAL20X8A generic PIN-ekhez; nem adják meg a rajz Table I teljes tartalmát, a TI/AMD/MMI konkrét gyártói kereszthivatkozásait vagy a korábbi revíziók Table I változásait.
+
+A DLA hivatalos MilSpec/ASSIST dokumentációja a szabványos mikroáramkör-rajzokhoz és az approved-source adatbázishoz vezet, de a jelen keresési körben a 8412906 eredeti, teljes rajz-PDF-je és Table I/Approved Sources lapja nem volt elérhető nyilvános találatként. A teljes rajz ezért továbbra is hiányzó bizonyíték.
+
+### AMD/MMI PAL20X8A – ordering tábla pontos határa
+
+A Bitsaversen elérhető AMD 1990 PAL Device Data Book TOC-ja a PAL20X8A-t a PAL20X10A Series alatt sorolja fel (nyomtatott p. 2-188). A termékválasztó táblázat külön sort ad neki: 10 bemenet, 2 kombinációs I/O, 8 regiszteres XOR kimenet, 3/4 product term/kimenet, 24NS/JS és 28NL közös sorozat-tokozási csoport. Ez termék-/architektúra- és package-családadat, nem valid rendelési kombináció.
+
+A könyvben megnyitott MMI APL Valid Combinations táblázat a nyomtatott 2-114–2-115. oldal környezetében kifejezetten a PAL20R8 Family lábléc alatt áll; sorai PAL20L8, PAL20R8, PAL20R6 és PAL20R4. Ezt nem szabad PAL20X8A-ra átvinni. A PAL20X8A külön adatlapcsoportjához a jelen példányban nem találtunk saját, PAL20X8A-t megnevező valid-combinations táblát vagy konkrét rendelési sort.
+
+A korábbi PAL20X8AMJS/883B jelölés ezért továbbra sem confirmed. A 1990-es AMD könyv általános APL ordering-formátuma és a PAL20R8 valid kombinációs táblája nem bizonyítja ezt a PAL20X8A-ra.
+
+Források:
+- AMD, 1990 PAL Device Data Book, PAL20X8A product selector/TOC: https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=150
+- A PAL20R8 Family MMI APL ordering/valid-combinations szakasz: ugyanott, nyomtatott pp. 2-114–2-115; parsed lines 12639–12730.
+- DLA ASSIST/Quick Search hivatalos kereső: https://quicksearch.dla.mil/qsSearch.aspx ; DLA MilSpec lista és letöltési index: https://landandmaritimeapps.dla.mil/programs/MilSpec/ListDocs.aspx?BasicDoc=MIL-HDBK-103
+
+Következtetés: új, független, hivatalos DLA indexkiadások megerősítik a 8412906 generic PIN-ek approved-source hiányát, de az eredeti rajz Table I-t nem pótolják. PAL20X8A AMD/MMI valid OPN továbbra sincs igazolva; a PAL20X8AMJS/883B nem megerősített.
