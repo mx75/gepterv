@@ -39,7 +39,7 @@
 ## Kutatási sorrend
 
 1. **P20X8:** a Sprague 20XC8 rendelési suffix keresését elsődleges bizonyíték hiányában lezártuk. AMD PAL20X8A esetén a 8412906 rajz OCR-archív nyoma ismert, de a teljes PDF és Table I/Approved Sources lap még hiányzik. Az ismert Datasheet Archive/Supplyframe és keresőindex útvonalakat ne ismételjük. Csak új, független archív példány vagy vendor CAGE 01295 Table I/Approved Sources scan indokolja a folytatást; a `PAL20X8AMJS/883B` nem megerősített.
-2. **Runtime-próba:** a statikus katalógus lezárásához már nem hiányzik újabb azonosítandó EDU target. A következő érdemi ellenőrzés a tényleges ABEL5 DOS környezetben legalább egy PAL target és a MACH215A Compile → Optimize → Fit → PartMap → JEDEC útvonalának futtatása; ez jelenleg nincs igazolva.
+2. **További targetek:** jelenleg nincs másik nyitott EDU target. A feldolgozott targeteket csak új, konkrét gyártói vagy ABEL5-specifikus bizonyíték esetén nyissuk újra. A DOS 6.22 runtime-próba nem előfeltétele a statikus katalógusnak, és nem aktív kutatási feladat.
 3. **Egyéb targetek:** a már feldolgozott targeteket ne nyissuk újra pusztán azért, mert több gyártói változat lehetséges; csak új, célzott bizonyíték indokolja.
 
 ## Módosítási szabály
@@ -93,3 +93,14 @@ A TI-hostolt Military Obsolete Devices Newsbrief 36. oldalán a 8412906 bejegyz�
 - A MACH110/111/130/131/210/211/220/221/230/231 típusok nem ABEL5 EDU targetek; a 1994-es családkönyvben való szereplésük nem jogosít fel felvételükre.
 
 Források: [AMD 1994 MACH 1 and 2 Family Data Book, pp. 154–155](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book, pp. 1-164–1-165](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
+
+
+## 2026-12-04 – PAL20X8A AMD 1990 ordering-ellenőrzés és következő célpont
+
+- Az AMD 1990 PAL Device Data Book termékválasztója külön PAL20X8A sort ad a PAL20X10A Series alatt: 24NS/JS/28NL közös tokozási oszlop, 10 array input, 2 combinatorial I/O, 8 registered XOR output, 3/4 pterms, 30 ns, 22.2 MHz, 180 mA.
+- A kötet tartalomjegyzéke PAL20X8A külön adatlapot jelez a 2-188 oldalon. A vizsgált 1990-es valid-combinations táblák a PAL20R8 családra szólnak; nem alkalmazhatók a PAL20X8A-ra. A sorozatcím alatt szereplő `PAL20X10A C NS STD` példa nem PAL20X8A valid OPN.
+- A `PAL20X8AMJS/883B` és egyéb másodlagos kódjelölések továbbra is nem megerősítettek.
+- A National Semiconductor 24-pin XOR PAL dokumentuma külön gyártói forrás; nem igazolja az AMD/MMI PAL20X8A OPN-jeit.
+- A Sprague 20XC8 rendelési suffix keresési ága továbbra is lezárt, mert nincs új elsődleges Sprague ordering-forrás.
+- **Kutatási sorrend:** a tíz ABEL5 EDU target közül P20X8 az egyetlen részben lezárt target. P16L8/P16H8/P16P8/P16R4/R6/R8/P18CV8/E0320/MACH215A feldolgozott státuszú; új, konkrét bizonyíték nélkül nem nyitjuk újra őket. Ezért jelenleg nincs másik nyitott EDU target, amelyre egyszerűen át lehetne lépni; a következő releváns P20X8-alág a 8412906 teljes elsődleges rajzának új, független lelőhelye, vagy a PAL20X8A új, kifejezetten típushoz rendelt ordering-táblája.
+- A DOS 6.22 runtime nem katalóguskutatási előfeltétel és nem aktív következő feladat; a statikus ABEL5 targettámogatás és gyártói ordering-bizonyíték alapján folytatjuk a katalógust.
