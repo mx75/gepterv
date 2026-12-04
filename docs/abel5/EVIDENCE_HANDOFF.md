@@ -151,3 +151,23 @@ Az alábbi linkek a kutatás során használt vagy azonosított források. A dok
 - Ne mossuk össze a hasonló nevű fizikai családokat: PAL16R6, PALC16R6, PAL16RP6, P16R6 stb.
 - A rendelési kódoknál a gyártói valid combinations táblázat az elsődleges; archív index és alkatrészlista csak jelölt.
 - A statikus támogatás, a történeti ABEL mapping, a gyártói fizikai OPN és a futtatott JEDEC teszt négy külön bizonyítékréteg.
+
+
+## 8. 2026-12-04 kiegészítés – Harris P16H8/P16P8
+
+A Harris 1984 Bipolar Data Book keresztmegfeleltetési és terméklistái alapján:
+- `PAL16H8` ↔ `HPL-77215/16H8`.
+- `PAL16P8` ↔ `HPL-77216/16P8`.
+
+A Harris családlistában szereplő rendelési jelölések:
+- HPL-77215 / -77215A / -77215B: 16H8 család, 35 / 25 / 15 ns jelölésekkel.
+- HPL-77216 / -77216A / -77216B: 16P8 család; a -77216A a 16P8A névvel is szerepel.
+
+A Harris P8 leírás 20-pin Slimline DIP eszközt és kimeneti polaritás programozhatóságot dokumentál. Ezek Harris gyártói jelölések; nem szabad őket MMI PAL16P8A OPN-ként átírni.
+
+**Bizonyítéki státusz:** erős gyártói családmegfeleltetés. Nem azonos az ABEL5 konkrét targetprogramozási algoritmusának vagy JEDEC fusemap-egyezésének bizonyításával. A Data I/O gyártó–Device File sor és a tényleges ABEL5 JED teszt még hiányzik.
+
+Forrás: [Harris 1984 Bipolar Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/harris/_dataBooks/1984_Harris_Bipolar.pdf).
+
+### Következő ellenőrzés
+A Harris HPL-77215/HPL-77216 programozási/fusemap leírását kell összevetni a Data I/O device file mappinggel. A P16P8, PAL16P8A és Harris HPL-77216 családneveket külön rekordként kell megtartani mindaddig, amíg azonos JEDEC/fusemap struktúra nincs bizonyítva.
