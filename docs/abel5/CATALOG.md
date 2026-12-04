@@ -184,3 +184,21 @@ Ezek nem kerülnek a megerősített ABEL5 targetkatalógusba pusztán a példaf�
 - **C – jelölt:** másodlagos alkatrészlista, archív index, általános családnév vagy még nem ellenőrzött rendelési forma.
 
 A besorolás a konkrét állításra vonatkozik; egy családnév lehet A szinten azonosított, miközben a hozzá tartozó egyedi OPN-ek csak C szintűek.
+
+
+## 6. 2026-12-04 kiegészítés – Harris P16H8/P16P8 keresztmegfeleltetés
+
+A Harris 1984 Bipolar Data Book további, a korábbi katalógusverzióban nem részletezett gyártói megfeleltetéseket tartalmaz:
+
+- MMI `PAL16H8` ↔ Harris `HPL-77215/16H8`.
+- MMI `PAL16P8` ↔ Harris `HPL-77216/16P8`.
+
+A Harris terméklistában a következő családjelölések szerepelnek:
+- `HPL-77215` – 16H8, 35 ns; `HPL-77215A` – 25 ns; `HPL-77215B` – 15 ns.
+- `HPL-77216` – 16P8, 35 ns; `HPL-77216A` – 16P8A, 25 ns; `HPL-77216B` – 15 ns-os változatként szerepel a családlistában.
+
+A Harris 16P8 leírása 20 lábú Slimline DIP fizikai családot, nyolc kimenetet és kimenetenként hét product termet ír le; a P8 család programozható kimeneti polaritást biztosít. A Harris saját típusszámait külön kell tartani az MMI PAL16P8A konkrét rendelési kódjaitól.
+
+**Bizonyítéki korlát:** ez a gyártói keresztmegfeleltetés a funkcionális/fizikai családazonosítást erősíti, de nem bizonyítja önmagában, hogy a Harris alkatrész az ABEL5 P16H8/P16P8 targetjével minden fusemap- és programozási részletben kompatibilis. A Data I/O konkrét Harris Device File mapping és a futtatott JED/próba továbbra is nyitott.
+
+Forrás: [Harris 1984 Bipolar Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/harris/_dataBooks/1984_Harris_Bipolar.pdf) (a 16H8/16P8 család- és kereszthivatkozási táblák).
