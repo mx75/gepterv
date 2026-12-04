@@ -384,3 +384,12 @@ Források: [MIL-HDBK-103H, Appendix, PAL20X8A PIN-ek](https://www.navsea.navy.mi
 - A Table I létezésére és változására közvetlen OCR-bizonyíték van; a teljes Table I sorai és az Approved Sources oldal tartalma nem olvasható ki megbízhatóan.
 - A `PAL20X8AMJS` / `PAL20X8AMJS/883B` továbbra is **nem megerősített rendelési jelölt**: a korábban látott advisory/incomplete MCRL rekordot az OCR index önmagában nem emeli gyártói validációvá.
 - A `8412906KA/LA/XA` rajz-PIN variánsok nem azonosak AMD kereskedelmi OPN-ekkel; ezeket rajz-PIN-ként kell kezelni.
+
+
+### 8412906 – új elérési útvonalak ellenőrzése (2026-12-04, folytatás)
+
+A Datasheet Archive PAL20X8A és PAL20L10AMJS találati oldalait külön is megnyitottuk. A két, külön indexelt „Original” OCR rekord azonos 1987-07-06 revíziószöveget tartalmaz, és a második rekordban a `PAL20X8AMJS`, `8412906LA`, `8412906KA` tokenek is láthatók. A rekord PDF-hivatkozása azonban mindkét oldalon Supplyframe tracking URL-re mutat; a közvetlen megnyitási kísérlet „not accessible” hibával végződik. A teljes scan letöltési útvonala tehát jelenleg nem hozzáférhető, nem pusztán az OCR-keresőoldal hiányzik.
+
+Újabb domain-szűkített keresés a DLA Quicksearch/landandmaritimeapps, ASSIST, Bitsavers és Internet Archive irányában nem adott a 8412906 rajz teljes PDF-jére mutató új példányt. A keresési találatok közt ismét megjelentek a korábban ismert kereszthivatkozások, ezeket nem tekintjük új bizonyítéknak.
+
+**Következtetés:** az 1987-07-06 revízió OCR-nyoma és a Table I módosításának ténye megerősített; az olvasható Table I sorok, a teljes ordering oszlopok és az Approved Sources lap továbbra sem áll rendelkezésre. A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített. A 8412906 rajz keresése nyitva marad, de a jelenlegi Datasheet Archive/Supplyframe és keresőindex útvonalakat nem érdemes újra megismételni.
