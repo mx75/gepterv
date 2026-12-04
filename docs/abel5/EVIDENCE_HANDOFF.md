@@ -251,3 +251,12 @@ DLA MIL-HDBK-103H Appendix: `84129063A`, `8412906KA`, `8412906LA`, `8412906XA` P
 Következő keresés: a 8412906 eredeti drawing PDF/scan teljes példánya vagy az OCR-ből azonosított 1987.07.06 revízió olvasható másolata, különösen Table I és Approved Sources. Ne ismételd a MIL-HDBK-983 és TI cross-reference kereséseket; `PAL20X8AMJS/883B` maradjon nem megerősített.
 
 Részletes források és értékelés: [CATALOG.md – 8412906 rajzarchívum](CATALOG.md#11-8412906-pal20x8a-katonai-rajz--új-archívocr-nyom-2026-12-04).
+
+
+## 15. 8412906 scan-hozzáférés – alternatív útvonalak negatív eredménye (2026-12-04)
+
+A Datasheet Archive PAL20X8A és PAL20L10AMJS oldalain két külön Original OCR rekord látható, azonos 1987-07-06 revíziószöveggel. A második OCR tokenlistában a PAL20X8AMJS, 8412906LA és 8412906KA is szerepel. Mindkét rekord PDF-hivatkozása Supplyframe tracking URL; a webes megnyitás mindkét esetben hozzáférési hibával zárult.
+
+DLA Quicksearch/landandmaritimeapps, ASSIST, Bitsavers és Internet Archive irányú új keresések nem adtak önálló, teljes 8412906 rajz-PDF példányt. A már ismert MIL-HDBK/TI kereszthivatkozások ismételt találatait nem számítjuk új bizonyítéknak.
+
+Állapot: a 1987-07-06 revízió OCR-nyoma bizonyított, a Table I módosításának ténye ismert, de a teljes Table I, ordering sorok és Approved Sources oldal olvasható scanje továbbra sincs meg. PAL20X8AMJS/883B nem megerősített. A Datasheet Archive/Supplyframe és általános keresőindex útvonalakat ne ismételjük; csak új, független archív példány esetén nyissuk újra.
