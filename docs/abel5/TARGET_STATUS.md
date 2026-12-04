@@ -120,3 +120,8 @@ P20X8 marad részben lezárt/nyitott: `PAL20X8CJ 883B` csak a régi MMI PAL20X8 
 ## 2026-12-04 – P20X8 új dokumentumtárak: nincs hozzáférhető elsődleges bizonyíték
 
 2026-12-04 23:16 CET – Újabb, korábban nem használt elsődleges dokumentumtárakra és exact-string keresésekre kiterjesztett P20X8 kör: nem került elő hozzáférhető, hiteles MMI 1986 LSI Data Book PAL20X8A-példány, 8412906 teljes rajz, Table I/Approved Sources oldal vagy PAL20X8A-specifikus AMD/MMI valid ordering tábla. A találati indexben megjelenő MMI 1986 PAL20X8A scan továbbra is csak indexrekord; a tartalom nem vizsgálható, így rendelési kód nem vezethető le belőle. A régi PAL20X8-ra vonatkozó MMI példa nem vihető át az A-változatra. P20X8 státusza változatlan; a kilenc lezárt ABEL5 EDU target nem került újranyitásra.
+
+
+## 2026-12-04 – P20X8: új archívumkeresés, új elsődleges forrás nélkül
+
+2026-12-04 – P20X8 új dokumentumtár-ellenőrzés: az újonnan próbált gyártói/technikai archívumokra célzott keresések nem adtak olyan elsődleges dokumentumot, amely olvasható 8412906 teljes rajzot, Table I/Approved Sources oldalt, hozzáférhető MMI 1986 LSI Data Book PAL20X8A-adatlapot vagy PAL20X8A-specifikus AMD/MMI valid ordering táblát szolgáltatna. A kereső által visszaadott DLA handbook-, TI-kereszthivatkozás- és Datasheet Archive-találatok korábban ismert anyagok, ezért nem számítanak új bizonyítéknak, és a jelen körben nem használtam őket új következtetésre. A PAL20X8A konkrét gyártói OPN-je továbbra sincs igazolva; a PAL20X8AMJS/883B nem megerősített. A kilenc lezárt ABEL5 EDU target változatlanul lezárt.
