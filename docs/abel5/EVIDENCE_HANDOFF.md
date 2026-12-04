@@ -189,3 +189,21 @@ Nem találtam közvetlen Harris `16H8` → `P16H8` sort, és a `16RC8L` sor sem 
 - ABEL 1.0 Wall Chart támogatás nem bizonyít ABEL5 runtime/JED generálást.
 
 Források: Data I/O 1991 Wall Chart, Bipolar PLDs; Harris 1984 Bipolar Data Book, HPL-77215/16H8 és HPL-77216/16P8.
+
+
+## 10. Korrekció és fusemap-kutatási eredmény – HPL-77216 (2026-12-04)
+
+**Korrekció a Data I/O forrás besorolásához:** a korábban használt Data I/O 1991 Wall Chart Harris `16LC8L` és `16RC8L` sorai a CMOS PLD szekcióban vannak, nem a bipolar PLD szekcióban. A chart mindkettőt `P16P8` Device File-hoz és ABEL 1.0-hoz rendeli, DIP20 tokozással; a family/pinout code 24/17, illetve 24/30. Ezek Harris CMOS HPL típusok, nem a bipoláris HPL-77216/16P8 közvetlen bizonyítékai. A Harris 1986 Products Guide külön dokumentálja a HPL-16LC8 és HPL-16RC8 CMOS családokat. A chart bipolar folytató oldalán nem találtam HPL-77216/77215 sort.
+
+**A Harris HPL-77216 programozási mátrixa gyártói elsődleges forrásból:**
+- 8 output group × (8 3-state terms + 1 invert row).
+- 2 dedicated output (F0/F1), 6 bidirectional pins (B0–B5).
+- 1–7 product term per output plus a separate high-impedance control term.
+- 32 logical variable rows, plus row 32 used as EX-OR/polarity select.
+- Columns 64–71 are reserved for HPL-77216-only invert/polarity fuses.
+- Each of 8 outputs has an independent polarity fuse; intact = non-inverting, blown = inverting.
+- Programming spec: VCCP typical 8.5 V, forced output voltage typical 16.5 V, programming pulse typical 100 µs, with verify after each fuse operation.
+
+A fenti gyártói mátrix erős referencia az összevetéshez. Ugyanakkor az ABEL5 `P16P8.DEV` rekord bináris tartalma továbbra sincs dekódolva, és a Data I/O Wall Chart nem bizonyítja, hogy az ABEL P16P8 Device File a bipoláris HPL-77216-hoz készült. A bináris rekord hossza önmagában nem használható fuse-count következtetésre.
+
+Források: Data I/O 1991 Wall Chart CMOS PLDs és Bipolar PLDs folytatás; Harris 1986 Products Guide; Harris 1984 Bipolar Data Book, pp. 5-19–5-22.
