@@ -393,3 +393,21 @@ A Datasheet Archive PAL20X8A és PAL20L10AMJS találati oldalait külön is megn
 Újabb domain-szűkített keresés a DLA Quicksearch/landandmaritimeapps, ASSIST, Bitsavers és Internet Archive irányában nem adott a 8412906 rajz teljes PDF-jére mutató új példányt. A keresési találatok közt ismét megjelentek a korábban ismert kereszthivatkozások, ezeket nem tekintjük új bizonyítéknak.
 
 **Következtetés:** az 1987-07-06 revízió OCR-nyoma és a Table I módosításának ténye megerősített; az olvasható Table I sorok, a teljes ordering oszlopok és az Approved Sources lap továbbra sem áll rendelkezésre. A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített. A 8412906 rajz keresése nyitva marad, de a jelenlegi Datasheet Archive/Supplyframe és keresőindex útvonalakat nem érdemes újra megismételni.
+
+
+### 8412906 – független történeti tárak újabb ellenőrzése és runtime-próba előkészítése (2026-12-04)
+
+Az új keresési körben a DTIC, HathiTrust/WorldCat/Google Books katalógusnyomok, Navy/DLA domainre szűkített keresések és általános, 8412906 + CAGE 01295 + PAL20X8A kombinációjú keresések nem adtak a korábban azonosított OCR rekordoktól független, teljes rajzpéldányt vagy olvasható Table I/Approved Sources lapot. A találatok közt ismét megjelentek a korábban ismert kereszthivatkozások, illetve irreleváns azonosítószám-egyezések; ezek nem új bizonyítékok.
+
+A rajz teljes példánya továbbra sincs meg. A `PAL20X8AMJS/883B` nem megerősített, és nem emelhető confirmed OPN státuszba az OCR-tokenekből.
+
+#### DOS-os ABEL5 runtime-próba – végrehajtás előtti ellenőrzőlista
+
+1. **Környezet rögzítése:** DOS 6.22 VM; ABEL könyvtár és `D:\APPS\ABEL\LIB5` elérhetősége; `ABEL5DEV` és PATH ellenőrzése; ABEL5 verzió/build és szabad memória/disk rögzítése. A futtatási naplóba kerüljön a VM snapshot/konfiguráció azonosítója.
+2. **Tiszta tesztkönyvtár:** külön munkamappa, benne egyszerű, saját ABEL források; minden korábbi `.TT1/.TT2/.TT3/.SEL/.FIT/.DOC/.JED` törlése; eredeti `LIB5` és programfájlok változatlanul hagyása.
+3. **PAL útvonal kontrollteszt:** az ABEL5 menüből válassz egy saját `.DEV`-vel alátámasztott egyszerű PAL targetet (pl. P16L8); Compile → Optimize → Fit/PartMap a menü által támogatott módon; rögzítsd a kilépési kódokat, létrejött `.TT1`, `.TT2`, `.TT3`, `.SEL`, `.FIT`, `.DOC`, `.JED` fájlokat, fájlméreteket és képernyőüzeneteket. A `.JED` létezése önmagában még nem elég: ellenőrizd a JEDEC fejlécet, fuse-count és checksum mezőket, ha értelmezhetők.
+4. **MACH215A útvonal:** külön másolatban, `MACH215A` targettel és a MACH215 SmartPart/Fitter telepítettségének előzetes ellenőrzésével; Compile → Optimize → SmartPart Fit → PartMap/PLDmap → JEDEC-szimuláció. Rögzítsd, hogy a `FITMACHA`/MACH Fitter ténylegesen betöltődik-e, milyen `.FIT`/`.TT3`/`.DOC`/`.JED` keletkezik, és a fitter hibáit. Ne feltételezd, hogy a sima `ABEL5BAT.BAT` batch-lánc meghívja a MACH Fit-et.
+5. **Kimenet hitelesítése:** `.JED` nem üres; JEDEC STX/ETX és fuse-count/checksum ellenőrzés; ha rendelkezésre áll, JEDSIM visszaolvasási/szimulációs eredmény és a gyártói eszközmodellhez tartozó pin/fuse megfelelés rögzítése. Bináris/opaque állományt ne értelmezzünk találgatással.
+6. **Reprodukálhatóság:** minden parancs, menüpont, fájlnév, méret, dátum/idő, képernyőüzenet és hash rögzítése; a sikertelen próbát is meg kell őrizni. Csak a ténylegesen sikeres target/output kombináció kapjon runtime-confirmed státuszt.
+
+Ez ellenőrzőlista, nem végrehajtási eredmény: jelen körben DOS-os futtatás nem történt.
