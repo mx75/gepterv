@@ -455,3 +455,8 @@ Az AMD 1990 PAL Device Data Book tartalomjegyzéke a PAL20X8A-t a PAL20X10A Seri
 A könyv MMI APL ordering szakasza a nyomtatott 2-114–2-115. oldalon PAL20R8 Family-ként van címkézve, és PAL20L8/R8/R6/R4 sorokat tartalmaz. Ezt nem lehet PAL20X8A-ra alkalmazni. A PAL20X8A saját valid kombinációs táblája vagy konkrét AMD/MMI OPN sora ebben a könyvben nem igazolt. A PAL20X8AMJS/883B továbbra sem confirmed.
 
 A korábbi MMI 1986 LSI Data Book keresőindexrekordja továbbra sem hozzáférhető tartalmú elsődleges dokumentum; nem emeljük bizonyítékká. A 8412906 teljes rajz/Table I és a PAL20X8A-specifikus valid ordering továbbra is nyitott.
+
+
+## 2026-12-04 – P20X8: új keresési kör, tartalmi bizonyíték nélkül
+
+Új, külön exact-string keresési útvonalak vizsgálták a 8412906 teljes rajzát (különösen Table I és Approved Sources), valamint a PAL20X8A saját AMD/MMI valid ordering tábláját. Nem került elő új, hozzáférhető elsődleges rajzpéldány vagy PAL20X8A-specifikus ordering oldal. Az MMI 1986 LSI Data Book PAL20X8A rekordja ismét csak indexbejegyzésként jelent meg; a dokumentum tartalma nem hozzáférhető, ezért abból rendelési kód nem vezethető le. A korábban ismert AMD PAL20X10A Series termékadat és PAL20R8 Family ordering tábla nem oldja fel a PAL20X8A ordering kérdését. PAL20X8AMJS/883B továbbra sem confirmed; a kilenc lezárt target változatlan.
