@@ -493,3 +493,19 @@ A két AMD kiadás egyaránt kizárja, hogy a fizikai rendelési kódba `A` suff
 A 1994-es kiadás termékválasztója a MACH215-öt aszinkron MACH eszközként, 44 pin / 64 macrocella / 1500 PLD gate / 38 bemenet / 32 kimenet / 64 flip-flop jellemzőkkel mutatja. Ez összhangban van az ABEL5 `MACH215A` modell fizikai MACH215 megfeleltetésével. Más MACH családtagok továbbra sem kerülnek az ABEL5 EDU targetlistába, mert az EDU saját targetindexe csak MACH215A-t tartalmaz.
 
 Források: [AMD 1994 MACH 1 and 2 Family Data Book, MACH215 ordering, pp. 154–155](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book, MACH215 ordering, pp. 1-164–1-165](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
+
+
+## 24. PAL20X8A – AMD 1990 termékválasztó és ordering-ellenőrzés (2026-12-04)
+
+Az AMD 1990 *PAL Device Data Book* újraellenőrzött, teljes kötetében a PAL20X8A a `PAL20X10A Series` részeként szerepel. A termékválasztó (nyomtatott 2-7. oldal) külön sorban adja meg:
+- típus: `PAL20X8A`;
+- tokozási családcsoport: `24NS, JS, 28NL` (a sorozat közös oszlopa; önmagában nem bizonyítja, hogy minden csomag minden altípushoz elérhető);
+- TTL, 10 array input, 2 combinatorial I/O, 8 registered XOR output;
+- 3/4 product term/output;
+- 30 ns tPD, 22.2 MHz fMAX, 180 mA ICC.
+
+A kötet tartalomjegyzéke a PAL20X8A-t külön datasheet-tagként sorolja a 2-188 oldalon. Az AMD 1990-es PAL20R8 kereskedelmi és APL valid-combinations táblái azonban csak PAL20L8/R8/R6/R4 eszközökre vonatkoznak; a PAL20X8A-ra nem alkalmazhatók. A `PAL20X10A C NS STD` ordering-példa a sorozatcím alatt szereplő példa, nem PAL20X8A-ra szóló valid combination.
+
+**Következtetés:** új elsődleges AMD-típus-/architektúra- és sorozatszintű tokozási bizonyíték van, de a PAL20X8A konkrét valid OPN-je továbbra sincs igazolva. A `PAL20X8AMJS/883B`, `PAL20X8ACNS` és más másodlagos adatbázis-stringek nem emelhetők confirmed státuszba. A National Semiconductor saját 24-pin XOR PAL adatlapja nem használható AMD/MMI rendelési kód bizonyítékaként.
+
+Forrás: [AMD 1990 PAL Device Data Book, PAL Device/Sequencer/FPGA Menu, printed p. 2-7](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42); [AMD 1990 Data Book, contents, PAL20X10A Series / p. 2-188](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=38).
