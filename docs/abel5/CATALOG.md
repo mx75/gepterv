@@ -411,3 +411,10 @@ A rajz teljes példánya továbbra sincs meg. A `PAL20X8AMJS/883B` nem megerős�
 6. **Reprodukálhatóság:** minden parancs, menüpont, fájlnév, méret, dátum/idő, képernyőüzenet és hash rögzítése; a sikertelen próbát is meg kell őrizni. Csak a ténylegesen sikeres target/output kombináció kapjon runtime-confirmed státuszt.
 
 Ez ellenőrzőlista, nem végrehajtási eredmény: jelen körben DOS-os futtatás nem történt.
+
+
+### 8412906 – új katalógus-adatbázis nyom, de nem rajzpéldány (2026-12-04)
+
+Új, korábban nem használt indexforrásként az NSNLookup FSG 59/44 oldala keresőindexben `8412906KA` bejegyzést mutat egy 1986. március 21-i dátumú `5962-01-228-8087` digitális mikroáramkör-NSN környezetében. Az oldal közvetlen megnyitása nem sikerült, a rekord oszlopai és eredeti forrása ezért nem ellenőrizhetők. Ez másodlagos, indexelt kereszthivatkozás; nem azonosítja a 8412906 rajz Table I-jét, nem ad gyártói rendelési kódot, és nem bizonyít approved source-t. A 8412906 teljes scanjének keresésében nem tekinthető előrelépésnek.
+
+A célzott új keresésekben NARA/Library of Congress/WorldCat jellegű katalóguslekérdezések sem adtak független rajzpéldányt. A `PAL20X8AMJS/883B` továbbra sem megerősített.
