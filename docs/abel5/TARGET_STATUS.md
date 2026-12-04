@@ -64,3 +64,7 @@ Minden új kutatási kör végén ezt a fájlt frissítsük, ha a státusz vált
 ## 2026-12-04 – 8412906KA FLIS/MCRL pontosítás
 
 A 8412906KA referenciát a 5962-01-228-8087 NSN MCRL rekordja RNCC 5 / RNVC 9 státusszal mutatja: lecserélt/megszüntetett hivatkozás, már nem használt. A rekordhoz tartozó CAGE 67268 a DLA Land and Maritime, nem a 8412906 OCR-ben szereplő 01295 vendor CAGE. Ez történeti rajz-PIN/logisztikai referencia, nem gyártói OPN vagy Table I bizonyíték. PAL20X8AMJS/883B továbbra is nem megerősített.
+
+## 2026-12-04 – PAL20X8A gyártói bizonyíték / ordering státusz
+
+Az AMD 1988 PAL Device Handbook a PAL20X8A-t külön, 24-pin XOR-regiszteres típusként dokumentálja (8 regiszter, 22,2 MHz fMAX, 180 mA standby). Ez nem rendelési kód bizonyíték. A vizsgált AMD PAL20R8 Family Valid Combinations táblázat PAL20L8/R8/R6/R4 típusokra szól, PAL20X8A-ra nem alkalmazható. PAL20X8A gyártói valid-combinations táblázat továbbra sincs; PAL20X8AMJS/883B nem megerősített. A 8412906 teljes rajzhoz ebben a körben nem találtunk új, független elsődleges scan.
