@@ -509,3 +509,14 @@ A kötet tartalomjegyzéke a PAL20X8A-t külön datasheet-tagként sorolja a 2-1
 **Következtetés:** új elsődleges AMD-típus-/architektúra- és sorozatszintű tokozási bizonyíték van, de a PAL20X8A konkrét valid OPN-je továbbra sincs igazolva. A `PAL20X8AMJS/883B`, `PAL20X8ACNS` és más másodlagos adatbázis-stringek nem emelhetők confirmed státuszba. A National Semiconductor saját 24-pin XOR PAL adatlapja nem használható AMD/MMI rendelési kód bizonyítékaként.
 
 Forrás: [AMD 1990 PAL Device Data Book, PAL Device/Sequencer/FPGA Menu, printed p. 2-7](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42); [AMD 1990 Data Book, contents, PAL20X10A Series / p. 2-188](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=38).
+
+
+## 25. P20X8 – új független forráshelyek ellenőrzése (2026-12-04)
+
+A mostani körben új, célzott keresések futottak a `8412906`, `8412906LA`, `PAL20X8A`, `PAL20X8ACN`, `PAL20X8AMJS`, `Table I`, `Approved Sources` és `Valid Combinations` kifejezésekkel. Nem került elő a korábbi Datasheet Archive/Supplyframe, DLA handbook, TI cross-reference, ASSIST, Bitsavers vagy Internet Archive útvonalaktól függetlenül hozzáférhető, teljes 8412906 rajz-PDF/scan, olvasható Table I/Approved Sources oldal, illetve PAL20X8A-specifikus AMD/MMI valid-combinations tábla.
+
+A keresőindex újra felszínre hozta az MMI 1986 LSI Data Book PAL20X8A rekordját, de maga a dokumentum nem volt elérhető/ellenőrizhető; ez legfeljebb további archív lelőhelynyom, nem ordering-bizonyíték. A Datasheet Archive OCR-tokenek és a kereskedői/alkatrész-adatbázisokban látott `PAL20X8ACN`, `PAL20X8ACNS`, `PAL20X8AML883B` alakok változatlanul nem igazolnak gyártói valid kombinációt.
+
+**Státusz változatlan:** a régi MMI `PAL20X8CJ 883B` példa igazolt a base PAL20X8-ra; AMD PAL20X8A konkrét valid OPN nincs igazolva; `PAL20X8AMJS/883B` nem megerősített. A 8412906 teljes rajza, Table I és Approved Sources továbbra is hiányzik. A kilenc lezárt ABEL5 EDU targetet nem nyitjuk újra; jelenleg nincs másik nyitott target.
+
+Új keresési forrásindexek: [Datasheet Archive – PAL20X8A találatok](https://www.datasheetarchive.com/?q=pal20x8a); [Datasheet Archive tükörindex – PAL20X8 találatok](https://lb-pub.se.aws.datasheetarchive.com/?q=pal20x8). Ezek nem helyettesítik az elsődleges dokumentumot.
