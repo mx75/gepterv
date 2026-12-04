@@ -460,3 +460,7 @@ A korábbi MMI 1986 LSI Data Book keresőindexrekordja továbbra sem hozzáférh
 ## 2026-12-04 – P20X8: új keresési kör, tartalmi bizonyíték nélkül
 
 Új, külön exact-string keresési útvonalak vizsgálták a 8412906 teljes rajzát (különösen Table I és Approved Sources), valamint a PAL20X8A saját AMD/MMI valid ordering tábláját. Nem került elő új, hozzáférhető elsődleges rajzpéldány vagy PAL20X8A-specifikus ordering oldal. Az MMI 1986 LSI Data Book PAL20X8A rekordja ismét csak indexbejegyzésként jelent meg; a dokumentum tartalma nem hozzáférhető, ezért abból rendelési kód nem vezethető le. A korábban ismert AMD PAL20X10A Series termékadat és PAL20R8 Family ordering tábla nem oldja fel a PAL20X8A ordering kérdését. PAL20X8AMJS/883B továbbra sem confirmed; a kilenc lezárt target változatlan.
+
+## 2026-12-04 – P20X8: új archívumkeresés, hozzáférhető elsődleges dokumentum nélkül
+
+A mostani körben új, archívum-orientált keresésekkel próbáltam megtalálni a 8412906 teljes eredeti rajzát (különösen Table I és Approved Sources), valamint az MMI 1986 LSI Data Book PAL20X8A-adatlapját. Nem került elő a már vizsgált DLA/TI/Datasheet Archive útvonalaktól független, hozzáférhető teljes rajz vagy MMI ordering oldal. A keresőindexben szereplő MMI 1986 rekord tartalma nem volt megnyitható, ezért abból rendelési kód nem vezethető le. Új OPN nem került confirmed státuszba; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc lezárt ABEL5 EDU target változatlan.
