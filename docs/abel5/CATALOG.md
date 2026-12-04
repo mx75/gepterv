@@ -336,3 +336,18 @@ Forrás: [Data I/O 1991 Wall Chart, CMOS PLDs, p. 18](https://ftpmirror.your.org
 - MMI PAL20X8: PAL20X8CJ 883B továbbra is az egyetlen itt igazolt konkrét gyártói ordering-példa.
 - AMD PAL20X8A: a típus és a Data I/O programozói családtámogatás bizonyított; a PAL20X8AMJS/883B katonai alak csak hiányos/advisory nyilvántartási hivatkozás, nem validált OPN.
 - Sprague: 20XC8 mapping bizonyított, saját ordering suffix nem található.
+
+
+## 10. MACH215A – AMD/Lattice order-code ellenőrzés és az „A” utótag (2026-12-04)
+
+Az AMD 1995-ös MACH 1/2/3/4 Family Data Book MACH215 ordering oldalai megerősítik a fizikai eszköz és a rendelési mezők megfeleltetését:
+- DEVICE NUMBER 215 = 32 asynchronous output macrocells, 44 pins;
+- commercial: `MACH215-12JC`, `MACH215-15JC`, `MACH215-20JC` valid combinations;
+- industrial: `MACH215-14JI`, `MACH215-18JI`, `MACH215-24JI` valid combinations;
+- J = 44-pin plastic leaded chip carrier; C = commercial; I = industrial.
+
+Forrás: [AMD 1995 MACH 1/2/3/4 Family Data Book, MACH215 industrial ordering](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=173); [Lattice MACH215 Data Sheet, commercial ordering](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MACH/MACH215DataSheet.ashx?la=en#page=4).
+
+A Data I/O ABEL5 belső targetje `MACH215A`, a fizikai modell `MACH215`, a gyártói ordering dokumentumok pedig `MACH215`-öt használnak. Az új keresés a pontos `MACH215A` alakra nem talált AMD/Lattice gyártói rendelési változatot vagy dokumentált „A” suffix-magyarázatot. Ezért az „A” továbbra is **Data I/O targetnév része**, nem toldjuk hozzá a fizikai rendelési kódhoz. A hat fenti MACH215 order code megerősített gyártói valid-combination marad; `MACH215A-...` alakot nem képezünk.
+
+A további MACH110/111/130/131/210/211/220/221/230/231 típusok a MACH család külső családi referenciái, de nem szerepelnek az ABEL5 saját tíz EDU targetje között, ezért nem kerülnek az ABEL5 targetkatalógusba.
