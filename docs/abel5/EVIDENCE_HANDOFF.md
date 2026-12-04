@@ -280,3 +280,17 @@ NARA/Library of Congress/WorldCat irányú célzott keresések sem adtak önáll
 ## 2026-12-04 – 8412906KA NSN/MCRL nyom
 
 Új, másodlagos FLIS/MCRL adatbázisrekord: NSN 5962-01-228-8087 alatt 8412906KA szerepel RNCC 5 / RNVC 9 értékekkel (replaced/discontinued; no longer used), CAGE 67268 DLA Land and Maritime. Ez nem azonos a rajz OCR-revízióban említett CAGE 01295-ös gyártói adattal, és nem bizonyít Table I-t vagy Approved Sources oldalt. A PAL20X8AMJS/883B OPN nem megerősített marad.
+
+## 2026-12-04 – PAL20X8A ordering és DOS runtime előkészítés
+
+Újraellenőrizve: AMD 1988 PAL Device Handbook PAL20X8A típus-/architektúra-bizonyítékot ad, de nem rendelési táblát. A PAL20R8 Family (AMD Publication 16490D, 1996) Valid Combinations táblája nem tartalmaz PAL20X8A-t, ezért suffixei nem alkalmazhatók. PAL20X8AMJS/883B nem megerősített.
+
+DOS 6.22 runtime ellenőrzőlista pontosítva:
+1. Indításkor rögzíteni: DOS verzió, szabad conventional memory, SET, PATH, aktuális meghajtó/könyvtár; az ABEL.BAT után ellenőrizni a PATH és ABEL5DEV=D:\APPS\ABEL\LIB5 értéket.
+2. Tesztkönyvtárban rögzíteni a forrásfájlok hash-ét; előtte törölni az azonos nevű korábbi .TT1, .TT2, .TT3, .SEL, .FIT, .DOC, .JED fájlokat.
+3. P16L8 kontroll: compile/optimize/FUSEASM/JEDSIM útvonal; minden program üzenetét és ERRORLEVEL értékét külön rögzíteni, a .JED létét és méretét ellenőrizni.
+4. MACH215A: menüből Compile → Optimize → SmartPart Fit → PartMap/PLDmap → Simulate JEDEC; ellenőrizni, hogy a MACH Fitter ténylegesen betöltődött és .FIT, .TT3, .DOC, .JED kimenetek keletkeztek.
+5. Mindkét JED-nél megőrizni a teljes fejlécet, QF/QP/QV mezőket, checksumot és fájlhash-t; az értékeket nem szabad előre feltételezni.
+6. Negatív teszt esetén megőrizni a képernyőkimenetet, hibaüzenetet, hiányzó fájllistát és a futtatási parancssort.
+
+Ez előkészítés, nem futtatási eredmény.
