@@ -238,3 +238,16 @@ A Data I/O ABEL5 targetnév `MACH215A`, de a fizikai modell és a gyártói orde
 Forrás: [AMD 1995 MACH family data book](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=173); [Lattice MACH215 Data Sheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MACH/MACH215DataSheet.ashx?la=en#page=4).
 
 A következő, statikus vizsgálaton túli feladat a DOS/ABEL5 runtime-próba: PAL targeten és MACH215A-n Compile → Optimize → SmartPart Fit → PartMap/PLDmap → JEDEC. Ez a próbafutás továbbra sincs dokumentáltan elvégezve.
+
+
+## 14. 8412906 PAL20X8A rajz – OCR-archív és DLA státusz (2026-12-04)
+
+Új forrásútvonal: Datasheet Archive PAL20X8A / PAL20X8AMJS keresőoldalak. Az „Original” OCR rekordok revíziószövege a 8412906 katonai rajzra utal: katonai rajzformátumra alakítás; vendor CAGE 01295 hozzáadása; Table I módosítása; subgroup 9 törlése a végső elektromos tesztből; X case outline hozzáadása; devices 09–12 hozzáadása; 1987-07-06 dátummal a CAGE 01295 part numbers frissítése. OCR tokenek közt szerepel `PAL20X8AMJS`, `8412906LA`, `8412906KA`, `TIBPAL20X8-25MJTB`.
+
+A Supplyframe tracking PDF-linkjei a jelenlegi hozzáférésből hibáznak, ezért a teljes rajzlapok, Table I oszlopkapcsolatai és Approved Sources oldala nem olvasható. A OCR index nem elegendő a PAL20X8AMJS/883B confirmed státuszához.
+
+DLA MIL-HDBK-103H Appendix: `84129063A`, `8412906KA`, `8412906LA`, `8412906XA` PAL20X8A (GEN) rajz-PIN variánsok, approved source = NONE. A MIL-HDBK-103AA 4.4 pontja szerint a későbbi handbook approved-source listája felülírja az egyedi rajzok korábbi listáját. A MIL-HDBK-103AJ keresési OCR is NONE státuszt jelez a 8412906 variánsoknál. Ezek a 8412906 PIN-ek nem AMD kereskedelmi OPN-ek.
+
+Következő keresés: a 8412906 eredeti drawing PDF/scan teljes példánya vagy az OCR-ből azonosított 1987.07.06 revízió olvasható másolata, különösen Table I és Approved Sources. Ne ismételd a MIL-HDBK-983 és TI cross-reference kereséseket; `PAL20X8AMJS/883B` maradjon nem megerősített.
+
+Részletes források és értékelés: [CATALOG.md – 8412906 rajzarchívum](CATALOG.md#11-8412906-pal20x8a-katonai-rajz--új-archívocr-nyom-2026-12-04).
