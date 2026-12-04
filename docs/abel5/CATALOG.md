@@ -469,3 +469,27 @@ Forrás: [AMD 1988 PAL Device Data Book – külön archív tükörpéldány, Pr
 Ez hasznos, független TI-dokumentumbeli megerősítés arra, hogy a 8412906-hoz három rajz-PIN variáns (LA/KA/XA) és AMD/MMI beszerzési forrásmegjelölés társult. Nem közli a teljes gyártói ordering suffixet, nem helyettesíti a 8412906 Table I vagy Approved Sources oldalát, és nem bizonyít konkrét PAL20X8AMJS/883B OPN-t. A PAL20X8A valid gyártói ordering kombinációi továbbra sincsenek meg; PAL20X8AMJS/883B nem megerősített.
 
 Forrás: [Texas Instruments – Military Obsolete Devices Newsbrief, 36. oldal](https://www.ti.com.cn/pdfs/hirel/mltry/obsolete.pdf#page=36).
+
+
+## 23. MACH215 – 1994/1995 AMD ordering-táblák összevetése (2026-12-04)
+
+Az AMD 1994-es *MACH 1 and 2 Family Data Book* és az AMD 1995-ös *MACH 1, 2, 3, and 4 Family Data Book* külön elsődleges gyártói kiadásként tartalmazza a MACH215 rendelési oldalait. Mindkettő ugyanazt a hat valid kombinációt adja meg:
+
+| Üzemi osztály | Sebesség | Valid rendelési kód | Tokozás |
+|---|---:|---|---|
+| Commercial | 12 ns | `MACH215-12JC` | PLCC44 |
+| Commercial | 15 ns | `MACH215-15JC` | PLCC44 |
+| Commercial | 20 ns | `MACH215-20JC` | PLCC44 |
+| Industrial | 14.5 ns | `MACH215-14JI` | PLCC44 |
+| Industrial | 18 ns | `MACH215-18JI` | PLCC44 |
+| Industrial | 24 ns | `MACH215-24JI` | PLCC44 |
+
+A rendelési kódmezők mindkét kiadásban: `MACH` = Macro Array CMOS High-Speed; `215` = 32 asynchronous output macrocells, 44 pins; `J` = 44-pin plastic leaded chip carrier (PL 044); `C` = commercial; `I` = industrial; a kötőjel utáni szám a tPD sebességosztály.
+
+**Új történeti pontosítás:** az 1994-es AMD kiadás a commercial tartományt 0…+75 °C-ként adja meg, az industrial tartományt −40…+85 °C-ként. Az 1995-ös AMD kiadás a commercial határt 0…+70 °C-ra módosítva közli, az industrial tartomány változatlanul −40…+85 °C. Ez kiadás/revízió szerinti adatlapkülönbség; a hat valid kód ettől nem változik.
+
+A két AMD kiadás egyaránt kizárja, hogy a fizikai rendelési kódba `A` suffixet illesszünk: a `MACH215A` az ABEL5 targetnév, a gyártói fizikai típusnév és valid OPN `MACH215...`. A kereskedői listákon előforduló összefűzött alakok, például `MACH215-12JC-14JI`, nem szerepelnek a gyártói valid-combination táblában, ezért nem emelhetők önálló valid rendelési kódként a katalógusba.
+
+A 1994-es kiadás termékválasztója a MACH215-öt aszinkron MACH eszközként, 44 pin / 64 macrocella / 1500 PLD gate / 38 bemenet / 32 kimenet / 64 flip-flop jellemzőkkel mutatja. Ez összhangban van az ABEL5 `MACH215A` modell fizikai MACH215 megfeleltetésével. Más MACH családtagok továbbra sem kerülnek az ABEL5 EDU targetlistába, mert az EDU saját targetindexe csak MACH215A-t tartalmaz.
+
+Források: [AMD 1994 MACH 1 and 2 Family Data Book, MACH215 ordering, pp. 154–155](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book, MACH215 ordering, pp. 1-164–1-165](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
