@@ -53,3 +53,10 @@ Minden új kutatási kör végén ezt a fájlt frissítsük, ha a státusz vált
 - A korábbi OCR rekordokon és kereszthivatkozásokon túli új elsődleges bizonyíték nincs. A `PAL20X8AMJS/883B` továbbra is **nem megerősített**.
 - ABEL5 runtime státusz: **nem tesztelt**. A `CATALOG.md` tartalmazza a DOS 6.22 ellenőrzőlistát; futtatási eredményt csak tényleges VM-próba után szabad rögzíteni.
 - Következő érdemi lépés: új, független 8412906 rajzpéldány csak konkrét archív/könyvtári lelőhely alapján; egyébként a DOS-os PAL kontrollteszt és MACH215A SmartPart/Fitter útvonal végrehajtása, amint a VM elérhető.
+
+
+## 2026-12-04 – új NSN-index nyom
+
+- NSNLookup keresőindexe `8412906KA` elemet társít egy 1986-03-21 dátumú `5962-01-228-8087` NSN-rekord környezetéhez. Az oldal nem volt közvetlenül megnyitható, ezért a rekord eredete és mezőkapcsolatai nem ellenőrizhetők.
+- Ez legfeljebb másodlagos rajz-PIN/index-nyom; nem elsődleges rajz, nem Table I, nem approved-source bizonyíték, és nem gyártói OPN.
+- A 8412906 teljes scanje továbbra sincs meg. A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített.
