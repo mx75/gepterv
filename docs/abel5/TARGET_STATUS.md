@@ -80,3 +80,16 @@ A ftpmirror.your.org külön archív példányában ellenőrizve a 1988 AMD PAL 
 ## 2026-12-04 – 8412906 TI Military Obsolete Devices Newsbrief
 
 A TI-hostolt Military Obsolete Devices Newsbrief 36. oldalán a 8412906 bejegyzés: LA, KA, XA PIN/package variánsok; „20X8-25”; AMD/MMI; 900601. Ez a korábbi TI Master Selection Guide-tól különálló TI-dokumentum. Három 8412906 rajz-PIN variánst és a lehetséges AMD/MMI forrásmegjelölést támasztja alá, de nem ad teljes gyártói OPN-t vagy Table I/Approved Sources tartalmat. PAL20X8A valid ordering továbbra sincs; PAL20X8AMJS/883B nem megerősített. A teljes 8412906 rajz továbbra sem került elő.
+
+
+## 2026-12-04 – MACH215 ordering: független 1994-es AMD kiadás és 1995-ös összevetés
+
+- Az AMD 1994 *MACH 1 and 2 Family Data Book* önálló MACH215 ordering oldalai külön commercial és industrial valid-combination táblát tartalmaznak.
+- A 1994-es és 1995-ös AMD kiadás ugyanazt a hat valid kódot erősíti meg: `MACH215-12JC`, `-15JC`, `-20JC`, `-14JI`, `-18JI`, `-24JI`.
+- A 1994-es commercial hőmérsékleti tartomány 0…+75 °C; az 1995-ös kiadásban 0…+70 °C. Industrial mindkettőben −40…+85 °C.
+- `J` = PLCC44; `C` = commercial; `I` = industrial; a `215` = 32 asynchronous output macrocells / 44 pins.
+- Kereskedői adatbázisokban látott összefűzött többosztályú stringek (pl. `MACH215-12JC-14JI`) nem gyártói valid-combination alakok, ezért nem katalógus-OPN-ek.
+- A `MACH215A` továbbra is az ABEL5 target neve; a fizikai gyártói típus/OPN család `MACH215`, A suffix nélkül.
+- A MACH110/111/130/131/210/211/220/221/230/231 típusok nem ABEL5 EDU targetek; a 1994-es családkönyvben való szereplésük nem jogosít fel felvételükre.
+
+Források: [AMD 1994 MACH 1 and 2 Family Data Book, pp. 154–155](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book, pp. 1-164–1-165](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
