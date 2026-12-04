@@ -317,3 +317,22 @@ Forrás: [Data I/O 1991 Wall Chart, CMOS PLDs, p. 18](https://ftpmirror.your.org
 | Sprague | `20XC8` | Data I/O Wall Chart mapping; konkrét gyártói order suffix nincs |
 
 **P20X8 összegzés:** most már van egy konkrét, elsődleges MMI ordering-példa: `PAL20X8CJ 883B`. Ez a régi MMI PAL20X8, nem AMD PAL20X8A. Az AMD A-változat teljes valid rendelési kombinációja és a Sprague 20XC8 saját ordering suffixe továbbra is nyitott.
+
+
+### Új keresési kör – AMD military ordering és Sprague 20XC8 (2026-12-04)
+
+**AMD PAL20X8A – új katonai nyom, de nem teljes gyártói validáció**
+- A 1988 AMD PAL Device Handbook a PAL20X8A-t a PAL20X10A Series külön tagjaként sorolja fel, külön adatlapoldallal (5-113); a programmer reference guide ugyanezt külön device family-ként kezeli. Ez erős gyártói bizonyíték a típus létezésére és a Data I/O programozói családazonosságra, de a kézikönyv online szövegkinyerése nem adott ki ellenőrizhető teljes ordering-combinations táblát. Forrás: [AMD 1988 PAL Device Handbook](https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf#page=34).
+- A DLA MIL-HDBK-983 1996-os táblázata PAL20X8A generic típust kapcsol a 8412906 rajzszámhoz; a TI 1990 cross-reference ugyanezt a 8412906 drawing numbert PAL20X8A-hoz rendeli. Ez katonai szabványosítási kereszthivatkozás, nem AMD rendelési kód. Források: [MIL-HDBK-983, Table II](https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Docs/MIL-HDBK-983/hb983.pdf#page=69); [TI 1990 Master Selection Guide](https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Semiconductor_Products_Master_Selection_Guide.pdf#page=344).
+- A keresésekben előkerült a PAL20X8AMJS/883B alak. A hozzáférhető NSN/MCRL adatlap azonban a PRGD-PAL20X8AMJS/883B tételt C = Advisory Reference, RNVC 1 = Incomplete Part Number minősítéssel, MMI/AMD CAGE 50364 mellett mutatja. Ez nem igazolja a teljes, gyártó által jóváhagyott rendelési kódot, ezért csak megfigyelt, nem megerősített katonai jelöltként tartható nyilván. A PAL20X8AMJS/883B gyártói validálásához az eredeti AMD/MMI Military PAL Devices ordering táblázat vagy a 8412906 rajz Approved Sources/ordering oldala kell. Forrás: [NSN 5962-21-910-2228 MCRL rekord](https://www.nsndepot.com/NSN/5962-21-910-2228).
+- A 1988-as AMD programmer guide PAL20X8A family adapter adatai: Data I/O device family PAL20X8A, adapter 303A-002-V08, generic adapter 303A-011A/B-V01, code 22-36. Ez a programozói támogatás fontos, de nem bizonyít konkrét AMD order code-ot. Forrás: [AMD 1988 PAL Device Data Book, Programmer Reference Guide](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=104).
+
+**Sprague 20XC8 – negatív eredmény**
+- A Data I/O 1991 Wall Chart a Sprague 20XC8, SPL, DIP24 eszközt közvetlenül a P20X8 device file-hoz rendeli, ABEL 1.1 támogatással.
+- Több új kulcsszavas keresési útvonalon nem került elő Sprague saját datasheet, gyártói ordering table, CAGE-azonosító vagy a 20XC8-on túli rendelési suffix. A Data I/O Wall Chart maga is csak a 20XC8 típuskódot adja meg.
+- Ezért a 20XC8 gyártói eszközjelölésként marad a katalógusban, suffix vagy speed/package variáns kitalálása nélkül. A Sprague ág jelen kutatási körben elsődleges rendelési bizonyíték hiányában lezárva; csak új, konkrét Sprague dokumentum esetén nyitható újra.
+
+**P20X8 összegzés és státusz**
+- MMI PAL20X8: PAL20X8CJ 883B továbbra is az egyetlen itt igazolt konkrét gyártói ordering-példa.
+- AMD PAL20X8A: a típus és a Data I/O programozói családtámogatás bizonyított; a PAL20X8AMJS/883B katonai alak csak hiányos/advisory nyilvántartási hivatkozás, nem validált OPN.
+- Sprague: 20XC8 mapping bizonyított, saját ordering suffix nem található.
