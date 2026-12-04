@@ -534,3 +534,10 @@ A keresőindex újra felszínre hozta az MMI 1986 LSI Data Book PAL20X8A rekordj
 ## 2026-12-04 – P20X8: új archívumkeresés, új elsődleges forrás nélkül
 
 2026-12-04 – P20X8 új dokumentumtár-ellenőrzés: az újonnan próbált gyártói/technikai archívumokra célzott keresések nem adtak olyan elsődleges dokumentumot, amely olvasható 8412906 teljes rajzot, Table I/Approved Sources oldalt, hozzáférhető MMI 1986 LSI Data Book PAL20X8A-adatlapot vagy PAL20X8A-specifikus AMD/MMI valid ordering táblát szolgáltatna. A kereső által visszaadott DLA handbook-, TI-kereszthivatkozás- és Datasheet Archive-találatok korábban ismert anyagok, ezért nem számítanak új bizonyítéknak, és a jelen körben nem használtam őket új következtetésre. A PAL20X8A konkrét gyártói OPN-je továbbra sincs igazolva; a PAL20X8AMJS/883B nem megerősített. A kilenc lezárt ABEL5 EDU target változatlanul lezárt.
+
+
+2026-12-04 – P20X8: új, konkrét dokumentumlelőhelyek vizsgálata
+
+A jelen körben végzett új, célzott keresések nem adtak olyan új, hozzáférhető elsődleges dokumentumot, amely a 8412906 teljes rajzát, Table I/Approved Sources oldalát, az MMI 1986 LSI Data Book PAL20X8A-szkennelésének olvasható tartalmát vagy PAL20X8A-specifikus AMD/MMI valid ordering táblát szolgáltatna. A keresési találatok között ismét megjelentek korábban ismert DLA/TI/Datasheet Archive rekordok; ezeket nem tekintjük új bizonyítéknak. Egy 1986-os National Semiconductor PLD Selection Guide PAL20X8A típust sorol fel a National saját 24-pin XOR PAL Series-A családjában, de ez más gyártó terméke, ezért nem bizonyít AMD/MMI rendelési kódot és nem oldja fel az ABEL5 P20X8 fizikai rendelési kérdését.
+
+Következtetés változatlan: PAL20X8A AMD/MMI valid OPN nincs igazolva; PAL20X8AMJS/883B nem megerősített; 8412906 teljes rajz/Table I/Approved Sources továbbra is hiányzik. A kilenc lezárt ABEL5 EDU targetet nem nyitjuk újra.
