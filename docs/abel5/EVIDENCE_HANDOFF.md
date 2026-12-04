@@ -260,3 +260,12 @@ A Datasheet Archive PAL20X8A és PAL20L10AMJS oldalain két külön Original OCR
 DLA Quicksearch/landandmaritimeapps, ASSIST, Bitsavers és Internet Archive irányú új keresések nem adtak önálló, teljes 8412906 rajz-PDF példányt. A már ismert MIL-HDBK/TI kereszthivatkozások ismételt találatait nem számítjuk új bizonyítéknak.
 
 Állapot: a 1987-07-06 revízió OCR-nyoma bizonyított, a Table I módosításának ténye ismert, de a teljes Table I, ordering sorok és Approved Sources oldal olvasható scanje továbbra sincs meg. PAL20X8AMJS/883B nem megerősített. A Datasheet Archive/Supplyframe és általános keresőindex útvonalakat ne ismételjük; csak új, független archív példány esetén nyissuk újra.
+
+
+## 16. 8412906 új, független archívumkeresés + ABEL5 runtime checklist (2026-12-04)
+
+Új keresés történt DTIC, HathiTrust/WorldCat/Google Books katalógusnyomok, Navy/DLA domainre szűkített keresések, valamint `8412906`, `CAGE 01295`, `PAL20X8A` és `PAL20X8AMJS` kombinációkkal. Nem került elő független, teljes rajzpéldány. A találatok között ismétlődő kereszthivatkozások és irreleváns szám-egyezések nem számítanak bizonyítéknak. A Datasheet Archive/Supplyframe, MIL-HDBK-983, TI, ASSIST, Bitsavers és Internet Archive korábban vizsgált útvonalait ebben a körben nem ismételtük meg.
+
+A `PAL20X8AMJS/883B` státusza változatlanul nem megerősített; az OCR szövegtoken nem bizonyít Table I sor/oszlop kapcsolatot és approved source státuszt.
+
+A `CATALOG.md` új DOS 6.22 runtime ellenőrzőlistát tartalmaz a környezet rögzítéséről, tiszta tesztkönyvtárról, PAL kontrolltesztről, MACH215A SmartPart/Fitter láncról, JEDEC hitelesítésről és reprodukálhatóságról. Fontos különbség: a MACH215A teszt útvonala Compile → Optimize → SmartPart Fit → PartMap/PLDmap → JEDEC; a sima `ABEL5BAT.BAT` batch-láncból nem következik a MACH Fit automatikus meghívása. A jelen kutatási körben runtime futtatás nem történt.
