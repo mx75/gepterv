@@ -111,3 +111,7 @@ Források: [AMD 1994 MACH 1 and 2 Family Data Book, pp. 154–155](https://www.b
 Új célzott keresések a `8412906` rajz/PIN változatokra, Table I, Approved Sources, valamint PAL20X8A valid ordering kombinációkra nem adtak függetlenül hozzáférhető teljes rajzscant vagy gyártói valid-combinations táblát. Az MMI 1986 LSI Data Book PAL20X8A archív indexrekordja új lelőhelynyom, de a dokumentumtartalom nem volt elérhető, ezért nem számít ellenőrzött bizonyítéknak.
 
 P20X8 marad részben lezárt/nyitott: `PAL20X8CJ 883B` csak a régi MMI PAL20X8 base típusra igazolt; PAL20X8A OPN és a 8412906 Table I/Approved Sources hiányzik. `PAL20X8AMJS/883B` továbbra sem megerősített. A többi kilenc EDU target lezárt; nem nyitjuk újra őket. DOS/runtime nem része az aktív kutatásnak.
+
+## 2026-12-04 23:16 – P20X8: MMI 1986 archív indexrekord, tartalmi bizonyíték nélkül
+
+2026-12-04 23:16 CET – A PAL20X8A keresés újra megerősítette, hogy az MMI 1986 LSI Data Book külön, 3 oldalas (134.27 KB) PAL20X8A-szkennelésként szerepel az archív keresőindexben. A dokumentum maga továbbra sem hozzáférhető/ellenőrizhető; a találat nem ad kiolvasható ordering sort vagy valid kombinációt. Új, független 8412906 teljes rajz, Table I/Approved Sources, illetve PAL20X8A-specifikus AMD/MMI valid ordering tábla nem került elő. A korábban ismert 1981 MMI PAL20X8 / PAL20X8CJ 883B adat nem PAL20X8A-bizonyíték. Státusz változatlan: PAL20X8A OPN nincs igazolva, PAL20X8AMJS/883B nem megerősített; a kilenc lezárt EDU targetet nem nyitjuk újra.
