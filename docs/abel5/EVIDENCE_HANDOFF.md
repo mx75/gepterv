@@ -341,3 +341,14 @@ A 1994-es kiadás a commercial hőmérsékleti tartományt 0…+75 °C-ra, az 19
 Katalógusszabály: a kereskedői adatbázisokban látható kombinált címkéket (pl. `MACH215-12JC-14JI`) nem szabad új valid OPN-ként felvenni; a gyártói ordering táblák külön commercial és industrial kódokat adnak. A `MACH215A` kizárólag az ABEL5 targetnévben szerepel; a fizikai gyártói OPN-ekből az A suffix hiányzik. Más MACH családtag továbbra sem EDU target.
 
 Források: [AMD 1994 MACH 1 and 2 Family Data Book](https://www.bitsavers.org/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162); [AMD 1995 MACH 1/2/3/4 Family Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172).
+
+
+## 2026-12-04 – PAL20X8A: AMD 1990 termékválasztó és ordering státusz
+
+Az AMD 1990 PAL Device Data Book termékválasztója (printed p. 2-7) a PAL20X8A-t a PAL20X10A Series tagjaként sorolja fel. A közös sorozatoszlop 24NS, JS és 28NL tokozásokat jelez; a PAL20X8A sor 10 array inputot, 2 combinatorial I/O-t, 8 registered XOR outputot, 3/4 pterm/output értéket, 30 ns tPD-t, 22.2 MHz fMAX-ot és 180 mA ICC-t ad meg. A tartalomjegyzék a PAL20X8A külön adatlapját a 2-188 oldalra helyezi.
+
+A 1990-es könyv PAL20R8 commercial és APL ordering táblái nem tartalmazzák a PAL20X8A-t; ezeket a suffixeket nem szabad átemelni. A `PAL20X10A C NS STD` sorozatpélda sem bizonyítja a PAL20X8A rendelési kombinációját. A konkrét AMD PAL20X8A valid OPN továbbra sincs igazolva; `PAL20X8AMJS/883B` nem megerősített.
+
+A tíz EDU targetből jelenleg csak P20X8 részben lezárt. A többi target feldolgozott; új, konkrét bizonyíték nélkül nem nyitjuk újra. Nincs másik nyitott target, amelyre érdemi bizonyíték nélkül át lehetne lépni. A DOS 6.22 futtatás nem feltétele a statikus katalógusmunkának, ezért nem része az aktív kutatási sorrendnek.
+
+Forrás: [AMD 1990 PAL Device Data Book, pp. 2-7 and 2-188](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42).
