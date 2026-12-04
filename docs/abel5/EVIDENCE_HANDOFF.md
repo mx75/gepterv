@@ -315,3 +315,18 @@ A külön ftpmirror.your.org archív példányban a PAL20X8A explicit Data I/O p
 A következő DOS 6.22 futtatásnál a PAL teszt esetén a Data I/O eszközbeállításoknál rögzíteni kell a kiválasztott device family/programmer code mezőket, ha az adott programmer menü megjeleníti ezeket. MACH215A tesztnél külön kell naplózni a SmartPart Fit eredményét és a PartMap/PLDmap külön lépését; a PAL20X8A adapterkód nem használható MACH215A-hoz.
 
 A 8412906 keresési körben nem került elő új, teljes elsődleges rajzscan. A PAL20X8A valid ordering kombinációja továbbra sincs meg. PAL20X8AMJS/883B nem megerősített. DOS 6.22 runtime futtatás ebben a körben nem történt.
+
+## 2026-12-04 – új TI katonai obsolescence forrás és runtime felkészítés
+
+A TI Military Obsolete Devices Newsbrief 36. oldalán 8412906 = LA/KA/XA PIN variánsok, „20X8-25”, AMD/MMI possible alternate, 900601. Ezt külön kell kezelni a teljes rajz bizonyítékától: nem Table I, nem Approved Sources, és nem teljes gyártói OPN.
+
+DOS 6.22 runtime-előkészítés – végrehajtáskor rögzítendő:
+- Boot után VER, MEM /C, SET, PATH, aktuális meghajtó/könyvtár és DIR D:\\APPS\\ABEL\\LIB5 kimenet.
+- ABEL.BAT futtatása után külön SET ABEL5DEV és PATH ellenőrzés.
+- P16L8 és MACH215A teszthez külön munkakönyvtár; az input források másolata és hash-e maradjon érintetlen.
+- Teszt előtt a korábbi TT1/TT2/TT3/SEL/FIT/DOC/JED artefaktumokat külön listázni, majd tiszta tesztkönyvtárból futtatni, hogy régi JED ne tűnhessen friss eredménynek.
+- P16L8: AHDL2PLA, PLAOPT, FUSEASM, JEDSIM lépésenkénti naplózása; minden lépés után a létrejött fájlok neve/mérete/időbélyege.
+- MACH215A: menüből SmartPart Fit, majd PartMap/PLDmap és Simulate JEDEC; külön rögzíteni a fitter betöltését és az egyes kimeneteket. A sima PAL batch futás nem helyettesíti ezt.
+- JED esetén teljes fejléc, QF/QP/QV, checksum, méret és hash archiválása. Sikertelen esetben képernyőkimenet és hibalista megőrzése.
+
+Tényleges DOS 6.22 futtatás ebben a körben nem történt. PAL20X8AMJS/883B továbbra sem megerősített.
