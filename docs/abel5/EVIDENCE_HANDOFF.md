@@ -1,0 +1,153 @@
+# ABEL5 bizonyítékjegyzék és handoff
+
+Állapotdátum: **2026-12-04**  
+Repo: `mx75/gepterv`, branch: `main`  
+Vizsgálati könyvtár: `apps_extracted/ABEL/`
+
+## 1. ABEL5 telepítési bizonyíték
+
+### Saját target adatbázis
+
+- `LIB5/ABEL5EDU.DEV` – tíz indexelt rekord:
+  `P16L8.DEV`, `P16H8.DEV`, `P16P8.DEV`, `P16R4.DEV`, `P16R6.DEV`, `P16R8.DEV`, `P20X8.DEV`, `P18CV8.DEV`, `E0320.DEV`, `MACH215A.DEV`.
+- `ABELCHIP.MNU` – ugyanaz a tíz target, pin-számokkal.
+- A két forrás egyezése a legerősebb ABEL5 EDU targetlista-bizonyíték.
+- A `.DEV` rekordok bináris/opaque formátumúak; belső struktúrájuk nincs teljesen dekódolva.
+
+A `.DEV` rekordok indexadatai:
+
+| Rekord | Offset | Hossz |
+|---|---:|---:|
+| P16L8.DEV | 10 | 359 |
+| P16H8.DEV | 371 | 359 |
+| P16P8.DEV | 732 | 414 |
+| P16R4.DEV | 1149 | 527 |
+| P16R6.DEV | 1681 | 465 |
+| P16R8.DEV | 2150 | 430 |
+| P20X8.DEV | 2585 | 573 |
+| P18CV8.DEV | 3164 | 776 |
+| E0320.DEV | 3945 | 729 |
+| MACH215A.DEV | 4684 | 15139 |
+
+A fájl végén lévő `51 573 ""` indexbejegyzés nem tekintendő targetnek.
+
+### ABEL5 environment setup
+
+`tmp/PATH/ABEL.BAT`:
+
+```bat
+@echo off
+SET PATH=%PATH%;d:\apps\abel
+Break On
+SET ABEL5DEV=D:\APPS\ABEL\LIB5
+```
+
+### Fordítási/kimeneti lánc
+
+`ABEL5BAT.BAT`:
+
+```bat
+ahdl2pla %1 -list -batch %2 %3 %4
+if errorlevel == 1 goto end
+command /c %1.bat %2 %3 %4
+del %1.bat
+```
+
+`ABELBAT2.BAT`:
+
+```bat
+plaopt %1.tt1 %3 %4 %5 %6 %7 %8 %9
+if errorlevel == 1 goto end
+fuseasm %1.tt2 %3 %4 %5 %6 %7 %8 %9
+if errorlevel == 1 goto end
+jedsim %2.jed %3 %4 %5 %6 %7 %8 %9
+```
+
+Lánc: **AHDL2PLA → PLAOPT → FUSEASM → JEDSIM**. A JEDSIM a lánc utolsó eleme, de futtatott teszt nélkül nem állítható, hogy az adott telepítésben minden targetre sikeres JEDEC output készül.
+
+### Fitter és MACH
+
+- `LIB5/MACH.215` közvetlen MACH215 architecture leírás.
+- `FITMACHA.EXE` stringjei: `MACH 215 Fitter`, `FITMACHA`, `-device mach215a`, device-file kezelés.
+- A MACH.215 + MACH215A.DEV + ABELCHIP.MNU együtt konkrét MACH215A támogatást mutat.
+- A MACH211/210/215 kompatibilitási állítások fizikai/pin szintű rokonságot jelenthetnek, nem automatikus ABEL5 fitter-támogatást.
+
+## 2. FUSEASM és JEDSIM stringlisták – óvatosság
+
+A FUSEASM.EXE-ben három elkülöníthető device-name blokk látható:
+
+1. Széles legacy/device setup lista (pl. E0310, E0320, E224, E1800, P22IP6, P22VP10, P750, P2500, P5000, P16SV8, P20SV8, MACH215, MACH210, P16RA8, P20RA10, P20XV).
+2. A tízes ABEL5 EDU targetlista pontos megfelelője (P16L8, P16H8, P16P8, P16R8, P16R6, P16R4, P20X8, P18CV8, E0320, MACH215A), `.dev`, `abel5edu`, `ABEL5DEV` környezettel.
+3. Széles PAL-szerű lista (pl. P16V8, P20V8, P24V10, P20XV10, P16VP8, P3081, P16LV8), `.dev` és `Device %s not supported by this ABEL version/module` stringekkel.
+
+Csak a második blokk egyezik az ABEL5 EDU saját targetlistájával. A széles listák nem bizonyítanak telepített `.DEV` rekordot vagy sikeres JEDEC generálást.
+
+A JEDSIM saját, széles eszközlistája a szimulátor ismertségét mutatja, nem a JEDEC gyártási támogatást.
+
+## 3. Példafájlok
+
+Az `EXAMPLES/` 45 ABL fájlja áttekintve:
+
+- `CNT111A.ABL`: `P22V10`
+- `CNT111B.ABL`: `P20V8`
+- `CNT111C.ABL`: `P20R8`
+- `MACH215/`: 10 példa MACH215A-val
+- `VFG/`: 6 példa P18CV8-cal
+- 42 általános példa nem tartalmaz explicit DEVICE sort.
+
+A példák nem írják felül a saját EDU targetlistát, és önmagukban nem bizonyítják a JEDEC kimenetet.
+
+## 4. SmartPart / külső adatbázis
+
+- `ABEL5MNU.MNU` SmartPart/device-list és external database directory beállításokat kezel.
+- Bináris stringek: `ABEL5DEV`, `ABEL4DEV`, `ABEL5DB`, `.dev`, `diolic.dat`.
+- A repo install fáiban nincs `ABEL5DB`, `diolic.dat`, extra `.DEV` vagy `.SEL` adatbázis.
+- `DEVSEL.EXE`: SmartPart Device Selector; a program stringje szerint `WARNING: Query Database unsupported in this release.`
+- Az általános SmartPart feature léte nem bizonyítja, hogy ebben a telepítésben további targetadatbázis használható.
+
+## 5. Főbb külső dokumentumok
+
+Az alábbi linkek a kutatás során használt vagy azonosított források. A dokumentumok verzióját és a konkrét állítást a katalógus megfelelő fejezete rögzíti.
+
+### ABEL / Data I/O / gyártói cross-reference
+
+- [Data I/O 1991 Wall Chart – PLD device-file mapping](https://bitsavers.org/pdf/dataIO/1991_Data_IO_Programmer_Wall_Chart.pdf)
+- [Harris 1984 Bipolar Data Book](https://ftpmirror.your.org/pub/misc/bitsavers/pdf/harris/_dataBooks/1984_Harris_Bipolar.pdf)
+- [AMD 1996 PAL Device Data Book](https://bitsavers.org/components/amd/programmable_logic/)
+- [MMI 1988 PAL16RP8A Series / PAL16P8A datasheet](https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf)
+- [National PAL16P8A 20AP datasheet, TL/L/8504](https://www.ndr-nkc.de/download/datenbl/pal16p8.pdf)
+
+### P20X8 / AMD PAL20X8A
+
+- [AMD 1990 PAL Device Data Book](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf)
+- A PAL20X8A a PAL20X10A Series családjában szerepel; 24NS, JS, 28NL tokozáscsoportokkal. A teljes valid rendelési kombinációs tábla nem került elő.
+- DLA generic PAL20X8A SMD/PIN azonosítók nem AMD kereskedelmi OPN-ek.
+
+### Intel E0320 / 85C220
+
+- [Intel 85C220/85C224 datasheet (1993)](https://www.cpu-galaxy.at/CPU/Ram%20Rom%20Eprom/Other_Intel_chips/other_intel-Dateien/D85C224-66.pdf)
+- [Intel hardware documentation containing ABEL E0320 declaration](https://manuals.plus/m/f23e990a3fc592e0f2a1a4753d2f73e9529f18b657f1993dca33041985889f8f)
+
+### MACH211 / MACH215
+
+- [Lattice MACH 1 and 2 CPLD Family Data Sheet](https://www.latticesemi.com/-/media/LatticeSemi/Documents/DataSheets/MACH/MACH12CPLDFamilyDataSheet.ashx?document_id=842)
+- A gyártói kettős jelölési konvenció kereskedelmi és ipari speed/temperature osztályokat jelezhet ugyanazon fizikai eszközön. Példa: `MACH211-7JC-10JI`.
+- `MACH211` nem ABEL5 EDU target; az ABEL5 saját listájában `MACH215A` szerepel.
+
+## 6. Nyitott feladatok
+
+1. **Runtime JEDEC próba:** ABEL5 DOS környezetben, eredeti ABEL.BAT PATH/ABEL5DEV beállításokkal, legalább egy PAL targeten és a MACH215A-n. Külön rögzíteni kell a parancsot, exit code-ot, keletkezett JED fájlt, QF/QP értékeket és a fitter üzeneteit.
+2. **P16H8:** Harris HPL-77215 család és Data I/O P16H8 device-file közötti közvetlen, elsődleges mapping keresése; teljes gyártói ordering kombinációs tábla.
+3. **P16P8:** MMI PAL16P8A eredeti valid-combination tábla; National 20AP, MMI PAL16P8A és Series 24 változatok külön tartása.
+4. **P20X8:** Sprague 20XC8 teljes gyártói rendelési kódja; AMD PAL20X8A teljes valid combination tábla.
+5. **MACH215A:** MACH215A pontos kereskedelmi ordering változatai és package/speed valid combinations.
+6. A tíz EDU target bináris `.DEV` rekordjainak dekódolása, ha a rekordformátum további bizonyítékot ad.
+
+## 7. Módszertani szabályok
+
+- Ne emeljünk át CUPL/ABEL4 targetet az ABEL5 katalógusba.
+- Ne tekintsük a példában szereplő DEVICE sort a sikeres JEDEC kimenet bizonyítékának.
+- Ne tekintsük a FUSEASM/JEDSIM legacy stringlistát telepített ABEL5 EDU targetlistának.
+- Ne mossuk össze a hasonló nevű fizikai családokat: PAL16R6, PALC16R6, PAL16RP6, P16R6 stb.
+- A rendelési kódoknál a gyártói valid combinations táblázat az elsődleges; archív index és alkatrészlista csak jelölt.
+- A statikus támogatás, a történeti ABEL mapping, a gyártói fizikai OPN és a futtatott JEDEC teszt négy külön bizonyítékréteg.
