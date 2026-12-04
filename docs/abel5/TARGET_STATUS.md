@@ -2,7 +2,7 @@
 
 **Repo:** `mx75/gepterv`, branch: `main`  
 **Forráskörnyezet:** `apps_extracted/ABEL/`  
-**Frissítve:** 2026-12-04 – P20X8 és MACH215A ellenőrzés  
+**Frissítve:** 2026-12-04 – 8412906 PAL20X8A rajzarchívum-ellenőrzés  
 **Cél:** ez a fájl a kutatási munkanapló rövid, kanonikus állapotjelzője. A részletes rendelési kódokat és bizonyítékokat a [CATALOG.md](CATALOG.md), a belső ABEL5-fájlok elemzését az [EVIDENCE_HANDOFF.md](EVIDENCE_HANDOFF.md) tartalmazza.
 
 ## Státuszjelölések
@@ -22,7 +22,7 @@
 | `P16R4` | AMD PAL16R4; MMI PAL16R4; Philips/Signetics PLUS16R4 | **Feldolgozva** – AMD saját jelölésű és MMI-marked valid kombinációk, Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
 | `P16R6` | AMD PAL16R6; MMI PAL16R6; Philips/Signetics PLUS16R6 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek; a PALC16R6 külön családként kezelendő | Csak új bizonyíték esetén újranyitni |
 | `P16R8` | AMD PAL16R8; MMI PAL16R8; Philips/Signetics PLUS16R8 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
-| `P20X8` | Sprague 20XC8 Data I/O mapping; MMI PAL20X8; AMD PAL20X8A külön család | **Részben lezárt / nyitott** – MMI gyártói ordering-példa: `PAL20X8CJ 883B`; AMD PAL20X8A típus és Data I/O családtámogatás bizonyított, de konkrét OPN nincs validálva; Sprague `20XC8` mapping igazolt, suffix nem található | Sprague ág elsődleges ordering bizonyíték hiányában lezárva; AMD `PAL20X8AMJS/883B` csak hiányos/advisory nyom, a 8412906 rajz ordering/Approved Sources lapja maradt nyitva |
+| `P20X8` | Sprague 20XC8 Data I/O mapping; MMI PAL20X8; AMD PAL20X8A külön család | **Részben lezárt / nyitott** – MMI gyártói ordering-példa: `PAL20X8CJ 883B`; AMD PAL20X8A típus és Data I/O családtámogatás bizonyított, de konkrét OPN nincs validálva; Sprague `20XC8` mapping igazolt, suffix nem található | Sprague ág elsődleges ordering bizonyíték hiányában lezárva; AMD `PAL20X8AMJS/883B` csak hiányos/advisory nyom; a 8412906 rajz OCR-archívuma előkerült, de a teljes Table I és Approved Sources lapok nem hozzáférhetők; a későbbi DLA listában a rajz-PIN variánsok approved source mezője NONE |
 | `P18CV8` | Hyundai HY18CV8; ICT PEEL18CV8 | **Feldolgozva** – történeti HY18CV8 megfeleltetés és gyártói rendelési változatok, valamint ICT PEEL alternatíva dokumentálva | Csak új, közvetlen ABEL5-specifikus bizonyíték esetén újranyitni |
 | `E0320` | Intel 85C220; Altera EP320 családmegfeleltetés | **Feldolgozva** – Data I/O/Synario E0320 említés és a 20-lábú EP320 fizikai családadatok dokumentálva; az Intel és Altera OPN-ek külön kezelendők | Csak új, közvetlen gyártói cross-reference esetén újranyitni |
 | `MACH215A` | Data I/O target MACH215A; fizikai AMD/Lattice MACH215 | **Feldolgozva, rendelési rész részben lezárt** – AMD 1995 valid combinations megerősíti a hat MACH215-12/15/20JC és -14/18/24JI kódot; az „A” utótag csak Data I/O targetnévben szerepel, gyártói rendelési suffixként nem igazolt | Az „A” utótagra új keresés negatív; csak új, közvetlen gyártói forrás esetén újranyitni. Más MACH családtagok nem ABEL5 EDU targetek. |
@@ -38,7 +38,7 @@
 
 ## Kutatási sorrend
 
-1. **P20X8:** a Sprague 20XC8 rendelési suffix keresését elsődleges bizonyíték hiányában lezártuk. AMD PAL20X8A esetén csak a 8412906 rajz ordering/Approved Sources lapja vagy eredeti AMD military ordering tábla indokol újranyitást; a `PAL20X8AMJS/883B` jelenleg nem megerősített.
+1. **P20X8:** a Sprague 20XC8 rendelési suffix keresését elsődleges bizonyíték hiányában lezártuk. AMD PAL20X8A esetén a 8412906 rajz OCR-archív nyoma ismert, de a teljes PDF és Table I/Approved Sources lap még hiányzik. Új keresés csak az eredeti rajz teljes példányára vagy a vendor CAGE 01295 Table I sorainak olvasható bizonyítékára irányuljon; a `PAL20X8AMJS/883B` nem megerősített.
 2. **Runtime-próba:** a statikus katalógus lezárásához már nem hiányzik újabb azonosítandó EDU target. A következő érdemi ellenőrzés a tényleges ABEL5 DOS környezetben legalább egy PAL target és a MACH215A Compile → Optimize → Fit → PartMap → JEDEC útvonalának futtatása; ez jelenleg nincs igazolva.
 3. **Egyéb targetek:** a már feldolgozott targeteket ne nyissuk újra pusztán azért, mert több gyártói változat lehetséges; csak új, célzott bizonyíték indokolja.
 
