@@ -307,3 +307,11 @@ DOS 6.22 teszt végrehajtási kontrollok:
 - A végén ellenőrizni a JED fejlécet, QF/QP/QV értékeket, checksumot, fájlméretet és hash-t; hiba esetén a teljes képernyőszöveget és a megmaradt fájllistát meg kell őrizni.
 
 Ez kizárólag tesztterv; DOS-futtatás és sikeres JEDEC-kimenet ebben a körben nem történt.
+
+## 2026-12-04 – Data I/O programmer-reference kontroll
+
+A külön ftpmirror.your.org archív példányban a PAL20X8A explicit Data I/O programmer-reference sora olvasható: P/T adapter 303A-002-V08, generic adapter 303A-011A/B-V01, code 22-36. A tesztjegyzőkönyvben ezt a PAL20X8A programozói kompatibilitás statikus előfeltételeként lehet feltüntetni, de nem szabad összekeverni a gyártói rendelési kombinációval vagy a tényleges ABEL5 runtime/JED bizonyítékkal.
+
+A következő DOS 6.22 futtatásnál a PAL teszt esetén a Data I/O eszközbeállításoknál rögzíteni kell a kiválasztott device family/programmer code mezőket, ha az adott programmer menü megjeleníti ezeket. MACH215A tesztnél külön kell naplózni a SmartPart Fit eredményét és a PartMap/PLDmap külön lépését; a PAL20X8A adapterkód nem használható MACH215A-hoz.
+
+A 8412906 keresési körben nem került elő új, teljes elsődleges rajzscan. A PAL20X8A valid ordering kombinációja továbbra sincs meg. PAL20X8AMJS/883B nem megerősített. DOS 6.22 runtime futtatás ebben a körben nem történt.
