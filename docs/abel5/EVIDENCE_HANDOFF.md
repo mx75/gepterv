@@ -216,3 +216,14 @@ Az MMI 1981/1982 Bipolar LSI Databook PAL Series 24 része közvetlenül felsoro
 Az AMD PAL20X8A külön típus marad. A 1988 AMD programmer guide PAL20X8A és PAL20X8 családot külön listázza; a PAL20X8A valid ordering kombinációs táblája nem került elő. A Sprague 20XC8 → Data I/O P20X8 mapping a 1991 Wall Chartban szerepel, de a Sprague saját rendelési suffix nem ismert.
 
 Részletes kódstátusz és források: [CATALOG.md – P20X8](CATALOG.md#9-p20x8--mmi-pal20x8-gyártói-ordering-bizonyíték-2026-12-04).
+
+
+## 12. P20X8 – AMD military/SMD és Sprague negatív keresés (2026-12-04)
+
+Az AMD 1988 PAL Device Handbook a PAL20X8A-t a PAL20X10A Series tagjaként sorolja fel; a programmer guide külön Data I/O family kódot ad (adapter 303A-002-V08, generic adapter 303A-011A/B-V01, code 22-36). A DLA MIL-HDBK-983 és a TI 1990 cross-reference a PAL20X8A típust a 8412906 drawing numberhez köti. Ez a rajzszám/type cross-reference nem azonos a gyártói rendelési kóddal.
+
+A PAL20X8AMJS/883B alak megjelent egy 1993-as NSN/MCRL rekordban, de csak PRGD-PAL20X8AMJS/883B formában, C advisory reference és RNVC 1 incomplete part number minősítéssel, MMI/AMD CAGE 50364 mellett. Ezt nem szabad confirmed OPN-ként kezelni. Elsődleges AMD ordering/Approved Sources táblázat még hiányzik.
+
+A Sprague 20XC8 → Data I/O P20X8, SPL, DIP24 mapping a Data I/O 1991 Wall Chartban közvetlen. Új keresési körben nem került elő Sprague saját datasheet vagy suffix/ordering tábla; ezért a Sprague ordering-ágat elsődleges bizonyíték hiányában lezártnak jelöljük, és nem gyártunk belőle hipotetikus kódot.
+
+Részletek: [CATALOG.md – P20X8](CATALOG.md#9-p20x8--mmi-pal20x8-gyártói-ordering-bizonyíték-2026-12-04).
