@@ -1,0 +1,186 @@
+# ABEL5 targetkatalógus
+
+**Vizsgálati alap:** `apps_extracted/ABEL/` az `mx75/gepterv` repóban.  
+**Állapotdátum:** 2026-12-04.  
+**Státusz:** statikus forrásvizsgálat; futtatott JEDEC-kimenet nincs igazolva.
+
+## 1. Megerősített ABEL5 EDU targetlista
+
+Az `LIB5/ABEL5EDU.DEV` indexe és az `ABELCHIP.MNU` targetmenüje ugyanazt a tíz eszköznevet tartalmazza. A menü pin-számai:
+
+| ABEL5 target | Pin | Architecture / típusmegjegyzés |
+|---|---:|---|
+| `P16L8` | 20 | PAL, kombinációs |
+| `P16H8` | 20 | PAL, aktív magas kimeneti család |
+| `P16P8` | 20 | PAL, programozható polaritású család |
+| `P16R4` | 20 | PAL, regiszteres |
+| `P16R6` | 20 | PAL, regiszteres |
+| `P16R8` | 20 | PAL, regiszteres |
+| `P20X8` | 24 | PAL/XOR jellegű, 24 lábú |
+| `P18CV8` | 20 | 18CV8 univerzális PLD család |
+| `E0320` | 20 | Intel 85C220 megfeleltetés |
+| `MACH215A` | 44 | AMD MACH215A, aszinkron MACH architektúra |
+
+A lista nem teljes gyártói termékportfólió, hanem a repo ABEL5 EDU telepítésének saját targetlistája.
+
+## 2. Gyártói megfeleltetések és rendelési kódok
+
+A kódoknál különbséget teszünk a gyártói valid kombinációs táblázattal igazolt, a gyártói adatlap által támogatott család-/tokozási információ, valamint a másodlagos alkatrészlistákon talált jelölések között.
+
+### P16L8
+
+**Megfeleltetés:** AMD AmPAL16L8 / MMI PAL16L8 család.
+
+AMD 1996-os PAL adatlap valid kombinációs táblázata alapján:
+
+| Rendelési kód | Tokozás |
+|---|---|
+| `PAL16L8-5PC` | műanyag DIP20 |
+| `PAL16L8-5JC` | PLCC20 |
+| `PAL16L8-4JC` | PLCC28 – különleges kivétel |
+| `PAL16L8-7PC` | műanyag DIP20 |
+| `PAL16L8-7JC` | PLCC20 |
+| `PAL16L8-7DC` | kerámia DIP20 |
+| `PAL16L8D/2PC` | műanyag DIP20 |
+| `PAL16L8D/2JC` | PLCC20 |
+
+MMI 1990-es PAL16 táblázat külön gyártói változatokat és `CN`, `CNL`, `CJ` tokozási kódokat sorol fel. Az AMD és MMI jelöléseket nem szabad összemosni.
+
+### P16H8
+
+**Megfeleltetés:** MMI PAL16H8 család; erős Harris keresztmegfeleltetés: `HPL-77215/16H8`.
+
+A Harris 1984-es Bipolar Data Book a HPL-77215-öt 16H8-ként azonosítja, és 20 lábú Slimline DIP fizikai családként írja le. A dokumentált Harris változatok:
+
+- `HPL-77215` – 35 ns
+- `HPL-77215A` – 25 ns
+- `HPL-77215B` – 15 ns
+
+A `-2`, `-5`, `-8` kiegészítések eltérő hőmérsékleti/tápfeszültségi feltételekhez kapcsolódhatnak; ezeket nem kezeljük egyszerű sebességváltozatként validált teljes rendelési kódok nélkül.
+
+**Fontos korrekció:** a National 20-Pin Medium PAL adatlap nem tartalmazza a H8 eszközt a Device Types táblázatban. Az archívumokban a PAL16H8-hoz társított National suffixes kódok ezért nem tekinthetők igazolt rendelési kombinációknak.
+
+### P16P8
+
+**Megfeleltetés:** MMI PAL16P8A család; ettől külön kezelendő a Harris HPL-77216/16P8 és a Data I/O falitáblázat egyéb gyártói megfeleltetései.
+
+A National 20AP adatlap (TL/L/8504, 1986) közvetlenül mutatja a PAL16P8A logikai diagramját és N20A 20-lábú DIP tokozását. Ez a National 20AP család bizonyítéka, nem azonos az MMI PAL16P8A családdal.
+
+Az MMI 1988-as PAL16RP8A Series adatlap a PAL16P8A-t is felsorolja, 20 lábú, 16 bemenetű, 8 kombinációs kimenetű eszközként. A sorozat adatlapján szereplő tokozáskódok:
+
+- `N` – műanyag DIP20
+- `J` – kerámia DIP20
+- `NL` – műanyag leadless chip carrier 20
+- `SG` – kis méretű gull-wing tok
+
+Másodlagos alkatrészlistákon előfordul: `PAL16P8ACN`, `PAL16P8ACNL`. Ezeket nem jelöljük gyártói valid-combination táblával igazoltnak. A `PAL16RP8A C N STD` rendelésikód-példa az RP8A-ra vonatkozik; nem bizonyítja automatikusan a P8A teljes OPN-jét.
+
+### P16R4
+
+Gyártói családmegfeleltetések:
+
+- AMD PAL16R4 – AMD 1996 valid combinations:
+  `PAL16R4-5PC`, `PAL16R4-5JC`, `PAL16R4-4JC`, `PAL16R4-7PC`, `PAL16R4-7JC`, `PAL16R4-7DC`, `PAL16R4D/2PC`, `PAL16R4D/2JC`.
+- MMI PAL16R4 – 1990-es MMI valid combinations: B, B-2, A, B-4 változatok; `CN`, `CNL`, `CJ` tokozások.
+- Signetics PLUS16R4 – `PLUS16R4DN`, `PLUS16R4-7N` (DIP20), `PLUS16R4DA`, `PLUS16R4-7A` (PLCC20). A Signetics 1990 PLD Data Handbook ABEL-kompatibilitást jelez a PLUS16XX családra.
+- TI TIBPAL16R4 – többek között `TIBPAL16R4-15CN`, `TIBPAL16R4-20MJB`, `TIBPAL16R4-20MFKB` adatlap-/ordering-forrásokkal.
+
+### P16R6
+
+- AMD PAL16R6 – valid kombinációk:
+  `PAL16R6-5PC`, `PAL16R6-5JC`, `PAL16R6-4JC`, `PAL16R6-7PC`, `PAL16R6-7JC`, `PAL16R6-7DC`, `PAL16R6D/2PC`, `PAL16R6D/2JC`.
+- MMI PAL16R6 – B, B-2, A, B-4 változatok; `CN`, `CNL`, `CJ` tokozások.
+- Signetics PLUS16R6 – `PLUS16R6DN`, `PLUS16R6-7N` (DIP20), `PLUS16R6DA`, `PLUS16R6-7A` (PLCC20).
+- Cypress PALC16R6 – az 1989-es Cypress ABEL encoder/decoder példa a `P16R6` targetből készített `P16R6.JED` fájlt és a Data I/O 29B programozást dokumentálja; a ténylegesen megnevezett fizikai eszköz `PALC16R6L-25PC`. Ez a konkrét kód közvetlenül bizonyított példa, nem általános felhatalmazás minden PALC16R6 variáns felvételére.
+
+**Ne keverd:** Harris 16RC6/16RC6L és VLSI P16RP6 a Data I/O táblázatban P16RP6-ként jelenik meg, nem P16R6-ként.
+
+### P16R8
+
+A Data I/O 1991 Wall Chart közvetlen ABEL Device File P16R8 megfeleltetéseket sorol fel többek között:
+
+- Cypress `16RC8`, SOJ20
+- Sprague `16RC8`, DIP20
+- TI `C16R8`, DIP20
+- AMD/MMI `C16R8Q`, DIP20 és PLCC20
+- AMD/MMI `C16R8Z`, DIP20
+
+AMD PAL16R8 valid kombinációk:
+`PAL16R8-5PC`, `PAL16R8-5JC`, `PAL16R8-4JC`, `PAL16R8-7PC`, `PAL16R8-7JC`, `PAL16R8-7DC`, `PAL16R8D/2PC`, `PAL16R8D/2JC`.
+
+MMI PAL16R8 változatok: B, B-2, A, B-4; `CN`, `CNL`, `CJ` tokozások. TI TIBPAL16R8 katonai/kereskedelmi változatai külön gyártói családként kezelendők.
+
+### P20X8
+
+**ABEL5 target:** 24 láb.
+
+A Data I/O 1991 Wall Chart közvetlen sora: Sprague `20XC8`, SPL, DIP24 → Device File `P20X8`, ABEL 1.1. Ez a fizikai targetmegfeleltetés erős bizonyítéka; a konkrét Sprague kereskedelmi OPN-t még nem sikerült gyártói ordering táblázattal igazolni.
+
+AMD 1988/1990 PAL Data Book a PAL20X8A-t a PAL20X10A Series család részeként mutatja, 24NS, JS és 28NL tokozáscsoportokkal. Teljes valid OPN kombinációs tábla nem áll rendelkezésre. A `PAL20X10A C NS STD` példa nem bizonyítja a PAL20X8A azonos rendelési kódját.
+
+Másodlagos alkatrészlistákon szereplő, de nem gyártói valid táblával igazolt jelölések: `PAL20X8ACN`, `PAL20X8ACNS`, `PAL20X8AML883B`, `PAL20X8ANC`. Ezeket bizonytalan jelölésként kell kezelni, nem megerősített rendelési kombinációként.
+
+A National PAL20X8A külön család; nem vonható össze automatikusan az AMD/MMI PAL20X8A-val.
+
+### P18CV8
+
+**ABEL5 target:** 20 láb. A VFG könyvtár hat példája P18CV8-at deklarál.
+
+ICT APEEL dokumentáció közvetlenül megfelelteti a `PEEL18CV8` eszközt a `P18CV8` logikai targetnek. ICT 1994 adatlap szerinti rendelési példák:
+
+- `PEEL18CV8J-5` – PLCC20, commercial, 5 ns
+- `PEEL18CV8P-7` – DIP20, commercial, 7,5 ns
+- `PEEL18CV8J-7` – PLCC20, commercial, 7,5 ns
+- `PEEL18CV8S-7` – SOIC20, commercial, 7,5 ns
+
+További 10, 15 és 25 ns változatok P/PI/J/JI/S/SI/T/TI tokozáskódokkal. `P` = DIP, `J` = PLCC, `S` = SOIC, `T` = TSSOP, `I` = industrial.
+
+### E0320
+
+**ABEL5 target:** 20 láb. Közvetlen történeti ABEL forrásban `device 'E0320'` szerepel az Intel 85C220 PLD megnevezése mellett. Az Intel 85C220 adatlap ABEL-t támogatott compilerként, Data I/O-t programozóként sorolja.
+
+Intel 85C220 konkrét ordering kódok:
+
+| Rendelési kód | Tokozás | Késleltetés |
+|---|---|---:|
+| `D85C220-80` | windowed CerDIP20 | 10 ns |
+| `P85C220-80` | plastic DIP20 | 10 ns |
+| `N85C220-80` | PLCC20 | 10 ns |
+| `D85C220-66` | windowed CerDIP20 | 12 ns |
+| `P85C220-66` | plastic DIP20 | 12 ns |
+| `N85C220-66` | PLCC20 | 12 ns |
+| `N85C220-100` | PLCC20 | 7,5 ns |
+
+Az Intel 85C220 az Altera EP320 nagysebességű továbbfejlesztéseként van leírva; ez nem jelenti azt, hogy az Altera `EP320D`/`EP320P` és az Intel 85C220 rendelési kódok felcserélhetők.
+
+### MACH215A
+
+**ABEL5 target:** 44 láb. Az `ABELCHIP.MNU` MACH215A-ként nevezi meg, és a `LIB5/MACH.215` architecture leírás közvetlenül kapcsolódik hozzá. A `MACH215A.DEV` rekord, a menü és a MACH.215 együtt erős belső ABEL5 bizonyíték.
+
+A menü szerint: asynchronous MACH; 44 pin; 32 I/O; 32 regiszter; 4 product-term/macrocell; legfeljebb 12 steering term; a fitter nagyobb egyenleteket bonthat.
+
+**Fontos:** a MACH215 architecture string nem egyenlő minden MACH eszköz ABEL5 targettámogatásával. A `MACH211` nem szerepel az ABEL5 EDU tízes targetlistában.
+
+## 3. Külön megjegyzés: MACH211
+
+A felhasználó 25 darab `MACH211-7JC-10JI` jelölésű eszközt rendelt. A Lattice MACH 1/2 adatlap kettős kereskedelmi/ipari jelölési konvenciót dokumentál: egy eszközön mindkét sebesség-/hőmérsékleti osztály feltüntethető. A `-7JC` kereskedelmi, 7,5 ns-os, PLCC44; a `-10JI` ipari, 10 ns-os, PLCC44 jelölés. Ez a kettős felirat nem két külön chip OPN-jének véletlen összefűzése.
+
+A MACH211 44 lábú és 64 makrocellás MACH családtag, több MACH eszközzel pin-kompatibilis. Ez azonban **nem bizonyítja** a MACH215A fitter/JEDEC fájlok MACH211-en való használhatóságát. A MACH211 ezért a beszerzési/rokonsági megjegyzés része, nem ABEL5 EDU target.
+
+## 4. Nem felvett targetnevek
+
+A következő nevek példákban vagy történeti ABEL dokumentumokban előfordulnak, de az ABEL5 EDU `.DEV` indexében és ABELCHIP.MNU menüjében nincsenek jelen:
+
+- `P20V8`
+- `P20R8`
+- `P22V10`
+
+Ezek nem kerülnek a megerősített ABEL5 targetkatalógusba pusztán a példafájlok vagy korábbi ABEL verziók támogatása alapján.
+
+## 5. Bizonyítékerősség jelölése
+
+- **A – közvetlen:** gyártói adatlap/ordering table vagy Data I/O ABEL Device File mapping konkrét eszközre.
+- **B – erős megfeleltetés:** gyártói cross-reference, architektúra-/családleírás, történeti ABEL példa vagy több egymást támogató forrás, de nincs teljes valid OPN tábla.
+- **C – jelölt:** másodlagos alkatrészlista, archív index, általános családnév vagy még nem ellenőrzött rendelési forma.
+
+A besorolás a konkrét állításra vonatkozik; egy családnév lehet A szinten azonosított, miközben a hozzá tartozó egyedi OPN-ek csak C szintűek.
