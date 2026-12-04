@@ -248,3 +248,72 @@ A Harris 1984 Bipolar Data Book saját programozási leírása a HPL-77215/216/2
 Ez egy jól definiált HPL-77216 programozási mátrix, de az ABEL5 `P16P8.DEV` rekord belső adatszerkezete jelenleg nincs dekódolva, és nincs olyan Data I/O bipolar Wall Chart sor, amely ezt a HPL-77216-tal közvetlenül összekötné. A .DEV fájl rekordhossza önmagában nem bizonyít fuse count-ot vagy kompatibilitást.
 
 Források: [Data I/O 1991 Wall Chart, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=18); [Data I/O 1991 Wall Chart, Bipolar PLDs folytatás](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=20); [Harris 1986 Products Guide, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/components/harris/1986_Harris_Products_Guide.pdf#page=20); [Harris 1984 Bipolar Data Book, HPL-77216 programozási táblák](https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=138).
+
+
+## 9. P20X8 – MMI PAL20X8 gyártói ordering-bizonyíték (2026-12-04)
+
+### MMI PAL20X8 – közvetlen gyártói adatkönyv
+
+Az MMI 1981-es *Bipolar LSI Databook*, Fourth Edition (©1981; címlapon 1982 Databook) a PAL Series 24 táblázatában önálló típusként sorolja fel a **PAL20X8**-at:
+- 20 array input;
+- 8 registered XOR output;
+- 24-pin Series 24 architektúra;
+- a Part Number Selection táblázatban a PAL20X8-hoz **J, N** package kódok szerepelnek;
+- a gyártói ordering példa kifejezetten **`PAL20X8CJ 883B`**.
+
+A kód mezői a gyártói ábra szerint:
+- `PAL20X8` – PAL, 20 array input, XOR-registered output, 8 output;
+- `C` – commercial, 0…+75 °C;
+- `J` – ceramic DIP;
+- `883B` – MIL-STD-883 Method 5004/5005 Level B screening.
+
+**Megerősített, konkrét MMI rendelési példa:** `PAL20X8CJ 883B` (normalizáltan `PAL20X8CJ/883B` csak akkor írható, ha a külön jelölési konvenciót forrás igazolja; a könyv ábrájának pontos alakja szóközös: `PAL20X8CJ 883B`).
+
+A Part Number Selection táblázat a `PAL20X8` típust `J,N` csomagopcióval sorolja fel. A generikus ordering-formátum alapján a `C`/ `M` hőmérsékleti és `J`/`N` package mezők értelmezhetők, de a konkrét egyéb kódokat (pl. `PAL20X8CN`, `PAL20X8MJ 883B`) külön valid-combination példasor nélkül nem emeljük ugyanilyen bizonyosságra.
+
+Forrás: [MMI 1981/1982 Bipolar LSI Databook, Fourth Edition, PAL Series 24, pp. 6-34–6-35](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=135).
+
+### MMI 1983 PAL Handbook – architektúra és package család
+
+Az MMI 1983 *PAL Handbook*, Third Edition, PAL Input/Output/Function/Performance Chart:
+- 20X8: 10 inputs, 8 outputs, 2 programmable I/O, 8 feedback registers;
+- AND-OR-XOR registered architecture;
+- standard-speed class;
+- 24-pin family package table: `NS, JS, F, L` (300-mil plastic SKINNYDIP, ceramic SKINNYDIP, flat pack, leadless carrier a korabeli kódrendszer szerint).
+
+A Handbook ordering legendje megerősíti a kódmezőket: `A` high speed; `-2` half power; `-4` quarter power; `C/M` commercial/military; `N/J/F/L` package family; `883B` MIL-STD-883 Class B. A 20X8 táblázatsora azonban csak standard speed osztályt jelöl, nem igazol PAL20X8A vagy gyorsított PAL20X8 rendelési változatot.
+
+**Következmény:** az MMI régi PAL20X8-hoz az `A` utótag nem vezethető le a gyártói táblázatból. A másodlagos adatbázisokban látott `PAL20X8ACN` és `PAL20X8ACNS` jelölések ezért nem tekinthetők igazolt MMI kombinációknak pusztán a kódolási legenda alapján.
+
+Forrás: [MMI 1983 PAL Handbook, Third Edition, PAL Input/Output Chart és Part Numbering, pp. 1-7, 1-13, 3-3](https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1983_MMI_PAL_Handbook_3ed.pdf#page=29).
+
+### AMD PAL20X8A – továbbra sincs validált ordering kombináció
+
+Az AMD 1988 PAL Device Data Book a programmer reference guide-ban külön kezeli:
+- `PAL20X8A` a PAL20X10A XOR családban;
+- `PAL20X8` a régebbi, A nélküli XOR családban.
+
+Ez alátámasztja, hogy a két típust nem szabad összevonni. Az 1988-as kézikönyv tartalomjegyzéke és termékáttekintése a régi `PAL20X8`-at külön listázza; a PAL20X8A családi támogatása a programmer táblázatban szerepel, de a hozzá tartozó konkrét gyártói valid-combinations ordering oldal továbbra sem került elő.
+
+Az AMD 1990 product selector a `PAL20X8A` típust 24NS/JS és 28NL tokcsaládokkal sorolja fel, de ez **nem** valid combinations táblázat. Ezért a `PAL20X8ACNS`, `PAL20X8ACN`, `PAL20X8AML883B` kódok továbbra is csak másodlagos adatbázisban megfigyelt jelölések.
+
+Források: [AMD 1988 PAL Device Data Book](https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=107); [AMD 1990 PAL Device Data Book, product selector](https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42).
+
+### Data I/O mapping – Sprague
+
+A Data I/O 1991 Wall Chart CMOS PLD táblázatában Sprague `20XC8`, SPL, DIP24 sor → Data I/O Device File `P20X8`, ABEL 1.1. Ez közvetlen történeti Data I/O mapping, de a Sprague gyártói rendelési kódot vagy azonosítót tartalmazó saját datasheet/ordering page nem került elő. Ezért a `20XC8` gyártói eszközjelölésként szerepel, de további rendelési suffixet nem képezünk belőle.
+
+Forrás: [Data I/O 1991 Wall Chart, CMOS PLDs, p. 18](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=18).
+
+### P20X8 rendelési kódok státusza
+
+| Gyártó / típus | Kód | Minősítés |
+|---|---|---|
+| MMI PAL20X8 | `PAL20X8CJ 883B` | **Gyártói ordering-példa; megerősített konkrét kód** |
+| MMI PAL20X8 | `PAL20X8`, package J/N | Gyártói part-selection opció; a külön kódok teljes kombinációja nincs egyenként felsorolva |
+| MMI PAL20X8 | `PAL20X8CNS`, `PAL20X8CJS` | 1983 package-formátumból képzett jelöltek; külön valid order code példa nincs |
+| MMI PAL20X8A | `PAL20X8ACN`, `PAL20X8ACNS` | Másodlagos adatbázis-jelölések; gyártói validáció nincs |
+| AMD PAL20X8A | `PAL20X8ACNS`, `PAL20X8ACN`, `PAL20X8AML883B` | Másodlagos adatbázis-jelölések; gyártói validáció nincs |
+| Sprague | `20XC8` | Data I/O Wall Chart mapping; konkrét gyártói order suffix nincs |
+
+**P20X8 összegzés:** most már van egy konkrét, elsődleges MMI ordering-példa: `PAL20X8CJ 883B`. Ez a régi MMI PAL20X8, nem AMD PAL20X8A. Az AMD A-változat teljes valid rendelési kombinációja és a Sprague 20XC8 saját ordering suffixe továbbra is nyitott.
