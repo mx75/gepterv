@@ -2,7 +2,7 @@
 
 **Repo:** `mx75/gepterv`, branch: `main`  
 **Forráskörnyezet:** `apps_extracted/ABEL/`  
-**Frissítve:** 2026-12-04  
+**Frissítve:** 2026-12-04 – P20X8 MMI ordering-kiegészítés  
 **Cél:** ez a fájl a kutatási munkanapló rövid, kanonikus állapotjelzője. A részletes rendelési kódokat és bizonyítékokat a [CATALOG.md](CATALOG.md), a belső ABEL5-fájlok elemzését az [EVIDENCE_HANDOFF.md](EVIDENCE_HANDOFF.md) tartalmazza.
 
 ## Státuszjelölések
@@ -22,7 +22,7 @@
 | `P16R4` | AMD PAL16R4; MMI PAL16R4; Philips/Signetics PLUS16R4 | **Feldolgozva** – AMD saját jelölésű és MMI-marked valid kombinációk, Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
 | `P16R6` | AMD PAL16R6; MMI PAL16R6; Philips/Signetics PLUS16R6 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek; a PALC16R6 külön családként kezelendő | Csak új bizonyíték esetén újranyitni |
 | `P16R8` | AMD PAL16R8; MMI PAL16R8; Philips/Signetics PLUS16R8 | **Feldolgozva** – AMD/MMI valid kombinációk és Philips DN/DA OPN-ek kutatva | Csak új bizonyíték esetén újranyitni |
-| `P20X8` | Sprague 20XC8 Data I/O mapping; AMD PAL20X8/PAL20X8A; MMI PAL20X8 család | **Részben lezárt / nyitott** – a 24-lábú ABEL target és a Sprague 20XC8 mapping ismert; az AMD/MMI konkrét valid OPN-kombinációk nem bizonyítottak | Eredeti MMI PAL20X8A és AMD PAL20X10A Series ordering táblázatot keresni; másodlagos OPN-eket nem megerősítettként tartani |
+| `P20X8` | Sprague 20XC8 Data I/O mapping; MMI PAL20X8; AMD PAL20X8A külön család | **Részben lezárt / nyitott** – MMI gyártói ordering-példa igazolt: `PAL20X8CJ 883B`; AMD A-változat és Sprague suffix még nyitott | AMD PAL20X8A valid-combinations tábla vagy Sprague 20XC8 gyártói ordering-forrás keresése; MMI PAL20X8 régi és AMD PAL20X8A külön tartása |
 | `P18CV8` | Hyundai HY18CV8; ICT PEEL18CV8 | **Feldolgozva** – történeti HY18CV8 megfeleltetés és gyártói rendelési változatok, valamint ICT PEEL alternatíva dokumentálva | Csak új, közvetlen ABEL5-specifikus bizonyíték esetén újranyitni |
 | `E0320` | Intel 85C220; Altera EP320 családmegfeleltetés | **Feldolgozva** – Data I/O/Synario E0320 említés és a 20-lábú EP320 fizikai családadatok dokumentálva; az Intel és Altera OPN-ek külön kezelendők | Csak új, közvetlen gyártói cross-reference esetén újranyitni |
 | `MACH215A` | Data I/O target MACH215A; fizikai AMD/Lattice MACH215 | **Feldolgozva, rendelési rész részben lezárt** – MACH215 fitter ABEL-5-höz és JEDEC-kimenethez kapcsolódása dokumentálva; a MACH215 valid order code család ismert | Az „A” target-utótag eredetét csak közvetlen bizonyíték esetén vizsgálni; ne terjesszük ki más MACH típusokra |
