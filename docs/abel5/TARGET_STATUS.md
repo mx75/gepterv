@@ -68,3 +68,7 @@ A 8412906KA referenciát a 5962-01-228-8087 NSN MCRL rekordja RNCC 5 / RNVC 9 st
 ## 2026-12-04 – PAL20X8A gyártói bizonyíték / ordering státusz
 
 Az AMD 1988 PAL Device Handbook a PAL20X8A-t külön, 24-pin XOR-regiszteres típusként dokumentálja (8 regiszter, 22,2 MHz fMAX, 180 mA standby). Ez nem rendelési kód bizonyíték. A vizsgált AMD PAL20R8 Family Valid Combinations táblázat PAL20L8/R8/R6/R4 típusokra szól, PAL20X8A-ra nem alkalmazható. PAL20X8A gyártói valid-combinations táblázat továbbra sincs; PAL20X8AMJS/883B nem megerősített. A 8412906 teljes rajzhoz ebben a körben nem találtunk új, független elsődleges scan.
+
+## 2026-12-04 – 1988 AMD Data Book programmer-reference pontosítás
+
+A külön 1988 AMD PAL Device Data Book a PAL20X8A-t a PAL20X10A Series tagjaként sorolja a 5-113. oldalon. Data I/O programmer-reference táblája: adapter 303A-002-V08, generic adapter 303A-011A/B-V01, code 22-36. Ez a programozói támogatást támasztja alá, nem gyártói ordering combinationt. A 1990-es PAL20R8 APL Valid Combinations táblázat továbbra sem alkalmazható a PAL20X8A-ra. PAL20X8AMJS/883B nem megerősített; 8412906 teljes rajzhoz új elsődleges scan nem került elő.
