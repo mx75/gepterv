@@ -418,3 +418,11 @@ Ez ellenőrzőlista, nem végrehajtási eredmény: jelen körben DOS-os futtatá
 Új, korábban nem használt indexforrásként az NSNLookup FSG 59/44 oldala keresőindexben `8412906KA` bejegyzést mutat egy 1986. március 21-i dátumú `5962-01-228-8087` digitális mikroáramkör-NSN környezetében. Az oldal közvetlen megnyitása nem sikerült, a rekord oszlopai és eredeti forrása ezért nem ellenőrizhetők. Ez másodlagos, indexelt kereszthivatkozás; nem azonosítja a 8412906 rajz Table I-jét, nem ad gyártói rendelési kódot, és nem bizonyít approved source-t. A 8412906 teljes scanjének keresésében nem tekinthető előrelépésnek.
 
 A célzott új keresésekben NARA/Library of Congress/WorldCat jellegű katalóguslekérdezések sem adtak független rajzpéldányt. A `PAL20X8AMJS/883B` továbbra sem megerősített.
+
+## 18. 8412906KA – FLIS/MCRL státusz pontosítása (2026-12-04)
+
+Az NSN Depot részletes FLIS/MCRL rekordja a 5962-01-228-8087 NSN alatt felsorolja a 8412906KA referenciát. A rekordmezők szerint RNCC 5 = Replaced/Discontinued, RNVC 9 = No Longer Used; a CAGE 67268 DLA Land and Maritime, nem a 8412906 OCR-revízióban említett gyártói CAGE 01295. A NIIN létrehozási dátuma 1986-03-21. Az NSNLookup FSG 59/44 keresőindexe ugyanezt az NSN/8412906KA kapcsolatot mutatja.
+
+Ez a rekord a rajz-PIN hivatkozás történeti logisztikai használatát támasztja alá, nem gyártói OPN-t, nem a Table I sorait és nem Approved Sources listát. Nem szabad összekeverni a DLA CAGE 67268-at az OCR-ben szereplő 01295 gyártói CAGE-dzsel. A PAL20X8AMJS/883B változatlanul nem megerősített.
+
+Források: [NSN Depot – 5962-01-228-8087, MCRL/FLIS](https://www.nsndepot.com/NSN/5962-01-228-8087); [NSNLookup – FSG 59/44 index](https://www.nsnlookup.com/fsg-59/44).
