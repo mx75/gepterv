@@ -5,6 +5,7 @@ Ez a könyvtár az `apps_extracted/ABEL/` alatt található ABEL5 fejlesztőkör
 ## Dokumentumok
 
 - [Katalógus és target-állapot](CATALOG.md) – az ABEL5 EDU által saját adatbázisban felsorolt eszközök, gyártói megfeleltetések, rendelési kódok és bizonytalanságok.
+- [Targetkutatási státusz](TARGET_STATUS.md) – rövid nyilvántartás arról, mely targeteket dolgoztuk már fel, és mi maradt nyitva.
 - [Bizonyítékjegyzék és handoff](EVIDENCE_HANDOFF.md) – belső fájlok, fordítási lánc, források, kizárások és nyitott ellenőrzések.
 
 ## Hatókör
