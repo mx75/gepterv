@@ -709,3 +709,10 @@ A sorozat táblázata a `PAL16P8A`-t 16 array input / 8 combinatorial output / 0
 **Ordering-korlát:** a gyártói kódmezők és a PAL16P8A családtagsága közvetlenül igazolt, de a kiadványban a PAL16P8A-ra külön valid-combinations táblázat/sor nem látható. Ezért a teljes `PAL16P8A C N STD` / `PAL16P8ACNSTD` kombinációt nem minősítjük confirmed valid OPN-nek; a `PAL16P8ACN` és `PAL16P8ACNL` jelölések maradnak nem megerősített jelölések.
 
 Forrás: MMI, *PAL16RP8A Series*, document 0257526, January 1988, printed pp. 5-17–5-20: https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf
+
+
+## 2026-12-05 – P20X8 kutatási lezárás a jelenlegi bizonyítékszinten
+
+A P20X8/PAL20X8(A) rendelési kód kutatását a jelenlegi forrásállapot mellett lezárjuk; további általános archívumkeresés nem indul. A megerősített TI rendelési alakok a katalógusban maradnak: `TIBPAL20X8-20C`, `TIBPAL20X8-25MFKB`, `TIBPAL20X8-25MJTB`, `TIBPAL20X8-25MWB`. Az AMD/MMI PAL20X8A típus- és package-családadat külön rögzített, de saját valid-combinations/ordering táblája nem került elő; a `PAL20X8ACN`, `PAL20X8ACNS`, `PAL20X8AMJS/883B` nem confirmed. A 8412906 teljes rajz, Table I és Approved Sources hiányzik. A PAL20X8AMJS/883B nem válik megerősített OPN-né.
+
+**Lezárási szabály:** P20X8 csak új, hozzáférhető elsődleges gyártói ordering táblázat, a 8412906 teljes eredeti rajz vagy az MMI 1986 adatkönyv releváns, olvasható PAL20X8A oldala esetén nyitható újra. A Stanford M1139 reprodukciós útvonal önmagában hozzáférési lehetőség, nem új ordering bizonyíték.
