@@ -212,3 +212,21 @@ A Stanford University Libraries hivatalos Special Collections másolatkérési s
 Kiegészítő bibliográfiai nyomként egy Curtiss-Wright/DY-4 SVME-122 technikai kézikönyv referencialistája is felsorolja az MMI 1986 LSI Data Book 7. kiadását és az 1986-os MMI Programmable Logic Handbook 5. kiadását (https://www.artisantg.com/info/dy_4_svme_122_manual.pdf#page=17). Ez a kiadvány korabeli műszaki felhasználását igazolja, de nem bizonyít könyvtári példányt vagy hozzáférhető PAL20X8A-adatlapot.
 
 A 8412906 rajzhoz ebben a körben nem került elő új, független egyetemi, katonai vagy vállalati archívumi leltári rekord, teljes rajzpéldány, Table I vagy Approved Sources oldal. Az új keresési találatok közt felbukkanó, korábban ismert DLA/TI és Datasheet Archive rekordokat nem használtuk új bizonyítékként. Új gyártói OPN nem került fel; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc lezárt ABEL5 EDU target változatlan.
+
+
+## 2026-12-05 – P16P8 és E0320: új gyártói kereszthivatkozási bizonyíték
+
+**P16P8 – részben lezárható családazonosítás**
+- MMI 1985 LSI Databook 6th Edition: `*16P8` = 20-pin PAL/HAL, programmable-polarity And-Or array; PAL16P8A és HAL16P8A, N/J/L/NL package-család.
+- Fast PAL/HAL Series 20A adatlap: PAL16P8A input-to-output tPD max. 30 ns military / 25 ns commercial.
+- PAL16P8A kombinációs; PAL16RP8A regiszteres, külön eszköz. Az RP8A ordering példái nem alkalmazhatók P16P8-ra.
+- A PAL16P8A saját, teljes gyártói valid-combinations táblája nem került elő. `PAL16P8ACN` és `PAL16P8ACNL` továbbra is nem megerősített jelölések.
+- Forrás: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+
+**E0320 – EP320 funkcionális kapcsolat erősítve, alias nem igazolt**
+- Altera 1988 Data Book EP320–PAL Cross Reference: a 16P8 konfigurációt kifejezetten EP320-helyettesítési konfigurációként sorolja fel; 20-pin EP320, konfigurálható kombinációs I/O és választható polaritás.
+- Ez az EP320 PAL16P8-funkcionális helyettesítési képességét bizonyítja, de nem bizonyítja, hogy az ABEL5 `E0320` device-file közvetlen Altera EP320 alias.
+- A Data I/O–E0320–EP320 szó szerinti device-file megfeleltetés továbbra is nyitott.
+- Forrás: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=75
+
+A P16P8 target család-/package-megfeleltetése erősödött, de confirmed konkrét OPN nincs. E0320-nál funkcionális EP320-kapcsolat van, közvetlen ABEL device-file alias nincs.
