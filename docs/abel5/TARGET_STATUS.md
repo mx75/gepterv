@@ -250,3 +250,10 @@ Források:
 
 Az MMI 0257526 (January 1988) PAL16RP8A Series adatlapja a PAL16P8A-t is felsorolja: 16 array input, 8 combinatorial output, 0 registered output; 20-pin DIP és PLCC pinoutok; package-kódok N/J/NL/SG; C = commercial; STD = standard processing. A gyártói ordering mezőben P = combinatorial programmable polarity, RP = registered programmable polarity. A PAL16P8A tPD-je 25 ns aktív alacsony, 30 ns aktív magas kimenetnél; ICC max. 180 mA. A konkrét ordering-ábra példája PAL16RP8A-ra vonatkozik, ezért a P16P8-ra nem emelhető át valid OPN-ként. PAL16P8A-specifikus valid-combinations sor továbbra sincs igazolva.
 Forrás: https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf
+
+
+## 2026-12-05 – P20X8 kutatási státusz lezárva (bizonyítékszint fenntartásával)
+
+A P20X8 további aktív keresését lezártuk, mert az ismert hiányzó elsődleges dokumentumokhoz nem került elő hozzáférhető új példány. A TI TIBPAL20X8 kereskedelmi és katonai kódok megerősített státusza változatlan. Az AMD/MMI PAL20X8A konkrét valid OPN-je továbbra sincs igazolva; a PAL20X8AMJS/883B és a PAL20X8ACN/ACNS candidate marad. A 8412906 teljes rajz/Table I/Approved Sources továbbra sincs meg.
+
+P20X8 csak új, hozzáférhető elsődleges ordering vagy rajzforrás esetén nyitható újra. Ez kutatási lezárás, nem minden gyártói variáns teljes körű megoldása.
