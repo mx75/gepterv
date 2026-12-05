@@ -698,3 +698,14 @@ Források:
 - AMD, *MACH 1, 2, 3, and 4 Family Data Book* (1995), commercial/industrial ordering valid combinations, printed pp. 1-164–1-165: https://bitsavers.computerhistory.org/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172
 
 **Státuszváltozás:** a MACH215A targethez most már hat konkrét, gyártói valid kombinációval rendelkező MACH215 OPN áll rendelkezésre (3 commercial + 3 industrial). A `MACH215A` gyártói suffixként nem igazolt.
+
+
+### 1988 MMI gyártói PAL16P8A Series adatlap – pontosabb rendelési mezők
+
+Az MMI 0257526 dokumentumszámú, 1988 januárjával jelölt *PAL16RP8A Series* adatlapja a 16P8A-t is a sorozat részeként kezeli (nyomtatott pp. 5-17–5-20). A 5-17. oldali rendelésikód-ábra a mezőket kifejezetten definiálja: a kimenettípus mezőben `P` = kombinációs, programozható polaritású; `RP` = regiszteres, programozható polaritású; a package mezők `N`, `J`, `NL`, `SG`; `C` = commercial; `STD` = standard processing. Az ábrán bemutatott konkrét példa `PAL16RP8A C N STD`, tehát ez a példa nem P16P8 OPN, de a kódmezők gyártói definíciója a PAL16P8A-ra is vonatkozik a sorozat részeként.
+
+A sorozat táblázata a `PAL16P8A`-t 16 array input / 8 combinatorial output / 0 registered output konfigurációval sorolja fel. A tPD 25 ns aktív alacsony, 30 ns aktív magas kimeneti polaritás esetén; ICC max. 180 mA. A pinout oldalak a 16P8A-t DIP20 és PLCC20 rajzon is külön mutatják.
+
+**Ordering-korlát:** a gyártói kódmezők és a PAL16P8A családtagsága közvetlenül igazolt, de a kiadványban a PAL16P8A-ra külön valid-combinations táblázat/sor nem látható. Ezért a teljes `PAL16P8A C N STD` / `PAL16P8ACNSTD` kombinációt nem minősítjük confirmed valid OPN-nek; a `PAL16P8ACN` és `PAL16P8ACNL` jelölések maradnak nem megerősített jelölések.
+
+Forrás: MMI, *PAL16RP8A Series*, document 0257526, January 1988, printed pp. 5-17–5-20: https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf
