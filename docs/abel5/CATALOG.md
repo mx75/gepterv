@@ -672,3 +672,29 @@ Az Altera *1988 Data Book* EP320–PAL Cross Reference táblázata a `16P8` PAL-
 Forrás: Altera, *1988 Data Book*, „EP320-PAL Cross Reference”, nyomtatott p. 69: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=75
 
 **Státuszváltozás:** P16P8 családazonosítása és 20-pin package-családja gyártói forrással erősödött; konkrét valid OPN továbbra sincs. Az E0320–EP320 megfeleltetés funkcionális szinten erősebb lett, de a közvetlen Data I/O device-file alias nem igazolt.
+
+
+## 2026-12-05 – MACH215A: AMD MACH215 valid gyártói rendelési kombinációk
+
+Az AMD *MACH 1 and 2 Family Data Book* (1994) külön „Asynchronous MACH Devices” fejezetben tárgyalja a MACH215-öt. A termékválasztó a MACH215-öt 44 lábú eszközként sorolja fel; a rendelési információ kifejezetten így bontja fel: `215 = 32 Asynchronous Output Macrocells, 44 Pins`. Ez architekturálisan illeszkedik az ABEL5 `MACH215A` belső target nevéhez és aszinkron MACH leírásához.
+
+**Gyártói valid kombinációk – AMD 1994:**
+
+| Rendelési kód | Sebesség | Tokozás | Hőmérsékleti osztály |
+|---|---:|---|---|
+| `MACH215-12JC` | 12 ns | PLCC44 | commercial, 0…+75 °C |
+| `MACH215-15JC` | 15 ns | PLCC44 | commercial, 0…+75 °C |
+| `MACH215-20JC` | 20 ns | PLCC44 | commercial, 0…+75 °C |
+| `MACH215-14JI` | 14,5 ns | PLCC44 | industrial, −40…+85 °C |
+| `MACH215-18JI` | 18 ns | PLCC44 | industrial, −40…+85 °C |
+| `MACH215-24JI` | 24 ns | PLCC44 | industrial, −40…+85 °C |
+
+A commercial ordering táblázat a `MACH215-12`, `MACH215-15`, `MACH215-20` sebességváltozatokhoz `JC` kombinációt ad meg; az industrial táblázat a `MACH215-14`, `MACH215-18`, `MACH215-24` változatokhoz `JI` kombinációt. A 44-pin PLCC package kódja `J`; `C` commercial, `I` industrial.
+
+**Névkonvenció:** a gyártói adatkönyv és a valid ordering táblázatok termékneve `MACH215`, nem `MACH215A`. Az `A` az ABEL5 EDU belső targetnevének része; nem szabad a gyártói rendelési kódhoz hozzáfűzni. A gyártói termékcsalád-adat és a 32 aszinkron kimeneti makrocella/44-pin leírás erős megfeleltetés, de az ABEL5 belső target és a gyártói MACH215 fusemap teljes azonosságát ez önmagában nem bizonyítja.
+
+Források:
+- AMD, *MACH 1 and 2 Family Data Book* (1994), MACH215-12/15/20, printed pp. 151–154; ordering information és valid combinations: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162
+- AMD, *MACH 1, 2, 3, and 4 Family Data Book* (1995), commercial/industrial ordering valid combinations, printed pp. 1-164–1-165: https://bitsavers.computerhistory.org/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172
+
+**Státuszváltozás:** a MACH215A targethez most már hat konkrét, gyártói valid kombinációval rendelkező MACH215 OPN áll rendelkezésre (3 commercial + 3 industrial). A `MACH215A` gyártói suffixként nem igazolt.
