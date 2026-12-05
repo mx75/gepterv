@@ -484,3 +484,23 @@ A Stanford University Libraries hivatalos Special Collections másolatkérési s
 Kiegészítő bibliográfiai nyomként egy Curtiss-Wright/DY-4 SVME-122 technikai kézikönyv referencialistája is felsorolja az MMI 1986 LSI Data Book 7. kiadását és az 1986-os MMI Programmable Logic Handbook 5. kiadását (https://www.artisantg.com/info/dy_4_svme_122_manual.pdf#page=17). Ez a kiadvány korabeli műszaki felhasználását igazolja, de nem bizonyít könyvtári példányt vagy hozzáférhető PAL20X8A-adatlapot.
 
 A 8412906 rajzhoz ebben a körben nem került elő új, független egyetemi, katonai vagy vállalati archívumi leltári rekord, teljes rajzpéldány, Table I vagy Approved Sources oldal. Az új keresési találatok közt felbukkanó, korábban ismert DLA/TI és Datasheet Archive rekordokat nem használtuk új bizonyítékként. Új gyártói OPN nem került fel; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc lezárt ABEL5 EDU target változatlan.
+
+
+## 2026-12-05 – P16P8: MMI 1985 PAL16P8A és Altera EP320 PAL-cross-reference
+
+### MMI 1985 LSI Databook, Sixth Edition
+- A 20/24-pin PAL/HAL chart a `*16P8` generikus típust 20-pin, programmable-polarity And-Or array-ként sorolja fel.
+- Gyártói nevek: PAL16P8A és HAL16P8A.
+- Package család: N, J, L, NL.
+- A Fast PAL/HAL Series 20A adatlap a PAL16P8A-t is tartalmazza; input-to-output tPD max. 30 ns military / 25 ns commercial.
+- A PAL16P8A kombinációs; PAL16RP8A külön regiszteres típus. Ne keverd a két jelölést.
+- A kiadvány nem adott a jelenleg ellenőrzött oldalakon PAL16P8A-specifikus valid-combinations táblát. A PAL16P8ACN/ACNL továbbra sem confirmed.
+- Forrás: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf (nyomtatott pp. 5-18, 5-30).
+
+### Altera 1988 EP320–PAL Cross Reference
+- A gyártói táblázat a 16P8-at explicit módon felsorolja az EP320 által helyettesíthető 20-pin PAL konfigurációk között.
+- Ez funkcionális helyettesítési bizonyíték; nem bizonyítja, hogy az ABEL5 E0320 device-file az EP320 közvetlen aliasa.
+- A közvetlen Data I/O E0320 ↔ Altera EP320 device-file sor továbbra is hiányzik.
+- Forrás: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=75 (printed p. 69, EP320-PAL Cross Reference).
+
+**Kutatási következmény:** P16P8 családazonosítása és package-családja erős; konkrét valid ordering kód nincs. E0320 EP320-kapcsolata funkcionális szinten támogatott, közvetlen ABEL target alias nem igazolt.
