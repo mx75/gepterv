@@ -649,3 +649,26 @@ A Stanford University Libraries hivatalos Special Collections másolatkérési s
 Kiegészítő bibliográfiai nyomként egy Curtiss-Wright/DY-4 SVME-122 technikai kézikönyv referencialistája is felsorolja az MMI 1986 LSI Data Book 7. kiadását és az 1986-os MMI Programmable Logic Handbook 5. kiadását (https://www.artisantg.com/info/dy_4_svme_122_manual.pdf#page=17). Ez a kiadvány korabeli műszaki felhasználását igazolja, de nem bizonyít könyvtári példányt vagy hozzáférhető PAL20X8A-adatlapot.
 
 A 8412906 rajzhoz ebben a körben nem került elő új, független egyetemi, katonai vagy vállalati archívumi leltári rekord, teljes rajzpéldány, Table I vagy Approved Sources oldal. Az új keresési találatok közt felbukkanó, korábban ismert DLA/TI és Datasheet Archive rekordokat nem használtuk új bizonyítékként. Új gyártói OPN nem került fel; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc lezárt ABEL5 EDU target változatlan.
+
+
+## 2026-12-05 – P16P8: MMI PAL16P8A adatlap és Altera EP320 kereszt-referencia
+
+### MMI PAL16P8A – közvetlen gyártói család- és teljesítményadat
+
+Az MMI *LSI Databook*, Sixth Edition (1985) 20/24-pin PAL/HAL táblázata a `*16P8` generikus típust 20 lábú eszközként sorolja fel, a **PAL16P8A** és HAL16P8A jelölésekkel, „And-Or Array with Programmable Polarity” leírással. A táblázat package mezője `N, J, L, NL`. A következő, Fast PAL/HAL Series 20A adatlap (nyomtatott p. 5-30) a PAL16P8A-t a 16L8A/16R8A/16R6A/16R4A és 16RP8A/16RP6A/16RP4A eszközökkel együtt tárgyalja. A PAL16P8A-ra közölt switching adatok: input-to-output tPD max. 30 ns katonai és 25 ns commercial; output enable/disable adatok külön táblázatban. Ez az adatlap közvetlenül alátámasztja a 20-pin PAL16P8A családazonosítást és a gyors változat teljesítményosztályát.
+
+**Fontos típuselhatárolás:** a PAL16P8A kombinációs, programozható polaritású eszköz; a PAL16RP8A külön, regiszteres eszköz. Az RP8A adatlapját és rendelési példáját nem szabad a P16P8 targetre átvinni.
+
+A gyártói kiadvány általános ordering-formátuma ismert, de a jelenleg elérhető 1985-ös táblázat nem ad PAL16P8A-specifikus, teljes valid-combinations sort. Ezért a `PAL16P8ACN`, `PAL16P8ACNL` jelölések továbbra is csak candidate/observed státuszúak; nem emeljük confirmed rendelési kóddá őket.
+
+Forrás: MMI, *LSI Databook*, Sixth Edition (1985), nyomtatott pp. 5-18 és 5-30: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf (a PAL16P8A táblázat és a Fast PAL/HAL Series 20A adatlap szövegkinyerése).
+
+### Altera EP320 – funkcionális PAL16P8 helyettesítési konfiguráció
+
+Az Altera *1988 Data Book* EP320–PAL Cross Reference táblázata a `16P8` PAL-típust kifejezetten felsorolja az EP320 konfigurációi között. A 16P8 konfiguráció az EP320 12., 13–18. és 19. lábát, illetve 8., 2–7. és 1. macrocelleit használja; a mód mindhárom csoportban kombinációs, a kimeneti polaritás választható, és a középső I/O-csoport visszacsatolást használ. Ez közvetlen Altera-gyártói bizonyíték arra, hogy az EP320 egy 16P8 funkciójú PAL-helyettesítési konfigurációt kínál.
+
+**Korlát:** ez a cross-reference a PAL16P8 funkcionális helyettesítését igazolja, nem azt, hogy az ABEL5 `E0320` device-file neve közvetlenül az Altera EP320 aliasa. A Data I/O–E0320–EP320 szó szerinti device-file kereszthivatkozás továbbra sincs meg.
+
+Forrás: Altera, *1988 Data Book*, „EP320-PAL Cross Reference”, nyomtatott p. 69: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=75
+
+**Státuszváltozás:** P16P8 családazonosítása és 20-pin package-családja gyártói forrással erősödött; konkrét valid OPN továbbra sincs. Az E0320–EP320 megfeleltetés funkcionális szinten erősebb lett, de a közvetlen Data I/O device-file alias nem igazolt.
