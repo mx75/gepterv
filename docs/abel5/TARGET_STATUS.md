@@ -244,3 +244,9 @@ A gyártói terméknév `MACH215`; az ABEL5 targetnév `MACH215A`. Gyártói `MA
 Források:
 - AMD 1994 MACH 1/2 Family Data Book, MACH215 ordering/valid combinations: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162
 - AMD 1995 MACH 1/2/3/4 Family Data Book, MACH215 commercial/industrial ordering: https://bitsavers.computerhistory.org/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172
+
+
+### P16P8 – 1988 MMI gyártói adatlap pontosítás
+
+Az MMI 0257526 (January 1988) PAL16RP8A Series adatlapja a PAL16P8A-t is felsorolja: 16 array input, 8 combinatorial output, 0 registered output; 20-pin DIP és PLCC pinoutok; package-kódok N/J/NL/SG; C = commercial; STD = standard processing. A gyártói ordering mezőben P = combinatorial programmable polarity, RP = registered programmable polarity. A PAL16P8A tPD-je 25 ns aktív alacsony, 30 ns aktív magas kimenetnél; ICC max. 180 mA. A konkrét ordering-ábra példája PAL16RP8A-ra vonatkozik, ezért a P16P8-ra nem emelhető át valid OPN-ként. PAL16P8A-specifikus valid-combinations sor továbbra sincs igazolva.
+Forrás: https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf
