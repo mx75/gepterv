@@ -192,3 +192,7 @@ Nyitott marad: az eredeti 8412906 teljes rajz, különösen Table I és Approved
 ## 2026-12-04 – P20X8: új archívumkeresés, nincs státuszváltozás
 
 Új, korábban nem használt archívum-orientált keresési útvonalakon sem került elő ellenőrizhető teljes 8412906 rajz (Table I/Approved Sources), illetve az MMI 1986 LSI Data Book PAL20X8A-adatlapja. Az MMI dokumentum csak indexrekordként látszik; rendelési táblázat tartalma nem ellenőrizhető. Új confirmed OPN nincs. PAL20X8AMJS/883B továbbra sem confirmed; a kilenc másik ABEL5 EDU target lezárt.
+
+## 2026-12-05 – P20X8: alternatív könyvtári katalógusok ellenőrzése
+
+Új körben külön könyvtári/gyűjteményi metaadat-keresések történtek a Monolithic Memories *1986 LSI Data Book* PAL20X8A-oldalához és a 8412906 katonai rajzhoz (WorldCat, HathiTrust, Internet Archive, Google Books, WorldRadioHistory és további exact-title/rajzszám kombinációk). Ezekből nem került elő ellenőrizhető katalógusrekordhoz kötött teljes példány, letölthető scan vagy független rajzpéldány. A keresési találatok ismét a korábban ismert Datasheet Archive rekordokra terelődtek; ezeket kizártuk, és nem tekintjük új bizonyítéknak. Nem került elő 8412906 Table I/Approved Sources oldal, és nem került elő olvasható MMI 1986 PAL20X8A ordering adatlap. Új OPN-t nem vettünk fel; PAL20X8AMJS/883B továbbra sem confirmed. A kilenc lezárt ABEL5 EDU target változatlanul lezárt. DOS/runtime vizsgálat nem történt és nem része ennek a kutatási körnek.
