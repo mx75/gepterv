@@ -504,3 +504,24 @@ A 8412906 rajzhoz ebben a körben nem került elő új, független egyetemi, kat
 - Forrás: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=75 (printed p. 69, EP320-PAL Cross Reference).
 
 **Kutatási következmény:** P16P8 családazonosítása és package-családja erős; konkrét valid ordering kód nincs. E0320 EP320-kapcsolata funkcionális szinten támogatott, közvetlen ABEL target alias nem igazolt.
+
+
+## 2026-12-05 – MACH215A: AMD MACH215 ordering/valid-combinations bizonyíték
+
+Az AMD 1994 MACH 1/2 Family Data Book „Asynchronous MACH Devices” fejezete MACH215-12/15/20 adatlapot ad. A gyártó a 215 típusszámot 32 aszinkron kimeneti makrocellaként és 44 pin-ként definiálja. A commercial valid combinations táblázat:
+- `MACH215-12JC`
+- `MACH215-15JC`
+- `MACH215-20JC`
+Mindhárom `JC` suffixű: J = 44-pin PLCC, C = commercial (0…+75 °C); sebesség: 12/15/20 ns.
+
+Az AMD 1994/1995 industrial ordering táblázat:
+- `MACH215-14JI`
+- `MACH215-18JI`
+- `MACH215-24JI`
+J = 44-pin PLCC; I = industrial (−40…+85 °C); sebesség: 14,5/18/24 ns.
+
+A gyártói terméknév MACH215. Az ABEL5 belső target MACH215A; a gyártói A suffix nem igazolt, nem része a fenti OPN-eknek. A gyártói 32 aszinkron kimeneti makrocella/44-pin leírás jól illeszkedik az ABEL5 target architektúrájához, de a teljes ABEL5 fusemap és a fizikai MACH215 fusemap azonosságát ez önmagában nem bizonyítja.
+
+Források:
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1994_AMD_MACH_1_and_2_Family_Data_Book.pdf#page=162
+- https://bitsavers.computerhistory.org/components/amd/programmable_logic/1995_AMD_MACH_1_2_3_4_Family_Data_Book_and_Design_Guide.pdf#page=172
