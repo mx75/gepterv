@@ -60,13 +60,12 @@ A CUPL4 README az EP-csoportot Altera/Intel eszközpéldákkal is összekapcsolj
 
 ### 5. Egyéb, önálló PLD-családként megőrzendő targetek
 
-- V750, V2500
+- V750, V2500 – külön V-jelű PLD/EPLD-csoport. A Microchip/Atmel alkalmazási jegyzete a CUPL `V750` targetet az ATV750 eszközcsaládhoz rendeli.
 - XL78C800
 - PC224
 - PLX448
 - PLD9000
-- P7C330/P7C331/P7C332 (külön Cypress PLD-csoport; nem olvasztjuk össze a hagyományos PAL-csoporttal)
-- F48N22 (F-jelű, nagyobb PLD targetként megőrizve)
+- P7C330/P7C331/P7C332 – külön Cypress PLD-csoport; a Cypress adatkönyv a CY7C331-et aszinkron regiszteres EPLD-ként dokumentálja. Nem olvasztjuk össze a hagyományos PAL-csoporttal.
 
 A különleges targetek nem kerülnek automatikusan valamelyik általános PAL/GAL csoportba.
 
@@ -87,6 +86,11 @@ A `virtual` target nem fizikai alkatrész, ezért kizárt.
 ### CUPL-386-ra korlátozott eszközök
 
 A CUPL4 `INFO.TXT` szerint a nagyobb PLD-k és FPGA-k – példaként MACH, Xilinx, Actel – a CUPL-386 támogatási körébe tartoznak. Ezeket nem vesszük fel a DOS-os CUPL4 fizikai targetlistájába, ha a CUPL4 saját targetjegyzéke nem tartalmazza őket.
+
+## Külső gyártói megerősítések
+
+- [Microchip/Atmel AN0459 – CUPL V750 target és ATV750 család](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf)
+- [Cypress 1997 Programmable Logic Data Book – CY7C331](https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf)
 
 ## Források
 
