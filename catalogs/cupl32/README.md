@@ -48,3 +48,10 @@ A csomag saját építőfájljai az archívumok szerepét is rögzítik:
 - A `CUPL.BLD` és `SMT.BLD` leírófájlok megerősítik a fenti forráskönyvtár-összeállítást.
 
 Az archívumok tartalmának tényleges kibontása és a bennük lévő eszközrekordok külön ellenőrzése még nyitott feladat. A fenti építőfájlok alapján az archívumok funkciója és a normál, illetve SMT könyvtárak elkülönítése már igazolt; ez önmagában nem oldja fel az `LCC` és `MLCC` jelölések pontos fizikai tokformáját.
+
+
+### Archívumformátum és SMT-jelölések
+
+A hét archívum első tagjának fejlécét is ellenőriztem. Mindegyik egy azonos nevű `.DL` könyvtárat tartalmaz; a normál csomagok közül a `PLD20.ARC` és `PLD24.ARC` ARC 9-es, a `PLD28.ARC`, `PLD40.ARC`, valamint a `PLD28SMT.ARC`, `PLD44SMT.ARC` és `PROMS.ARC` ARC 8-as tömörítési módszert használ. A mellékelt `ARCE.COM` 4.0c verziójú kicsomagoló, amelynek súgója az ARC 8/9 módszerekhez tartozó kibontási eljárásokat tartalmazza; a tényleges kibontás még nem történt meg.
+
+A `0.LST` szerint mind a 19 `mlcc` végű azonosító 28 lábú. Ez összhangban áll azzal, hogy a `BUILDSMT.BAT` külön SMT könyvtárakat illeszt be, de önmagában nem bizonyítja, hogy az `MLCC` pontosan milyen fizikai tokformát vagy gyártói csomagolási elnevezést jelent. Emiatt az `MLCC` jelölés változatlanul nyers CUPL-jelölés marad.
