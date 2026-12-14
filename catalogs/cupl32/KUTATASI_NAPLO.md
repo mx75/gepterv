@@ -600,3 +600,16 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A PLC18V8Z külön szerepel, és a kézikönyv a PLUS16XX és PLQ20XX családokhoz explicit CUPL-szoftvertámogatást is közöl; ez nem vihető át automatikusan a PLC16V8/PLC20V8/PLC22V8Z családokra.
 - Forrás: [Philips Components–Signetics, Programmable Logic Devices Data Handbook, 1991](https://www.bitsavers.org/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf), különösen a termékjegyzék és a PAL-típusú eszközök fejezetei.
 - Eredmény: a 1991-es kézikönyv nem ad új közvetlen CUPL32 belsőtoken-megfeleltetést. Az `f16v8`, `f20v8` és `f22v8z` csoportok továbbra is nyitottak; a korábbi Signetics/Philips családjelöltek nem lépnek át bizonyított státuszba.
+
+## 24. CUPL mnemonic-prefix táblázat – családkód, nem gyártókód – 2026-12-14
+
+- A korábban már hivatkozott LDI CUPL Programmer's Reference Guide (Rev. 10/23/12) 2.1. táblázatát külön ellenőriztem. A táblázat a prefixeket eszközcsaládokhoz rendeli:
+  - `EP`: EPLD;
+  - `G`: GAL;
+  - `F`: FPLA, FPGA, FPLS vagy FPSG;
+  - `P`: PAL, általános PLD vagy PEEL;
+  - `PLD`: pseudo logical device;
+  - `RA`: bipolar PROM.
+- A kézikönyv példái szerint `P10L8` a PAL10L8, `F100` pedig a Signetics 82S100 eszköz mnemonicja. A prefix tehát nem gyártóazonosító; ugyanaz az F/P prefix több eltérő architektúra-családot fed le.
+- Forrás: [LDI CUPL Programmer's Reference Guide, Table 2.1](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf#page=81), Rev. 10/23/12.
+- Ez későbbi CUPL-dokumentáció, nem közvetlen CUPL32-megfeleltetés. A jelenlegi 21 nyitott azonosító esetében továbbra sem szabad pusztán az `f` vagy `p` prefixből gyártót következtetni. A VLSI/Harris/Signetics jelöltek státusza nem változik.
