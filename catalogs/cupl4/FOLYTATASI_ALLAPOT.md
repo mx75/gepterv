@@ -83,7 +83,7 @@
 - Fizikai PLD-jelöltek: 327.
 - Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
-- Külön típusnév-jelöltek: 488 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
+- Külön típusnév-jelöltek: 493 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 1 sor (`g16v8s`); a többi 326 fizikai PLD-jelölt JED-kimenetének egyedi igazolása nyitott.
 
 ## MCUPL menüegyeztetés
