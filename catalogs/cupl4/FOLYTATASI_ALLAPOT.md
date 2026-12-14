@@ -62,6 +62,14 @@
 - További 2 ATV2500/ATV2500 LCC névjelölt szerepel a `v2500` és `v2500lcc` azonosítókhoz; a kapcsolat nem explicit.
 - `f7024` / PA7024, valamint 5AC312, 5AC324 és EP512 nem szerepelnek a CUPL4 eszközkönyvtárban; kizárva.
 
+## Adatállományok aktuális számai
+
+- Fizikai PLD-jelöltek: 327.
+- Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal: 65; feloldatlan típusnév: 262.
+- Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 29.
+- Külön típusnév-jelöltek: 17.
+- Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
+
 ## Támogatási státusz – fontos korlátozás
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
