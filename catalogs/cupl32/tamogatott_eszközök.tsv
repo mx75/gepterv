@@ -169,21 +169,21 @@ p18p8	PAL18P8	nincs megadva (20 láb)
 p18u8	PAL18U8	nincs megadva (20 láb)
 p18v8	PAL18V8	nincs megadva (20 láb)
 p19l8r	PALR19	nincs megadva (24 láb)
-p19l8rlcc	PAL19L8R	LCC28
+p19l8rlcc	PALR19	LCC28
 p19l8t	PALT19	nincs megadva (24 láb)
-p19l8tlcc	PAL19L8T	LCC28
+p19l8tlcc	PALT19	LCC28
 p19r4r	PALR19	nincs megadva (24 láb)
-p19r4rlcc	PAL19R4R	LCC28
+p19r4rlcc	PALR19	LCC28
 p19r4t	PALT19	nincs megadva (24 láb)
-p19r4tlcc	PAL19R4T	LCC28
+p19r4tlcc	PALT19	LCC28
 p19r6r	PALR19	nincs megadva (24 láb)
-p19r6rlcc	PAL19R6R	LCC28
+p19r6rlcc	PALR19	LCC28
 p19r6t	PALT19	nincs megadva (24 láb)
-p19r6tlcc	PAL19R6T	LCC28
+p19r6tlcc	PALT19	LCC28
 p19r8r	PALR19	nincs megadva (24 láb)
-p19r8rlcc	PAL19R8R	LCC28
+p19r8rlcc	PALR19	LCC28
 p19r8t	PALT19	nincs megadva (24 láb)
-p19r8tlcc	PAL19R8T	LCC28
+p19r8tlcc	PALT19	LCC28
 p20c1	PAL20C1	nincs megadva (24 láb)
 p20c1lcc	PAL20C1	LCC28
 p20c1mlcc	PAL20C1	MLCC28
