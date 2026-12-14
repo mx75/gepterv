@@ -196,3 +196,5 @@
 - A `JEDPROBE.BAT` és `JEDPROBE.md` elkészült: 327 célazonosítóra készít elő JED-próbát, az eredeti CUPL4 példafájlok felhasználásával. A batch nem futott le, mert a jelenlegi elemző környezetben nincs DOS futtató; az eredményállományok és a log formátuma előre meghatározott.
 
 - Az eredeti példafájlok egyetlen `Allowable Target Device Types` megnevezést tartalmazó eseteiből öt új aliasjelöltet külön rögzítettem: `p22v10`→PAL22V10, `p19l8r`→PAL19L8R, `f507`→PSG507 (TI), `g20ra10`→PAL20RA10, `p19r6t`→PALT19R6. Ezek továbbra is jelöltek, nem kerültek a bizonyított típusnév-listába.
+
+- A teljes 106 fájlos `apps_extracted/CUPL4/` Git-fa kiterjesztéseit is ellenőriztem. Nincs benne `.JED`, `.HEX`, `.ABS`, `.DOC`, `.MX`, `.PLA` vagy `.XNF` kimeneti példa; az egyetlen `.LST` a `0DEV.LST`. A 35 `.PLD` és 33 `.SI` fájl forrás/példa, nem előre elkészített fordítási eredmény. Ezért a repó önmagában nem tartalmaz eszközönkénti JED-futtatási bizonyítékot.
