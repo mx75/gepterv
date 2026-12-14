@@ -177,3 +177,5 @@
 - A korábban nem külön dokumentált `CBLD.EXE` karakterláncai megerősítik a Device Library Management Program szerepet, és a `-l` (hosszú könyvtárlista), `-t` (könyvtárlista) kapcsolókat. A `0DEV.LST` a `CBLD 4.0a` kimenetével egyezik.
 - A `CUPLA.EXE` és `CUPLM.EXE` binárisokat is ellenőriztem; további általános compiler/library hibaszövegeket tartalmaznak, de új, egyértelműen értelmezhető eszközlistát vagy gyártói alias-táblát nem találtam bennük. A pontos modul-szerepük további futtatási vagy bináris elemzést igényel.
 - A jelenlegi elemző futtatókörnyezetben nincs DOSBox, DOSBox-X, DOSEMU, QEMU i386 vagy Wine; a 16 bites DOS-programok közvetlen futtatása itt nem lehetséges. Ezért eszközönkénti JED-futtatási tesztet nem állítok befejezettnek.
+
+- A példákban szereplő `Allowable Target Device Types` / `Target Devices` megjegyzéseket is külön rögzítettem a `pelda_celazonositok.tsv` utolsó oszlopában. Ezeket nem kezeltem automatikusan a `Device` fejléc belső azonosítójának aliasaként: egyes megjegyzések több alternatív célra utalnak, így a kapcsolat csak kompatibilitási/névjelölt bizonyíték.
