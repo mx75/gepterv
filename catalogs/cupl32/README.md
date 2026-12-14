@@ -116,7 +116,7 @@ A `CUPLC.EXE` közvetlen belsőazonosító–típusnév tábláját összekapcso
 - Az MCUPL-ben a `F16RP6` és a `RAL16RP6` rekord kétszer is előfordul. A külön jegyzékben a duplikált gyártó/típus sorokat egyszer tartottam meg, az első előfordulás forráseltolásával.
 - A 182 soros aliasjegyzék nem osztja szét a gyártói neveket a `lcc`/ `mlcc` csomagváltozatok között. A megfeleltetés a CUPL belső családazonosítójának szintjén érvényes; a konkrét tokváltozat és rendelési kód későbbi munkafázis.
 
-A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `CUPLC.EXE` közvetlen táblája alapján három típusmegnevezés javult benne: `p1020p8 → PAL10H20P8`, `p1020g8 → PAL10H20G8`, `p14r21 → PMS14R21`. A gyártói aliasok külön fájlban maradnak.
+A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `CUPLC.EXE` közvetlen táblája alapján három típusmegnevezés javult benne: `p1020p8 → PAL10H20P8`, `p1020g8 → PAL10H20G8`, `p14r21 → PMS14R21`. A gyártói aliasok külön fájlban maradnak. A `p1020p8lcc` és `p1020g8lcc` csomagváltozatok típusneveit ugyanezekhez az alapazonosítókhoz igazítottam (`PAL10H20P8`, illetve `PAL10H20G8`), hogy az LCC-sorok ne őrizzék meg a korábbi hibás alakokat.
 
 
 ### Külön kezelt családszintű jelöltek
