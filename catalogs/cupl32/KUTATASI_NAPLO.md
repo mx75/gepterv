@@ -713,3 +713,20 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A jelen kutatási kör exact-token keresései a nyitott F16V8/F20V8/F22V8Z családokra, a VLSI P-családra, az `f405` és `pa7024` tokenekre nem adtak új, verzióspecifikus CUPL 3.2/3.2a/3.2b belső Device-token ↔ fizikai gyártói típus megfeleltetést.
 - A keresésekben felbukkanó CUPL 4.0a/4.2/4.4+/WinCUPL 5.0 dokumentumokat nem használtam fel a CUPL32 bizonyítékainak bővítésére. A PA7024-hez szükséges külön fitter CUPL 4.4+ verziókorlátja változatlanul kizárja a CUPL 3.2 JED-támogatás bizonyítását.
 - A 21 nyitott azonosító változatlan; a negatív eredmény nem indokolja a fő eszközlista módosítását.
+
+
+
+## 31. Patent- és gyártó-specifikus exact-token ellenőrzés – 2026-12-14
+
+- A fennmaradó tokenekre külön CUPL 3.2a/3.2b JEDEC-fejléc keresés történt:
+  - `Device f405`
+  - `Device f16v8`, `Device f20v8`
+  - `Device p16rp4v`, `Device p16rp8v`
+  - `Device f22v8z`, `Device g20v8s`
+  - `Device p10p8v`, `Device p14p4v`
+- Ezekre a pontos token + CUPL 3.2 verziójelölés kombinációkra a keresés nem adott indexelt találatot. Ez negatív keresési eredmény, nem bizonyíték arra, hogy ilyen régi JED vagy terv soha nem létezett.
+- Külön gyártó-specifikus keresés történt a VLSI P-család és a Harris 16LC8L/16RC8L eszközök lehetséges CUPL-mnemonicjaira:
+  - `P10P8V`, `P16RP4V`, `P16RP8V`
+  - `P16P8H`
+- Nem került elő olyan gyártói dokumentum, amely a CUPL32 belső tokenek valamelyikét közvetlenül egy VLSI vagy Harris rendelhető típushoz kötné. A korábban ismert Data I/O device-file kódok továbbra sem használhatók ilyen kapcsolat bizonyítékaként, mert nem CUPL32-azonosítók és több gyártói eszköz is osztozik rajtuk.
+- A kutatási kör nem eredményezett új megfeleltetést. A 21 nyitott azonosító, a 310 soros fő eszközlista és a 26 soros külső jelöltjegyzék változatlan.
