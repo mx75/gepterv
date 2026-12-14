@@ -157,3 +157,10 @@
 - A MCUPL.EXE Device List 177 belső mnemonicja közül 117 olyan fizikai PLD-sorban töltötte ki a `tipusnev` mezőt, ahol korábban nem volt típusnév. A 60 már kitöltött sor eredeti CUPLC/README típusnevét megtartottam. A menü-mnemonic külön oszlopban is megmaradt, ezért az eredet visszakövethető.
 
 - A 327 eszközjelölt közül 185 sor `tipusnev` mezője most kitöltött (CUPLC/README/MCUPL mnemonic vagy korábban elkülönített névjelölt alapján), 142 soré üres. A 142 üresből 13 belső azonosítóhoz van legalább egy külön gyártói aliasjelölt, 129-hez jelenleg nincs ilyen jelölt.
+
+
+## 2026-12-14 – Device-library binárisok aliasvizsgálata
+
+- A hét eredeti `.DL` fájl és a végső `CUPL.DL` ASCII karakterláncait külön átvizsgáltam. A találatok belső CUPL-azonosítók (például `p16l8`, `f48n22`, `g20v8a`) és könyvtári jelölések; nem találtam bennük külön gyártói típusnév-alias táblát.
+- Ez negatív eredmény: a `.DL` fájlok a belső azonosítók és eszközdefiníciók forrásai, de a gyártói aliasok feloldásához a README, CUPLC.EXE és MCUPL.EXE maradnak a használható CUPL4-források.
+- A 142 típusnév nélküli PLD-sor közül 13-hoz van legalább egy MCUPL-alapú gyártói névjelölt; a többi 129-hez a jelenlegi belső és külső forrásokban nincs aliasjelölt.
