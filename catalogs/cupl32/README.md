@@ -221,7 +221,12 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 41 gyártói típusnév-sor, 29 különböző CUPL32 belső azonosító; ezek közül 25 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 28 jelöltsor, 25 belső azonosító (a `g20v8s` → Atmel `ATF20V8B` új, kizárólag további vizsgálati jelöltként felvéve). A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 24 belső azonosító (a `g20v8s` → Atmel `ATF20V8B` új, kizárólag további vizsgálati jelöltként felvéve). A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
+
+
+### CUPL 3.2b közvetlen F155 → 82S155 bizonyíték
+
+Lesley Bissland 1996-os, a Glasgow-i Egyetemen készült doktori értekezésének WAITGEN példája közvetlenül feloldja az `f155` → Signetics `82S155` kapcsolatot. A bemutatott CUPL-forrás `Device F155` sort tartalmaz, és az `Allowable Target Device Types` megjegyzés kifejezetten `PAL16R4, 82S155` célokat sorol fel. Az értekezés 2.2.4.3 fejezete ugyanennek a tervnek a JEDEC-kimenetét is közli: a fejléc `CUPL 3.2b`, `Device f155`, `Library DLIB-h-25-14`; a JED-adatok között `QP20` és `QF2108` szerepel. Ez közvetlen, tényleges CUPL 3.2b fordítási bizonyíték, nem puszta architektúrakód-egyezés. A `82S155` alias ezért átkerült a bizonyított fájlba; a külön `PLS155` megfeleltetés változatlanul megmarad. Forrás: [Bissland, *Hardware and Software Aspects of Parallel Computing*, PhD thesis, University of Glasgow, 1996, 2.2.4.1 és 2.2.4.3, 53. és 61. oldal](https://theses.gla.ac.uk/3953/1/1996BisslandPhD.pdf#page=76); [Signetics 1981 Bipolar Memories Data Manual, 82S15X/FPLS táblázat](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1981_Signetics_Bipolar_Memories_Data_Manual.pdf).
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
