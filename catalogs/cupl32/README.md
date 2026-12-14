@@ -171,11 +171,11 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46 nyitott azonosítóból ezzel **11-hez** került legalább egy dokumentált gyártói típusnév: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`. A korábbi GAL-kutatással együtt a mostani kutatási körben 15 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **35**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46 nyitott azonosítóból ezzel **13-hoz** került legalább egy dokumentált gyártói típusnév: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`. A korábbi GAL-kutatással együtt a mostani kutatási körben 17 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **35**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
-A korábban rögzített 46 nyitott azonosítóból 15 dokumentált megfeleltetés kivonása után fennmaradó, 31 elemes nyitott halmaz:
-`ep312`, `ep324`, `f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16v8s`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`, `p64r32pga`, `pa7024`.
+A korábban rögzített 46 nyitott azonosítóból 17 dokumentált megfeleltetés kivonása után fennmaradó, 29 elemes nyitott halmaz:
+`f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16v8s`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`, `p64r32pga`, `pa7024`.
 
 
 ## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
@@ -186,4 +186,9 @@ A korábban rögzített 46 nyitott azonosítóból 15 dokumentált megfelelteté
 - **`g16z8ma`, `g16z8ms`, `g16z8s`**: a GAL16Z8 gyártói adatlapja és a CUPL32 `G16Z8` menübejegyzése az alap `g16z8` eszközre elég bizonyítékot ad, de a három módváltozatra nem találtam pontos CUPL-es típusnevet.
 - **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
 
-Ezeket a találatokat nem számoltam a 15 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 31 elem.
+Ezeket a találatokat nem számoltam a 17 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 29 elem.
+
+
+### Altera EP312/EP324
+
+Az Altera 1995-ös **EP312 & EP324 Classic EPLDs** adatlapja a két eszköz pontos típusnevét és különálló architektúráját ismerteti, majd a támogatott külső logikai fordítók között kifejezetten felsorolja a CUPL-t. Mivel a CUPL32 `0.LST` belső azonosítói `ep312` és `ep324`, a típusnév-egyezés és a CUPL-kompatibilitás együtt elégséges a két külső megfeleltetés rögzítéséhez. A forrás nem állítja, hogy kifejezetten a 3.2-es kiadást tesztelték; a CUPL32 saját listájában való jelenlét igazolja, hogy ez a két cél a vizsgált 3.2-es környezetben is szerepel.
