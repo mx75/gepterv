@@ -83,7 +83,7 @@
 - Fizikai PLD-jelöltek: 327.
 - Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
-- Külön típusnév-jelöltek: 486 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
+- Külön típusnév-jelöltek: 487 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
 
 ## MCUPL menüegyeztetés
@@ -115,7 +115,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 - 35 `.PLD` példa; 31 fizikai PLD-jelölt azonosítója egyezik a `0DEV.LST`-vel.
 - 3 `ra...` PROM-cél kizárva; 1 példa nem tartalmaz `Device` fejlécet.
 - A példák nem JED-futtatási tesztek, csak a CUPL4 által deklarált célazonosítók bizonyítékai.
-- A `pelda_celazonositok.tsv` tartalmazza a teljes egyeztetést és az eredeti `Allowable Target Device Types` megjegyzéseket. Ezek nem automatikus alias-megfeleltetések.
+- A `pelda_celazonositok.tsv` tartalmazza a teljes egyeztetést, az eredeti `Allowable Target Device Types`, `Partno` és `Company` mezőket. A Partno nem lett automatikusan OPN-ként értelmezve. Ezek nem automatikus alias-megfeleltetések.
 
 ## Támogatási státusz – fontos korlátozás
 
