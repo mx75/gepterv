@@ -66,8 +66,8 @@
 
 - Fizikai PLD-jelöltek: 327.
 - Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal: 65; feloldatlan típusnév: 262.
-- Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 29.
-- Külön típusnév-jelöltek: 21 (17 korábbi + 4 külső útmutatóval jelölt név).
+- Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
+- Külön típusnév-jelöltek: 33 (a Cypress csoportos megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
 
 ## Végső könyvtár-egyeztetés
