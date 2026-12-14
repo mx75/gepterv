@@ -171,11 +171,11 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46-os kezdeti nyitott csoportból eddig **24 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 8 GAL-módváltozathoz és 1 F18V8Z-eszközhöz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`, `g16z8ma`, `g16z8ms`, `g16z8s`. A korábbi GAL-kutatással együtt a mostani kutatási körben 24, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **22**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból eddig **26 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 8 GAL-módváltozathoz és 3 F18V8Z-módváltozathoz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`, `f18v8zd`, `f18v8zs`, `g16z8ma`, `g16z8ms`, `g16z8s`. A korábbi GAL-kutatással együtt a mostani kutatási körben 26, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **20**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
-A korábban rögzített 46 nyitott azonosítóból 24 dokumentált megfeleltetés kivonása után fennmaradó, 22 elemes nyitott halmaz:
-`f16v8`, `f16v8d`, `f16v8s`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
+A korábban rögzített 46 nyitott azonosítóból 26 dokumentált megfeleltetés kivonása után fennmaradó, 20 elemes nyitott halmaz:
+`f16v8`, `f16v8d`, `f16v8s`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
 
 
 ## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
@@ -186,7 +186,7 @@ A korábban rögzített 46 nyitott azonosítóból 24 dokumentált megfelelteté
 - **`g16z8ma`, `g16z8ms`, `g16z8s`**: a fizikai SGS GAL16Z8 alias már igazolt a három 24 lábú CUPL32 módváltozathoz. A Lattice `ispGAL16Z8` változat továbbra is csak jelölt, mert a gyártói kézikönyv `G16V8MA/MS/S` módneveket ad, nem `G16Z8MA/MS/S` alakot.
 - **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
 
-Ezeket a találatokat nem számoltam a 21 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 22 elem.
+Ezeket a találatokat nem számoltam a 21 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 20 elem.
 
 
 ### Altera EP312/EP324
@@ -213,13 +213,13 @@ A Data I/O 1991-es Wall Chart CMOS PLD táblázata több olyan gyártói eszköz
 - VLSI: `P10P8`, `P14P4`, `P16P2`, `P16P8`, `P16RP4`, `P16RP6`, `P16RP8`.
 - Harris: `16LC8L` és `16RC8L`, mindkettőhöz `P16P8` device-file kóddal.
 
-Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 22-es nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
+Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 20-as nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
 
 
 ### Külső kutatási fájlok állapota
 
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 41 gyártói típusnév-sor, 28 különböző CUPL32 belső azonosító; ezek közül 24 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 22-es nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 43 gyártói típusnév-sor, 30 különböző CUPL32 belső azonosító; ezek közül 26 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 25 jelöltsor, 23 belső azonosító; egyik sem számít feloldottnak a 20-as nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -250,7 +250,7 @@ Az Atmel ATF20V8B adatlapján a CUPL-módnevek eltérnek: `G20V8MS` (Registered)
 
 ### Signetics F18V8Z / PLC18V8Z
 
-A 1991-es gyártói PLD Data Handbook a `PLC18V8Z` eszköz támogatott fejlesztőrendszerei között kifejezetten felsorolja a CUPL-t. A CUPL32 belső listájában szereplő `f18v8z` azonosító azonos 18V8Z architektúrát jelöl, ezért a `PLC18V8Z` alias bekerült a külső bizonyítékfájlba. A `f18v8zd` és `f18v8zs` változatokat nem vontam össze automatikusan az alapváltozattal; ezek csak jelöltek, mert a gyártói adatlap nem fejti meg a D/S végződést.
+A 1991-es gyártói PLD Data Handbook a `PLC18V8Z` eszköz támogatott fejlesztőrendszerei között kifejezetten felsorolja a CUPL-t. A CUPL32 belső listájában szereplő `f18v8z` azonosító azonos 18V8Z architektúrát jelöl, ezért a `PLC18V8Z` alias bekerült a külső bizonyítékfájlba. A `f18v8zd` és `f18v8zs` változatokat is ugyanahhoz a fizikai PLC18V8Z típushoz rendeltem: a gyártói adatlap egyetlen fizikai modellt dokumentál, a CUPL32 célok pedig azonos 20 lábú architektúrák. A D/S végződés pontos módjelentése ettől még nyitott marad.
 
 
 A `f22v8z`, `f22v8zd`, `f22v8zs` csoporthoz a későbbi Philips/Signetics eszközlistákban megtaláltam a `PLC22V8Z` terméket. A CUPL32-ben igazolt `f18v8z` → `PLC18V8Z` kapcsolat hasonló névmintát mutat, de a 22V8Z-re nem találtam közvetlen CUPL-támogatási táblát. Ezért a három F22V8Z kapcsolat csak jelölt, a 22-es nyitott darabszám változatlan.
