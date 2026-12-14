@@ -171,7 +171,7 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46-os kezdeti nyitott csoportból eddig **21 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 5 GAL-módváltozathoz és 1 F18V8Z-eszközhöz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`. A korábbi GAL-kutatással együtt a mostani kutatási körben 21 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **25**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból eddig **21 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 5 GAL-módváltozathoz és 1 F18V8Z-eszközhöz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`. A korábbi GAL-kutatással együtt a mostani kutatási körben 21, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **25**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
 A korábban rögzített 46 nyitott azonosítóból 21 dokumentált megfeleltetés kivonása után fennmaradó, 25 elemes nyitott halmaz:
@@ -213,13 +213,13 @@ A Data I/O 1991-es Wall Chart CMOS PLD táblázata több olyan gyártói eszköz
 - VLSI: `P10P8`, `P14P4`, `P16P2`, `P16P8`, `P16RP4`, `P16RP6`, `P16RP8`.
 - Harris: `16LC8L` és `16RC8L`, mindkettőhöz `P16P8` device-file kóddal.
 
-Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 26-os nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
+Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 25-ös nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
 
 
 ### Külső kutatási fájlok állapota
 
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 37 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 24 jelöltsor, 22 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 38 gyártói típusnév-sor, 25 különböző CUPL32 belső azonosító; ezek közül 21 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 24 jelöltsor, 22 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
