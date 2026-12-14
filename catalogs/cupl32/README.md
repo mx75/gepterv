@@ -305,3 +305,12 @@ Egy külön, Atmel WinCUPL 5.0-hoz készült CUPL Programmers Reference Guide az
 A két dokumentum együtt sem bizonyítja közvetlenül a CUPL 3.2 megfeleltetést: a szaklapcikk nem nevezi meg a GAL20V8 gyártóját vagy a fordító pontos verzióját, az Atmel útmutató pedig WinCUPL 5.0-ra vonatkozik. A jelöltet ezért nem emeltem át a bizonyított fájlba, és a nyitott 20-as azonosítóhalmaz változatlan.
 
 Források: [Praktyczny Elektronik 6/99 – OSCYLO4 projekt](https://www.zanotowane.pl/1013/9334/); [Atmel WinCUPL 5.0 CUPL Programmers Reference Guide](https://www.scribd.com/document/264879735/CUPL-Reference), Device Selection, 140. oldal.
+
+
+### Későbbi CUPL 4.0 példa – nem használható CUPL32-megfeleltetésként
+
+Az *Elektronika Praktyczna* 1994/4. számának „Dekoder 12-znakowej klawiatury” cikke GAL20V8 és Signetics–Philips PLC20V8 fizikai eszközöket említ, és a PLC20V8-at a GAL20V8 funkcionális megfelelőjeként írja le. A cikkben közölt szimulációs kimenet fejlécében azonban a fájlútvonal kifejezetten `C:\\CUPL40\\KB_DEC.SI` (a PDF 65. oldalán), ezért ez a példa CUPL 4.0-hoz kötődik, nem a vizsgált CUPL 3.2-höz.
+
+A cikk hasznos történeti adat a GAL20V8/PLC20V8 fizikai eszközök és a későbbi CUPL-verzió használata szempontjából, de nem bizonyítja, hogy a CUPL32 `f20v8`, `f20v8d` vagy `f20v8s` belső azonosító melyik gyártó termékére mutat. Nem emeltem át a CUPL32 bizonyított megfeleltetései közé, és a nyitott azonosítók száma nem változik.
+
+Forrás: [Elektronika Praktyczna 4/94 – Dekoder 12-znakowej klawiatury](https://ep.com.pl/files/7306.pdf), különösen a 65. oldal (a szimulációs kimenet CUPL40 útvonala), valamint a 64–65. oldal (GAL20V8/PLC20V8 leírása).
