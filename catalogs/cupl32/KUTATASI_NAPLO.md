@@ -1,0 +1,217 @@
+# CUPL 3.2 kutatási napló és nyomkövetés
+
+Utolsó összesítés: 2026-12-14  
+Repo: `mx75/gepterv`, ág: `main`  
+Hatókör: kizárólag az `apps/CUPL.zip` állományból származó Logical Devices CUPL 3.2 DOS fejlesztőkörnyezet. Ez a napló a kutatási előzményeket és a már elvégzett ellenőrzéseket rögzíti, hogy a következő munkamenetek ne ismételjék meg ugyanazokat a köröket.
+
+## 1. Rögzített szabályok
+
+- Nem keverhető ide CUPL4, ABEL/ABEL-PLD, PALASM, WinCUPL vagy más fejlesztőkörnyezet.
+- Csak olyan fizikai PLD/CPLD/programmable-logic eszköz vehető fel, amelyhez a vizsgált CUPL 3.2 ténylegesen képes JEDEC/JED kimenetet készíteni.
+- A belső CUPL-azonosító és a fizikai/gyártói típusnév közötti kapcsolatot bizonyítani kell. A névhasonlóság, azonos architektúra, programozói támogatás vagy más fordító támogatási listája önmagában nem elegendő.
+- A jelenlegi fázisban nem kutatunk pterm/fuse/fusemap/OLMC részleteket és rendelési kódokat.
+- A PROM/EPROM/memória és TTL célok nem részei a PLD-listának.
+- A már lezárt bináris- és archívumauditokat nem kell újra lefuttatni, kivéve, ha új ellentmondás merül fel.
+
+## 2. A helyi CUPL 3.2 forrásanyag feldolgozása – LEZÁRVA
+
+Forrás: `apps/CUPL.zip`, kibontott tartalom: `apps_extracted/CUPL/`. Az `apps/README.txt` a CUPL.zip-et CUPL 3.2-ként azonosítja.
+
+### 2.1 Fő eszközlista
+
+- A `0.LST` 326 sora 325 különböző belső azonosítót tartalmaz.
+- A `p1016et6` ismétlődése azonos adatú duplikátum.
+- A `virtual` nem fizikai cél.
+- 14 `ra...` azonosító PROM-csoport; ezek kizárva.
+- A fő fizikai PLD-lista így 310 egyedi belső azonosítót tartalmaz.
+- A GitHubon lévő `catalogs/cupl32/tamogatott_eszközök.tsv` 311 sort tartalmaz fejlécestül, azaz 310 adatsort. A korábbi ellenőrzés szerint a 0.LST fizikai PLD-azonosítóit hiány és többlet nélkül fedi le.
+
+### 2.2 ARC archívumok – teljesen kibontva és ellenőrizve
+
+Mind a hét archívum kibontása saját LZW+RLE dekóderrel megtörtént; a kibontott méret és CRC16 egyezett az archívum fejlécével.
+
+| Archívum | Módszer | Kibontott méret | CRC16 |
+|---|---:|---:|---:|
+| PLD20.ARC | 9 | 214161 | 3DAC |
+| PLD24.ARC | 9 | 527607 | 41F1 |
+| PLD28.ARC | 8 | 200447 | 48DF |
+| PLD28SMT.ARC | 8 | 440448 | DC53 |
+| PLD40.ARC | 8 | 215305 | 9A41 |
+| PLD44SMT.ARC | 8 | 112601 | 7952 |
+| PROMS.ARC | 8 | 27259 | E051 |
+
+Az archívumokban 326 tokenelőfordulás, 325 különböző azonosító található; ez egyezik a 0.LST adataival. PROM és virtual kizárásával 310 fizikai PLD-cél marad. Ezt az auditot ne ismételjük meg.
+
+### 2.3 JEDEC-kimenet
+
+A `CQRG.DOC` (CUPL Quick Reference Guide) igazolja, hogy a `.JED` JEDEC download file, fuse-adatokkal és opcionális tesztvektorokkal. A CUPL 3.2 JED-kimeneti képessége igazolt.
+
+### 2.4 CUPLC.EXE belső kereszttábla
+
+- A `CUPLC.EXE` állományban 46 belső ID → kanonikus típusnév pár található, 45 különböző ID-vel; a `p32vx10` duplikált.
+- Mind a 45 ID szerepel a 0.LST-ben és a fő TSV-ben.
+- Ez közvetlen CUPL32-belső bizonyíték.
+- Korábban javított fő TSV-nevek:
+  - `p1020p8` → `PAL10H20P8`
+  - `p1020g8` → `PAL10H20G8`
+  - `p14r21` → `PMS14R21`
+  - LCC-változataik ugyanígy javítva.
+- A `p20s10` CUPLC alakja `PAL20s10`; a TSV-ben a nagybetűs `PAL20S10` csak írásmód-eltérés.
+- `p1020eg8` és `p1020ev8` továbbra is nyitott névalak-kérdés; ne javítsuk bizonyíték nélkül.
+- A többi CUPL futtathatóban nem találtunk hasonló szomszédos ID–név táblát. A CUPL.DL és CUPL.EXE nem szolgáltatott további nyomtatható gyártói alias-crosswalkot.
+
+### 2.5 MCUPL.EXE gyártói/típus karakterláncai
+
+- 375 gyártó/típus rekord, 327 különböző modellkarakterlánc található benne; a készlet PROM/EPROM/memória és nem-PLD sorokat is tartalmaz, ezért nem tekinthető 375 PLD-aliasnak.
+- A struktúra gyártónév-mezőt és NUL-lal lezárt gyártói típusszöveget tartalmaz.
+- A MCUPL tábla önmagában nem tartalmaz CUPL belső ID-t. A CUPLC 45 ID-s kereszttáblája horgonyként használható, de csak egyértelmű név/család egyezésnél.
+- A 46 korábban nyitott ID célzott MCUPL-auditja lezárult; nem adott további egyértelmű kapcsolatot. A teljes MCUPL-auditot ne ismételjük meg.
+
+## 3. GitHub-nyilvántartások
+
+A következő fájlok a `catalogs/cupl32/` alatt tartalmazzák az eredményeket:
+
+- `tamogatott_eszközök.tsv`: 310 fizikai PLD belső azonosító és minimális típus-/tokinformáció.
+- `gyartoi_tipusnevek.tsv`: megerősített, CUPLC-belső crosswalkhoz kötött gyártói típusnevek.
+- `gyartoi_tipusnevek_jeloltek.tsv`: MCUPL-alapú, még nem bizonyított jelöltek.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: külső dokumentumokkal megerősített kapcsolatok.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: külső forrásokkal alátámasztott, de nem bizonyított jelöltek.
+- `README.md`: módszertan, források, bizonyítási korlátok és állapot.
+
+A legutóbbi összesített ellenőrzéskor:
+- külső bizonyíték TSV: 42 adatsor / 29 különböző belső ID;
+- külső jelölt TSV: 27 adatsor / 24 különböző belső ID;
+- a bizonyított és jelölt fájl ID-halmazai átfedhetnek, mert egy belső ID több gyártói típussal/alternatívával is összefügghet;
+- a README szerinti kezdeti 46-os nyitott csoportból 25 feloldott, 21 nyitott.
+
+## 4. Külső kutatás – már ellenőrzött témák és lezárt következtetések
+
+Az alábbiakban az eddig átnézett forráscsoportokat és a levont következtetéseket rögzítjük. A felsorolt források újrakeresése csak új, konkrét kérdés vagy ellentmondás esetén indokolt.
+
+### 4.1 Signetics/Philips F-család: PLC16V8, PLC20V8, PLC22V8Z
+
+- A Signetics 1989 PLD Data Manual a PLC16V8/PLC20V8 eszközöket és architektúrájukat dokumentálja, de a releváns részek AMAZE/SimPal fejlesztőeszközöket említenek, nem CUPL32-t.
+- A Signetics AMAZE 1.7 DOS kézikönyve PAL-architektúrákat sorol fel, de nem CUPL.
+- A Signetics 1990 PLD Data Handbook CUPL 1.01+ támogatást jelez bizonyos PLUS16XX/PLUS20XX családokhoz; ez nem azonos a külön PLC16V8/PLC20V8 családdal.
+- A Philips PLUS16XX adatlap CUPL-támogatása szintén más termékcsaládra vonatkozik.
+- A PLC22V8Z programozói listákban előfordulása nem compiler-támogatási bizonyíték.
+- Következtetés: a `f16v8*`, `f20v8*`, `f22v8z*` belső ID-k és a PLC-családok kapcsolata nem bizonyított CUPL 3.2-re.
+
+### 4.2 F405 / PLUS405
+
+- A Philips PLUS405-55 és PLUS405-37/-45 adatlapok igazolják a fizikai termékeket, a 16×64×8 architektúrát és a CUPL-támogatást.
+- A CUPL 3.2 `f405` belső azonosító és a PLUS405/PLS405 termék közötti közvetlen crosswalk azonban nem került elő.
+- A CUPL 3.2-es `f405` sor architektúra-/lábszámadatai illeszkednek, de ez önmagában nem elég.
+- Következtetés: `f405` erős jelölt marad, nem bizonyított.
+
+### 4.3 GAL20V8 és `g20v8s`
+
+- A Lattice GAL Data Book 1991 fejlesztőeszköz-táblázata már korábban ellenőrzésre került. A Logical Devices CUPL-t a GAL-eszközcsalád támogatói között sorolja fel. Ez a forrás már ismert; ne mutassuk be új felfedezésként.
+- A gyártó dokumentált CUPL-módnevei: `G20V8MS` (registered), `G20V8MA` (complex), `G20V8AS` (simple), `G20V8` (auto). A `G20V8S` nem szerepel a felsorolásban.
+- Egy 1999-es GAL20V8 projekt CUPL-forrásában szerepel `Device g20v8s`, de a fordítóverzió nem CUPL 3.2-ként azonosított.
+- Az Atmel WinCUPL 5.0 kézikönyv ATF20V8B-hez kapcsolódó mnemonicokat mutat; ez másik fordítóverzió.
+- Következtetés: `g20v8s` továbbra is nyitott/jelölt. A Lattice 1991-es táblázatát és a 1999-es példát ne keressük újra változatlan kérdéssel.
+
+### 4.4 GAL16Z8
+
+- SGS-Thomson 1988 GAL Programmable Logic Manual: GAL16Z8, 24 láb, CUPL V2.15 fejlesztőeszköz-támogatás.
+- A CUPL32 0.LST három 24 lábú módazonosítót tartalmaz: `g16z8ma`, `g16z8ms`, `g16z8s`.
+- A SGS gyártói dokumentum alapján a GAL16Z8 fizikai eszközcsalád megfeleltetése bizonyított.
+- Lattice `ispGAL16Z8` alternatíva nem bizonyított, mert a Lattice dokumentált CUPL-mnemonicjai G16V8... alakúak, nem G16Z8...
+- Következtetés: az SGS GAL16Z8 kapcsolat bizonyított; az ispGAL alternatíva csak jelölt.
+
+### 4.5 VLSI P-család és Harris azonos device-file kódok
+
+- A Data I/O 1991 Wall Chart oszlopai: ABEL-FPGA, ABEL, ABEL-PLD, PLDlink, PLDtest Plus. CUPL oszlop nincs; a `3.2` adat az ABEL-PLD-hez tartozik.
+- A táblázat ugyanazokat a generikus device-file kódokat rendeli VLSI P-eszközökhöz és Harris 16LC8L/16RC8L/16RC4L/16RC6L/16RC8 eszközökhöz.
+- Ez nem CUPL-bizonyíték és nem egyértelmű fizikai crosswalk.
+- Egy 1987-es Dataquest táblázat VLSI Technology-hez nem CUPL-t, hanem más fejlesztőeszközöket sorol fel; ez korabeli negatív támpont, de nem bizonyítja a későbbi CUPL 3.2 hiányát.
+- Következtetés: a VLSI P-család ID-k továbbra is nyitottak. Ne használjunk ABEL vagy programozói device-file listát CUPL32 crosswalkként.
+
+### 4.6 PA7024 / ICT PEEL
+
+- Az ICT PEEL dokumentáció a PA7024-höz külön CUPL-to-PEEL Advanced Fittert ír le, amely CUPL 4.4 vagy újabb verziót követel.
+- A fitter a CUPL által előállított PLA-fájlból készít JEDEC-et; ez nem bizonyítja, hogy a CUPL 3.2 közvetlenül JED-et tudna készíteni a PA7024-hez.
+- A PA7024 string-egyezés a CUPL belső `pa7024` tokennel önmagában elégtelen.
+- Következtetés: `pa7024` nyitott marad; ICT/Gould AMI PA7024 nevek csak jelöltek.
+
+### 4.7 EP312 / EP324
+
+- Altera gyártói dokumentáció alapján korábban feloldott tételek. Ne nyissuk újra új bizonyíték nélkül.
+
+### 4.8 F155 – újra ne kutassuk
+
+- Lesley Bissland 1996-os Glasgow-i doktori értekezésének példája CUPL 3.2b JEDEC-fejlécet tartalmaz `Device f155` bejegyzéssel.
+- A forrás megjegyzése: allowable target device types `PAL16R4, 82S155`.
+- A Signetics 1981 Integrated Fuse Logic kézikönyve dokumentálja a 82S154–159 FPLS családot.
+- Következtetés: `f155` → Signetics `82S155` bizonyított. A külső bizonyíték TSV-ben két gyártói típus sora maradt (PLS155 és 82S155).
+- Ez lezárt tétel; ne ismételjük meg.
+
+### 4.9 PAL22V10 – újra ne kutassuk
+
+- 1994-es US5530483A szabadalmi példa CUPL 3.2a JEDEC-fejlécet tartalmaz `Device p22v10` bejegyzéssel.
+- Ez a már ismert PAL22V10 kapcsolatot erősíti, nem új nyitott tételt old fel.
+
+### 4.10 Egyéb kizárt vagy nem használható források
+
+- CUPL Reference Guide Rev 10/23/12, WinCUPL 5.0/4.8a dokumentumok és példák: nem CUPL 3.2.
+- 1994-es CUPL 4.2 Starter Kit és 1994-es CUPL 4.0 források: nem CUPL 3.2.
+- PALexpert, PLDmaster és más különálló termékcsomagok általános támogatási listái: nem helyettesítik a vizsgált `apps/CUPL.zip` tényleges adatbázisát. A PALexpert-vonalat ne nyissuk meg újra, hacsak nincs konkrét, CUPL 3.2-re vonatkozó forrás.
+- HILO/Xeltek és egyéb programozói listák: programozói támogatás, nem compiler/JED-támogatás.
+- Xilinx ABEL Guide, ABEL-PLD, WinPLACE: scope-on kívüli.
+- A 1993/11 Elektronika Praktyczna és 1996 Jameco termékcsomag-összehasonlításai a Starter Kit/PALexpert különbségét mutatják, nem oldanak fel CUPL 3.2 belső ID-t. Ne kezeljük őket a következő kutatási irányként.
+
+## 5. A korábbi 46-os nyitott csoport állapota
+
+Kezdeti 46 azonosító; a jelenlegi 21 nyitott tétel a következő:
+
+```text
+f16v8
+f16v8d
+f16v8s
+f20v8
+f20v8d
+f20v8s
+f22v8z
+f22v8zd
+f22v8zs
+f405
+g20v8s
+p10p8v
+p12p6v
+p14p4v
+p16p2v
+p16p8h
+p16p8v
+p16rp4v
+p16rp6v
+p16rp8v
+pa7024
+```
+
+A korábbi 46-os listából már bizonyítottan feloldott 25 ID-t a README és a külső bizonyíték TSV tartalmazza. A 21-es nyitott halmazt nem szabad önkényesen csökkenteni.
+
+## 6. Legutóbbi ellenőrzési állapot
+
+Dátum: 2026-12-14.
+
+- Új keresési körök ellenőrizték a Lattice GAL20V8 módneveket, a Signetics/Philips F-család CUPL-támogatási állításait, a PLUS405 adatlapokat, a VLSI P-családhoz idézett Data I/O táblázatot, az ICT PA7024 fitter-verziókövetelményét és a korabeli JEDEC-példákat.
+- Ezek közül több korábban már ismert forrás ismét előkerült; ismételt találat nem új bizonyíték.
+- Új, közvetlen CUPL 3.2 belsőazonosító-megfeleltetés nem született.
+- A legutóbbi állapot 25 feloldott / 21 nyitott.
+- E napló létrehozása előtt az utolsó kutatási körök nem módosították a katalógus TSV-ket.
+
+## 7. Kötelező munkamenet a folytatáshoz
+
+1. Minden új keresés előtt ellenőrizd ezt a naplót és a `README.md` megfelelő szakaszát.
+2. A már felsorolt forrásokat és negatív eredményeket ne keresd újra változatlan kérdéssel.
+3. Csak konkrétan új forrást, új adatot vagy új közvetlen crosswalkot tekints előrelépésnek.
+4. Minden jelöltnél külön rögzítsd: a forrás mely CUPL-verziót nevezi meg, szerepel-e a belső Device token, és igazolja-e a JED-kimeneti útvonalat.
+5. Ha csak a fizikai eszköz létezése vagy más fejlesztőeszköz támogatása igazolt, a CUPL32-megfeleltetés maradjon nyitott.
+6. Ha új bizonyíték születik, frissítsd a megfelelő TSV-t és a README-t, majd ellenőrizd a sorszámokat/egyedi ID-ket és a nyitott listát.
+7. Ha nincs új bizonyíték, ne készíts üres tartalmi commitot. A naplóban csak akkor legyen új bejegyzés, ha ténylegesen új kutatási művelet vagy eredmény történt.
+8. A következő kutatás kizárólag a 21 nyitott CUPL 3.2 ID-re irányuljon. Ne válts PALexpertre, CUPL4-re, ABEL-re vagy más termékre.
+
+## 8. Megjegyzés a bizonyosságról
+
+A napló az eddigi munkamenetekben rögzített eredményeket összesíti. A korábbi webes keresések teljes lekérdezéslistája és minden elutasított találat nem áll rendelkezésre teljes, géppel visszajátszható formában; ezért ez nem állítja, hogy minden egyes keresőkifejezés szó szerint archiválva van. A forráscsoportok, vizsgálati eredmények, kizárási okok és a jelenlegi nyitott halmaz viszont rögzítve vannak.
