@@ -730,3 +730,25 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
   - `P16P8H`
 - Nem került elő olyan gyártói dokumentum, amely a CUPL32 belső tokenek valamelyikét közvetlenül egy VLSI vagy Harris rendelhető típushoz kötné. A korábban ismert Data I/O device-file kódok továbbra sem használhatók ilyen kapcsolat bizonyítékaként, mert nem CUPL32-azonosítók és több gyártói eszköz is osztozik rajtuk.
 - A kutatási kör nem eredményezett új megfeleltetést. A 21 nyitott azonosító, a 310 soros fő eszközlista és a 26 soros külső jelöltjegyzék változatlan.
+
+
+
+## 32. Második exact-token keresési kör – VLSI/Harris és FxxV8 család – 2026-12-14
+
+### Vizsgált belső tokenek
+- F-család: `f16v8`, `f16v8d`, `f16v8s`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`.
+- VLSI/Harris P-család: `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
+- Külön exact-token kombinációk: `"Device f405" CUPL JEDEC`, `"Device f16v8" CUPL JEDEC`, `"Device f20v8" CUPL JEDEC`, `"Device f22v8z" CUPL`, `"Device p16rp4v" CUPL`, `"Device p16rp6v" CUPL`, `"Device p16rp8v" CUPL`, `"Device p10p8v" CUPL`, `"Device p14p4v" CUPL`, `"Device p16p8h" CUPL`.
+- A keresések nem adtak olyan indexelt, verzióhoz köthető CUPL 3.2/3.2a/3.2b forrást, amely a fenti belső Device-tokenek bármelyikét közvetlenül gyártói fizikai típusnévhez kapcsolná.
+- A nyers eszköznév-keresések sem adtak új gyártói crosswalkot. A P-családra vonatkozó korábbi Data I/O device-file egyezések nem változtak: több gyártói típus használhat azonos device-file kódot, és a táblázat nem CUPL32-eszközlista.
+
+### Verzióhatár és kizárások
+- A keresési találatok között szereplő CUPL 4.XX/4.8a kézikönyvi példákat nem vettem át CUPL32-bizonyítékként.
+- Az ICT CUPL-to-PEEL kézikönyv a PA7024/PA7128/PA7140 PEEL Array támogatásához CUPL 4.4 vagy újabb verziót ír elő; a fitter a CUPL compiler által előállított Berkeley Espresso PLA fájlból készít JEDEC-fájlt. Ez a különálló fitteres munkafolyamat nem igazolja a repo CUPL 3.2 `pa7024` belső azonosítójának JED-képességét.
+- A 2026-os, böngészőben futó PLD/CUPL demonstrációban megjelenő `g20v8s` támogatási leírás modern eszközből származik; nem használtam fel régi CUPL32-es megfeleltetésként.
+- A 2012-es PALASM-eszközlista a PAL16RP4/6/8 fizikai típusneveket sorolja fel, de nem kapcsolja őket a CUPL32 `p16rp4v`/ `p16rp6v`/ `p16rp8v` tokenekhez, ezért nem bizonyíték.
+
+### Eredmény
+- Új bizonyított megfeleltetés: nincs.
+- Új jelölt: nincs.
+- A 21 nyitott azonosító és a 310 soros alapjegyzék változatlan.
