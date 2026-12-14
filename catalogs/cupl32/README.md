@@ -332,3 +332,12 @@ A Lattice 1991-es GAL Data Book két, egymástól elkülönítendő adatot tarta
 Ez igazolja a Lattice GAL20V8A/B család korabeli CUPL-támogatását, de nem igazolja a CUPL32 `g20v8s` token és a Lattice simple mód közötti azonosságot: a gyártói táblázatban a simple mód `G20V8AS`, nem `G20V8S`. A 1999-es GAL20V8 + `Device g20v8s` példa sem nevezi meg a gyártót vagy a CUPL fordító pontos verzióját. Ezért a Lattice GAL20V8 továbbra is csak vizsgálati irány a `g20v8s` számára, nem bizonyított belsőazonosító-megfeleltetés.
 
 Forrás: [Lattice GAL Data Book 1991](https://www.scribd.com/document/410716525/GAL-Databook-1991-pdf), GAL20V8A/B „Compiler Support for OLMC” táblázat, 2-27. oldal; „Logic Compiler Support”, 7-1. oldal.
+
+
+### Philips 1993 PLUS16XX adatlap – explicit CUPL-támogatás, de nem PLC16V8-kereszttábla
+
+A Philips Semiconductors 1993. szeptember 10-i PLUS16R8D termékadatlapja kifejezetten kijelenti, hogy a **PLUS16XX architektúrát** a Philips SNAP, az ABEL és a CUPL is támogatja. A dokumentált PLUS16XX család tagjai között PLUS16L8/PLUS16R8/PLUS16R6/PLUS16R4 szerepelnek.
+
+Ez erősebb, elsődleges gyártói megerősítés a PLUS16XX CUPL-támogatására, de nem a különálló **PLC16V8** termékre vonatkozik. Nem nevezi meg a CUPL32 `f16v8` belső tokent sem. A PLUS16XX és PLC16V8 közötti családnév-/architektúra-hasonlóságból ezért nem készíthető belsőazonosító-megfeleltetés; az `f16v8`, `f16v8d` és `f16v8s` nyitott marad.
+
+Forrás: [Philips Semiconductors PLUS16R8D/-7 termékadatlap, 1993. szeptember 10.](https://dtsheet.com/doc/203662/philips-plus16r8dn), 43. oldal, „Programming/Software Support”.
