@@ -137,3 +137,5 @@
 - A gyártói nevek és a belső mnemonic-lista családprefixeinek/architektúra-kódjainak összevetésével 473 lehetséges gyártói név–belső azonosító kapcsolatot találtam 178 külön belső azonosítóhoz. Ezeket külön jelöltként rögzítettem; a MCUPL.EXE-ben a két lista külön szövegtáblában van, ezért nem emeltem át őket a megerősített táblába.
 - 58 nyers bejegyzéshez nem találtam 0DEV.LST-beli PLD-azonosítót. A nem mappelt sorok között PROM/EPROM/memória-nevek, valamint a CUPL4 device library-ből hiányzó eszközök (például EP310, EP512, 82S101, 87X840, TC9801P, PALCE16V8, PALCE20V8, PLX464) vannak. Ezeket nem vittem be a PLD aliasjelöltek közé.
 - A nyers lista és a jelölt párosítás külön fájlban marad; egyik sem bizonyítja önmagában a JEDEC-kimenetet.
+
+- A nyers `MCUPL.EXE` Device Selection Guide sorok és a 177 belső menü-mnemonic indexpozíciója külön is rögzítve lett: `mcupl_gyartoi_lista.tsv` és `mcupl_belso_menulista.tsv`. A nyers gyártói jegyzék tartalmazza a karakterlánc-indexet is, így az egyes jelöltek visszakereshetők a binárisban.
