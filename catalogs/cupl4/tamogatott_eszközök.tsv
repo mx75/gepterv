@@ -212,117 +212,117 @@ p32r16	PAL32R16	40 pin	apps_extracted/CUPL4/CUPLC.EXE; apps_extracted/CUPL4/0DEV
 p64r32	PAL64R32	84 pin	apps_extracted/CUPL4/CUPLC.EXE; apps_extracted/CUPL4/0DEV.LST	közvetlen CUPL4-programbeli belső azonosító–típusnév pár
 v2500		40 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
 pld9000		100 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-ep600lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f167lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f168lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f173lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f179lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f473lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f506lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f507lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g16z8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g16z8malcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g16z8mslcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g16z8slcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8malcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8mslcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8slcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g20v8aslcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g22v10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-g6001lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1016ld4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1016ld8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1016rd4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1016rd8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1020eg8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1020ev8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1020g8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p1020p8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p12l10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p12p10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p14l8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p14p8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p16l6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p16p4clcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p16p6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p16p8clcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p18l4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p18p4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19l8rlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19l8tlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r4rlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r4tlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r6rlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r6tlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r8rlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p19r8tlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20c1lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20g10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l2lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20p2lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20p8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20ra10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp10alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp4alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp6alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rp8alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rsp4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rsp6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rsp8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20s10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20sp8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20xrp10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20xrp4lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20xrp6lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20xrp8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22cv10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22p10alcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22rx8lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22v10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22vp10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p22xp10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p29m16lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p29ma16lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p32vx10lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p14l8mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p16l6mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p18l4mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l2mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20c1mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x8mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20x4mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20l8mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r8mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r6mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20r4mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20ra10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20s10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs4mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p20rs8mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p12l10mlcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-pc224lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-v750lcc		28 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-ep900lcc		44 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p32r16lcc		44 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-p64r32pga		88 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-v2500lcc		44 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
-f502lcc		68 pin	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+ep600lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f167lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f168lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f173lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f179lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f473lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f506lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f507lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g16z8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g16z8malcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g16z8mslcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g16z8slcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8malcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8mslcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8slcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g20v8aslcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g22v10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+g6001lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1016ld4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1016ld8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1016rd4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1016rd8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1020eg8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1020ev8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1020g8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p1020p8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p12l10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p12p10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p14l8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p14p8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p16l6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p16p4clcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p16p6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p16p8clcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p18l4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p18p4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19l8rlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19l8tlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r4rlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r4tlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r6rlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r6tlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r8rlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p19r8tlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20c1lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20g10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l2lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20p2lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20p8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20ra10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp10alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp4alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp6alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rp8alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rsp4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rsp6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rsp8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20s10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20sp8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20xrp10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20xrp4lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20xrp6lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20xrp8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22cv10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22p10alcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22rx8lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22v10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22vp10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p22xp10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p29m16lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p29ma16lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p32vx10lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p14l8mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p16l6mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p18l4mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l2mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20c1mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x8mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20x4mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20l8mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r8mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r6mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20r4mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20ra10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20s10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs4mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p20rs8mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p12l10mlcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+pc224lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+v750lcc		28 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+ep900lcc		44 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p32r16lcc		44 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+p64r32pga		88 pin; belső azonosító PGA végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+v2500lcc		44 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
+f502lcc		68 pin; belső azonosító LCC végződéssel	apps_extracted/CUPL4/0DEV.LST; CUPL.DL; CUPLC.EXE; CQRG.TXT	CUPL4 fizikai PLD device-library cél; típusnév még nincs feloldva
