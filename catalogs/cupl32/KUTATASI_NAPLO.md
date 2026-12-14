@@ -215,3 +215,28 @@ Dátum: 2026-12-14.
 ## 8. Megjegyzés a bizonyosságról
 
 A napló az eddigi munkamenetekben rögzített eredményeket összesíti. A korábbi webes keresések teljes lekérdezéslistája és minden elutasított találat nem áll rendelkezésre teljes, géppel visszajátszható formában; ezért ez nem állítja, hogy minden egyes keresőkifejezés szó szerint archiválva van. A forráscsoportok, vizsgálati eredmények, kizárási okok és a jelenlegi nyitott halmaz viszont rögzítve vannak.
+
+
+## 9. Kiegészítő keresési kör – 2026-12-14 (a napló létrehozása után)
+
+### Keresések
+Célzott webes keresések történtek a nyitott F- és VLSI-azonosítókra:
+- `"CUPL 3.2" "f16v8" OR "f20v8" OR "f22v8z"`
+- `"Device p10p8v" OR "Device p12p6v" OR "Device p14p4v" CUPL`
+- `"Device p16p2v" OR "Device p16p8v" OR "Device p16rp4v" CUPL`
+- `"Device f405" CUPL OR "Device g20v8s" CUPL`
+- `"CUPL 3.2" VLSI PAL device JEDEC`
+- Külön exact-token keresések: `f16v8d`, `f22v8zd`, `p16rp8v`, `p10p8v`, `p16p8h` CUPL-környezetben.
+
+### Találatok és értékelés
+- A célzott exact-token keresések nem adtak használható új találatot a fenti nyitott azonosítókhoz.
+- Előkerült a CUPL Programmer's Reference Guide Rev. 10/23/12 „Sample PLD Files” része. Ez WinCUPL 5.0/2012-es referenciaanyag, ezért nem bizonyíték a DOS-os CUPL 3.2-re; a benne felsorolt PAL16RP4/GAL16V8 és más minták nem használhatók régi belső ID-k feloldására.
+- Előkerült a Microchip/Atmel WinCUPL User's Manual, amely külön megnevezi a JED, ABS, LST, DOC és PLA kimeneteket. Ez Windows/WinCUPL dokumentáció, nem új CUPL 3.2-es bizonyíték; a JED-kimeneti képességet már a helyi CUPL32 CQRG.DOC igazolja, ezért nem ad új eredményt.
+- Az 1990-es Xilinx Xcell Journal egyik cikke azt írja, hogy CUPL 3.2 vagy újabb PALASM2-formátumú fájlt tud előállítani Xilinx PDS2XNF bemenetként. Ez verzióhoz kötött CUPL 3.2 említés, de nem nevez meg egyetlen nyitott Device tokent vagy a hozzá tartozó fizikai eszközt; ezért nem old fel nyitott tételt.
+- A PLUS16R8 Philips adatlap CUPL-támogatása ismét másik PLUS16XX termékcsaládra vonatkozik; már ismert korlátozás, új belső crosswalk nincs.
+
+### Állapot
+- Új bizonyított belső ID-megfeleltetés: nincs.
+- Nyitott tételek: változatlanul 21.
+- Katalógus TSV-k: nem módosultak.
+- Ez a kiegészítés kizárólag a keresési nyomvonalat rögzíti; nem változtatja meg a bizonyítottsági állapotot.
