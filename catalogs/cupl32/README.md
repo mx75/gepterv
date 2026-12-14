@@ -135,7 +135,7 @@ A kézi jelöltek között különösen óvatosan kezelendő a `p1020eg8` és `p
 
 ## A még le nem fedett belső azonosítók célzott ellenőrzése
 
-A 46 korábban megfeleltetés nélkül maradt alapazonosítót ismét összevetettem a CUPL 3.2 `MCUPL.EXE` binárisával. A vizsgálat elkülönítette a Device Selection Guide menüjében szereplő belső/családneveket a külön gyártó–típus rekordoktól: a menüben látható név önmagában nem gyártói alias.
+A külső kutatás megkezdésekor fennmaradt 46 alapazonosítót korábban már összevetettem a CUPL 3.2 `MCUPL.EXE` binárisával. A vizsgálat elkülönítette a Device Selection Guide menüjében szereplő belső/családneveket a külön gyártó–típus rekordoktól: a menüben látható név önmagában nem gyártói alias.
 
 Három új kapcsolat került a külön jelöltjegyzékbe:
 
@@ -143,9 +143,9 @@ Három új kapcsolat került a külön jelöltjegyzékbe:
 - `pc508` – a menü belső neve `PC508`; a gyártói rekordtáblában Intel `85C508` szerepel (eltolás: `0x1193a`). Ugyanilyen okból jelölt.
 - `plx448` – a menüben `PLX448`, a gyártói rekordban PLX `PLX448` szerepel (eltolás: `0x11958`). A név egyezik, de a CUPLC közvetlen token–típusnév táblája nem tartalmazza ezt az azonosítót, ezért ez is a jelöltfájlban marad.
 
-A fennmaradó 46 azonosítóhoz a vizsgált MCUPL-forrás nem adott olyan egyértelmű gyártói rekordot, amelyet a korábbi szabályok szerint hozzá lehetett volna rendelni. Különösen az `EP312/EP324`, az `F...` családváltozatok, a `GAL...MA/MS/S` változatok és a PAL `...V/H` változatok menübejegyzései nem tekinthetők önmagukban gyártói típusnév-bizonyítéknak. Ezeket nem kötöttem automatikusan más családok aliasaihoz.
+A 46-os kezdeti nyitott csoporthoz a vizsgált MCUPL-forrás önmagában nem adott olyan egyértelmű gyártói rekordot, amelyet a korábbi szabályok szerint hozzá lehetett volna rendelni; ezért indult el a külön külső dokumentumkutatás. Különösen az `EP312/EP324`, az `F...` családváltozatok, a `GAL...MA/MS/S` változatok és a PAL `...V/H` változatok menübejegyzései nem tekinthetők önmagukban gyártói típusnév-bizonyítéknak. Ezeket nem kötöttem automatikusan más családok aliasaihoz.
 
-A három új sor jelöltként szerepel, nem került át az ellenőrzött aliasjegyzékbe. A 206 alapazonosítóból így továbbra is 45-öt fed le a közvetlen CUPLC-horgonyú ellenőrzött jegyzék, 115 szerepel a jelöltjegyzékben, és 46 marad gyártói megfeleltetés nélkül. A 104 LCC/MLCC csomagváltozat kezelése változatlan.
+A három új sor az akkori MCUPL-alapú jelöltjegyzékbe került. Ez a korábbi, külső dokumentumkutatás előtti állapotot rögzíti; a későbbi, külön forrású megfeleltetéseket a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` tartalmazza. A 104 LCC/MLCC csomagváltozat kezelése változatlan.
 
 
 ## Külső elsődleges dokumentumokkal igazolt GAL-megfeleltetések
@@ -171,7 +171,7 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46 nyitott azonosítóból ezzel **13-hoz** került legalább egy dokumentált gyártói típusnév: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`. A korábbi GAL-kutatással együtt a mostani kutatási körben 17 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **35**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból a Signetics-források **11 F-családtaghoz**, az Altera-adatlap pedig további **2 EP-típushoz** adott dokumentált gyártói típusnevet: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`. A korábbi GAL-kutatással együtt a mostani kutatási körben 17 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **29**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
 A korábban rögzített 46 nyitott azonosítóból 17 dokumentált megfeleltetés kivonása után fennmaradó, 29 elemes nyitott halmaz:
