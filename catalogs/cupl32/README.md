@@ -60,3 +60,17 @@ A hét archívumot ténylegesen kibontottam, és mindegyik belső `.DL` állomá
 A hét archívum mindegyike egy azonos nevű `.DL` könyvtárat tartalmaz. A `PLD20.ARC` és `PLD24.ARC` ARC 9-es, a `PLD28.ARC`, `PLD28SMT.ARC`, `PLD40.ARC`, `PLD44SMT.ARC` és `PROMS.ARC` ARC 8-as módszerrel tömörített. A mellékelt `ARCE.COM` 4.0c verziójú DOS-os kibontó; az archívumokat végül a módszer 8/9 dekódolásával bontottam ki, és a méret- valamint CRC-ellenőrzés mindegyiknél sikeres volt.
 
 A `0.LST` szerint mind a 19 `mlcc` végű azonosító 28 lábú. Ez összhangban áll azzal, hogy a `BUILDSMT.BAT` külön SMT könyvtárakat illeszt be, de önmagában nem bizonyítja, hogy az `MLCC` pontosan milyen fizikai tokformát vagy gyártói csomagolási elnevezést jelent. Emiatt az `MLCC` jelölés változatlanul nyers CUPL-jelölés marad.
+
+
+## Gyártói típusnevek – forrásvizsgálat (MCUPL)
+
+A gyártói aliasok és a CUPL belső azonosítói közötti közvetlen kapcsolat vizsgálatához a következő CUPL 3.2 fájlokat is ellenőriztem:
+
+- `MCUPL.EXE`: a `Device Selection Guide` gyártó/típus sorokat tartalmazó táblája több, eszközcsaládok szerint rendezett blokkra tagolódik. Például a PAL22V10-hez tartozó blokkban AMD/MMI `AMPAL22V10`, Atmel `AT22V10`, Cypress `PALC22V10`, Gazelle `GA22V10`, Samsung `CPL22V10` és Texas Instruments `TIBPAL22V10` szerepel. A GAL22V10 környezetében külön blokkban AMD/MMI `PALCE22V10`, Lattice `GAL22V10` és National `GAL22V10` található. Ez igazolja, hogy a gyártói név nem vezethető le pusztán a CUPL belső tokenből, és egy belső eszközcsaládhoz több gyártói megnevezés tartozhat.
+- A gyártói sorok mellett azonban nem szerepelnek a `CUPL.DL` belső tokenjei (például `p22v10`, `g22v10`). A program bináris blokkstruktúrája családonként csoportosítja a sorokat, de a vizsgálat nem talált olyan explicit, soronkénti kulcsot, amely egyértelműen összekötné az aliasblokkot a belső tokennel. Emiatt az aliasokat még nem szabad automatikusan végleges belsőazonosítóhoz rendelni.
+- A `CUPL.DL` az eszköz-tokeneket és a hozzájuk tartozó bináris adatokat tartalmazza; a vizsgált adatbázisban nem találtam gyártói alias karakterláncokat, amelyek közvetlen megfeleltetést adnának.
+- A `MCUPL.CFG` nem alias-adatbázis: a benne található `DP67`, `DP71`, `DP72`, `DP73` kódok a felhasználó által beállított F6–F9 gyorsbillentyűkhöz tartoznak (például F6 → P16L8). Ezek nem tekinthetők a teljes eszközadatbázis belsőazonosítóinak.
+- A `BUILD.BAT`, `CUPL.BLD`, `BUILDSMT.BAT` és `SMT.BLD` az adatbázis-állományok összeállítását írják le, nem tartalmaznak gyártói alias-megfeleltetést.
+- A `DOK/LEV1.CDT`–`LEV5.CDT`, `DOK/SDS.CDT` és `CQRG.DOC` dokumentációs anyagokban vannak eszközcsalád-példák és általános célválasztási leírások, de nem találtam bennük a teljes belsőazonosító–gyártói típusnév megfeleltetést.
+
+Következtetés: a `MCUPL.EXE` gyártói táblája megbízható forrás a gyártó/típusnév párokra, és a blokkok a választott eszközcsaládot jelölik. A blokkok belső CUPL-tokenhez rendelése viszont jelenleg csak családnév-alapú értelmezéssel végezhető el, nem közvetlen, géppel olvasható kulccsal. A külön aliasjegyzék létrehozását ezért addig halasztom, amíg a blokkazonosítás és a belső tokenekhez rendelés módszere további ellenőrzéssel nem igazolható. A 310 soros alapjegyzék változatlan marad.
