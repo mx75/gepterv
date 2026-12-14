@@ -367,3 +367,28 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új közvetlen CUPL 3.2 belső Device-token + fizikai típus crosswalk: nincs.
 - A 21 nyitott azonosító változatlan.
 - A katalógus TSV-k és README nem módosultak; ez a kör kizárólag a kutatási naplót egészíti ki.
+
+
+
+## 14. Kiegészítő keresési kör – 2026-12-14 (verzióhoz kötött minták és történeti CUPL-példák)
+
+### Új keresések
+- `"CUPL Version 3.2" PLD compiler 1990`
+- `"CUPL 3.2" "device menu" PAL`
+- `"CUPL 3.2" "Device" PAL22V10 1991`
+- `"CUPL 3.2" "Device" GAL16V8 1991`
+- `"CUPL 3.2" "Device" VLSI P16P8`
+- Korabeli Logical Devices hirdetések, régi GAL/PAL fejlesztői táblázatok és a CUPL 4.XX mintapéldák dátum-/verziófejléceinek külön ellenőrzése.
+
+### Találatok és bizonyító erő
+- A 1991-es Lattice GAL adatlap másolatában újra látható a CUPL módnevek táblázata: a GAL16V8 egyszerű módjának dokumentált mnemonicja `G16V8S`, nem a GAL20V8-ra vonatkozó `g20v8s` kérdés közvetlen bizonyítéka. Ez a GAL16V8 adatlaprész már ismert családszintű információ; nem old fel új ID-t.
+- A CUPL Programmer's Reference Guide mintái között talált 1991-es dátumú szimulációs kimenet fejlécében `CUPL Version 4.2a` szerepel. Ez a dokumentum nem CUPL 3.2; a mintában szereplő `g20v8a` ezért nem használható a CUPL32 `g20v8s` feloldására.
+- A Logical Devices 1990/1991-es hirdetései csak általános CUPL-termék- és platformleírást adnak; belső Device-tokeneket és verziószámot nem.
+- A 1991-es AMD FusionPLD-katalógusban rögzített CUPL 4.0 verzióhoz képest a fenti 4.2a mintafejléc későbbi kiadásra utal; egyik sem azonos a vizsgált CUPL 3.2-vel.
+- A 1996-os WinCUPL 4.7a példák, a 2012-es Reference Guide és a modern nyílt forrású CUPL implementációk továbbra is kizártak.
+- A keresések nem találtak CUPL 3.2 verziófejléccel együtt szereplő nyitott tokent a `f16v8*`, `f20v8*`, `f22v8z*`, `f405`, `g20v8s`, VLSI P-család vagy `pa7024` csoportból.
+
+### Eredmény
+- Új közvetlen CUPL 3.2 ID–fizikai típus crosswalk: nincs.
+- A 21 nyitott azonosító változatlan.
+- A katalógus TSV-k és README nem módosultak; ez a bejegyzés a keresési napló folytatása.
