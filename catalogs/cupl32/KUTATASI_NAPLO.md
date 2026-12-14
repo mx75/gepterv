@@ -796,3 +796,18 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A kereső által felhozott 2012-es CUPL Reference Guide `p16rp4` példája CUPL 4.XX/WinCUPL dokumentációból származik, és a belső tokenből hiányzik a CUPL32-listában szereplő `v` végződés. Nem vettem át a CUPL32 `p16rp4v` megfeleltetésére.
 - A kereső által felhozott 1986-os National Semiconductor CUPL ismertető és az 1988-as AMD/MMI CUPL-fejezet korai, általános CUPL-támogatást és néhány „Allowable Target Device Types” megjegyzést mutat, de egyik sem közöl CUPL32-verziójú belső Device-tokeneket a most nyitott azonosítókhoz.
 - Új bizonyított megfeleltetés: nincs. Új, érdemi jelölt: nincs. A 21 nyitott azonosító és a 310 soros alaplista változatlan.
+
+## 37. Lattice GAL20V8 simple mód – a G20V8AS és a CUPL32 g20v8s eltérésének újraértékelése – 2026-12-14
+
+- A Lattice 1991-es *GAL Data Book* 2-27. oldalán a GAL20V8A/B „Compiler Support for OLMC” táblázata a CUPL módneveket név szerint sorolja fel: Registered = `G20V8MS`, Complex = `G20V8MA`, Simple = `G20V8AS`, Auto = `G20V8`.
+- Ugyanez a gyártói adatkönyv a 7-1. oldali „Logic Compiler Support” mátrixban a Logical Devices / CUPL sort a GAL20V8A/B családnál támogatottnak jelöli. A fizikai típuscsalád és a CUPL compiler támogatása tehát elsődleges Lattice-forrásból igazolt.
+- A CUPL32 saját `0.LST` belső azonosítója azonban `g20v8s`, nem `g20v8as`. A gyártói táblázatban az A betű a Simple mód megnevezésének része; a CUPL32 belső azonosítóban ez a betű hiányzik. A két név közötti eltérést nem normalizálom automatikusan.
+- A GAL20V8A/B ezért mostantól felkerül a külső jelöltjegyzékbe a `g20v8s` lehetséges gyártói típusaként. Ez új, forrással alátámasztott jelölt, de **nem** közvetlen CUPL32 belsőazonosító-crosswalk és nem bizonyított megfeleltetés.
+- A korábban vizsgált Atmel ATF20V8B-jelölt továbbra is visszavont: az Atmel saját módlistája más neveket ad meg, és nem szerepel benne `G20V8S`. A Lattice-jelölt ettől független, eltérő gyártói dokumentumon alapul.
+- Forrás: Lattice Semiconductor, *1991 GAL Data Book*, GAL20V8A/B „Compiler Support for OLMC”, 2-27. oldal, valamint „Logic Compiler Support”, 7-1. oldal: https://www.scribd.com/document/410716525/GAL-Databook-1991-pdf (a gyártói eredetű adatkönyv 1991-es kiadása a dokumentum címlapján és impresszumában szerepel).
+
+### Állapotváltozás
+- Külső jelöltjegyzék: 27 adatsor / 24 belső azonosító (korábban 26 / 23).
+- A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott; a `g20v8s` jelölt státusza nem jelenti a kérdés lezárását.
+- Bizonyított külső megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
+- A 310 soros fő eszközlista és a bizonyított aliasjegyzék nem változik.
