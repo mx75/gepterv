@@ -20,7 +20,7 @@ A csomagban megtalálható az eredeti `CBLD.EXE` (31 520 bájt). A bináris saj�
 - `-b`: eszközkönyvtár létrehozása build fájlból;
 - `-t`: a könyvtár tartalmának listázása;
 - `-l`: a könyvtár részletes tartalmának listázása;
-- `-e`: érvényes kiterjesztések listázása;
+- `-e`: érvényes változó-kiterjesztések listázása (a későbbi WinCUPL kézikönyv szerint flip-flop-/OE-funkciók; nem tokozási jelölések);
 - `-m`: lábanként megengedett makrók listázása;
 - `-u`: a listázáshoz használandó könyvtár megadása.
 
