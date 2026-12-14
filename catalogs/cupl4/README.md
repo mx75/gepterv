@@ -8,6 +8,7 @@
 - `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; még nem végleges támogatási lista.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
+- `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide  nyers gyártó–típusnév kivonata, belső ID-jelölt és kizárási státusz mezővel.
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (12 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
 - `KUTATASI_NAPLO.md` – lezárt vizsgálatok, negatív eredmények és döntések.
@@ -26,7 +27,7 @@
 - 327 fizikai PLD device-library jelölt.
 - 68 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic vagy külön jelölt külső típusnév.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 33 külön típusnév-jelölt.
+- 486 külön típusnév-jelölt.
 - A végleges támogatott főlista jelenleg üres; a JED-kimenet eszközönkénti igazolása nyitott.
 
 ## Fontos határ
