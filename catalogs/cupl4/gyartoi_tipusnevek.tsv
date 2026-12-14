@@ -1,1 +1,30 @@
 cupl4_belso_azonosito	gyarto	tipusnev	cupl4_bizonyitek	bizonyossag
+p16p8c	Cypress	CY10E301	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p16p8clcc	Cypress	100E301	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p16p4c	Cypress	CY10E302	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p16p4clcc	Cypress	100E302	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p18g8	Cypress	PLDC18G8	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+xl78c800	Exel	XL78C800	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+pc224	Intel	85C224	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+pc224lcc	Intel	85C224	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1016c4	National	PAL1016C4	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1016c4	National	10016C4	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1016pe8	National	PAL1016PE8	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1016pe8	National	10016PE8	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1020rp4	National	PAL1020RP4	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1020rp4	National	10020RP4	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+f48n22	Signetics	PHD48N22	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep320	Altera	EP330	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep600	Altera	EP630	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep600	AMD/MMI	PALCE630	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p22v10	Cypress	PAL22V10C	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p22vp10	Cypress	PAL22VP10C	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep600	Intel	85C060	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep900	Intel	85C090	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1020ev8	Signetics	10020EV8	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p1020ev8	Signetics	10H20EV8	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep320	Texas Instruments	EP330	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+p16l8	Texas Instruments	TIBPAL1602	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés
+ep320	Intel	85C220	apps_extracted/CUPL4/README	közvetlen CUPL4 README megfeleltetés; a README kifejezetten törli a PC220 mnemonicot és EP320-at ír elő
+g6001	SGS-Thomson	GAL6001	apps_extracted/CUPL4/README	közvetlen CUPL4 README névváltoztatási közlés
+g6001	SGS-Thomson	GAL36V18	apps_extracted/CUPL4/README	közvetlen CUPL4 README régi névként közli
