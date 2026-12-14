@@ -39,6 +39,8 @@ Ez a fájl csak a belső azonosítót, a típuscsalád megnevezését és a CUPL
 
 A CUPL 3.2 Quick Reference Guide a `.JED` kimenetet JEDEC letöltési fájlként azonosítja, és leírja, hogy a kimenet a fuse-adatok mellett tesztvektorokat is tartalmazhat. Ez igazolja a fejlesztőkörnyezet JED-kimeneti képességét; a jelen jegyzék eszközsorai ettől függetlenül a CUPL saját eszközadatbázisából származnak.
 
+Az `MCUPL.EXE` külön `Device Selection Guide` és `Device List` szövegtáblákat is tartalmaz. A választólista 191 eszköz-/családnevet tartalmaz; ez nem azonos a `0.LST` teljes, 325 azonosítós jegyzékével, mert több változatot összevon, és általános menüelemeket is tartalmaz. A gyártói táblában többek között AMD/MMI, Atmel, Cypress, Fairchild, Gould, Harris, ICT, Intel, Lattice, National, Samsung, SGS-Thompson, Signetics és Texas Instruments megnevezések szerepelnek. Ez a tábla fontos elsődleges CUPL-bizonyíték a gyártói típusnevekhez, de a bináris programban nincs egyszerű, soronkénti belsőazonosító-megfeleltetés; ezért a gyártói neveket nem kevertem bele automatikusan a 310 soros alapjegyzékbe. Külön megfeleltetési ellenőrzést igényelnek.
+
 
 ## Adatbázis- és archívumellenőrzés
 
