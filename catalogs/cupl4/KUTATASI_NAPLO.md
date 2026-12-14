@@ -209,3 +209,12 @@
 - A `0DEV.LST` pin oszlopa explicit lábszám, nem tokozásmegjelölés. Az `LCC`/`PGA` végződésű belső azonosítókat csak ott lehet tokozásjelölésként rögzíteni, ahol a saját CUPL4-forrás egyértelműen így használja; puszta lábszámból tokot nem következtetünk.
 - A `JEDPROBE.BAT` és `JEDPROBE.md` előkészített, de le nem futtatott segédeszköz marad. Nem része a kötelező kutatási módszernek, és nem feltétele a CUPL4 statikus forrásainak feldolgozásához. A 327 célon végrehajtandó kötelező DOS-fordítási sorozatot töröltem a következő lépések közül.
 - A kutatás a CUPL32-nél alkalmazott statikus bizonyítékalapú eljárást követi: CUPL4 saját adatbázisok, compiler/fitter nyomok, menü- és dokumentációs források. A `0015cb` hiba általános jelentését nem szabad minden célra automatikusan rávetíteni; konkrét célhoz csak célazonosító-szintű bizonyíték rendelhető.
+
+
+## 2026-12-14 – A hét eredeti device-library bináris indexstruktúrája
+
+- A hét eredeti `.DL` fájlt base64 bináris tartalomként, nem pusztán ASCII karakterlánc-szűréssel vizsgáltam. Mind a hét fájl offset 199 pozícióján 24 bájtos, fix szélességű bejegyzésindex kezdődik.
+- Minden bejegyzés első 16 bájtja nullával kitöltött belső eszközazonosító; ezt 8 bájt bináris metaadat követi. A 8 bájtos mezőt nem értelmeztem, mert a jelenlegi célhoz nincs szükség fuse/pterm/architektúra-vizsgálatra.
+- A rekordok száma és sorrendje a forráskönyvtárakban pontosan egyezik a `0DEV.LST` megfelelő részhalmazával: PLD20 69, PLD24 115, PLD28 18, PLD40 12 (a `virtual` céllal együtt), PLD28SMT 109, PLD44SMT 5, PROMS 14. Mind a hét fájlban nulla az eltérés.
+- A végső `CUPL.DL` ugyanilyen 24 bájtos indexet tartalmaz offset 199-től; 342 rekordja sorrendben és név szerint 342/342 egyezik a teljes `0DEV.LST` táblával.
+- Ez közvetlen bináris bizonyíték arra, hogy a 0DEV.LST azonosítólistája a CUPL4 saját device-library adatstruktúrájához tartozik, és a forráskönyvtárakból a végső könyvtárba átkerül. Nem bizonyítja önmagában, hogy mind a 327 fizikai PLD cél teljes JEDEC-kimeneti támogatással rendelkezik.
