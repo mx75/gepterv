@@ -752,3 +752,13 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új bizonyított megfeleltetés: nincs.
 - Új jelölt: nincs.
 - A 21 nyitott azonosító és a 310 soros alapjegyzék változatlan.
+
+
+
+## 33. 1996-os CUPL-témájú doktori értekezés tokenellenőrzése – 2026-12-14
+
+- Lesley Bissland 1996-os Glasgow-i doktori értekezésének teljes, indexelt PDF-szövegében külön ellenőriztem a nyitott CUPL32-tokenek előfordulását: `Device f405`, `Device f16v8`, `Device p16rp4v`, `Device g20v8s`, valamint `ATF20V8`.
+- A keresések egyikére sem volt szöveges találat. Az értekezés CUPL-fejezete tartalmaz CUPL-forrás- és JEDEC-példákat, köztük CUPL 3.2b `f155` példát, de a most vizsgált nyitott tokenek egyikét sem oldja fel.
+- A dokumentum más részeiben szereplő `G16V8`, `P16L8`, `P16P8`, `EP300` és `82S153` típusok általános példák; nem kapcsolhatók át a CUPL32 nyitott belső ID-kre.
+- Ez a keresés nem ad új megfeleltetést, és nem módosítja a 21-es nyitott halmazt.
+- Forrás: Lesley Bissland, *Hardware and Software Aspects of Parallel Computing*, University of Glasgow PhD thesis, 1996, CUPL programming language fejezet: https://citeseerx.ist.psu.edu/document?doi=e1a8e138e049033fdc898f3de1ecbd03e3358385&repid=rep1&type=pdf
