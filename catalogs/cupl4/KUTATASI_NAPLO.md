@@ -80,3 +80,5 @@
 - Negatív találat: a README megemlíti az Intel 5AC312/5AC324 és Altera EP512 architektúrákat, de ezeknek nincs belső azonosítójuk a 0DEV.LST-ben és a CUPL4 device-library forrásokban. Nem kerültek be a céljelöltek közé.
 
 - Külön névjelöltként felvettem az `ATV2500` ↔ `v2500` és az `ATV2500 LCC` ↔ `v2500lcc` kapcsolatot: a CUPL4 README mind az ATV2500 nevet, mind a v2500/v2500lcc mnemonic revíziókat említi, de a megfeleltetés nincs kifejezetten kimondva, ezért csak jelölt.
+
+- A CUPL4 README közvetlen mnemonic megnevezéseit (például P16P8C/P16P8CLCC, PC224/PC224LCC, P1020EV8, G20V8A LCC, G16Z8 LCC) a jelölt eszközsorok `tipusnev` mezőjébe is átvezettem; a gyártói típusszámok külön maradtak a `gyartoi_tipusnevek.tsv` fájlban.
