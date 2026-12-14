@@ -512,3 +512,24 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A nyitott azonosítók száma változatlanul 21.
 - A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
 - Az eredeti CUPL 3.2 CBLD/device-library megszerzése továbbra is nyitott kutatási irány; a 5.0a DLIB-h könyvtár nem helyettesítő forrás.
+
+## 20. Régi DOS-szoftver-archívumok és korai CUPL-változatok ellenőrzése – 2026-12-14
+
+### Archívumok
+- Külön keresés történt a WinWorld, VETUSWARE, Internet Archive, Bitsavers és régi DOS-lemezkép-gyűjtemények irányában a Logical Devices CUPL DOS-változatára, a PC-CUPL-re és a CBLD-re.
+- A VETUSWARE találatai között PALASM2 2.23, National Semiconductor OPAL 1.02/OPALjr 2.01 és WinCUPL 5.30.4 szerepelt, de Logical Devices CUPL 3.2 DOS-csomag vagy CBLD-lemezkép nem került elő.
+- A Bitsavers P-CAD-archívumában talált korai PC-CAD kézikönyvek és komponenskönyvtár-dokumentumok nem tartalmaztak CUPL 3.2 telepítőlemezt vagy CBLD-eszközkönyvtárat.
+- A Bitsaversen megtalált 1986-os AMD Programmable Logic Handbook az AmCUPL-t Personal CAD Systems által fejlesztett, AMD-specifikus, MS-DOS-os floppycsomagként írja le; külön megemlíti, hogy a teljes CUPL-re lehetett frissíteni. Ez a korai AmCUPL/PC-CAD termékvonal, nem bizonyíték a vizsgált Logical Devices CUPL 3.2 telepítésre.
+- A Bitsaversen megtalált 1986-os National Programmable Logic Design Guide a korai „CUPL by Assisted Technology” terméket ismerteti. Ez szintén korai terméktörténeti forrás, nem a helyi Logical Devices CUPL 3.2 binárisainak vagy eszközkönyvtárának közvetlen bizonyítéka.
+- A VETUSWARE/WinWorld/Internet Archive keresési eredményekből nem került elő olyan lemezkép, amelynek tartalmát CUPL 3.2-ként lehetne azonosítani.
+
+### Források
+- AMD, 1986 Programmable Logic Handbook/Data Book, AmCUPL fejezet: `https://bitsavers.org/components/amd/programmable_logic/1986_AMD_Programmable_Logic_Handbook_Data_Book.pdf#page=104`
+- National Semiconductor, 1986 Programmable Logic Design Guide, CUPL by Assisted Technology: `https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=137`
+- VETUSWARE DOS szoftverjegyzékek: PALASM2, OPAL/OPALjr és WinCUPL találatok; Logical Devices CUPL 3.2 nem került elő.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- A nyitott azonosítók száma változatlanul 21.
+- A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
+- A korai P-CAD/AmCUPL és Assisted Technology CUPL termékeket nem keverjük a jelenlegi Logical Devices CUPL 3.2 célkörnyezetével.
