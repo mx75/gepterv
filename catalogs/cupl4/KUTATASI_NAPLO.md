@@ -112,3 +112,12 @@
 - A CUPL4 README 82–83. sorában a Cypressnél két gyártói név (`CY10E301/100E301`, illetve `CY10E302/100E302`) és két belső mnemonic (`P16P8C, P16P8CLCC`, illetve `P16P4C, P16P4CLCC`) szerepel egy-egy sorban. A szöveg nem ad explicit 1:1 párosítást.
 - Emiatt a korábban feltételezett sorrendi párosításokat kivettem a megerősített gyártói típusnév-táblából, és minden lehetséges belső azonosító–típusnév kombinációt külön jelöltként rögzítettem.
 - A Cypress 1989 adatkönyv megerősíti a CY10E301/CY100E301 és CY10E302/CY100E302 teljes neveket és a 16P8/16P4 PLD-családot, de nem oldja fel a CUPL4 mnemonicok közötti 1:1 kapcsolatot.
+
+
+## 2026-12-14 – Gyártói adatkönyvek további kereszthivatkozásai
+
+- A Cypress 1989 adatkönyv a PLDC18G8-at 18G8 generic PLD-ként, a 1996 adatkönyv a PAL22V10C/PAL22VP10C-t Cypress programozható logikai eszközként azonosítja.
+- A Signetics 1990 PLD Data Handbook a PHD48N22-t Programmable High-Speed Decoderként, a 10H20EV8/10020EV8-at ECL PAL-típusként sorolja fel. Ezek megfelelnek a CUPL4 README F48N22 és P1020EV8 mnemonic-kapcsolatainak.
+- Az Altera 1990 adatkönyv a EP330 és EP630 eszközöket Classic EPLD-ként sorolja fel, alátámasztva a CUPL4 README gyártói típusneveit.
+- Egy külső programozó-kompatibilitási táblázat Intel PLD-ként sorolja a 85C060/090/220/224 neveket; ez másodlagos bizonyíték, nem gyártói adatlap.
+- Egy Datasheet Archive OCR találat az XL78C800-at Exel/Rohn multi-level E2PLD-ként azonosítja; az eredeti Exel adatlap felkutatása továbbra is nyitott.
