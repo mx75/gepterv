@@ -364,3 +364,12 @@ A Philips Semiconductors 1993. szeptember 10-i PLUS16R8D termékadatlapja kifeje
 Ez erősebb, elsődleges gyártói megerősítés a PLUS16XX CUPL-támogatására, de nem a különálló **PLC16V8** termékre vonatkozik. Nem nevezi meg a CUPL32 `f16v8` belső tokent sem. A PLUS16XX és PLC16V8 közötti családnév-/architektúra-hasonlóságból ezért nem készíthető belsőazonosító-megfeleltetés; az `f16v8`, `f16v8d` és `f16v8s` nyitott marad.
 
 Forrás: [Philips Semiconductors PLUS16R8D/-7 termékadatlap, 1993. szeptember 10.](https://dtsheet.com/doc/203662/philips-plus16r8dn), 43. oldal, „Programming/Software Support”.
+
+
+## Külön verzióhatár-találat: CUPL 3.2a – V750
+
+Egy 1994-es szabadalomban tényleges **CUPL 3.2a** JEDEC-kimenet szerepel `Device v750`, `Library DLIB-h-25-2` fejléccel. A szabadalom U43-at watchdog PLD-ként azonosítja, a JEDEC fejléc pedig 24 lábat jelez (`*QP24`). Az Atmel gyártói alkalmazási jegyzete a CUPL `V750` device-nevet az **ATV750 DIP** fizikai típushoz rendeli; az ATV750 PLCC külön `V750LCC` néven szerepel. Az 1990-es Atmel adatkönyv szintén 24 DIP / 28 LCC lábszámot ad meg.
+
+Ez a bizonyíték **CUPL 3.2a-ra és a DLIB-h-25-2 könyvtárra** vonatkozik. A `v750` nem található meg a jelenlegi, repóban lévő CUPL 3.2 csomag `0.LST`/ARC eszközlistájában, ezért nem került be a 310 soros CUPL 3.2 fő TSV-be, és nem módosítja annak teljességi számait. Külön 3.2a katalógus esetén a `v750 → Atmel ATV750 DIP (24 pin)` megfeleltetés felhasználható.
+
+Források: [US5530483A – CUPL 3.2a JEDEC, Device v750](https://patents.justia.com/patent/5530483); [Atmel ATV750/ATV750B/ATF750C alkalmazási jegyzet, 1. táblázat](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf#page=1); [Atmel 1990 Data Book, ATV750 kiválasztási táblázat](https://www.bitsavers.org/components/atmel/_dataBooks/1990_Atmel_Data_Book.pdf#page=68).
