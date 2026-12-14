@@ -680,3 +680,11 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A bizonyíték egy külön, későbbi/eltérő `CUPL 3.2a` futásból és `DLIB-h-25-2` könyvtárból származik. Ezért a `v750` fontos, verzióhatárt jelző külső találat, de **nem szabad hozzáadni a jelenlegi CUPL 3.2 csomag 310 soros fő TSV-jéhez**, és nem szabad a 0.LST/ARC teljességi számokat módosítani.
 - Ez a találat nem old fel a korábbi 21 nyitott azonosítóból egyet sem; az eredeti 21-es nyitott halmaz változatlan.
 - A CUPL 3.2a-bizonyítékot külön kell kezelni a csomagolt CUPL 3.2 tartalmától. Ha később külön 3.2a/3.2b katalógus készül, a `v750 → ATV750 DIP` megfeleltetés átvehető oda, a forrásokkal együtt.
+
+
+## 29. CUPL 3.2a/3.2b JEDEC-fejlécek további keresése – 2026-12-14
+
+- A CUPL 3.2a + Device + Library fejlécű, nyilvánosan indexelt JEDEC-példákra irányuló keresés ismert találatai: `p22v10` (US5530483A, DLIB-h-25-17) és `v750` (ugyanazon szabadalom watchdog PLD-je, DLIB-h-25-2). A p22v10 már szerepel a jelenlegi CUPL32 katalógusban; a v750 külön 3.2a-verzióhatár-találatként dokumentálva a 28. fejezetben.
+- A CUPL 3.2b keresés ismert JEDEC-példája `f155`, amelyet a 23. fejezetben rögzített bizonyíték alapján már feloldottunk 82S155-re.
+- A keresés nem adott további, a jelenlegi 21 nyitott azonosító egyikét feloldó, verzióspecifikus JEDEC-fejlécet, és nem adott új, a csomagolt CUPL 3.2 `0.LST`/ARC listájából hiányzó fizikai PLD-tokent sem.
+- A 3.2a `v750` találat nem módosítja a 310-es fő eszközlistát vagy a 21 nyitott tételt; külön verzióágként kezelendő.
