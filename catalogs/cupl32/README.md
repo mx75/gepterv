@@ -176,3 +176,14 @@ A 46 nyitott azonosítóból ezzel **11-hez** került legalább egy dokumentált
 
 A korábban rögzített 46 nyitott azonosítóból 15 dokumentált megfeleltetés kivonása után fennmaradó, 31 elemes nyitott halmaz:
 `ep312`, `ep324`, `f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16v8s`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`, `p64r32pga`, `pa7024`.
+
+
+## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
+
+- **`f405`**: a CUPL32 MCUPL menüje az F405-öt az FPLS csoportban sorolja. A Signetics 1989-es PLD Data Manual valóban tartalmaz PLS405 és PLUS405 terméket is, de nem találtam olyan közvetlen kereszttáblát, amely a CUPL32 `f405` belső azonosítót ezek egyikéhez rendeli. Ezért egyik nevet sem vettem fel igazolt aliasnak.
+- **`g16v8s`**: az SGS-Thomson 1988-as GAL kézikönyvében van egy CUPL 2.11b JEDEC-példa, amelynek eszközmezője `g16v8s`, a vállalatmező pedig SGS-THOMSON Microelectronics; a példa 20 lábú GAL16V8-hoz tartozik. Ez erős, közvetlen történeti CUPL-kapcsolat, de nem a CUPL 3.2 csomag saját dokumentációja, ezért a szigorú 3.2-es feloldási számlálásban egyelőre nyitva hagytam.
+- **`g20v8s`**: találtam későbbi, 1999-es CUPL-példát, amely GAL20V8 eszközzel használja ezt a tokent, de ez nem CUPL32-specifikus bizonyíték. A Lattice 1991-es GAL20V8 táblázata a simple módra `G20V8AS` alakot ad, nem `G20V8S`-t; a két írásmódot nem normalizáltam automatikusan.
+- **`g16z8ma`, `g16z8ms`, `g16z8s`**: a GAL16Z8 gyártói adatlapja és a CUPL32 `G16Z8` menübejegyzése az alap `g16z8` eszközre elég bizonyítékot ad, de a három módváltozatra nem találtam pontos CUPL-es típusnevet.
+- **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
+
+Ezeket a találatokat nem számoltam a 15 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 31 elem.
