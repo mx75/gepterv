@@ -123,3 +123,51 @@ p24l10	PAL24L10	AMD/MMI	PAL24L10	azonos típusnév	0x117da	családszintű jelöl
 p24r10	PAL24R10	AMD/MMI	PAL24R10	azonos típusnév	0x117f3	családszintű jelölt; nincs CUPLC közvetlen pár
 p26v12	PAL26V12	AMD/MMI	AMPAL26V12	gyártói előtag normalizálása	0x1180e	családszintű jelölt; nincs CUPLC közvetlen pár
 pld9000	PLD9000	Logical Dev.	PLD9000	azonos típusnév	0x11956	családszintű jelölt; nincs CUPLC közvetlen pár
+f105	F105	AMD/MMI	PLS105	kézi család-/funkcióegyezés	0xe321	jelölt – ellenőrizendő
+f105	F105	Texas Instr.	N82S105	kézi család-/funkcióegyezés	0xe363	jelölt – ellenőrizendő
+f153	F153	Gould	PEEL153	kézi család-/funkcióegyezés	0xdfc9	jelölt – ellenőrizendő
+f153	F153	Harris	HPL77153	kézi család-/funkcióegyezés	0xdfe1	jelölt – ellenőrizendő
+f153	F153	ICT	PEEL153	kézi család-/funkcióegyezés	0xe014	jelölt – ellenőrizendő
+f167	F167	AMD/MMI	PLS167	kézi család-/funkcióegyezés	0xe412	jelölt – ellenőrizendő
+f167	F167	Texas Instr.	N82S167	kézi család-/funkcióegyezés	0xe452	jelölt – ellenőrizendő
+f168	F168	AMD/MMI	PLS168	kézi család-/funkcióegyezés	0xe483	jelölt – ellenőrizendő
+f173	F173	Gould	PEEL173	kézi család-/funkcióegyezés	0xe0ad	jelölt – ellenőrizendő
+f173	F173	ICT	PEEL173	kézi család-/funkcióegyezés	0xe0c4	jelölt – ellenőrizendő
+f253	F253	Gould	PEEL253	kézi család-/funkcióegyezés	0xe11c	jelölt – ellenőrizendő
+f253	F253	ICT	PEEL253	kézi család-/funkcióegyezés	0xe133	jelölt – ellenőrizendő
+f273	F273	Gould	PEEL273	kézi család-/funkcióegyezés	0xe14a	jelölt – ellenőrizendő
+f273	F273	ICT	PEEL273	kézi család-/funkcióegyezés	0xe161	jelölt – ellenőrizendő
+f30k12	F30K12	AMD/MMI	PLS30K12	kézi család-/funkcióegyezés	0xe641	jelölt – ellenőrizendő
+f30s16	F30S16	AMD/MMI	PLS30S16	kézi család-/funkcióegyezés	0xe65a	jelölt – ellenőrizendő
+f415	F415	Signetics	PLC415	kézi család-/funkcióegyezés	0xe518	jelölt – ellenőrizendő
+f42va12	F42VA12	Signetics	PLC42VA12	kézi család-/funkcióegyezés	0xe674	jelölt – ellenőrizendő
+f501	F501	Signetics	PLHS501	kézi család-/funkcióegyezés	0xe68d	jelölt – ellenőrizendő
+f502	F502	Signetics	PLHS502	kézi család-/funkcióegyezés	0xe6a4	jelölt – ellenőrizendő
+f506	F506	Texas Instr.	TIBFPLS506	kézi család-/funkcióegyezés	0xe531	jelölt – ellenőrizendő
+f507	F507	Texas Instr.	TIBPSG507	kézi család-/funkcióegyezés	0xe57e	jelölt – ellenőrizendő
+f529	F529	Texas Instr.	TIBFPGA529	kézi család-/funkcióegyezés	0xde58	jelölt – ellenőrizendő
+f839	F839	Texas Instr.	TIFPLA839	kézi család-/funkcióegyezés	0xe1e5	jelölt – ellenőrizendő
+f9800	F9800	Toshiba	TC9800P	kézi család-/funkcióegyezés	0xe6bb	jelölt – ellenőrizendő
+p1012c4	PAL1012C4	National	PAL1012C4A	családnév + változatsuffix	0xecdb	jelölt – ellenőrizendő
+p1020eg8	PAL1020EG8	AMD/MMI	AMPAL10H20EG8	névstruktúra-eltérés; PAL10H20EG8 lehet	0xefeb	jelölt – külön felülvizsgálat
+p1020ev8	PAL1020EV8	AMD/MMI	AMPAL10H20EV8	névstruktúra-eltérés; PAL10H20EV8 lehet	0xf02d	jelölt – külön felülvizsgálat
+p19l8r	PALR19	Texas Instr.	TIBPALR19L8	családtoken + kimeneti változat	0x104b4	jelölt – ellenőrizendő
+p19r4r	PALR19	Texas Instr.	TIBPALR19R4	családtoken + kimeneti változat	0x104d3	jelölt – ellenőrizendő
+p19r6r	PALR19	Texas Instr.	TIBPALR19R6	családtoken + kimeneti változat	0x104f2	jelölt – ellenőrizendő
+p19r8r	PALR19	Texas Instr.	TIBPALR19R8	családtoken + kimeneti változat	0x10511	jelölt – ellenőrizendő
+p19l8t	PALT19	Texas Instr.	TIBPALT19L8	családtoken + kimeneti változat	0x10530	jelölt – ellenőrizendő
+p19r4t	PALT19	Texas Instr.	TIBPALT19R4	családtoken + kimeneti változat	0x1054f	jelölt – ellenőrizendő
+p19r6t	PALT19	Texas Instr.	TIBPALT19R6	családtoken + kimeneti változat	0x1056e	jelölt – ellenőrizendő
+p19r8t	PALT19	Texas Instr.	TIBPALT19R8	családtoken + kimeneti változat	0x1058d	jelölt – ellenőrizendő
+p20rp4a	PAL20RP4A	AMD/MMI	AMPAL20RP4	A-végződésű belső változat; aliasjelölt	0x11087	jelölt – ellenőrizendő
+p20rp6a	PAL20RP6A	AMD/MMI	AMPAL20RP6	A-végződésű belső változat; aliasjelölt	0x11108	jelölt – ellenőrizendő
+p20rp8a	PAL20RP8A	AMD/MMI	AMPAL20RP8	A-végződésű belső változat; aliasjelölt	0x11189	jelölt – ellenőrizendő
+p20rp10a	PAL20RP10A	AMD/MMI	AMPAL20RP10	A-végződésű belső változat; aliasjelölt	0x111fc	jelölt – ellenőrizendő
+p22p10a	PAL22P10A	AMD/MMI	AMPAL22P10	A-végződésű belső változat; aliasjelölt	0x1141d	jelölt – ellenőrizendő
+p29m16	PAL29M16	AMD/MMI	AMPALC29M16	gyártói PALC előtag; családeltérés	0x1182c	jelölt – ellenőrizendő
+p29ma16	PAL29MA16	AMD/MMI	AMPALC29MA16	gyártói PALC előtag; családeltérés	0x1184c	jelölt – ellenőrizendő
+p7c330	PAL7C330	Cypress	CY7C330	családkód-egyezés	0x118b6	jelölt – ellenőrizendő
+p7c331	PAL7C331	Cypress	CY7C331	családkód-egyezés	0x118ce	jelölt – ellenőrizendő
+p7c332	PAL7C332	Cypress	CY7C332	családkód-egyezés	0x118e6	jelölt – ellenőrizendő
+v750	V750	Atmel	ATV750	gyártói előtag + családkód-egyezés	0xdcf0	jelölt – ellenőrizendő
+v2500	V2500	Atmel	ATV2500	gyártói előtag + családkód-egyezés	0xdd06	jelölt – ellenőrizendő
