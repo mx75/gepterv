@@ -290,3 +290,14 @@ A Signetics 1989-es PLD Data Manual PLC16V8 és PLC20V8 adatlapjait külön elle
 A Data I/O 1991-es Wall Chart táblázatának oszlopfejlécei külön felsorolják az ABEL-FPGA, ABEL, ABEL-PLD, PLDlink és PLDtest Plus szoftvereket, de **CUPL oszlop nincs benne**. A VLSI P10P8, P14P4, P16P2, P16P8 és P16RP-családoknál a táblázatban látható `3.2` verzió az ABEL-PLD oszlophoz tartozik, nem CUPL-hez. A táblázat így a VLSI eszközök és device-file kódok létezését alátámasztja, de a CUPL32 belső `p...v` azonosítókhoz nem ad CUPL-kapcsolatot. A P-család összes ilyen egyezése jelölt marad; a másik fejlesztőkörnyezet támogatási adatait nem emelem át CUPL32-bizonyítékként.
 
 Források: [Signetics PLD Data Manual (1989), PLC16V8/PLC20V8](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf); [Data I/O 1991 Wall Chart, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
+
+
+### Új külső jelölt: `g20v8s` és az ATF20V8B
+
+Egy 1999. júniusi magyar szaklap (Praktyczny Elektronik 6/99, OSCYLO4 projekt) ugyanazon cikkben GAL20V8 eszközt nevez meg az alkatrészjegyzékben, és a hozzá közölt CUPL forrásprogram `Device g20v8s;` sort tartalmazza. A program fejlécének dátuma 1999. április 3. Ez független, valós felhasználási példa arra, hogy a `g20v8s` token GAL20V8 fizikai eszközzel együtt fordult elő.
+
+Egy külön, Atmel WinCUPL 5.0-hoz készült CUPL Programmers Reference Guide az ATF20V8B eszköz Device Selection adatlapján a `g20v8a` mnemonicot mutatja, és a kapcsolódó mnemonicok között felsorolja a `g20v8s` alakot is. Ezért az Atmel ATF20V8B bekerült a külső jelöltek közé a `g20v8s` azonosító lehetséges gyártói kapcsolatának vizsgálati irányaként.
+
+A két dokumentum együtt sem bizonyítja közvetlenül a CUPL 3.2 megfeleltetést: a szaklapcikk nem nevezi meg a GAL20V8 gyártóját vagy a fordító pontos verzióját, az Atmel útmutató pedig WinCUPL 5.0-ra vonatkozik. A jelöltet ezért nem emeltem át a bizonyított fájlba, és a nyitott 20-as azonosítóhalmaz változatlan.
+
+Források: [Praktyczny Elektronik 6/99 – OSCYLO4 projekt](https://www.zanotowane.pl/1013/9334/); [Atmel WinCUPL 5.0 CUPL Programmers Reference Guide](https://www.scribd.com/document/264879735/CUPL-Reference), Device Selection, 140. oldal.
