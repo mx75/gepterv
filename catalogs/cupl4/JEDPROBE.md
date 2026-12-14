@@ -8,10 +8,11 @@
 
 ## Módszer
 
-- A batch a 327 fizikai PLD-jelölt mindegyikéhez a pin-szám szerinti legközelebbi, eredeti CUPL4 példafájlt használja.
+- A batch mind a 327 fizikai PLD-jelöltet megpróbálja lefordítani a CUPL4 saját példafájljainak egyikével.
+- A 20 pin-es célokhoz az ADDER, a 24 pin-esekhez a COUNT8, a 28 pin-esekhez a CYP_CNT, a többi (40–100 pin, illetve LCC/PGA jelölésű) célhoz a COUNT13 példa szolgál sablonként.
 - A parancssori célazonosító felülírja a példa `Device` fejlécét; a parancs a CUPL4 saját súgójában dokumentált `-j` JEDEC, `-l` listing és `-n` source-name opciókat használja.
 - A JED és LST fájlok a célazonosítóval kerülnek a `JEDRES\` könyvtárba.
-- A 44 pin-es célokhoz a 40 pin-es COUNT13 példa szolgál előszűrő sablonként; a pin-szám önmagában nem garantál pin-kompatibilitást.
+- A 40 pin feletti eszközök a 40 pin-es COUNT13 mintával csak előszűrésen mennek át; a sablon nem teljes pin-kiosztású teszt minden nagyobb célhoz.
 
 ## Az eredmények értelmezése
 
