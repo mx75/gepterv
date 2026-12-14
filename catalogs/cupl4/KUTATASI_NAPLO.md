@@ -39,14 +39,14 @@
 - A `PROMS.DL` saját bináris tartalmában pontosan 14 `ra...` azonosító található; ezek nem kerülnek a PLD-főlistába.
 - A `PLD40.DL` tartalmazza a `virtual` azonosítót; ezt a CUPL4 README kifejezetten virtuális eszközként kezeli, PLA kimenettel, ezért nem fizikai PLD és kizárandó.
 - A `CUPL.DL` bináris karakterláncai visszaigazolják a négy PLD-könyvtárból származó eszközazonosítókat, a `PROMS.DL` 14 `ra...` célja külön szerepel.
-- A `CUPLC.EXE` karakterláncai tartalmazzák a `creating jedec map` műveletet, `.jed` kimeneti jelölést, valamint több belső azonosító és PAL-típusnév egymás melletti párját (például `p20x8` → `PAL20X8`). Ez közvetlen CUPL4-programbizonyíték a belső név–típusnév kapcsolatokra.
+- A `CUPLC.EXE` karakterláncai tartalmazzák a `creating jedec map` műveletet és `.jed` kimeneti jelölést. A PAL/PMS névpár-tábla viszont a `PDS2XNF` figyelmeztetések és `.pds` kimeneti mezők közvetlen közelében található; ezért ezt PDS2XNF-export névtáblaként különítettem el, nem tekintem általános alias- vagy JED-támogatási bizonyítéknak. A 45 névpár a `cuplc_pds2xnf_nevtabla.tsv` fájlban szerepel.
 - A `CUPL.EXE` parancssori súgója rögzíti a `-j` opciót mint JEDEC letöltési formátumot; a `CQRG.TXT` a `.JED` fájlt JEDEC letöltési fájlként definiálja.
 - A főlista most a 327 fizikai PLD-könyvtári célazonosítót tartalmazza. A CUPLC.EXE-ben explicit típusnév-párként megtalált neveket kitöltöttük; a többi típusnév üresen maradt, nem lett találgatással kiegészítve. Az eszközönkénti JED-generálás külön futtatási tesztje még nyitott.
 
 
 ## 2026-12-14 – CUPLC.EXE aliasok és README gyártói megfeleltetések
 
-- A `CUPLC.EXE` karakterlánc-párjait újraszűrtem: csak a tényleges PAL/PMS típusnévként felismert párok kerültek a főlista `tipusnev` mezőjébe. A korábbi tágabb szűrésből származó három téves párt (f7024→xl78c800, xl78c800→ep312, ep312→ep324) eltávolítottam.
+- A `CUPLC.EXE` karakterlánc-párjait újraszűrtem; a 45 pár a PDS2XNF export névtáblájához tartozik, ezért külön állományba került, és nem használom őket általános CUPL4-alias bizonyítékként. A korábbi tágabb szűrésből származó három téves párt (f7024→xl78c800, xl78c800→ep312, ep312→ep324) eltávolítottam.
 - Az `xl78c800` → `XL78C800` kapcsolatot nem a bináris szomszédos karakterláncokból, hanem a CUPL4 saját README-jének Exel-sorából vettem át.
 - A README gyártó–belső mnemonic megfeleltetései külön táblába kerültek; a perjel által összefogott gyártói megnevezéseket külön sorokra bontottam.
 - A README kifejezetten közli, hogy az SGS-Thomson GAL36V18 neve GAL6001-re változott; mindkét névváltozatot megőriztem a `g6001` belső azonosító alatt.
@@ -179,3 +179,5 @@
 - A jelenlegi elemző futtatókörnyezetben nincs DOSBox, DOSBox-X, DOSEMU, QEMU i386 vagy Wine; a 16 bites DOS-programok közvetlen futtatása itt nem lehetséges. Ezért eszközönkénti JED-futtatási tesztet nem állítok befejezettnek.
 
 - A példákban szereplő `Allowable Target Device Types` / `Target Devices` megjegyzéseket is külön rögzítettem a `pelda_celazonositok.tsv` utolsó oszlopában. Ezeket nem kezeltem automatikusan a `Device` fejléc belső azonosítójának aliasaként: egyes megjegyzések több alternatív célra utalnak, így a kapcsolat csak kompatibilitási/névjelölt bizonyíték.
+
+- Korrekció: a `CUPLC.EXE` 45 belső mnemonic–PAL/PMS névpárját a `.pds` és `PDS2XNF` szövegkörnyezet alapján export-specifikus táblának kell tekinteni. Ezek nem igazolják, hogy a párok a CUPL4 JED-fordításában általános gyártói aliasok. A katalógusban ezért külön fájlba kerültek, és nem emelik a bizonyított gyártói típusnév-számot.
