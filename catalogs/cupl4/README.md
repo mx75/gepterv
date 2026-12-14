@@ -49,7 +49,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 327 fizikai PLD device-library jelölt.
 - 185 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic; 142 belső azonosító típusneve még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 487 külön típusnév-jelölt.
+- 488 külön típusnév-jelölt.
 - A végleges támogatott főlista jelenleg 1 sort tartalmaz (`g16v8s`); a többi 326 PLD-jelölt JED-kimeneti igazolása nyitott.
 
 ## Fontos határ
