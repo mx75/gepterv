@@ -194,3 +194,5 @@
 - A 327 PLD-jelöltből jelenleg 1 került a főlistába; 326 továbbra is egyedi JED-bizonyítékra vár.
 
 - A `JEDPROBE.BAT` és `JEDPROBE.md` elkészült: 327 célazonosítóra készít elő JED-próbát, az eredeti CUPL4 példafájlok felhasználásával. A batch nem futott le, mert a jelenlegi elemző környezetben nincs DOS futtató; az eredményállományok és a log formátuma előre meghatározott.
+
+- Az eredeti példafájlok egyetlen `Allowable Target Device Types` megnevezést tartalmazó eseteiből öt új aliasjelöltet külön rögzítettem: `p22v10`→PAL22V10, `p19l8r`→PAL19L8R, `f507`→PSG507 (TI), `g20ra10`→PAL20RA10, `p19r6t`→PALT19R6. Ezek továbbra is jelöltek, nem kerültek a bizonyított típusnév-listába.
