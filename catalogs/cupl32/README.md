@@ -47,11 +47,11 @@ A csomag saját építőfájljai az archívumok szerepét is rögzítik:
 - A külön `BUILDSMT.BAT` a `PLD28SMT.ARC` és `PLD44SMT.ARC` könyvtárakat adja hozzá a már felépített adatbázishoz.
 - A `CUPL.BLD` és `SMT.BLD` leírófájlok megerősítik a fenti forráskönyvtár-összeállítást.
 
-Az archívumok tartalmának tényleges kibontása és a bennük lévő eszközrekordok külön ellenőrzése még nyitott feladat. A fenti építőfájlok alapján az archívumok funkciója és a normál, illetve SMT könyvtárak elkülönítése már igazolt; ez önmagában nem oldja fel az `LCC` és `MLCC` jelölések pontos fizikai tokformáját.
+A hét archívumot ténylegesen kibontottam, és mindegyik belső `.DL` állományán ellenőriztem a fejlécben tárolt eredeti méretet és CRC-16 értéket. Mind a hét ellenőrzés egyezett: `PLD20.DL` 214 161 bájt (CRC `3DAC`), `PLD24.DL` 527 607 bájt (`41F1`), `PLD28.DL` 200 447 bájt (`48DF`), `PLD28SMT.DL` 440 448 bájt (`DC53`), `PLD40.DL` 215 305 bájt (`9A41`), `PLD44SMT.DL` 112 601 bájt (`7952`), `PROMS.DL` 27 259 bájt (`E051`). A kibontott könyvtárakban azonosított 325 eszközazonosító pontosan lefedi a `0.LST` 325 egyedi azonosítóját; két további rövid karakterlánc (`fig`, `fbmux`) nem eszközazonosító. Az archívumok feldolgozása tehát megerősíti a `0.LST` teljességét, és nem indokol új célazonosító felvételét a 310 soros fizikai PLD-jegyzékbe. Ez az ellenőrzés nem oldja fel az `LCC` és `MLCC` jelölések pontos fizikai tokformáját.
 
 
 ### Archívumformátum és SMT-jelölések
 
-A hét archívum első tagjának fejlécét is ellenőriztem. Mindegyik egy azonos nevű `.DL` könyvtárat tartalmaz; a normál csomagok közül a `PLD20.ARC` és `PLD24.ARC` ARC 9-es, a `PLD28.ARC`, `PLD40.ARC`, valamint a `PLD28SMT.ARC`, `PLD44SMT.ARC` és `PROMS.ARC` ARC 8-as tömörítési módszert használ. A mellékelt `ARCE.COM` 4.0c verziójú kicsomagoló, amelynek súgója az ARC 8/9 módszerekhez tartozó kibontási eljárásokat tartalmazza; a tényleges kibontás még nem történt meg.
+A hét archívum mindegyike egy azonos nevű `.DL` könyvtárat tartalmaz. A `PLD20.ARC` és `PLD24.ARC` ARC 9-es, a `PLD28.ARC`, `PLD28SMT.ARC`, `PLD40.ARC`, `PLD44SMT.ARC` és `PROMS.ARC` ARC 8-as módszerrel tömörített. A mellékelt `ARCE.COM` 4.0c verziójú DOS-os kibontó; az archívumokat végül a módszer 8/9 dekódolásával bontottam ki, és a méret- valamint CRC-ellenőrzés mindegyiknél sikeres volt.
 
 A `0.LST` szerint mind a 19 `mlcc` végű azonosító 28 lábú. Ez összhangban áll azzal, hogy a `BUILDSMT.BAT` külön SMT könyvtárakat illeszt be, de önmagában nem bizonyítja, hogy az `MLCC` pontosan milyen fizikai tokformát vagy gyártói csomagolási elnevezést jelent. Emiatt az `MLCC` jelölés változatlanul nyers CUPL-jelölés marad.
