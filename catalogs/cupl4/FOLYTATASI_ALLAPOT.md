@@ -40,8 +40,8 @@
 
 - A CUPL4 README-ből közvetlenül származó CUPL mnemonicok a jelölt eszközlista típusnév mezőjébe is bekerültek; a gyártói típusszámok külön állományban maradnak.
 
-- A CUPLC.EXE közvetlen belső azonosító–PAL/PMS típusnév párokat tartalmaz; ezek a főlista típusnév mezőjébe kerültek.
-- A CUPL4 README gyártó–mnemonic táblázatából 29 külön gyártói típusnév-sor került a `gyartoi_tipusnevek.tsv` fájlba.
+- A CUPLC.EXE közvetlen belső azonosító–PAL/PMS típusnév párokat tartalmaz; ezek a `eszközjelöltek.tsv` típusnév mezőjébe kerültek.
+- A CUPL4 README gyártó–mnemonic táblázatából 25 külön gyártói típusnév-sor került a `gyartoi_tipusnevek.tsv` fájlba.
 - Az aliasok nem a CUPL32-ből származnak; minden kapcsolat a CUPL4 saját README vagy CUPLC.EXE állományából ered.
 
 ## Device-library egyeztetés lezárva
@@ -65,7 +65,7 @@
 ## Adatállományok aktuális számai
 
 - Fizikai PLD-jelöltek: 327.
-- Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal: 65; feloldatlan típusnév: 262.
+- Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal vagy külső jelölt névvel: 68; feloldatlan típusnév: 259.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 33 (a Cypress csoportos megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
@@ -89,12 +89,12 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 
 ## Következő konkrét lépések
 
-1. A teljes `0DEV.LST` feldolgozása belső azonosító + lábszám szerint, az eredeti sorrend és ismétlődések megőrzésével.
-2. A `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PROMS.DL` könyvtárak külön vizsgálata; a PROM és virtuális célok kizárása a PLD-főlistából.
-3. A `CUPL.DL` belső szerkezetének és a fordító/fitter eszközazonosító-feloldásának vizsgálata.
-4. A `.JED` kimenet eszközönkénti igazolása, amennyire a CUPL4 saját programjaival és adataival lehetséges.
-5. A `README` típusnév–mnemonic megfeleltetéseinek külön, bizonyítékszint szerinti feldolgozása.
-6. Az explicit LCC/PGA/egyéb tokozásjelölések külön azonosítása; a lábszám nem tokozásbizonyíték.
+1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
+2. A 327 PLD-jelölt közül azok azonosítása, amelyekhez a CUPL4 4.0a DLIB-h könyvtárral tényleges `.JED` állomány keletkezik; csak ezek kerülhetnek át a főlistába.
+3. A fennmaradó 259 típusnév feloldása kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból; a PTOC és külső források csak jelöltek maradnak.
+4. A 33 típusnév-jelölt közül a közvetlen CUPL4-kapcsolatok új bizonyíték alapján történő lezárása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
+5. A 12 külső gyártói bizonyíték erősségének és hiányainak további bővítése; különösen a TI, AMD/MMI, SGS-Thomson, Exel és Intel típusnevek.
+6. Az explicit LCC/PGA jelölések és egyéb tokozásinformációk ellenőrzése a CUPL4 saját forrásaiban; a lábszámból továbbra sem következtetünk tokozásra.
 
 ## Korlátok és tiltások
 
