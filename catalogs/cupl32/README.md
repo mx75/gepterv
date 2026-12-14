@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 31 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 13 jelöltsor, 11 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 15 jelöltsor, 13 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -236,3 +236,6 @@ Az `EXAMPLES.ARC` archívum 65 bejegyzését fejlécszinten összevetettem az `E
 
 
 A külső jelöltek között megjelent két Atmel-kapcsolat is: az Atmel 1990-es évekbeli CMOS PLD szoftvertámogatási táblázata CUPL 3.0 támogatást jelez az ATF16V8B és ATF20V8B eszközökhöz. A CUPL32 `f16v8` és `f20v8` belső azonosítóinak alapszava egyezik, de a táblázat nem ad közvetlen belső ID-kereszttáblát, és a hivatkozott szoftververzió 3.0, nem 3.2. Ezért mindkettő jelölt marad, és a 26-os nyitott darabszám nem változik.
+
+
+A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 26-os halmazt.
