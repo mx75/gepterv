@@ -1,36 +1,36 @@
-pelda_fajl	device_fejlec	0dev_azonosito_egyezik	forraskonyvtar	besorolas	megjegyzes	pelda_allowable_target_types
-ADDER.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16L8
-ADDER_TT.PLD	ra9p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	CY7C225 (512 x 8)
-BARREL22.PLD	p22v10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL22V10
-BUSARB.PLD	f105	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S105
-COUNT10.PLD	g16v8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16RP4, GAL16V8, EP300
-COUNT13.PLD	p32r16	igen	PLD40.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL32R16
-COUNT8.PLD	p20x8	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20X8
-COUNT8A.PLD	p20x8	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20X8
-CYP_CNT.PLD	p7c330	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	
-DATASEP.PLD	ep600	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	Altera EP600
-DECADE.PLD	f157	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S157
-FLOPS.PLD	p16r8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R8, PAL16RP8, EP300
-GATES.PLD	g16v8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	P16L8, P16LD8, P16P8, EP300, 82S153
-HEXDISP.PLD	ra5p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	32 x 8 PROM (82S123 or equivalent)
-IODECODE.PLD	f153	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL12L6; 82S153
-IOPORT.PLD	p20ra10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20RA10
-KEYBOARD.PLD	f100	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	Signetics 82S100
-LOOKUP.PLD	ra8p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	256 x 8 PROM (RA8P8)
-MDECODE.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16L8; 82S153
-MULTIBUS.PLD	p23s8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	AmPAL23S8
-PRIORITY.PLD	p19l8r	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL19L8R
-REFRESH.PLD	f507	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	TI PSG507
-RIPPLE8.PLD	g20ra10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20RA10
-SHFTCNT.PLD	f105	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S105
-SHFTCNT4.PLD	f159	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S159
-SHFTCNT6.PLD	f167	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S167
-STEPPER.PLD	p19r6t	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PALT19R6
-TCOUNTER.PLD	ep600	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	EP600
-TMPL.PLD		nem		NEM IGAZOL	Nincs Device fejléc; célazonosító nem rendelhető hozzá.	
-TRFK.PLD	p20g10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	20G10 and 22V10
-TTL.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A TTL.M makró demonstrációja, de a fizikai cél PLD, nem TTL IC.	P16L8
-VMESLAVE.PLD	plx448	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PLX448
-WAITGEN.PLD	f155	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R4; 82S155
-WAVEFORM.PLD	f507	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	TI PSG507
-WGTTL.PLD	f155	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R4; 82S155
+pelda_fajl	device_fejlec	0dev_azonosito_egyezik	forraskonyvtar	besorolas	megjegyzes	pelda_allowable_target_types	partno_header	company_header
+ADDER.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16L8	CA0016	Assisted Technology
+ADDER_TT.PLD	ra9p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	CY7C225 (512 x 8)	XXXXX	Logical Devices, Inc.
+BARREL22.PLD	p22v10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL22V10	CA0006	Logical Devices, Inc.
+BUSARB.PLD	f105	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S105	CA0019	Assisted Technology
+COUNT10.PLD	g16v8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16RP4, GAL16V8, EP300	CA0018	Logical Devices, Inc.
+COUNT13.PLD	p32r16	igen	PLD40.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL32R16	CA0013	Assisted Technology
+COUNT8.PLD	p20x8	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20X8	CA0008	Assisted Technology
+COUNT8A.PLD	p20x8	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20X8	CA0009	Assisted Technology
+CYP_CNT.PLD	p7c330	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.		CY7C330	Cypress Semiconductor
+DATASEP.PLD	ep600	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	Altera EP600	CA0022	Personal CAD Systems, Inc.
+DECADE.PLD	f157	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S157	CA0015	Assisted Technology
+FLOPS.PLD	p16r8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R8, PAL16RP8, EP300	CA0002	Assisted Technology, Inc.
+GATES.PLD	g16v8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	P16L8, P16LD8, P16P8, EP300, 82S153	CA0001	Logical Devices, Inc.
+HEXDISP.PLD	ra5p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	32 x 8 PROM (82S123 or equivalent)	CA0007	Logical Devices, Inc.
+IODECODE.PLD	f153	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL12L6; 82S153	CA0010	Assisted Technology, Inc.
+IOPORT.PLD	p20ra10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20RA10	CA0014	Assisted Technology
+KEYBOARD.PLD	f100	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	Signetics 82S100	CA0023	Personal CAD Systems, Inc.
+LOOKUP.PLD	ra8p8	igen	PROMS.DL	PROM – kizárva	A Device fejléc PROM-könyvtári célra mutat; nem fizikai PLD-főlista.	256 x 8 PROM (RA8P8)	CA0017	Assisted Technology, Inc.
+MDECODE.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16L8; 82S153	CA0011	Assisted Technology, Inc.
+MULTIBUS.PLD	p23s8	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	AmPAL23S8	CA0025	Personal CAD Systems, Inc.
+PRIORITY.PLD	p19l8r	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL19L8R	CA0021	Personal CAD Systems, Inc.
+REFRESH.PLD	f507	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	TI PSG507	CA0027	Texas Instruments
+RIPPLE8.PLD	g20ra10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL20RA10	CA0012	Assisted Technology
+SHFTCNT.PLD	f105	igen	PLD28.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S105	CA0003	Assisted Technology, Inc.
+SHFTCNT4.PLD	f159	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S159	CA0004	Assisted Technology, Inc.
+SHFTCNT6.PLD	f167	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	82S167	CA0005	Assisted Technology, Inc.
+STEPPER.PLD	p19r6t	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PALT19R6	CA0024	Personal CAD Systems, Inc.
+TCOUNTER.PLD	ep600	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	EP600	CA0020	Personal CAD Systems, Inc.
+TMPL.PLD		nem		NEM IGAZOL	Nincs Device fejléc; célazonosító nem rendelhető hozzá.		XXXXX	XXXXX
+TRFK.PLD	p20g10	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	20G10 and 22V10	XXXXX	Logical Devices, Inc.
+TTL.PLD	p16l8	igen	PLD20.DL	PLD-jelölt	A TTL.M makró demonstrációja, de a fizikai cél PLD, nem TTL IC.	P16L8	CA0001	Logical Devices, Inc.
+VMESLAVE.PLD	plx448	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PLX448	CA0028	PLX Technology
+WAITGEN.PLD	f155	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R4; 82S155	P9000183	ATI
+WAVEFORM.PLD	f507	igen	PLD24.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	TI PSG507	CA0026	Texas Instruments
+WGTTL.PLD	f155	igen	PLD20.DL	PLD-jelölt	A Device fejléc egyezik a 0DEV.LST belső azonosítójával.	PAL16R4; 82S155	P9000183	ATI
