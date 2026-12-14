@@ -352,7 +352,7 @@ Forrás: [Signetics PLD Data Handbook 1990](https://bitsavers.trailing-edge.com/
 
 A Lattice 1991-es GAL Data Book két, egymástól elkülönítendő adatot tartalmaz. A 7-1. oldali „Logic Compiler Support” mátrixban a Logical Devices / CUPL sor a GAL20V8A/B oszlop alatt is támogatást jelöl. A GAL20V8A/B adatlap „Compiler Support for OLMC” táblázata ugyanakkor a CUPL módneveket pontosan így adja meg: registered `G20V8MS`, complex `G20V8MA`, simple `G20V8AS`, auto-select `G20V8`.
 
-Ez igazolja a Lattice GAL20V8A/B család korabeli CUPL-támogatását, de nem igazolja a CUPL32 `g20v8s` token és a Lattice simple mód közötti azonosságot: a gyártói táblázatban a simple mód `G20V8AS`, nem `G20V8S`. A 1999-es GAL20V8 + `Device g20v8s` példa sem nevezi meg a gyártót vagy a CUPL fordító pontos verzióját. Ezért a Lattice GAL20V8 továbbra is csak vizsgálati irány a `g20v8s` számára, nem bizonyított belsőazonosító-megfeleltetés.
+Ez igazolja a Lattice GAL20V8A/B család korabeli CUPL-támogatását, de nem igazolja a CUPL32 `g20v8s` token és a Lattice simple mód közötti azonosságot: a gyártói táblázatban a simple mód `G20V8AS`, nem `G20V8S`. A 1999-es GAL20V8 + `Device g20v8s` példa sem nevezi meg a gyártót vagy a CUPL fordító pontos verzióját. A GAL20V8A/B ezért bekerült a külső jelöltjegyzékbe a `g20v8s` lehetséges megfeleltetéseként, de az A betű eltérése miatt továbbra sem bizonyított belsőazonosító-crosswalk.
 
 Forrás: [Lattice GAL Data Book 1991](https://www.scribd.com/document/410716525/GAL-Databook-1991-pdf), GAL20V8A/B „Compiler Support for OLMC” táblázat, 2-27. oldal; „Logic Compiler Support”, 7-1. oldal.
 
