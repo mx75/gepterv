@@ -4,7 +4,7 @@
 
 ## Adatállományok
 
-- `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg üres, amíg a JED-kimenet nincs egyedileg igazolva.
+- `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg 1 sor: `g16v8s` (külső CUPL 4.0a / DLIB-h-26-9 JED-példa és saját 0DEV.LST egyezés).
 - `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; még nem végleges támogatási lista.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
@@ -50,8 +50,8 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 185 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic; 142 belső azonosító típusneve még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
 - 487 külön típusnév-jelölt.
-- A végleges támogatott főlista jelenleg üres; a JED-kimenet eszközönkénti igazolása nyitott.
+- A végleges támogatott főlista jelenleg 1 sort tartalmaz (`g16v8s`); a többi 326 PLD-jelölt JED-kimeneti igazolása nyitott.
 
 ## Fontos határ
 
-A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-cél ezért addig jelölt, amíg a JED-kimenet eszközönként nincs igazolva. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva.
+A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva.
