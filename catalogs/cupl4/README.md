@@ -16,6 +16,17 @@
 - `KUTATASI_NAPLO.md` – lezárt vizsgálatok, negatív eredmények és döntések.
 - `FOLYTATASI_ALLAPOT.md` – a következő konkrét teendők és a kutatás pillanatnyi állapota.
 
+## Ellenőrzött főprogramok
+
+- `CUPL.EXE` – parancssori meghajtóprogram; a `-j` opciót a `CUPL0.TXT` JEDEC-kimenetként dokumentálja.
+- `CUPLC.EXE` – fordító; közvetlen belső azonosító–PAL/PMS névpárok és JEDEC-map készítésre utaló üzenet.
+- `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
+- `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
+- `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
+- `PTOC.EXE` – 3.2a PALASM→CUPL fordító; típusnevei csak jelöltek, nem JED-támogatási bizonyíték.
+- `WCSIM.EXE`, `CSIM.EXE`, `CSIMA.EXE` – szimulációs programok; új eszközcél-listát nem találtam bennük.
+- `EZEDIT.EXE` – szerkesztő; `ARCE.COM` – archívumkezelő.
+
 ## Forrásazonosítás
 
 - Archívum: `apps/CUPL4.zip` (962 089 bájt; 106 fájl és 2 könyvtárbejegyzés).
