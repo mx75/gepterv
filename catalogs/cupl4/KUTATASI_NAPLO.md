@@ -192,3 +192,5 @@
 - A `g16v8s` bekerült a `tamogatott_eszközök.tsv` főlistába `KÜLSŐ JED-PÉLDÁVAL IGAZOLT` státusszal. Ez az első nem pusztán könyvtári jelenléten alapuló, eszközazonosító-szintű támogatási tétel.
 - A gyártói típusnév külön kérdés: a SGS-Thomson 1988 GAL kézikönyv a CUPL `G16V8S` mnemonicot a GAL16V8 családdal kapcsolja össze, de régebbi CUPL 2.11b / DLIB-f verzióból származik. Ezért `g16v8s` → `GAL16V8` külön külső jelölt, nem CUPL4-bizonyított alias.
 - A 327 PLD-jelöltből jelenleg 1 került a főlistába; 326 továbbra is egyedi JED-bizonyítékra vár.
+
+- A `JEDPROBE.BAT` és `JEDPROBE.md` elkészült: 327 célazonosítóra készít elő JED-próbát, az eredeti CUPL4 példafájlok felhasználásával. A batch nem futott le, mert a jelenlegi elemző környezetben nincs DOS futtató; az eredményállományok és a log formátuma előre meghatározott.
