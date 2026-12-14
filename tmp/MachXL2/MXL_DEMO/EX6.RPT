@@ -1,0 +1,906 @@
+MACHXL 2.1 R9 MACHFITR (1-24-95)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994, 1995
+
+*****************************************************************
+* Design Name = Ex6.pds, Device = MACH445, Jun 22 15:30:41 1995 *
+*****************************************************************
+
+***********************
+* MACH FITTER OPTIONS *
+***********************
+SIGNAL PLACEMENT:
+  Handling of Preplacements                      No Change
+  Use placement data from                        Design file
+
+FITTING OPTIONS:
+  Global clocks routable as PT clocks?           N
+  Zero hold time for input register?             N
+  22V10/MACH1XX/2XX S/R Compatibility?           N
+  SET/RESET treated as DONT_CARE?                Y
+  Reduce Unforced Global Clocks?                 N 
+  Iterate between partitioning and place/route?  Y
+  Balanced partitioning?                         N
+  Reduce Routes Per Placement?                   N
+  Maximun Run Time                               run until completion
+
+***************************
+* DEVICE RESOURCE SUMMARY *
+***************************
+                                 Total
+                               Available  Used  Available  Utilization
+Dedicated Pins
+  Input-Only Pins                 2        2      0    -->   100%
+  Clock/Input Pins                4        2      2    -->    50%
+I/O Pins                         64       30     34    -->    46%
+Input Registers                  64        0     64    -->     0%
+Central Switch Matrix Outputs   264       76    188    -->    28%
+Product Term Clusters           128       29     99    -->    22%
+Logical Product Terms           640      156    484    -->    24%
+Logic Macrocells                128       65     63    -->    50%
+  > 1 PT Macrocells              ..       29     63
+  1 PT Macrocells                ..       36      0
+  Unusable Macrocells            ..        0     ..
+
+******************************
+* BLOCK PARTITIONING SUMMARY *
+******************************
+                                                      Macrocells  # of PT  
+                  Logic   I/O    Inp    Macrocells    available   clusters 
+          Fanin    PTs    Pins   Reg   Used Unusable  1PT   >1PT  available
+|---------------------------------------------------------------------------|
+Maximum     33     80      8      8     ..     ..         16        16
+|---------------------------------------------------------------------------|
+Block A      5     32      7      0      8      0      0      8      9
+Block B      5     32      7      0      8      0      0      8      9
+Block C     13     40      7      0     16      0      0      0      9
+Block D     16     34      7      0     16      0      0      0      9
+Block E     18      1      1      0      1      0      0     15     16
+Block F      0      0      0      0      0      0      0     16     16
+Block G      0      0      0      0      0      0      0     16     16
+Block H     19     17      1      0     16      0      0      0     15
+
+> Four rightmost columns above reflect last status of the placement process.
+
+******************
+* SIGNAL SUMMARY *
+******************
+                                 Pin/Node Logic
+       Signals Block Loc PTs XOR   Type   Type    Fanout
+|---------------------------------------------------------------------------|
+      CLOCKOUT   H    83  2   .   output   ...   --------
+        SEG1_A   A    93  5   .   output   ...   --------
+        SEG1_B   A    94  5   .   output   ...   --------
+        SEG1_C   A    95  4   .   output   ...   --------
+        SEG1_D   A    96  5   .   output   ...   --------
+        SEG1_E   A    97  4   .   output   ...   --------
+        SEG1_F   A    98  5   .   output   ...   --------
+        SEG1_G   A    99  3   .   output   ...   --------
+        SEG2_A   B     5  5   .   output   ...   --------
+        SEG2_B   B     6  5   .   output   ...   --------
+        SEG2_C   B     7  4   .   output   ...   --------
+        SEG2_D   B     8  5   .   output   ...   --------
+        SEG2_E   B     9  4   .   output   ...   --------
+        SEG2_F   B    10  5   .   output   ...   --------
+        SEG2_G   B    11  3   .   output   ...   --------
+        SEG3_A   C    19  5   .   output   ...   --------
+        SEG3_B   C    20  5   .   output   ...   --------
+        SEG3_C   C    21  4   .   output   ...   --------
+        SEG3_D   C    22  5   .   output   ...   --------
+        SEG3_E   C    23  4   .   output   ...   --------
+        SEG3_F   C    24  5   .   output   ...   --------
+        SEG3_G   C    25  3   .   output   ...   --------
+        SEG4_A   D    31  4   .   output   ...   --------
+        SEG4_B   D    32  4   .   output   ...   --------
+        SEG4_C   D    33  3   .   output   ...   --------
+        SEG4_D   D    34  4   .   output   ...   --------
+        SEG4_E   D    35  3   .   output   ...   --------
+        SEG4_F   D    36  4   .   output   ...   --------
+        SEG4_G   D    37  3   .   output   ...   --------
+           SW1   E    43  .   .    input   ...   A-------
+         BREG1   C    C9  1   P   buried   T/S   --C-E--H
+        BREG10   H    H6  1   P   buried   T/S   ----E--H
+        BREG11   H    H2  1   P   buried   T/S   ----E--H
+        BREG12   H   H13  1   P   buried   T/S   ----E--H
+        BREG13   H    H9  1   P   buried   T/S   ----E--H
+        BREG14   H    H5  1   P   buried   T/S   ----E--H
+        BREG15   H    H1  1   P   buried   T/S   ----E--H
+        BREG16   H   H12  1   P   buried   T/S   ----E--H
+        BREG17   H   H15  1   P   buried   T/S   ----E---
+        BREG18   E    E0  1   P   buried   T/S   -------H
+         BREG2   H    H8  1   P   buried   T/S   --C-E--H
+         BREG3   H    H4  1   P   buried   T/S   --C-E--H
+         BREG4   C    C2  1   P   buried   T/S   ----E--H
+         BREG5   H   H11  1   P   buried   T/S   ----E--H
+         BREG6   H    H7  1   P   buried   T/S   ----E--H
+         BREG7   H    H3  1   P   buried   T/S   ----E--H
+         BREG8   H   H14  1   P   buried   T/S   ----E--H
+         BREG9   H   H10  1   P   buried   T/S   ----E--H
+      CLOCKOUT   H    H0  2   G  implied   C/.   --------
+          DAT1   C   C15  1   P   buried   T/S   --CD----
+         DAT10   D    D3  1   P   buried   T/S   -B-D----
+         DAT11   D   D14  1   P   buried   T/S   -B-D----
+         DAT12   D   D10  1   P   buried   T/S   -B-D----
+         DAT13   D    D6  1   P   buried   T/S   A--D----
+         DAT14   D    D2  1   P   buried   T/S   A--D----
+         DAT15   D    D9  1   P   buried   T/S   A--D----
+         DAT16   D   D15  1   P   buried   T/S   A-------
+          DAT2   C   C11  1   P   buried   T/S   --CD----
+          DAT3   C    C7  1   P   buried   T/S   --CD----
+          DAT4   D   D11  1   P   buried   T/S   --CD----
+          DAT5   C    C3  1   P   buried   T/S   --CD----
+          DAT6   C   C14  1   P   buried   T/S   --CD----
+          DAT7   D    D7  1   P   buried   T/S   --CD----
+          DAT8   C   C10  1   P   buried   T/S   --CD----
+          DAT9   C    C6  1   P   buried   T/S   -B-D----
+          RPO1   A    A9  1   P   buried   C/.   -B------
+          RPO2   B    B9  1   P   buried   C/.   --C-----
+        SEG1_A   A    A1  5   G  implied   C/.   --------
+        SEG1_B   A    A4  5   G  implied   C/.   --------
+        SEG1_C   A    A5  4   G  implied   C/.   --------
+        SEG1_D   A    A8  5   G  implied   C/.   --------
+        SEG1_E   A   A12  4   G  implied   C/.   --------
+        SEG1_F   A    A0  5   G  implied   C/.   --------
+        SEG1_G   A   A13  3   G  implied   C/.   --------
+        SEG2_A   B    B1  5   G  implied   C/.   --------
+        SEG2_B   B    B0  5   G  implied   C/.   --------
+        SEG2_C   B   B13  4   G  implied   C/.   --------
+        SEG2_D   B    B8  5   G  implied   C/.   --------
+        SEG2_E   B   B12  4   G  implied   C/.   --------
+        SEG2_F   B    B4  5   G  implied   C/.   --------
+        SEG2_G   B    B5  3   G  implied   C/.   --------
+        SEG3_A   C    C1  5   G  implied   C/.   --------
+        SEG3_B   C    C4  5   G  implied   C/.   --------
+        SEG3_C   C    C5  4   G  implied   C/.   --------
+        SEG3_D   C    C8  5   G  implied   C/.   --------
+        SEG3_E   C   C12  4   G  implied   C/.   --------
+        SEG3_F   C    C0  5   G  implied   C/.   --------
+        SEG3_G   C   C13  3   G  implied   C/.   --------
+        SEG4_A   D    D1  4   G  implied   C/.   --------
+        SEG4_B   D    D0  4   G  implied   C/.   --------
+        SEG4_C   D   D13  3   G  implied   C/.   --------
+        SEG4_D   D    D8  4   G  implied   C/.   --------
+        SEG4_E   D   D12  3   G  implied   C/.   --------
+        SEG4_F   D    D4  4   G  implied   C/.   --------
+        SEG4_G   D    D5  3   G  implied   C/.   --------
+
+***********************
+* TABULAR INFORMATION *
+***********************
+
+DEDICATED PINS
+                                             Logic             Clock
+Pin              Signal        Type          Fanout            Fanout
+|------------------------------------------------------------------------|
+  4               RESET       input          --CDE--H          --------
+ 13              CLOCK1     clk/inp          --------          --C-E--H
+ 18      ..............          ..          ........          ........
+ 54                 SW0       input          -------H          --------
+ 63      ..............          ..          ........          ........
+ 68              CLOCK2     clk/inp          --------          --CD----
+
+**********************************
+* Signals - Equations Where Used *
+**********************************
+Signal Source :    Fanout List
+|---------------------------------------------------------------------------|
+         RESET:           DAT1{C}           DAT2{C}           DAT3{C}
+              :           DAT4{D}           DAT5{C}           DAT6{C}
+              :           DAT7{D}           DAT8{C}           DAT9{C}
+              :          DAT10{D}          DAT11{D}          DAT12{D}
+              :          DAT13{D}          DAT14{D}          DAT15{D}
+              :          DAT16{D}          BREG1{C}          BREG2{H}
+              :          BREG3{H}          BREG4{C}          BREG5{H}
+              :          BREG6{H}          BREG7{H}          BREG8{H}
+              :          BREG9{H}         BREG10{H}         BREG11{H}
+              :         BREG12{H}         BREG13{H}         BREG14{H}
+              :         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {CCC DCC DCC DDD DDD DCH HCH HHH HHH HHH HHH E}
+           SW1:         SEG1_A{A}         SEG1_B{A}         SEG1_C{A}
+              :         SEG1_D{A}         SEG1_E{A}         SEG1_F{A}
+              :           RPO1{A}
+              {AAA AAA A}
+           SW0:       CLOCKOUT{H}
+              {H}
+          DAT1:         SEG4_A{D}         SEG4_B{D}         SEG4_C{D}
+              :         SEG4_D{D}         SEG4_E{D}         SEG4_F{D}
+              :         SEG4_G{D}           DAT2{C}           DAT3{C}
+              :           DAT4{D}           DAT5{C}           DAT6{C}
+              :           DAT7{D}           DAT8{C}           DAT9{C}
+              :          DAT10{D}          DAT11{D}          DAT12{D}
+              :          DAT13{D}          DAT14{D}          DAT15{D}
+              :          DAT16{D}
+              {DDD DDD DCC DCC DCC DDD DDD D}
+          DAT2:         SEG4_A{D}         SEG4_B{D}         SEG4_C{D}
+              :         SEG4_D{D}         SEG4_E{D}         SEG4_F{D}
+              :         SEG4_G{D}           DAT3{C}           DAT4{D}
+              :           DAT5{C}           DAT6{C}           DAT7{D}
+              :           DAT8{C}           DAT9{C}          DAT10{D}
+              :          DAT11{D}          DAT12{D}          DAT13{D}
+              :          DAT14{D}          DAT15{D}          DAT16{D}
+              {DDD DDD DCD CCD CCD DDD DDD}
+          DAT3:         SEG4_A{D}         SEG4_B{D}         SEG4_C{D}
+              :         SEG4_D{D}         SEG4_E{D}         SEG4_F{D}
+              :         SEG4_G{D}           DAT4{D}           DAT5{C}
+              :           DAT6{C}           DAT7{D}           DAT8{C}
+              :           DAT9{C}          DAT10{D}          DAT11{D}
+              :          DAT12{D}          DAT13{D}          DAT14{D}
+              :          DAT15{D}          DAT16{D}
+              {DDD DDD DDC CDC CDD DDD DD}
+          DAT4:         SEG4_A{D}         SEG4_B{D}         SEG4_C{D}
+              :         SEG4_D{D}         SEG4_E{D}         SEG4_F{D}
+              :         SEG4_G{D}           DAT5{C}           DAT6{C}
+              :           DAT7{D}           DAT8{C}           DAT9{C}
+              :          DAT10{D}          DAT11{D}          DAT12{D}
+              :          DAT13{D}          DAT14{D}          DAT15{D}
+              :          DAT16{D}
+              {DDD DDD DCC DCC DDD DDD D}
+          DAT5:         SEG3_A{C}         SEG3_B{C}         SEG3_C{C}
+              :         SEG3_D{C}         SEG3_E{C}         SEG3_F{C}
+              :         SEG3_G{C}           DAT6{C}           DAT7{D}
+              :           DAT8{C}           DAT9{C}          DAT10{D}
+              :          DAT11{D}          DAT12{D}          DAT13{D}
+              :          DAT14{D}          DAT15{D}          DAT16{D}
+              {CCC CCC CCD CCD DDD DDD}
+          DAT6:         SEG3_A{C}         SEG3_B{C}         SEG3_C{C}
+              :         SEG3_D{C}         SEG3_E{C}         SEG3_F{C}
+              :         SEG3_G{C}           DAT7{D}           DAT8{C}
+              :           DAT9{C}          DAT10{D}          DAT11{D}
+              :          DAT12{D}          DAT13{D}          DAT14{D}
+              :          DAT15{D}          DAT16{D}
+              {CCC CCC CDC CDD DDD DD}
+          DAT7:         SEG3_A{C}         SEG3_B{C}         SEG3_C{C}
+              :         SEG3_D{C}         SEG3_E{C}         SEG3_F{C}
+              :         SEG3_G{C}           DAT8{C}           DAT9{C}
+              :          DAT10{D}          DAT11{D}          DAT12{D}
+              :          DAT13{D}          DAT14{D}          DAT15{D}
+              :          DAT16{D}
+              {CCC CCC CCC DDD DDD D}
+          DAT8:         SEG3_A{C}         SEG3_B{C}         SEG3_C{C}
+              :         SEG3_D{C}         SEG3_E{C}         SEG3_F{C}
+              :         SEG3_G{C}           DAT9{C}          DAT10{D}
+              :          DAT11{D}          DAT12{D}          DAT13{D}
+              :          DAT14{D}          DAT15{D}          DAT16{D}
+              {CCC CCC CCD DDD DDD}
+          DAT9:         SEG2_A{B}         SEG2_B{B}         SEG2_C{B}
+              :         SEG2_D{B}         SEG2_E{B}         SEG2_F{B}
+              :         SEG2_G{B}          DAT10{D}          DAT11{D}
+              :          DAT12{D}          DAT13{D}          DAT14{D}
+              :          DAT15{D}          DAT16{D}           RPO2{B}
+              {BBB BBB BDD DDD DDB}
+         DAT10:         SEG2_A{B}         SEG2_B{B}         SEG2_C{B}
+              :         SEG2_D{B}         SEG2_E{B}         SEG2_F{B}
+              :         SEG2_G{B}          DAT11{D}          DAT12{D}
+              :          DAT13{D}          DAT14{D}          DAT15{D}
+              :          DAT16{D}           RPO2{B}
+              {BBB BBB BDD DDD DB}
+         DAT11:         SEG2_A{B}         SEG2_B{B}         SEG2_C{B}
+              :         SEG2_D{B}         SEG2_E{B}         SEG2_F{B}
+              :         SEG2_G{B}          DAT12{D}          DAT13{D}
+              :          DAT14{D}          DAT15{D}          DAT16{D}
+              :           RPO2{B}
+              {BBB BBB BDD DDD B}
+         DAT12:         SEG2_A{B}         SEG2_B{B}         SEG2_C{B}
+              :         SEG2_D{B}         SEG2_E{B}         SEG2_F{B}
+              :         SEG2_G{B}          DAT13{D}          DAT14{D}
+              :          DAT15{D}          DAT16{D}           RPO2{B}
+              {BBB BBB BDD DDB}
+         DAT13:         SEG1_A{A}         SEG1_B{A}         SEG1_C{A}
+              :         SEG1_D{A}         SEG1_E{A}         SEG1_F{A}
+              :         SEG1_G{A}          DAT14{D}          DAT15{D}
+              :          DAT16{D}           RPO1{A}
+              {AAA AAA ADD DA}
+         DAT14:         SEG1_A{A}         SEG1_B{A}         SEG1_C{A}
+              :         SEG1_D{A}         SEG1_E{A}         SEG1_F{A}
+              :         SEG1_G{A}          DAT15{D}          DAT16{D}
+              :           RPO1{A}
+              {AAA AAA ADD A}
+         DAT15:         SEG1_A{A}         SEG1_B{A}         SEG1_C{A}
+              :         SEG1_D{A}         SEG1_E{A}         SEG1_F{A}
+              :         SEG1_G{A}          DAT16{D}           RPO1{A}
+              {AAA AAA ADA}
+         DAT16:         SEG1_A{A}         SEG1_B{A}         SEG1_C{A}
+              :         SEG1_D{A}         SEG1_E{A}         SEG1_F{A}
+              :         SEG1_G{A}           RPO1{A}
+              {AAA AAA AA}
+         BREG1:          BREG2{H}          BREG3{H}          BREG4{C}
+              :          BREG5{H}          BREG6{H}          BREG7{H}
+              :          BREG8{H}          BREG9{H}         BREG10{H}
+              :         BREG11{H}         BREG12{H}         BREG13{H}
+              :         BREG14{H}         BREG15{H}         BREG16{H}
+              :         BREG17{H}         BREG18{E}
+              {HHC HHH HHH HHH HHH HE}
+         BREG2:          BREG3{H}          BREG4{C}          BREG5{H}
+              :          BREG6{H}          BREG7{H}          BREG8{H}
+              :          BREG9{H}         BREG10{H}         BREG11{H}
+              :         BREG12{H}         BREG13{H}         BREG14{H}
+              :         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {HCH HHH HHH HHH HHH E}
+         BREG3:          BREG4{C}          BREG5{H}          BREG6{H}
+              :          BREG7{H}          BREG8{H}          BREG9{H}
+              :         BREG10{H}         BREG11{H}         BREG12{H}
+              :         BREG13{H}         BREG14{H}         BREG15{H}
+              :         BREG16{H}         BREG17{H}         BREG18{E}
+              {CHH HHH HHH HHH HHE}
+         BREG4:          BREG5{H}          BREG6{H}          BREG7{H}
+              :          BREG8{H}          BREG9{H}         BREG10{H}
+              :         BREG11{H}         BREG12{H}         BREG13{H}
+              :         BREG14{H}         BREG15{H}         BREG16{H}
+              :         BREG17{H}         BREG18{E}
+              {HHH HHH HHH HHH HE}
+         BREG5:          BREG6{H}          BREG7{H}          BREG8{H}
+              :          BREG9{H}         BREG10{H}         BREG11{H}
+              :         BREG12{H}         BREG13{H}         BREG14{H}
+              :         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {HHH HHH HHH HHH E}
+         BREG6:          BREG7{H}          BREG8{H}          BREG9{H}
+              :         BREG10{H}         BREG11{H}         BREG12{H}
+              :         BREG13{H}         BREG14{H}         BREG15{H}
+              :         BREG16{H}         BREG17{H}         BREG18{E}
+              {HHH HHH HHH HHE}
+         BREG7:          BREG8{H}          BREG9{H}         BREG10{H}
+              :         BREG11{H}         BREG12{H}         BREG13{H}
+              :         BREG14{H}         BREG15{H}         BREG16{H}
+              :         BREG17{H}         BREG18{E}
+              {HHH HHH HHH HE}
+         BREG8:          BREG9{H}         BREG10{H}         BREG11{H}
+              :         BREG12{H}         BREG13{H}         BREG14{H}
+              :         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {HHH HHH HHH E}
+         BREG9:         BREG10{H}         BREG11{H}         BREG12{H}
+              :         BREG13{H}         BREG14{H}         BREG15{H}
+              :         BREG16{H}         BREG17{H}         BREG18{E}
+              {HHH HHH HHE}
+        BREG10:         BREG11{H}         BREG12{H}         BREG13{H}
+              :         BREG14{H}         BREG15{H}         BREG16{H}
+              :         BREG17{H}         BREG18{E}
+              {HHH HHH HE}
+        BREG11:         BREG12{H}         BREG13{H}         BREG14{H}
+              :         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {HHH HHH E}
+        BREG12:         BREG13{H}         BREG14{H}         BREG15{H}
+              :         BREG16{H}         BREG17{H}         BREG18{E}
+              {HHH HHE}
+        BREG13:       CLOCKOUT{H}         BREG14{H}         BREG15{H}
+              :         BREG16{H}         BREG17{H}         BREG18{E}
+              {HHH HHE}
+        BREG14:         BREG15{H}         BREG16{H}         BREG17{H}
+              :         BREG18{E}
+              {HHH E}
+        BREG15:         BREG16{H}         BREG17{H}         BREG18{E}
+              {HHE}
+        BREG16:         BREG17{H}         BREG18{E}
+              {HE}
+        BREG17:         BREG18{E}
+              {E}
+        BREG18:       CLOCKOUT{H}
+              {H}
+          RPO1:         SEG2_A{B}         SEG2_B{B}         SEG2_C{B}
+              :         SEG2_D{B}         SEG2_E{B}         SEG2_F{B}
+              :           RPO2{B}
+              {BBB BBB B}
+          RPO2:         SEG3_A{C}         SEG3_B{C}         SEG3_C{C}
+              :         SEG3_D{C}         SEG3_E{C}         SEG3_F{C}
+              {CCC CCC}
+
+Block C singular list (Input drives only one logic equation)
+         BREG1:          BREG4
+         BREG2:          BREG4
+         BREG3:          BREG4
+
+Block D singular list (Input drives only one logic equation)
+         DAT15:          DAT16
+
+Block E singular list (Input drives only one logic equation)
+         RESET:         BREG18
+         BREG1:         BREG18
+         BREG2:         BREG18
+         BREG3:         BREG18
+         BREG4:         BREG18
+         BREG5:         BREG18
+         BREG6:         BREG18
+         BREG7:         BREG18
+         BREG8:         BREG18
+         BREG9:         BREG18
+        BREG10:         BREG18
+        BREG11:         BREG18
+        BREG12:         BREG18
+        BREG13:         BREG18
+        BREG14:         BREG18
+        BREG15:         BREG18
+        BREG16:         BREG18
+        BREG17:         BREG18
+
+Block H singular list (Input drives only one logic equation)
+           SW0:       CLOCKOUT
+        BREG16:         BREG17
+        BREG18:       CLOCKOUT
+
+
+BLOCK A LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+A0      2           SEG1_F  C/.  5   5  G  H   .  .  .  98  --------
+A1      3           SEG1_A  C/.  5  10  G  H   .  .  .  93  --------
+A2      4 ................  ...  .  10  .  .   .  .  .  ..  ........
+A3      5 ................  ...  .  10  .  .   .  .  .  ..  ........
+A4      6           SEG1_B  C/.  5  10  G  H   .  .  .  94  --------
+A5      7           SEG1_C  C/.  4  11  G  H   .  .  .  95  --------
+A6      8 ................  ...  .  10  .  .   .  .  .  ..  ........
+A7      9 ................  ...  .  14  .  .   .  .  .  ..  ........
+A8     10           SEG1_D  C/.  5  14  G  H   .  .  .  96  --------
+A9     11             RPO1  C/.  1  14  P  H   .  .  .  ..  -B------
+A10    12 ................  ...  .  14  .  .   .  .  .  ..  ........
+A11    13 ................  ...  .  10  .  .   .  .  .  ..  ........
+A12    14           SEG1_E  C/.  4  11  G  H   .  .  .  97  --------
+A13    15           SEG1_G  C/.  3  12  G  H   .  .  .  99  --------
+A14    16 ................  ...  .  10  .  .   .  .  .  ..  ........
+A15    17 ................  ...  .  10  .  .   .  .  .  ..  ........
+Air-0 130 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-1 131 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-2 132 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-3 133 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-4 134 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-5 135 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-6 136 ................  ...  .   .  .  .   .  .  .  ..  ........
+Air-7 137 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK A I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+ 93    3   ...            SEG1_A    output  --------
+ 94    6   ...            SEG1_B    output  --------
+ 95    7   ...            SEG1_C    output  --------
+ 96   10   ...            SEG1_D    output  --------
+ 97   14   ...            SEG1_E    output  --------
+ 98    2   ...            SEG1_F    output  --------
+ 99   15   ...            SEG1_G    output  --------
+100  ...   ...  ................        ..  ........
+
+
+BLOCK A LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxA0              ...           ...     mxA17             ...           ...
+mxA1              SW1        pin 43     mxA18             ...           ...
+mxA2            DAT16    mcell D-15     mxA19             ...           ...
+mxA3            DAT14     mcell D-2     mxA20             ...           ...
+mxA4            DAT13     mcell D-6     mxA21             ...           ...
+mxA5              ...           ...     mxA22             ...           ...
+mxA6              ...           ...     mxA23             ...           ...
+mxA7            DAT15     mcell D-9     mxA24             ...           ...
+mxA8              ...           ...     mxA25             ...           ...
+mxA9              ...           ...     mxA26             ...           ...
+mxA10             ...           ...     mxA27             ...           ...
+mxA11             ...           ...     mxA28             ...           ...
+mxA12             ...           ...     mxA29             ...           ...
+mxA13             ...           ...     mxA30             ...           ...
+mxA14             ...           ...     mxA31             ...           ...
+mxA15             ...           ...     mxA32             ...           ...
+mxA16             ...           ...
+
+
+BLOCK B LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+B0     18           SEG2_B  C/.  5   5  G  H   .  .  .   6  --------
+B1     19           SEG2_A  C/.  5  10  G  H   .  .  .   5  --------
+B2     20 ................  ...  .  10  .  .   .  .  .  ..  ........
+B3     21 ................  ...  .  10  .  .   .  .  .  ..  ........
+B4     22           SEG2_F  C/.  5  10  G  H   .  .  .  10  --------
+B5     23           SEG2_G  C/.  3  12  G  H   .  .  .  11  --------
+B6     24 ................  ...  .  10  .  .   .  .  .  ..  ........
+B7     25 ................  ...  .  14  .  .   .  .  .  ..  ........
+B8     26           SEG2_D  C/.  5  14  G  H   .  .  .   8  --------
+B9     27             RPO2  C/.  1  14  P  H   .  .  .  ..  --C-----
+B10    28 ................  ...  .  14  .  .   .  .  .  ..  ........
+B11    29 ................  ...  .  10  .  .   .  .  .  ..  ........
+B12    30           SEG2_E  C/.  4  11  G  H   .  .  .   9  --------
+B13    31           SEG2_C  C/.  4  11  G  H   .  .  .   7  --------
+B14    32 ................  ...  .  10  .  .   .  .  .  ..  ........
+B15    33 ................  ...  .  10  .  .   .  .  .  ..  ........
+Bir-0 138 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-1 139 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-2 140 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-3 141 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-4 142 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-5 143 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-6 144 ................  ...  .   .  .  .   .  .  .  ..  ........
+Bir-7 145 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK B I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+  5   19   ...            SEG2_A    output  --------
+  6   18   ...            SEG2_B    output  --------
+  7   31   ...            SEG2_C    output  --------
+  8   26   ...            SEG2_D    output  --------
+  9   30   ...            SEG2_E    output  --------
+ 10   22   ...            SEG2_F    output  --------
+ 11   23   ...            SEG2_G    output  --------
+ 12  ...   ...  ................        ..  ........
+
+
+BLOCK B LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxB0              ...           ...     mxB17             ...           ...
+mxB1              ...           ...     mxB18             ...           ...
+mxB2             RPO1     mcell A-9     mxB19             ...           ...
+mxB3              ...           ...     mxB20           DAT12    mcell D-10
+mxB4              ...           ...     mxB21             ...           ...
+mxB5              ...           ...     mxB22             ...           ...
+mxB6              ...           ...     mxB23             ...           ...
+mxB7              ...           ...     mxB24             ...           ...
+mxB8              ...           ...     mxB25             ...           ...
+mxB9             DAT9     mcell C-6     mxB26             ...           ...
+mxB10           DAT11    mcell D-14     mxB27             ...           ...
+mxB11             ...           ...     mxB28             ...           ...
+mxB12             ...           ...     mxB29             ...           ...
+mxB13           DAT10     mcell D-3     mxB30             ...           ...
+mxB14             ...           ...     mxB31             ...           ...
+mxB15             ...           ...     mxB32             ...           ...
+mxB16             ...           ...
+
+BLOCK C CLOCK MUX 
+Block Clocks     Signal    Pin   Pol
+|-----------------------------------|
+Ck0              CLOCK1     13    H
+Ck1                 ...     ..    .
+Ck2                 ...     ..    .
+Ck3              CLOCK2     68    H
+
+
+BLOCK C LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+C0     34           SEG3_F  C/.  5   4  G  H   .  .  .  24  --------
+C1     35           SEG3_A  C/.  5   8  G  H   .  .  .  19  --------
+C2     36            BREG4  T/S  1   8  P  H  C2  G B0  ..  ----E--H
+C3     37             DAT5  T/S  1   8  P  H Ck3  G B0  ..  --CD----
+C4     38           SEG3_B  C/.  5   8  G  H   .  .  .  20  --------
+C5     39           SEG3_C  C/.  4   9  G  H   .  .  .  21  --------
+C6     40             DAT9  T/S  1   8  P  H Ck3  G B0  ..  -B-D----
+C7     41             DAT3  T/S  1  12  P  H Ck3  G B0  ..  --CD----
+C8     42           SEG3_D  C/.  5  12  G  H   .  .  .  22  --------
+C9     43            BREG1  T/S  1  12  P  H  C9  G B0  ..  --C-E--H
+C10    44             DAT8  T/S  1  12  P  H Ck3  G B0  ..  --CD----
+C11    45             DAT2  T/S  1   8  P  H Ck3  G B0  ..  --CD----
+C12    46           SEG3_E  C/.  4   9  G  H   .  .  .  23  --------
+C13    47           SEG3_G  C/.  3  10  G  H   .  .  .  25  --------
+C14    48             DAT6  T/S  1   8  P  H Ck3  G B0  ..  --CD----
+C15    49             DAT1  T/S  1   8  P  H Ck3  G B0  ..  --CD----
+Cir-0 146 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-1 147 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-2 148 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-3 149 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-4 150 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-5 151 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-6 152 ................  ...  .   .  .  .   .  .  .  ..  ........
+Cir-7 153 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK C I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+ 19   35   ...            SEG3_A    output  --------
+ 20   38   ...            SEG3_B    output  --------
+ 21   39   ...            SEG3_C    output  --------
+ 22   42   ...            SEG3_D    output  --------
+ 23   46   ...            SEG3_E    output  --------
+ 24   34   ...            SEG3_F    output  --------
+ 25   47   ...            SEG3_G    output  --------
+ 26  ...   ...  ................        ..  ........
+
+
+BLOCK C LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxC0            RESET         pin 4     mxC17             ...           ...
+mxC1              ...           ...     mxC18            DAT8    mcell C-10
+mxC2              ...           ...     mxC19             ...           ...
+mxC3             DAT4    mcell D-11     mxC20           BREG3     mcell H-4
+mxC4             DAT5     mcell C-3     mxC21             ...           ...
+mxC5             DAT1    mcell C-15     mxC22             ...           ...
+mxC6             RPO2     mcell B-9     mxC23             ...           ...
+mxC7             DAT6    mcell C-14     mxC24             ...           ...
+mxC8             DAT7     mcell D-7     mxC25           BREG2     mcell H-8
+mxC9              ...           ...     mxC26             ...           ...
+mxC10             ...           ...     mxC27             ...           ...
+mxC11             ...           ...     mxC28             ...           ...
+mxC12             ...           ...     mxC29            DAT2    mcell C-11
+mxC13           BREG1     mcell C-9     mxC30             ...           ...
+mxC14             ...           ...     mxC31             ...           ...
+mxC15            DAT3     mcell C-7     mxC32             ...           ...
+mxC16             ...           ...
+
+BLOCK D CLOCK MUX 
+Block Clocks     Signal    Pin   Pol
+|-----------------------------------|
+Ck0                 ...     ..    .
+Ck1                 ...     ..    .
+Ck2                 ...     ..    .
+Ck3              CLOCK2     68    H
+
+
+BLOCK D LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+D0     50           SEG4_B  C/.  4   5  G  H   .  .  .  32  --------
+D1     51           SEG4_A  C/.  4   9  G  H   .  .  .  31  --------
+D2     52            DAT14  T/S  1   8  P  H Ck3  G B0  ..  A--D----
+D3     53            DAT10  T/S  1   8  P  H Ck3  G B0  ..  -B-D----
+D4     54           SEG4_F  C/.  4   9  G  H   .  .  .  36  --------
+D5     55           SEG4_G  C/.  3  10  G  H   .  .  .  37  --------
+D6     56            DAT13  T/S  1   8  P  H Ck3  G B0  ..  A--D----
+D7     57             DAT7  T/S  1  12  P  H Ck3  G B0  ..  --CD----
+D8     58           SEG4_D  C/.  4  13  G  H   .  .  .  34  --------
+D9     59            DAT15  T/S  1  12  P  H Ck3  G B0  ..  A--D----
+D10    60            DAT12  T/S  1  12  P  H Ck3  G B0  ..  -B-D----
+D11    61             DAT4  T/S  1   8  P  H Ck3  G B0  ..  --CD----
+D12    62           SEG4_E  C/.  3  10  G  H   .  .  .  35  --------
+D13    63           SEG4_C  C/.  3  10  G  H   .  .  .  33  --------
+D14    64            DAT11  T/S  1   8  P  H Ck3  G B0  ..  -B-D----
+D15    65            DAT16  T/S  1   8  P  H Ck3  G B0  ..  A-------
+Dir-0 154 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-1 155 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-2 156 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-3 157 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-4 158 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-5 159 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-6 160 ................  ...  .   .  .  .   .  .  .  ..  ........
+Dir-7 161 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK D I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+ 31   51   ...            SEG4_A    output  --------
+ 32   50   ...            SEG4_B    output  --------
+ 33   63   ...            SEG4_C    output  --------
+ 34   58   ...            SEG4_D    output  --------
+ 35   62   ...            SEG4_E    output  --------
+ 36   54   ...            SEG4_F    output  --------
+ 37   55   ...            SEG4_G    output  --------
+ 38  ...   ...  ................        ..  ........
+
+
+BLOCK D LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxD0            RESET         pin 4     mxD17             ...           ...
+mxD1              ...           ...     mxD18            DAT8    mcell C-10
+mxD2            DAT12    mcell D-10     mxD19             ...           ...
+mxD3             DAT4    mcell D-11     mxD20             ...           ...
+mxD4             DAT5     mcell C-3     mxD21             ...           ...
+mxD5             DAT1    mcell C-15     mxD22             ...           ...
+mxD6             DAT3     mcell C-7     mxD23             ...           ...
+mxD7             DAT6    mcell C-14     mxD24             ...           ...
+mxD8             DAT7     mcell D-7     mxD25             ...           ...
+mxD9             DAT9     mcell C-6     mxD26             ...           ...
+mxD10           DAT11    mcell D-14     mxD27             ...           ...
+mxD11             ...           ...     mxD28           DAT14     mcell D-2
+mxD12           DAT15     mcell D-9     mxD29            DAT2    mcell C-11
+mxD13           DAT10     mcell D-3     mxD30             ...           ...
+mxD14             ...           ...     mxD31             ...           ...
+mxD15             ...           ...     mxD32             ...           ...
+mxD16           DAT13     mcell D-6
+
+BLOCK E CLOCK MUX 
+Block Clocks     Signal    Pin   Pol
+|-----------------------------------|
+Ck0              CLOCK1     13    H
+Ck1                 ...     ..    .
+Ck2                 ...     ..    .
+Ck3                 ...     ..    .
+
+
+BLOCK E LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+E0     66           BREG18  T/S  1  14  P  H  E0  G B0  ..  -------H
+E1     67 ................  ...  .  19  .  .   .  .  .  ..  ........
+E2     68 ................  ...  .  20  .  .   .  .  .  ..  ........
+E3     69 ................  ...  .  20  .  .   .  .  .  ..  ........
+E4     70 ................  ...  .  20  .  .   .  .  .  ..  ........
+E5     71 ................  ...  .  20  .  .   .  .  .  ..  ........
+E6     72 ................  ...  .  20  .  .   .  .  .  ..  ........
+E7     73 ................  ...  .  20  .  .   .  .  .  ..  ........
+E8     74 ................  ...  .  20  .  .   .  .  .  ..  ........
+E9     75 ................  ...  .  20  .  .   .  .  .  ..  ........
+E10    76 ................  ...  .  20  .  .   .  .  .  ..  ........
+E11    77 ................  ...  .  20  .  .   .  .  .  ..  ........
+E12    78 ................  ...  .  20  .  .   .  .  .  ..  ........
+E13    79 ................  ...  .  20  .  .   .  .  .  ..  ........
+E14    80 ................  ...  .  15  .  .   .  .  .  ..  ........
+E15    81 ................  ...  .  10  .  .   .  .  .  ..  ........
+Eir-0 162 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-1 163 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-2 164 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-3 165 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-4 166 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-5 167 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-6 168 ................  ...  .   .  .  .   .  .  .  ..  ........
+Eir-7 169 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK E I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+ 43  ...   ...               SW1     input  A-------
+ 44  ...   ...  ................        ..  ........
+ 45  ...   ...  ................        ..  ........
+ 46  ...   ...  ................        ..  ........
+ 47  ...   ...  ................        ..  ........
+ 48  ...   ...  ................        ..  ........
+ 49  ...   ...  ................        ..  ........
+ 50  ...   ...  ................        ..  ........
+
+
+BLOCK E LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxE0            RESET         pin 4     mxE17             ...           ...
+mxE1            BREG5    mcell H-11     mxE18           BREG9    mcell H-10
+mxE2            BREG4     mcell C-2     mxE19          BREG12    mcell H-13
+mxE3            BREG1     mcell C-9     mxE20           BREG6     mcell H-7
+mxE4           BREG11     mcell H-2     mxE21          BREG10     mcell H-6
+mxE5           BREG13     mcell H-9     mxE22             ...           ...
+mxE6              ...           ...     mxE23           BREG3     mcell H-4
+mxE7           BREG17    mcell H-15     mxE24             ...           ...
+mxE8           BREG16    mcell H-12     mxE25           BREG2     mcell H-8
+mxE9              ...           ...     mxE26             ...           ...
+mxE10          BREG15     mcell H-1     mxE27             ...           ...
+mxE11           BREG7     mcell H-3     mxE28             ...           ...
+mxE12           BREG8    mcell H-14     mxE29             ...           ...
+mxE13          BREG14     mcell H-5     mxE30             ...           ...
+mxE14             ...           ...     mxE31             ...           ...
+mxE15             ...           ...     mxE32             ...           ...
+mxE16             ...           ...
+
+BLOCK H CLOCK MUX 
+Block Clocks     Signal    Pin   Pol
+|-----------------------------------|
+Ck0              CLOCK1     13    H
+Ck1                 ...     ..    .
+Ck2                 ...     ..    .
+Ck3                 ...     ..    .
+
+
+BLOCK H LOGIC MACROCELLS & INPUT REGISTERS
+                                  PTS 
+                             T   U   A
+L                            Y   S   V  X  P   C  S  R   P
+O                            P   E   A  O  O   L  E  E   I
+C     Node          Signal   E   D   L  R  L   K  T  S   N   Fanout
+|---------------------------------------------------------------------------|
+H0    114         CLOCKOUT  C/.  2  11  G  H   .  .  .  83  --------
+H1    115           BREG15  T/S  1  12  P  H  H1  G B0  ..  ----E--H
+H2    116           BREG11  T/S  1  16  P  H  H2  G B0  ..  ----E--H
+H3    117            BREG7  T/S  1  16  P  H  H3  G B0  ..  ----E--H
+H4    118            BREG3  T/S  1  16  P  H  H4  G B0  ..  --C-E--H
+H5    119           BREG14  T/S  1  16  P  H  H5  G B0  ..  ----E--H
+H6    120           BREG10  T/S  1  16  P  H  H6  G B0  ..  ----E--H
+H7    121            BREG6  T/S  1  16  P  H  H7  G B0  ..  ----E--H
+H8    122            BREG2  T/S  1  16  P  H  H8  G B0  ..  --C-E--H
+H9    123           BREG13  T/S  1  16  P  H  H9  G B0  ..  ----E--H
+H10   124            BREG9  T/S  1  16  P  H H10  G B0  ..  ----E--H
+H11   125            BREG5  T/S  1  16  P  H H11  G B0  ..  ----E--H
+H12   126           BREG16  T/S  1  16  P  H H12  G B0  ..  ----E--H
+H13   127           BREG12  T/S  1  16  P  H H13  G B0  ..  ----E--H
+H14   128            BREG8  T/S  1  12  P  H H14  G B0  ..  ----E--H
+H15   129           BREG17  T/S  1   8  P  H H15  G B0  ..  ----E---
+Hir-0 186 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-1 187 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-2 188 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-3 189 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-4 190 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-5 191 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-6 192 ................  ...  .   .  .  .   .  .  .  ..  ........
+Hir-7 193 ................  ...  .   .  .  .   .  .  .  ..  ........
+
+BLOCK H I/O PINS
+Pin onode inode           Signal     Type    Fanout
+|----------------------------------------------------------------|
+ 81  ...   ...  ................        ..  ........
+ 82  ...   ...  ................        ..  ........
+ 83  114   ...          CLOCKOUT    output  --------
+ 84  ...   ...  ................        ..  ........
+ 85  ...   ...  ................        ..  ........
+ 86  ...   ...  ................        ..  ........
+ 87  ...   ...  ................        ..  ........
+ 88  ...   ...  ................        ..  ........
+
+
+BLOCK H LOGIC ARRAY FANIN
+CSM             Signal    Source        CSM             Signal    Source
+|----------------------------------|    |----------------------------------|
+mxH0            RESET         pin 4     mxH17             ...           ...
+mxH1            BREG5    mcell H-11     mxH18           BREG9    mcell H-10
+mxH2            BREG4     mcell C-2     mxH19          BREG12    mcell H-13
+mxH3            BREG1     mcell C-9     mxH20           BREG6     mcell H-7
+mxH4           BREG14     mcell H-5     mxH21          BREG10     mcell H-6
+mxH5           BREG13     mcell H-9     mxH22             ...           ...
+mxH6              ...           ...     mxH23           BREG3     mcell H-4
+mxH7           BREG18     mcell E-0     mxH24             ...           ...
+mxH8           BREG16    mcell H-12     mxH25           BREG2     mcell H-8
+mxH9              ...           ...     mxH26             ...           ...
+mxH10          BREG15     mcell H-1     mxH27             ...           ...
+mxH11           BREG7     mcell H-3     mxH28             ...           ...
+mxH12           BREG8    mcell H-14     mxH29             ...           ...
+mxH13             SW0        pin 54     mxH30             ...           ...
+mxH14          BREG11     mcell H-2     mxH31             ...           ...
+mxH15             ...           ...     mxH32             ...           ...
+mxH16             ...           ...
+
+
+MACH445 report file key:
+
+A             - Asynchronous mode
+AVAL          - Additional product terms available within the current
+                steering allocation, plus those potentially available
+                through resteering of free clusters.
+B0            - Block Asynchronous Reset/Preset product term 0
+B1            - Block Asynchronous Reset/Preset product term 1
+C             - Combinatorial
+Ck0           - Block clock generated from pin 13 or pin 18
+Ck1           - Block clock generated from pin 13 or pin 18
+Ck2           - Block clock generated from pin 63 or pin 68
+Ck3           - Block clock generated from pin 63 or pin 68
+clk           - Clock
+CSM           - Central Switch Matrix
+D             - D-type flip flop
+G             - Ground
+H             - High
+implied       - Node occupying the macrocell drives the output pin
+                but not defined in the design file.
+inode         - Input node
+Inp           - Input
+ipair         - Input paired node
+I/O           - Input or Output
+L             - Low
+L             - Latch
+LOC           - Location
+mcell <X>     - Source is macrocell from block <X>
+Mux           - Multiplexer
+mx            - Block Array input multiplexer
+onode         - Output node
+opair         - Output paired node
+P             - Product Term
+Pol           - Polarity
+PT(s)         - Product term(s)
+Reg           - Register
+Res           - Reset control
+RN_<pin_name> - Output node paired with <pin_name> created by Fitter.
+S             - Synchronous mode
+Set           - Preset control
+T             - T-type flip flop
+XOR           - Exclusive OR gate
+<X>ir         - Input register in block <X>
+.             - Not available or Not applicable
+
+Partitioning 100% - Completed
+Placement    100% - Completed
+Routing      100% - Completed
+%%% Fitting process is successful %%%

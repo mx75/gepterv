@@ -1,0 +1,187 @@
+;PALASM Design Description
+
+;---------------------------------- Declaration Segment ------------
+TITLE    Segment Test for MACH-Demoboard 445
+PATTERN  A
+REVISION 1.0
+AUTHOR   Wolfgang Reis
+COMPANY  Advanced Micro Devices GmbH
+DATE     06/20/94
+
+CHIP  pinlist  MACH445
+
+;---------------------------------- PIN Declarations ---------------
+
+PIN  93         SEG1_A     COMB ; I/O 0
+PIN  94         SEG1_B     COMB ; I/O 1
+PIN  95         SEG1_C     COMB ; I/O 2
+PIN  96         SEG1_D     COMB ; I/O 3
+PIN  97         SEG1_E     COMB ; I/O 4
+PIN  98         SEG1_F     COMB ; I/O 5
+PIN  99         SEG1_G     COMB ; I/O 6
+PIN  100        SEG1_DP    COMB ; I/O 7
+;
+PIN   1         GND             ;
+PIN   2         GND             ;
+; PIN 3         TDI             ; JTAG Data In
+PIN   4         RESET           ;  I5 (Input from TL7705)
+
+PIN   5         SEG2_A     COMB ; I/O 8
+PIN   6         SEG2_B     COMB ; I/O 9
+PIN   7         SEG2_C     COMB ; I/O 10
+PIN   8         SEG2_D     COMB ; I/O 11
+PIN   9         SEG2_E     COMB ; I/O 12
+PIN  10         SEG2_F     COMB ; I/O 13
+PIN  11         SEG2_G     COMB ; I/O 14
+PIN  12         SEG2_DP    COMB ; I/O 15
+
+PIN  13         CLOCK1          ; CLK0/I0 (Oszillator)
+PIN  14         VCC             ;
+PIN  15         VCC             ;
+PIN  16         GND             ;
+PIN  17         GND             ;
+PIN  18         J3_32           ; CLK1/I1 (Future-Connector)
+
+PIN  19         SEG3_A      COMB ; I/O 16
+PIN  20         SEG3_B      COMB ; I/O 17
+PIN  21         SEG3_C      COMB ; I/O 18
+PIN  22         SEG3_D      COMB ; I/O 19
+PIN  23         SEG3_E      COMB ; I/O 20
+PIN  24         SEG3_F      COMB ; I/O 21
+PIN  25         SEG3_G      COMB ; I/O 22
+PIN  26         SEG3_DP     COMB ; I/O 23
+
+; PIN 27        TMS             ; JTAG Mode Select
+; PIN 28        TCK             ; JTAG Data Clock
+PIN  29         GND             ;
+PIN  30         GND             ;
+
+PIN  31         SEG4_A      COMB ; I/O 24
+PIN  32         SEG4_B      COMB ; I/O 25
+PIN  33         SEG4_C      COMB ; I/O 26
+PIN  34         SEG4_D      COMB ; I/O 27
+PIN  35         SEG4_E      COMB ; I/O 28
+PIN  36         SEG4_F      COMB ; I/O 29
+PIN  37         SEG4_G      COMB ; I/O 30
+PIN  38         SEG4_DP     COMB ; I/O 31
+
+PIN  39         VCC             ;
+PIN  40         GND             ;
+PIN  41         GND             ;
+PIN  42         VCC             ;
+
+PIN  43         SW1             ; I/O 32 (Input-Switches)
+PIN  44         SW2             ; I/O 33
+PIN  45         SW3             ; I/O 34
+PIN  46         SW4             ; I/O 35
+PIN  47         SW5             ; I/O 36
+PIN  48         SW6             ; I/O 37
+PIN  49         SW7             ; I/O 38
+PIN  50         SW8             ; I/O 39
+
+PIN  51         GND             ;
+PIN  52         GND             ;
+; PIN 53        ENABLE          ; Serial Programing Pulse
+PIN  54         SW0             ;  I2 (Taster)
+
+PIN  55         J3_31           ; I/O 40 (Future-Connector)
+PIN  56         J3_29           ; I/O 41
+PIN  57         J3_27           ; I/O 42
+PIN  58         J3_25           ; I/O 43
+PIN  59         J3_23           ; I/O 44
+PIN  60         J3_21           ; I/O 45
+PIN  61         J3_19           ; I/O 46
+PIN  62         J3_17           ; I/O 47
+
+PIN  63         J3_28           ; I3/CLK2
+PIN  64         VCC             ;
+PIN  65         VCC             ;
+PIN  66         GND             ;
+PIN  67         GND             ;
+PIN  68         CLOCK2          ; I4/CLK3 (conn. to I/O 58,CLOCKOUT)
+
+PIN  69         J3_15           ; I/O 48 (Future Connector)
+PIN  70         J3_13           ; I/O 49 (Future Connector)
+PIN  71         J3_11           ; I/O 50 (Future Connector)
+PIN  72         J3_9            ; I/O 51 (Future Connector)
+PIN  73         J3_7            ; I/O 52 (Future Connector)
+PIN  74         J3_5            ; I/O 53 (Future Connector)
+PIN  75         J3_3            ; I/O 54 (Future Connector)
+PIN  76         J3_1            ; I/O 55 (Future Connector)
+
+; PIN 77        TRST            ; JTAG Test Reset
+; PIN 78        TDO             ; JTAG Data Out
+PIN  79         GND             ;
+PIN  80         GND             ;
+
+PIN  81         J3_30           ; I/O 56
+PIN  82         J3_34           ; I/O 57
+PIN  83         CLOCKOUT        ; I/O 58 (conn. to I4/Clk3,CLOCK2)
+PIN  84         NC1             ; I/O 59
+PIN  85         NC2             ; I/O 60
+PIN  86         NC3             ; I/O 61
+PIN  87         NC4             ; I/O 62
+PIN  88         NC5             ; I/O 63
+
+PIN  89         VCC             ;
+PIN  90         GND             ;
+PIN  91         GND             ;
+PIN  92         VCC             ;
+
+NODE  1         GLOBAL          ; globaler RESET/PRESET
+
+;----------------------------------- Boolean Equation Segment ------
+EQUATIONS
+
+SEG1_A  = SW1
+SEG2_A  = SW1
+SEG3_A  = SW1
+SEG4_A  = SW1
+SEG1_B  = SW2
+SEG2_B  = SW2
+SEG3_B  = SW2
+SEG4_B  = SW2
+SEG1_C  = SW3
+SEG2_C  = SW3
+SEG3_C  = SW3
+SEG4_C  = SW3
+SEG1_D  = SW4
+SEG2_D  = SW4
+SEG3_D  = SW4
+SEG4_D  = SW4
+SEG1_E  = SW5
+SEG2_E  = SW5
+SEG3_E  = SW5
+SEG4_E  = SW5
+SEG1_F  = SW6
+SEG2_F  = SW6
+SEG3_F  = SW6
+SEG4_F  = SW6
+SEG1_G  = SW7
+SEG2_G  = SW7
+SEG3_G  = SW7
+SEG4_G  = SW7
+SEG1_DP = SW8
+SEG2_DP = SW8
+SEG3_DP = SW8
+SEG4_DP = SW8
+
+;----------------------------------- Simulation Segment ------------
+SIMULATION
+TRACE_ON SW1 SEG1_A SW2 SEG1_B SW3 SEG1_C SW4 SEG1_D
+         SW5 SEG1_E SW6 SEG1_F SW7 SEG1_G SW8 SEG1_DP
+
+SETF /SW1 /SW2 /SW3 /SW4 /SW5 /SW6 /SW7 /SW8 ;All SEG off
+SETF  SW1 /SW2 /SW3 /SW4 /SW5 /SW6 /SW7 /SW8 ;Test SEG A
+SETF /SW1  SW2 /SW3 /SW4 /SW5 /SW6 /SW7 /SW8 ;Test SEG B
+SETF /SW1 /SW2  SW3 /SW4 /SW5 /SW6 /SW7 /SW8 ;Test SEG C
+SETF /SW1 /SW2 /SW3  SW4 /SW5 /SW6 /SW7 /SW8 ;Test SEG D
+SETF /SW1 /SW2 /SW3 /SW4  SW5 /SW6 /SW7 /SW8 ;Test SEG E
+SETF /SW1 /SW2 /SW3 /SW4 /SW5  SW6 /SW7 /SW8 ;Test SEG F
+SETF /SW1 /SW2 /SW3 /SW4 /SW5 /SW6  SW7 /SW8 ;Test SEG G
+SETF /SW1 /SW2 /SW3 /SW4 /SW5 /SW6 /SW7  SW8 ;Test SEG DP
+SETF /SW1 /SW2 /SW3 /SW4 /SW5 /SW6 /SW7 /SW8 ;All SEG off
+
+TRACE_OFF
+;------------------------------------------------------------------
+

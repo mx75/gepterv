@@ -1,0 +1,35 @@
+
+;------1ST DISPLAY----
+
+   SEG1_A  = /DAT8   * /DAT7   * /DAT6   *  DAT5
+           + /DAT8   *  DAT7   * /DAT6   * /DAT5
+           +  DAT8   * /DAT7   *  DAT6   *  DAT5
+           +  DAT8   *  DAT7   * /DAT6   *  DAT5   ;
+
+   SEG1_B  = /DAT8   *  DAT7   * /DAT6   *  DAT5
+           +  DAT8   *            DAT6   *  DAT5
+           +  DAT8   *  DAT7   *           /DAT5
+           +            DAT7   *  DAT6   * /DAT5   ;
+
+   SEG1_C  =  DAT8   *  DAT7   *           /DAT5
+           + /DAT8   * /DAT7   *  DAT6   * /DAT5
+           +  DAT8   *  DAT7   *  DAT6             ;
+
+   SEG1_D  = /DAT8   * /DAT7   * /DAT6   *  DAT5
+           + /DAT8   *  DAT7   * /DAT6   * /DAT5
+           +            DAT7   *  DAT6   *  DAT5
+           +  DAT8   * /DAT7   *  DAT6   * /DAT5   ;
+
+   SEG1_E  = /DAT8   *                      DAT5
+           + /DAT8   *  DAT7   * /DAT6
+           +           /DAT7   * /DAT6   *  DAT5   ;
+
+   SEG1_F  =  DAT8   *  DAT7   * /DAT6   *  DAT5
+           + /DAT8   * /DAT7   *  DAT6
+           + /DAT8   *            DAT6   *  DAT5
+           + /DAT8   * /DAT7   *            DAT5   ;
+
+   SEG1_G  = /DAT8   * /DAT7   * /DAT6
+           + /DAT8   *  DAT7   *  DAT6   *  DAT5
+           +  DAT8   *  DAT7   * /DAT6   * /DAT5   ;
+

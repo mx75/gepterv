@@ -1,0 +1,82 @@
+MACHXL 1.3 MACHFITR (05-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994
+; Source file ex3.pds
+; FITTER-generated Placements.
+; DEVICE   MACH445
+; DATE     Tue Jun 28 18:09:08 1994
+
+
+Pin   4  RESET
+Pin   5  /SEG2_A Reg  ; S6=1  S9=1  Pair 20
+Pin   6  /SEG2_B Reg  ; S6=1  S9=1  Pair 19
+Pin   7  /SEG2_C Reg  ; S6=1  S9=1  Pair 18
+Pin   8  /SEG2_D Reg  ; S6=1  S9=1  Pair 26
+Pin   9  /SEG2_E Reg  ; S6=1  S9=1  Pair 24
+Pin   10  /SEG2_F Reg  ; S6=1  S9=1  Pair 22
+Pin   13  CLOCK1
+Pin   19  /SEG3_A Reg  ; S6=1  S9=1  Pair 35
+Pin   20  /SEG3_B Reg  ; S6=1  S9=1  Pair 36
+Pin   21  /SEG3_C Reg  ; S6=1  S9=1  Pair 38
+Pin   22  /SEG3_D Reg  ; S6=1  S9=1  Pair 40
+Pin   23  /SEG3_E Reg  ; S6=1  S9=1  Pair 42
+Pin   24  /SEG3_F Reg  ; S6=1  S9=1  Pair 34
+Pin   31  /SEG4_A Reg  ; S6=1  S9=1  Pair 52
+Pin   32  /SEG4_B Reg  ; S6=1  S9=1  Pair 51
+Pin   33  /SEG4_C Reg  ; S6=1  S9=1  Pair 50
+Pin   34  /SEG4_D Reg  ; S6=1  S9=1  Pair 58
+Pin   35  /SEG4_E Reg  ; S6=1  S9=1  Pair 56
+Pin   36  /SEG4_F Reg  ; S6=1  S9=1  Pair 54
+Pin   68  CLOCK2
+Pin   83  CLOCKOUT Comb ; S6=1  S9=1  Pair 114
+Pin   93  /SEG1_A Reg  ; S6=1  S9=1  Pair 3
+Pin   94  /SEG1_B Reg  ; S6=1  S9=1  Pair 4
+Pin   95  /SEG1_C Reg  ; S6=1  S9=1  Pair 6
+Pin   96  /SEG1_D Reg  ; S6=1  S9=1  Pair 8
+Pin   97  /SEG1_E Reg  ; S6=1  S9=1  Pair 10
+Pin   98  /SEG1_F Reg  ; S6=1  S9=1  Pair 2
+Node  20  RN_SEG2_A Reg  ; S6=1  S9=1 
+Node  19  RN_SEG2_B Reg  ; S6=1  S9=1 
+Node  18  RN_SEG2_C Reg  ; S6=1  S9=1 
+Node  26  RN_SEG2_D Reg  ; S6=1  S9=1 
+Node  24  RN_SEG2_E Reg  ; S6=1  S9=1 
+Node  22  RN_SEG2_F Reg  ; S6=1  S9=1 
+Node  35  RN_SEG3_A Reg  ; S6=1  S9=1 
+Node  36  RN_SEG3_B Reg  ; S6=1  S9=1 
+Node  38  RN_SEG3_C Reg  ; S6=1  S9=1 
+Node  40  RN_SEG3_D Reg  ; S6=1  S9=1 
+Node  42  RN_SEG3_E Reg  ; S6=1  S9=1 
+Node  34  RN_SEG3_F Reg  ; S6=1  S9=1 
+Node  52  RN_SEG4_A Reg  ; S6=1  S9=1 
+Node  51  RN_SEG4_B Reg  ; S6=1  S9=1 
+Node  50  RN_SEG4_C Reg  ; S6=1  S9=1 
+Node  58  RN_SEG4_D Reg  ; S6=1  S9=1 
+Node  56  RN_SEG4_E Reg  ; S6=1  S9=1 
+Node  54  RN_SEG4_F Reg  ; S6=1  S9=1 
+Node  3  RN_SEG1_A Reg  ; S6=1  S9=1 
+Node  4  RN_SEG1_B Reg  ; S6=1  S9=1 
+Node  6  RN_SEG1_C Reg  ; S6=1  S9=1 
+Node  8  RN_SEG1_D Reg  ; S6=1  S9=1 
+Node  10  RN_SEG1_E Reg  ; S6=1  S9=1 
+Node  2  RN_SEG1_F Reg  ; S6=1  S9=1 
+Node  43  BREG1 Reg  ; S6=0  S9=1 
+Node  31  BREG2 Reg  ; S6=0  S9=1 
+Node  30  BREG3 Reg  ; S6=0  S9=1 
+Node  29  BREG4 Reg  ; S6=0  S9=1 
+Node  41  BREG5 Reg  ; S6=0  S9=1 
+Node  28  BREG6 Reg  ; S6=0  S9=1 
+Node  27  BREG7 Reg  ; S6=0  S9=1 
+Node  39  BREG8 Reg  ; S6=0  S9=1 
+Node  25  BREG9 Reg  ; S6=0  S9=1 
+Node  23  BREG10 Reg  ; S6=0  S9=1 
+Node  37  BREG11 Reg  ; S6=0  S9=1 
+Node  21  BREG12 Reg  ; S6=0  S9=1 
+Node  44  BREG13 Reg  ; S6=0  S9=1 
+Node  32  BREG14 Reg  ; S6=0  S9=1 
+Node  33  BREG15 Reg  ; S6=0  S9=1 
+Node  53  BREG16 Reg  ; S6=0  S9=1 
+; Unused Pins & Nodes
+; SEG2_G SEG2_DP J3_32 SEG3_G SEG3_DP SEG4_G SEG4_DP SW1 
+; SW2 SW3 SW4 SW5 SW6 SW7 SW8 SW0 J3_31 J3_29 J3_27 J3_25 
+; J3_23 J3_21 J3_19 J3_17 J3_28 J3_15 J3_13 J3_11 J3_9 J3_7 
+; J3_5 J3_3 J3_1 J3_30 J3_34 NC1 NC2 NC3 NC4 NC5 SEG1_G 
+; SEG1_DP 

@@ -1,0 +1,3 @@
+;'example6' MACH445 p 6 ex6.jed / -o Z -f report.out;
+;EDIT VERSION===> Wed Jul 06 11:27:28 1994
+'example6' MACH445 p 6 ex6.jed / -o Z -f report.out;

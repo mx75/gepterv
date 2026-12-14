@@ -1,0 +1,674 @@
+
+<< !!!!!!!! DISPLAY OF OPTIONS DISABLED !!!!!!!!! >>
+<< Please, turn on 'Provide compile options on    >>
+<< each run' if you want options presented in the >>
+<< log file.                                      >>
+
+ex3.pds
+
+MACHXL 1.3 PARSER (05-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994
+
+
+                    ***********************************
+                    *     MACHXL PARSER LISTING       *
+                    ***********************************
+
+LINE #   |----+----1----+----2----+----3----+----4----+----5----+----6----+
+   1     |;PALASM Design Description
+   2     |
+   3     |;---------------------------------- Declaration Segment ------------
+   4     |TITLE    Precounter and Shift Register
+   5     |PATTERN  A
+   6     |REVISION 1.0
+   7     |AUTHOR   Wolfgang Reis
+   8     |COMPANY  Advanced Micro Devices GmbH
+   9     |DATE     06/20/94
+  10     |
+  11     |CHIP  shiftreg MACH445
+  12     |
+  13     |;---------------------------------- PIN Declarations ---------------
+  14     |
+  15     |PIN  93        /SEG1_A     REG  ; I/O 0
+  16     |PIN  94        /SEG1_B     REG  ; I/O 1
+  17     |PIN  95        /SEG1_C     REG  ; I/O 2
+  18     |PIN  96        /SEG1_D     REG  ; I/O 3
+  19     |PIN  97        /SEG1_E     REG  ; I/O 4
+  20     |PIN  98        /SEG1_F     REG  ; I/O 5
+  21     |PIN  99        /SEG1_G     REG  ; I/O 6
+  22     |PIN  100       /SEG1_DP    REG  ; I/O 7
+  23     |;
+  24     |PIN   1         GND             ;
+  25     |PIN   2         GND             ;
+  26     |; PIN 3         TDI             ; JTAG Data In
+  27     |PIN   4         RESET           ;  I5 (Input from TL7705)
+  28     |
+  29     |PIN   5        /SEG2_A     REG  ; I/O 8
+  30     |PIN   6        /SEG2_B     REG  ; I/O 9
+  31     |PIN   7        /SEG2_C     REG  ; I/O 10
+  32     |PIN   8        /SEG2_D     REG  ; I/O 11
+  33     |PIN   9        /SEG2_E     REG  ; I/O 12
+  34     |PIN  10        /SEG2_F     REG  ; I/O 13
+  35     |PIN  11        /SEG2_G     REG  ; I/O 14
+  36     |PIN  12        /SEG2_DP    REG  ; I/O 15
+  37     |
+  38     |PIN  13         CLOCK1          ; CLK0/I0 (Oszillator)
+  39     |PIN  14         VCC             ;
+  40     |PIN  15         VCC             ;
+  41     |PIN  16         GND             ;
+  42     |PIN  17         GND             ;
+  43     |PIN  18         J3_32           ; CLK1/I1 (Future-Connector)
+  44     |
+  45     |PIN  19        /SEG3_A      REG  ; I/O 16
+  46     |PIN  20        /SEG3_B      REG  ; I/O 17
+  47     |PIN  21        /SEG3_C      REG  ; I/O 18
+  48     |PIN  22        /SEG3_D      REG  ; I/O 19
+  49     |PIN  23        /SEG3_E      REG  ; I/O 20
+  50     |PIN  24        /SEG3_F      REG  ; I/O 21
+  51     |PIN  25        /SEG3_G      REG  ; I/O 22
+  52     |PIN  26        /SEG3_DP     REG  ; I/O 23
+  53     |
+  54     |; PIN 27        TMS             ; JTAG Mode Select
+  55     |; PIN 28        TCK             ; JTAG Data Clock
+  56     |PIN  29         GND             ;
+  57     |PIN  30         GND             ;
+  58     |
+  59     |PIN  31        /SEG4_A      REG  ; I/O 24
+  60     |PIN  32        /SEG4_B      REG  ; I/O 25
+  61     |PIN  33        /SEG4_C      REG  ; I/O 26
+  62     |PIN  34        /SEG4_D      REG  ; I/O 27
+  63     |PIN  35        /SEG4_E      REG  ; I/O 28
+  64     |PIN  36        /SEG4_F      REG  ; I/O 29
+  65     |PIN  37        /SEG4_G      REG  ; I/O 30
+  66     |PIN  38        /SEG4_DP     REG  ; I/O 31
+  67     |
+  68     |PIN  39         VCC             ;
+  69     |PIN  40         GND             ;
+  70     |PIN  41         GND             ;
+  71     |PIN  42         VCC             ;
+  72     |
+  73     |PIN  43         SW1             ; I/O 32 (Input-Switches)
+  74     |PIN  44         SW2             ; I/O 33
+  75     |PIN  45         SW3             ; I/O 34
+  76     |PIN  46         SW4             ; I/O 35
+  77     |PIN  47         SW5             ; I/O 36
+  78     |PIN  48         SW6             ; I/O 37
+  79     |PIN  49         SW7             ; I/O 38
+  80     |PIN  50         SW8             ; I/O 39
+  81     |
+  82     |PIN  51         GND             ;
+  83     |PIN  52         GND             ;
+  84     |; PIN 53        ENABLE          ; Serial Programing Pulse
+  85     |PIN  54         SW0             ;  I2 (Taster)
+  86     |
+  87     |PIN  55         J3_31           ; I/O 40 (Future-Connector)
+  88     |PIN  56         J3_29           ; I/O 41
+  89     |PIN  57         J3_27           ; I/O 42
+  90     |PIN  58         J3_25           ; I/O 43
+  91     |PIN  59         J3_23           ; I/O 44
+  92     |PIN  60         J3_21           ; I/O 45
+  93     |PIN  61         J3_19           ; I/O 46
+  94     |PIN  62         J3_17           ; I/O 47
+  95     |
+  96     |PIN  63         J3_28           ; I3/CLK2
+  97     |PIN  64         VCC             ;
+  98     |PIN  65         VCC             ;
+  99     |PIN  66         GND             ;
+ 100     |PIN  67         GND             ;
+ 101     |PIN  68         CLOCK2          ; I4/CLK3 (conn. to I/O 58,CLOCKOUT)
+ 102     |
+ 103     |PIN  69         J3_15           ; I/O 48 (Future Connector)
+ 104     |PIN  70         J3_13           ; I/O 49 (Future Connector)
+ 105     |PIN  71         J3_11           ; I/O 50 (Future Connector)
+ 106     |PIN  72         J3_9            ; I/O 51 (Future Connector)
+ 107     |PIN  73         J3_7            ; I/O 52 (Future Connector)
+ 108     |PIN  74         J3_5            ; I/O 53 (Future Connector)
+ 109     |PIN  75         J3_3            ; I/O 54 (Future Connector)
+ 110     |PIN  76         J3_1            ; I/O 55 (Future Connector)
+ 111     |
+ 112     |; PIN 77        TRST            ; JTAG Test Reset
+ 113     |; PIN 78        TDO             ; JTAG Data Out
+ 114     |PIN  79         GND             ;
+ 115     |PIN  80         GND             ;
+ 116     |
+ 117     |PIN  81         J3_30           ; I/O 56
+ 118     |PIN  82         J3_34           ; I/O 57
+ 119     |PIN  83         CLOCKOUT        ; I/O 58 (conn. to I4/Clk3,CLOCK2)
+ 120     |PIN  84         NC1             ; I/O 59
+ 121     |PIN  85         NC2             ; I/O 60
+ 122     |PIN  86         NC3             ; I/O 61
+ 123     |PIN  87         NC4             ; I/O 62
+ 124     |PIN  88         NC5             ; I/O 63
+ 125     |
+ 126     |PIN  89         VCC             ;
+ 127     |PIN  90         GND             ;
+ 128     |PIN  91         GND             ;
+ 129     |PIN  92         VCC             ;
+ 130     |
+ 131     |;NODE  1         GLOBAL          ; globaler RESET/PRESET
+ 132     |
+ 133     |NODE  ?         BREG1       REG ; PreCounter from Oszillator
+ 134     |NODE  ?         BREG2       REG ;
+ 135     |NODE  ?         BREG3       REG ;
+ 136     |NODE  ?         BREG4       REG ;
+ 137     |NODE  ?         BREG5       REG ;
+ 138     |NODE  ?         BREG6       REG ;
+ 139     |NODE  ?         BREG7       REG ;
+ 140     |NODE  ?         BREG8       REG ;
+ 141     |NODE  ?         BREG9       REG ;
+ 142     |NODE  ?         BREG10      REG ;
+ 143     |NODE  ?         BREG11      REG ;
+ 144     |NODE  ?         BREG12      REG ;
+ 145     |NODE  ?         BREG13      REG ;
+ 146     |NODE  ?         BREG14      REG ;
+ 147     |NODE  ?         BREG15      REG ;
+ 148     |NODE  ?         BREG16      REG ;
+ 149     |
+ 150     |GROUP   SEG     SEG1_A SEG1_B SEG1_C SEG1_D SEG1_E SEG1_F
+ 151     |                SEG2_A SEG2_B SEG2_C SEG2_D SEG2_E SEG2_F
+ 152     |                SEG3_A SEG3_B SEG3_C SEG3_D SEG3_E SEG3_F
+ 153     |                SEG4_A SEG4_B SEG4_C SEG4_D SEG4_E SEG4_F
+ 154     |
+ 155     |GROUP   BREG    BREG1 BREG2 BREG3 BREG4 BREG5 BREG6 BREG7 BREG8 BREG9
+ 156     |                BREG10 BREG11 BREG12 BREG13 BREG14 BREG15 BREG16
+ 157     |
+ 158     |
+ 159     |;----------------------------------- Boolean Equation Segment ------
+ 160     |EQUATIONS
+ 161     |
+ 162     |
+ 163     |
+ 164     |;Shift Register
+ 165     |
+ 166     |SEG.CLKF = CLOCK2        ; Clock from Precounter
+ 167     |SEG.SETF = /RESET        ; SETF because of Active low
+ 168     |SEG.TRST = VCC           ; Tristate Buffer ON
+ 169     |
+ 170     |SEG1_A   = /SEG1_A * /SEG1_B * /SEG1_C * /SEG1_D * /SEG1_E * /SEG1_F
+ 171     |         * /SEG2_A * /SEG2_B * /SEG2_C * /SEG2_D * /SEG2_E * /SEG2_F
+ 172     |         * /SEG3_A * /SEG3_B * /SEG3_C * /SEG3_D * /SEG3_E * /SEG3_F
+ 173     |         * /SEG4_A * /SEG4_B * /SEG4_C * /SEG4_D * /SEG4_E * /SEG4_F
+ 174     |
+ 175     |SEG1_B   = SEG1_A        ; Shift Register
+ 176     |SEG1_C   = SEG1_B
+ 177     |SEG1_D   = SEG1_C
+ 178     |SEG1_E   = SEG1_D
+ 179     |SEG1_F   = SEG1_E
+ 180     |SEG2_A   = SEG1_F
+ 181     |SEG2_B   = SEG2_A
+ 182     |SEG2_C   = SEG2_B
+ 183     |SEG2_D   = SEG2_C
+ 184     |SEG2_E   = SEG2_D
+ 185     |SEG2_F   = SEG2_E
+ 186     |SEG3_A   = SEG2_F
+ 187     |SEG3_B   = SEG3_A
+ 188     |SEG3_C   = SEG3_B
+ 189     |SEG3_D   = SEG3_C
+ 190     |SEG3_E   = SEG3_D
+ 191     |SEG3_F   = SEG3_E
+ 192     |SEG4_A   = SEG3_F
+ 193     |SEG4_B   = SEG4_A
+ 194     |SEG4_C   = SEG4_B
+ 195     |SEG4_D   = SEG4_C
+ 196     |SEG4_E   = SEG4_D
+ 197     |SEG4_F   = SEG4_E
+ 198     |
+ 199     |;Precounter
+ 200     |
+ 201     |BREG.CLKF = CLOCK1        ; BREG from Oszillator                  ; 1MHz
+ 202     |BREG.RSTF = /RESET
+ 203     |
+ 204     |BREG1.T   = VCC                                                   ; 500kHz
+ 205     |BREG2.T   = BREG1                                                 ; 250kHz
+ 206     |BREG3.T   = BREG2*BREG1                                           ; 125kHz
+ 207     |BREG4.T   = BREG3*BREG2*BREG1                                     ; 62,5 kHz
+ 208     |BREG5.T   = BREG4*BREG3*BREG2*BREG1                               ; 32 kHz
+ 209     |BREG6.T   = BREG5*BREG4*BREG3*BREG2*BREG1                         ; 16 kHz
+ 210     |BREG7.T   = BREG6*BREG5*BREG4*BREG3*BREG2*BREG1                   ; 8 kHz
+ 211     |BREG8.T   = BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1             ; 4 kHz
+ 212     |BREG9.T   = BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1       ; 2 kHz
+ 213     |BREG10.T  = BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1 ; 1 kHz
+ 214     |BREG11.T  = BREG10                                                ; 500 Hz
+ 215     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 216     |BREG12.T  = BREG11*BREG10                                         ; 250 Hz
+ 217     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 218     |BREG13.T  = BREG12*BREG11*BREG10                                  ; 125 Hz
+ 219     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 220     |BREG14.T  = BREG13*BREG12*BREG11*BREG10                           ; 63 Hz
+ 221     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 222     |BREG15.T  = BREG14*BREG13*BREG12*BREG11*BREG10                    ; 32 Hz
+ 223     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 224     |BREG16.T  = BREG15*BREG14*BREG13*BREG12*BREG11*BREG10             ; 16 Hz
+ 225     |           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+ 226     |
+ 227     |CLOCKOUT  = BREG16                                                ; 16 Hz
+ 228     |
+ 229     |;----------------------------------- Simulation Segment ------------
+ 230     |SIMULATION
+ 231     |TRACE_ON  RESET  SEG1_A SEG1_B SEG1_C SEG1_D SEG1_E SEG1_F
+ 232     |          SEG2_A SEG2_B SEG2_C SEG2_D SEG2_E SEG2_F
+ 233     |          SEG3_A SEG3_B SEG3_C SEG3_D SEG3_E SEG3_F
+ 234     |          SEG4_A SEG4_B SEG4_C SEG4_D SEG4_E SEG4_F
+ 235     |
+ 236     |SETF      /RESET   ; Reset Registers
+ 237     |SETF       RESET
+ 238     |
+ 239     |FOR I:=1 TO 30 DO
+ 240     |  BEGIN  CLOCKF CLOCK2 END
+ 241     |
+ 242     |TRACE_OFF
+ 243     |;------------------------------------------------------------------
+
+ %% MACHPAR %%    ERROR count:  0      WARNING count:  0
+
+ %% MACHPAR %%    File processed successfully.    File:  ex3.pds
+
+*** Start MACHBPP 18:08:30 
+MACHXL 1.3 MACHBPP (05-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994
+
+EQUATIONS SEGMENT
+Processing equation for ====>SEG.CLKF
+Processing equation for ====>SEG.SETF
+Processing equation for ====>SEG.TRST
+Processing equation for ====>SEG1_A
+Processing equation for ====>SEG1_B
+Processing equation for ====>SEG1_C
+Processing equation for ====>SEG1_D
+Processing equation for ====>SEG1_E
+Processing equation for ====>SEG1_F
+Processing equation for ====>SEG2_A
+Processing equation for ====>SEG2_B
+Processing equation for ====>SEG2_C
+Processing equation for ====>SEG2_D
+Processing equation for ====>SEG2_E
+Processing equation for ====>SEG2_F
+Processing equation for ====>SEG3_A
+Processing equation for ====>SEG3_B
+Processing equation for ====>SEG3_C
+Processing equation for ====>SEG3_D
+Processing equation for ====>SEG3_E
+Processing equation for ====>SEG3_F
+Processing equation for ====>SEG4_A
+Processing equation for ====>SEG4_B
+Processing equation for ====>SEG4_C
+Processing equation for ====>SEG4_D
+Processing equation for ====>SEG4_E
+Processing equation for ====>SEG4_F
+Processing equation for ====>BREG.CLKF
+Processing equation for ====>BREG.RSTF
+Processing equation for ====>BREG1.T
+Processing equation for ====>BREG2.T
+Processing equation for ====>BREG3.T
+Processing equation for ====>BREG4.T
+Processing equation for ====>BREG5.T
+Processing equation for ====>BREG6.T
+Processing equation for ====>BREG7.T
+Processing equation for ====>BREG8.T
+Processing equation for ====>BREG9.T
+Processing equation for ====>BREG10.T
+Processing equation for ====>BREG11.T
+Processing equation for ====>BREG12.T
+Processing equation for ====>BREG13.T
+Processing equation for ====>BREG14.T
+Processing equation for ====>BREG15.T
+Processing equation for ====>BREG16.T
+Processing equation for ====>CLOCKOUT
+SIMULATION SEGMENT
+......
+ %%  MACHBPP  %% Maximum memory allocated was: 89400 bytes.
+
+ %%  MACHBPP  %% File Processed Successfully.  File: ex3.pds.
+ %%  MACHBPP  %% ERROR count: 0  WARNING count: 0
+
+*** End MACHBPP 18:08:35; (MACHBPP= 5 sec.) elapsed time= 5 sec.
+Accumulated Disk space used = 8192 bytes
+Free Disk space = 114929664 bytes
+
+*** Start MACHMIN 18:08:36 
+MACHXL 1.3 MACHMIN   - (5-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1994
+
+
+Processing equation(s) for node BREG16...
+====> BREG16.T           MIN_ON (1 + pt)
+====> BREG16.CLKF        MIN_ON (1 + pt)
+====> BREG16.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG15...
+====> BREG15.T           MIN_ON (1 + pt)
+====> BREG15.CLKF        MIN_ON (1 + pt)
+====> BREG15.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG14...
+====> BREG14.T           MIN_ON (1 + pt)
+====> BREG14.CLKF        MIN_ON (1 + pt)
+====> BREG14.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG13...
+====> BREG13.T           MIN_ON (1 + pt)
+====> BREG13.CLKF        MIN_ON (1 + pt)
+====> BREG13.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG12...
+====> BREG12.T           MIN_ON (1 + pt)
+====> BREG12.CLKF        MIN_ON (1 + pt)
+====> BREG12.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG11...
+====> BREG11.T           MIN_ON (1 + pt)
+====> BREG11.CLKF        MIN_ON (1 + pt)
+====> BREG11.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG10...
+====> BREG10.T           MIN_ON (1 + pt)
+====> BREG10.CLKF        MIN_ON (1 + pt)
+====> BREG10.RSTF        MIN_ON (1 + pt)
+Processing equation(s) for node BREG9...
+====> BREG9.T            MIN_ON (1 + pt)
+====> BREG9.CLKF         MIN_ON (1 + pt)
+====> BREG9.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG8...
+====> BREG8.T            MIN_ON (1 + pt)
+====> BREG8.CLKF         MIN_ON (1 + pt)
+====> BREG8.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG7...
+====> BREG7.T            MIN_ON (1 + pt)
+====> BREG7.CLKF         MIN_ON (1 + pt)
+====> BREG7.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG6...
+====> BREG6.T            MIN_ON (1 + pt)
+====> BREG6.CLKF         MIN_ON (1 + pt)
+====> BREG6.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG5...
+====> BREG5.T            MIN_ON (1 + pt)
+====> BREG5.CLKF         MIN_ON (1 + pt)
+====> BREG5.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG4...
+====> BREG4.T            MIN_ON (1 + pt)
+====> BREG4.CLKF         MIN_ON (1 + pt)
+====> BREG4.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG3...
+====> BREG3.T            MIN_ON (1 + pt)
+====> BREG3.CLKF         MIN_ON (1 + pt)
+====> BREG3.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG2...
+====> BREG2.T            MIN_ON (1 + pt)
+====> BREG2.CLKF         MIN_ON (1 + pt)
+====> BREG2.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for node BREG1...
+====> BREG1.T            MIN_ON (1 + pt)
+====> BREG1.CLKF         MIN_ON (1 + pt)
+====> BREG1.RSTF         MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_F...
+====> SEG1_F             MIN_ON (1 - pt)
+====> SEG1_F.CLKF        MIN_ON (1 + pt)
+====> SEG1_F.SETF        MIN_ON (1 + pt)
+====> SEG1_F.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_E...
+====> SEG1_E             MIN_ON (1 - pt)
+====> SEG1_E.CLKF        MIN_ON (1 + pt)
+====> SEG1_E.SETF        MIN_ON (1 + pt)
+====> SEG1_E.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_D...
+====> SEG1_D             MIN_ON (1 - pt)
+====> SEG1_D.CLKF        MIN_ON (1 + pt)
+====> SEG1_D.SETF        MIN_ON (1 + pt)
+====> SEG1_D.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_C...
+====> SEG1_C             MIN_ON (1 - pt)
+====> SEG1_C.CLKF        MIN_ON (1 + pt)
+====> SEG1_C.SETF        MIN_ON (1 + pt)
+====> SEG1_C.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_B...
+====> SEG1_B             MIN_ON (1 - pt)
+====> SEG1_B.CLKF        MIN_ON (1 + pt)
+====> SEG1_B.SETF        MIN_ON (1 + pt)
+====> SEG1_B.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG1_A...
+====> SEG1_A             MIN_ON (1 - pt)
+====> SEG1_A.CLKF        MIN_ON (1 + pt)
+====> SEG1_A.SETF        MIN_ON (1 + pt)
+====> SEG1_A.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin CLOCKOUT...
+====> CLOCKOUT           MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_F...
+====> SEG4_F             MIN_ON (1 - pt)
+====> SEG4_F.CLKF        MIN_ON (1 + pt)
+====> SEG4_F.SETF        MIN_ON (1 + pt)
+====> SEG4_F.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_E...
+====> SEG4_E             MIN_ON (1 - pt)
+====> SEG4_E.CLKF        MIN_ON (1 + pt)
+====> SEG4_E.SETF        MIN_ON (1 + pt)
+====> SEG4_E.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_D...
+====> SEG4_D             MIN_ON (1 - pt)
+====> SEG4_D.CLKF        MIN_ON (1 + pt)
+====> SEG4_D.SETF        MIN_ON (1 + pt)
+====> SEG4_D.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_C...
+====> SEG4_C             MIN_ON (1 - pt)
+====> SEG4_C.CLKF        MIN_ON (1 + pt)
+====> SEG4_C.SETF        MIN_ON (1 + pt)
+====> SEG4_C.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_B...
+====> SEG4_B             MIN_ON (1 - pt)
+====> SEG4_B.CLKF        MIN_ON (1 + pt)
+====> SEG4_B.SETF        MIN_ON (1 + pt)
+====> SEG4_B.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG4_A...
+====> SEG4_A             MIN_ON (1 - pt)
+====> SEG4_A.CLKF        MIN_ON (1 + pt)
+====> SEG4_A.SETF        MIN_ON (1 + pt)
+====> SEG4_A.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_F...
+====> SEG3_F             MIN_ON (1 - pt)
+====> SEG3_F.CLKF        MIN_ON (1 + pt)
+====> SEG3_F.SETF        MIN_ON (1 + pt)
+====> SEG3_F.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_E...
+====> SEG3_E             MIN_ON (1 - pt)
+====> SEG3_E.CLKF        MIN_ON (1 + pt)
+====> SEG3_E.SETF        MIN_ON (1 + pt)
+====> SEG3_E.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_D...
+====> SEG3_D             MIN_ON (1 - pt)
+====> SEG3_D.CLKF        MIN_ON (1 + pt)
+====> SEG3_D.SETF        MIN_ON (1 + pt)
+====> SEG3_D.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_C...
+====> SEG3_C             MIN_ON (1 - pt)
+====> SEG3_C.CLKF        MIN_ON (1 + pt)
+====> SEG3_C.SETF        MIN_ON (1 + pt)
+====> SEG3_C.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_B...
+====> SEG3_B             MIN_ON (1 - pt)
+====> SEG3_B.CLKF        MIN_ON (1 + pt)
+====> SEG3_B.SETF        MIN_ON (1 + pt)
+====> SEG3_B.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG3_A...
+====> SEG3_A             MIN_ON (1 - pt)
+====> SEG3_A.CLKF        MIN_ON (1 + pt)
+====> SEG3_A.SETF        MIN_ON (1 + pt)
+====> SEG3_A.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_F...
+====> SEG2_F             MIN_ON (1 - pt)
+====> SEG2_F.CLKF        MIN_ON (1 + pt)
+====> SEG2_F.SETF        MIN_ON (1 + pt)
+====> SEG2_F.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_E...
+====> SEG2_E             MIN_ON (1 - pt)
+====> SEG2_E.CLKF        MIN_ON (1 + pt)
+====> SEG2_E.SETF        MIN_ON (1 + pt)
+====> SEG2_E.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_D...
+====> SEG2_D             MIN_ON (1 - pt)
+====> SEG2_D.CLKF        MIN_ON (1 + pt)
+====> SEG2_D.SETF        MIN_ON (1 + pt)
+====> SEG2_D.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_C...
+====> SEG2_C             MIN_ON (1 - pt)
+====> SEG2_C.CLKF        MIN_ON (1 + pt)
+====> SEG2_C.SETF        MIN_ON (1 + pt)
+====> SEG2_C.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_B...
+====> SEG2_B             MIN_ON (1 - pt)
+====> SEG2_B.CLKF        MIN_ON (1 + pt)
+====> SEG2_B.SETF        MIN_ON (1 + pt)
+====> SEG2_B.TRST        MIN_ON (1 + pt)
+Processing equation(s) for pin SEG2_A...
+====> SEG2_A             MIN_ON (1 - pt)
+====> SEG2_A.CLKF        MIN_ON (1 + pt)
+====> SEG2_A.SETF        MIN_ON (1 + pt)
+====> SEG2_A.TRST        MIN_ON (1 + pt)
+
+ %%  MACHMIN  %% Maximum memory allocated was: 9156 bytes.
+
+ %%  MACHMIN  %% File Processed Successfully.  File: ex3.pds.
+ %%  MACHMIN  %% ERROR count: 0  WARNING count: 0
+
+
+*** End MACHMIN 18:08:48; (MACHMIN=12 sec.) elapsed time=18 sec.
+Accumulated Disk space used = 16384 bytes
+Free Disk space = 114921472 bytes
+
+*** Start MACHMIN 18:08:48 
+MACHXL 1.3 MACHTPLA   - (5-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1994
+
+
+Converting TRE file ex3.tre to PLA file ex3.pla...
+
+.........................................
+.........................................
+
+ %%  MACHTPLA  %% Maximum memory allocated was: 24336 bytes.
+
+ %%  MACHTPLA  %% File Processed Successfully.  File: ex3.pds.
+ %%  MACHTPLA  %% ERROR count: 0  WARNING count: 0
+
+
+*** End MACHMIN 18:08:56; (MACHMIN= 8 sec.) elapsed time=26 sec.
+Accumulated Disk space used = 16384 bytes
+Free Disk space = 114921472 bytes
+
+*** Start MACHFITR 18:08:56 
+MACHXL 1.3 MACHFITR (05-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994
+*** Source file is ex3.pds . Device is MACH445 .
+|> INFO z5070 - Implicit set/reset equations will be set to "DON'T CARE".
+                Simulation results may be unexpected for any uninitialized
+                register having an unspecified set or reset.
+|> INFO z5065 - For outputs, implicit output enables will be set to VCC.
+
+*** End of Pla2db. 
+Check preplaced pins/nodes
+Check preplaced blocks
+Check unreferenced pins/nodes
+|> WARNING z5073 - Input Pins not referenced - discarded :
+SEG2_G SEG2_DP J3_32 SEG3_G SEG3_DP SEG4_G SEG4_DP SW1 SW2 SW3 
+SW4 SW5 SW6 SW7 SW8 SW0 J3_31 J3_29 J3_27 J3_25 J3_23 J3_21 J3_19 
+J3_17 J3_28 J3_15 J3_13 J3_11 J3_9 J3_7 J3_5 J3_3 J3_1 J3_30 
+J3_34 NC1 NC2 NC3 NC4 NC5 SEG1_G SEG1_DP 
+Check clock rules
+
+List of global clocks:
+   CLOCK1:
+...... Is preplaced at a global clock pin.
+   CLOCK2:
+...... Is preplaced at a global clock pin.
+
+List of non-global clocks:
+   None.
+
+*** End of Normalization.
+
+*** End of DRC. 
+
+*** Start Partitioning
+ 
+*** Partitioning successful.
+
+*** Routing successful. Assembler invoked.
+...... Zero Hold Time For Input Registers? N
+*** The JEDEC file generated is ex3.JED .
+*** The custom BSDL file generated is ex3.BSD .
+*** Report Generator invoked.
+
+Partitioning 100% - Completed
+Placement    100% - Completed
+Routing      100% - Completed
+%%% Fitting process is successful %%%
+*** Report Generator end.
+
+%%%% MACHFITR %%%% Fitting successful. File ex3.pds .
+%%%% MACHFITR %%%% ERROR count 0 WARNING count 1 .
+
+*** End MACHFITR 18:09:15; (MACHFITR=19 sec.) elapsed time=45 sec.
+Accumulated Disk space used = 20480 bytes
+Free Disk space = 114917376 bytes
+
+*** Start MACHSIM 18:09:15 
+MACHXL 1.3 MACHSIM (05-15-94)
+ (C) - COPYRIGHT ADVANCED MICRO DEVICES INC., 1993, 1994
+
+File  ex3.pds
+Title  Precounter and Shift Register
+
+|> WARNING D2260
+     The following Pin/Nodes(s) have not been defined in original design
+     file and will be ignored.
+
+      RN_SEG1_F       RN_SEG1_A       RN_SEG1_B       RN_SEG1_C       
+      RN_SEG1_D       RN_SEG1_E       RN_SEG2_C       RN_SEG2_B       
+      RN_SEG2_A       RN_SEG2_F       RN_SEG2_E       RN_SEG2_D       
+      RN_SEG3_F       RN_SEG3_A       RN_SEG3_B       RN_SEG3_C       
+      RN_SEG3_D       RN_SEG3_E       RN_SEG4_C       RN_SEG4_B       
+      RN_SEG4_A       RN_SEG4_F       RN_SEG4_E       RN_SEG4_D       
+
+
+
+   1 - TRACE_ON
+   1 - SETF
+   2 - SETF
+   3 - FOR
+   6 - CLOCKF
+   9 - CLOCKF
+  12 - CLOCKF
+  15 - CLOCKF
+  18 - CLOCKF
+  21 - CLOCKF
+  24 - CLOCKF
+  27 - CLOCKF
+  30 - CLOCKF
+  33 - CLOCKF
+  36 - CLOCKF
+  39 - CLOCKF
+  42 - CLOCKF
+  45 - CLOCKF
+  48 - CLOCKF
+  51 - CLOCKF
+  54 - CLOCKF
+  57 - CLOCKF
+  60 - CLOCKF
+  63 - CLOCKF
+  66 - CLOCKF
+  69 - CLOCKF
+  72 - CLOCKF
+  75 - CLOCKF
+  78 - CLOCKF
+  81 - CLOCKF
+  84 - CLOCKF
+  87 - CLOCKF
+  90 - CLOCKF
+  93 - CLOCKF
+  93 - TRACE_OFF
+
+   END OF SIMULATION
+Simulation results (history) are in ===> ex3.HST
+Simulation results (trace) are in   ===> ex3.TRF
+Merged results (JEDEC) are in       ===> ex3.JDC
+
+ %%  MACHSIM  %% Maximum memory allocated was: 0 bytes.
+
+ %%  MACHSIM  %% File Processed Successfully.  File: ex3.pds.
+ %%  MACHSIM  %% ERROR count: 0  WARNING count: 1
+
+*** End MACHSIM 18:09:30; (MACHSIM= 0.2 min.) elapsed time= 1.0 min.
+Accumulated Disk space used = 20480 bytes
+Free Disk space = 114917376 bytes

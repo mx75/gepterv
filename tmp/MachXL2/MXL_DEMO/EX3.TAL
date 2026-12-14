@@ -1,0 +1,98 @@
+
+*************************
+* Design Name = ex3.pds *
+*************************
+
+
+*******************
+* TIMING ANALYSIS *
+*******************
+
+Timing Analysis KEY:
+One unit of delay time is equivalent to one pass 
+     through the Central Switch Matrix.
+..   Delay ( in this column ) not applicable to the indicated signal.
+TSU, Set-Up Time ( 0 for input-paired signals ),
+     represents the number of switch matrix passes between
+     an input pin and a register setup before clock.
+     TSU is reported on the register.
+TCO, Clocked Output-to-Pin Time ( 0 for output-paired signals ),
+     represents the number of switch matrix passes between
+     a clocked register and an output pin.
+     TCO is reported on the register.
+TPD, Propagation Delay Time ( calculated only for combinatorial eqns.),
+     represents the number of switch matrix passes between
+     an input pin and an output pin.
+     TPD is reported on the output pin.
+TCR, Clocked Output-to-Register Time,
+     represents the number of switch matrix passes between
+     a clocked register and the register it drives ( before clock ).
+     TCR is reported on the driving register.
+
+                    TSU       TCO       TPD       TCR
+                  #passes   #passes   #passes   #passes
+SIGNAL NAME       min  max  min  max  min  max  min  max
+          SEG2_A  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_A  ..   ..    0    0   ..   ..    1    1   
+          SEG2_B  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_B  ..   ..    0    0   ..   ..    1    1   
+          SEG2_C  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_C  ..   ..    0    0   ..   ..    1    1   
+          SEG2_D  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_D  ..   ..    0    0   ..   ..    1    1   
+          SEG2_E  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_E  ..   ..    0    0   ..   ..    1    1   
+          SEG2_F  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG2_F  ..   ..    0    0   ..   ..    1    1   
+          SEG3_A  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_A  ..   ..    0    0   ..   ..    1    1   
+          SEG3_B  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_B  ..   ..    0    0   ..   ..    1    1   
+          SEG3_C  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_C  ..   ..    0    0   ..   ..    1    1   
+          SEG3_D  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_D  ..   ..    0    0   ..   ..    1    1   
+          SEG3_E  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_E  ..   ..    0    0   ..   ..    1    1   
+          SEG3_F  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG3_F  ..   ..    0    0   ..   ..    1    1   
+          SEG4_A  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_A  ..   ..    0    0   ..   ..    1    1   
+          SEG4_B  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_B  ..   ..    0    0   ..   ..    1    1   
+          SEG4_C  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_C  ..   ..    0    0   ..   ..    1    1   
+          SEG4_D  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_D  ..   ..    0    0   ..   ..    1    1   
+          SEG4_E  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_E  ..   ..    0    0   ..   ..    1    1   
+          SEG4_F  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG4_F  ..   ..    0    0   ..   ..    1    1   
+          SEG1_A  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_A  ..   ..    0    0   ..   ..    1    1   
+          SEG1_B  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_B  ..   ..    0    0   ..   ..    1    1   
+          SEG1_C  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_C  ..   ..    0    0   ..   ..    1    1   
+          SEG1_D  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_D  ..   ..    0    0   ..   ..    1    1   
+          SEG1_E  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_E  ..   ..    0    0   ..   ..    1    1   
+          SEG1_F  ..   ..    0    0   ..   ..    1    1   
+       RN_SEG1_F  ..   ..    0    0   ..   ..    1    1   
+           BREG1  ..   ..   ..   ..   ..   ..    1    1   
+           BREG2  ..   ..   ..   ..   ..   ..    1    1   
+           BREG3  ..   ..   ..   ..   ..   ..    1    1   
+           BREG4  ..   ..   ..   ..   ..   ..    1    1   
+           BREG5  ..   ..   ..   ..   ..   ..    1    1   
+           BREG6  ..   ..   ..   ..   ..   ..    1    1   
+           BREG7  ..   ..   ..   ..   ..   ..    1    1   
+           BREG8  ..   ..   ..   ..   ..   ..    1    1   
+           BREG9  ..   ..   ..   ..   ..   ..    1    1   
+          BREG10  ..   ..   ..   ..   ..   ..    1    1   
+          BREG11  ..   ..   ..   ..   ..   ..    1    1   
+          BREG12  ..   ..   ..   ..   ..   ..    1    1   
+          BREG13  ..   ..   ..   ..   ..   ..    1    1   
+          BREG14  ..   ..   ..   ..   ..   ..    1    1   
+          BREG15  ..   ..   ..   ..   ..   ..    1    1   
+          BREG16  ..   ..    1    1   ..   ..   ..   ..   

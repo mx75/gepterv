@@ -1,0 +1,69 @@
+*MODE
+Install MACHXL Software
+Reinitialize MACHXL Setup files
+*PORT
+lpt1
+lpt2
+lpt3
+*MOUSE
+<none>
+2 Buttons
+3 Buttons
+*HELPMODE
+You may select what portions of the software to install or update.
+
+The prime reason for installing only part of the software is to save
+Hard Disk space. If disk space is not an issue we recommend you
+install ALL of the software.
+*HELPCOMMAND
+The COMMAND.COM is used by the menu to generate DOS shell environments.
+
+It is necessary to have this file on the directory PATH that is normally
+set-up in the AUTOEXEC.BAT at system boot-up. The install procedure will
+include the path set here at installation on the DOS PATH statement.
+*HELPROOT
+The installation process will create the following directory structure:
+                  ... --><MACHXL root>
+				|--> EXE
+				|--> DAT
+                                |--> DOC
+                                |--> EXAMPLES
+MACHXL has it own Directory structure from the root directory specified
+at installation.
+*HELPDRIVE
+MACHXL can be installed on any logical drive existing on your Hard Disk.
+*HELPAUTOEXEC
+Enter 'Y' if we can automatically update your AUTOEXEC.BAT file to include
+the necessary statements to make MACHXL operational.
+
+Enter 'N' and these statements will be written to a file. You must include
+these statements yourself be MACHXL will be operational.
+*HELPAUTOFILE
+Name of file to use if you have entered 'N' to the previous entry.
+*HELPCONFIG
+Enter 'Y' if we can automatically update your CONFIG.SYS file to include
+the necessary statements to make MACHXL operational.
+
+Enter 'N' and these statements will be written to a file. You must include
+these statements yourself be MACHXL will be operational.
+*HELPCONFILE
+Name of file to use if you have entered 'N' to the previous entry.
+*HELPMOUSE
+MACHXL allows installation of a mouse to work with your PC software.
+
+note:
+        2 Button mice must be compatible with the Microsoft Mouse.
+
+        3 Button mice must be compatible with either Logitech or
+          PC Mouse Systems mice.
+*HELPEDITOR
+MACHXL provides a comprehensive Text Editor for your use, check manual for
+instructions. If you prefer then you may use your personal editor by
+entering  the path and program name.
+
+WARNING!!! 
+   If you use your own editor it must operate in TEXT mode and not use the
+   special documentation modes for output formating .
+*HELPPORT
+MACHXL provides JTAG programming software for your use, just pick 
+the appropriate port.

@@ -1,0 +1,69 @@
+
+*************************
+* Design Name = ex5.pds *
+*************************
+
+
+*******************
+* TIMING ANALYSIS *
+*******************
+
+Timing Analysis KEY:
+One unit of delay time is equivalent to one pass 
+     through the Central Switch Matrix.
+..   Delay ( in this column ) not applicable to the indicated signal.
+TSU, Set-Up Time ( 0 for input-paired signals ),
+     represents the number of switch matrix passes between
+     an input pin and a register setup before clock.
+     TSU is reported on the register.
+TCO, Clocked Output-to-Pin Time ( 0 for output-paired signals ),
+     represents the number of switch matrix passes between
+     a clocked register and an output pin.
+     TCO is reported on the register.
+TPD, Propagation Delay Time ( calculated only for combinatorial eqns.),
+     represents the number of switch matrix passes between
+     an input pin and an output pin.
+     TPD is reported on the output pin.
+TCR, Clocked Output-to-Register Time,
+     represents the number of switch matrix passes between
+     a clocked register and the register it drives ( before clock ).
+     TCR is reported on the driving register.
+
+                    TSU       TCO       TPD       TCR
+                  #passes   #passes   #passes   #passes
+SIGNAL NAME       min  max  min  max  min  max  min  max
+        CLOCKOUT  ..   ..   ..   ..    1    1   ..   ..   
+            DAT1  ..   ..    1    1   ..   ..    1    1   
+            DAT2  ..   ..    1    1   ..   ..    1    1   
+            DAT3  ..   ..    1    1   ..   ..    1    1   
+            DAT4  ..   ..    1    1   ..   ..    1    1   
+            DAT5  ..   ..    1    1   ..   ..    1    1   
+            DAT6  ..   ..    1    1   ..   ..    1    1   
+            DAT7  ..   ..    1    1   ..   ..    1    1   
+            DAT8  ..   ..    1    1   ..   ..    1    1   
+            DAT9  ..   ..    1    1   ..   ..    1    1   
+           DAT10  ..   ..    1    1   ..   ..    1    1   
+           DAT11  ..   ..    1    1   ..   ..    1    1   
+           DAT12  ..   ..    1    1   ..   ..    1    1   
+           DAT13  ..   ..    1    1   ..   ..    1    1   
+           DAT14  ..   ..    1    1   ..   ..    1    1   
+           DAT15  ..   ..    1    1   ..   ..    1    1   
+           DAT16  ..   ..    1    1   ..   ..   ..   ..   
+           BREG1  ..   ..   ..   ..   ..   ..    1    1   
+           BREG2  ..   ..   ..   ..   ..   ..    1    1   
+           BREG3  ..   ..   ..   ..   ..   ..    1    1   
+           BREG4  ..   ..   ..   ..   ..   ..    1    1   
+           BREG5  ..   ..   ..   ..   ..   ..    1    1   
+           BREG6  ..   ..   ..   ..   ..   ..    1    1   
+           BREG7  ..   ..   ..   ..   ..   ..    1    1   
+           BREG8  ..   ..   ..   ..   ..   ..    1    1   
+           BREG9  ..   ..   ..   ..   ..   ..    1    1   
+          BREG10  ..   ..   ..   ..   ..   ..    1    1   
+          BREG11  ..   ..   ..   ..   ..   ..    1    1   
+          BREG12  ..   ..   ..   ..   ..   ..    1    1   
+          BREG13  ..   ..   ..   ..   ..   ..    1    1   
+          BREG14  ..   ..    1    1   ..   ..    1    1   
+          BREG15  ..   ..   ..   ..   ..   ..    1    1   
+          BREG16  ..   ..   ..   ..   ..   ..    1    1   
+          BREG17  ..   ..   ..   ..   ..   ..    1    1   
+          BREG18  ..   ..    1    1   ..   ..   ..   ..   

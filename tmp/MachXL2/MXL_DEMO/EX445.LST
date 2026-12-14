@@ -1,0 +1,12 @@
+List of the examples for MACH445-Demo-Board
+===========================================
+
+EX445.PIN       Pin-List Description and Header for all examples
+EX1.PDS         Segment-Test Example
+EX2.PDS         Seven Segment Decoder
+EX3.PDS         PRE-Counter and Shift-Register
+EX4.PDS         16bit-Counter and Seven Segment Display
+EX5.PDS         Segment Current Pulsing (to lower Icc) and Clock Switching
+EX6.PDS         as EX5 with leading zero supression
+EX7.PDS         Clock-Counter
+

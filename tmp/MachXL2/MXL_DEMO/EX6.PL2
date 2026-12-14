@@ -1,0 +1,421 @@
+TITLE    Counter and 7Seg-Decoder with Leading Zero Supression
+PATTERN  001
+REVISION 001
+AUTHOR   Wolfgang Reis
+COMPANY  Advanced Micro Devices GmbH
+DATE     Tue Mar 14 10:51:13 1995
+
+CHIP     UNSPECIFIED   MACH445
+
+PIN    13       CLOCK1
+PIN    18         CK0_
+PIN    63         CK1_
+PIN    68       CLOCK2
+PIN    54          SW0
+PIN     4        RESET
+PIN    93       SEG1_A     
+PIN    94       SEG1_B     
+PIN    95       SEG1_C     
+PIN    96       SEG1_D     
+PIN    97       SEG1_E     
+PIN    98       SEG1_F     
+PIN    99       SEG1_G     
+PIN    11       SEG2_G     
+PIN    10       SEG2_F     
+PIN     9       SEG2_E     
+PIN     8       SEG2_D     
+PIN     7       SEG2_C     
+PIN     6       SEG2_B     
+PIN     5       SEG2_A     
+PIN    19       SEG3_A     
+PIN    20       SEG3_B     
+PIN    21       SEG3_C     
+PIN    22       SEG3_D     
+PIN    23       SEG3_E     
+PIN    24       SEG3_F     
+PIN    25       SEG3_G     
+PIN    37       SEG4_G     
+PIN    36       SEG4_F     
+PIN    35       SEG4_E     
+PIN    34       SEG4_D     
+PIN    33       SEG4_C     
+PIN    32       SEG4_B     
+PIN    31       SEG4_A     
+PIN    43          SW1     
+PIN    83     CLOCKOUT     
+NODE    2          R2_      PAIR       SEG1_F
+NODE    3          R3_      PAIR       SEG1_A
+NODE    6          R6_      PAIR       SEG1_B
+NODE    7          R7_      PAIR       SEG1_C
+NODE   10         R10_      PAIR       SEG1_D
+NODE   11         RPO1     
+NODE   14         R14_      PAIR       SEG1_E
+NODE   15         R15_      PAIR       SEG1_G
+NODE   18         R18_      PAIR       SEG2_B
+NODE   19         R19_      PAIR       SEG2_A
+NODE   22         R22_      PAIR       SEG2_F
+NODE   23         R23_      PAIR       SEG2_G
+NODE   26         R26_      PAIR       SEG2_D
+NODE   27         RPO2     
+NODE   30         R30_      PAIR       SEG2_E
+NODE   31         R31_      PAIR       SEG2_C
+NODE   34         R34_      PAIR       SEG3_F
+NODE   35         R35_      PAIR       SEG3_A
+NODE   36        BREG4  REG
+NODE   37         DAT5  REG
+NODE   38         R38_      PAIR       SEG3_B
+NODE   39         R39_      PAIR       SEG3_C
+NODE   40         DAT9  REG
+NODE   41         DAT3  REG
+NODE   42         R42_      PAIR       SEG3_D
+NODE   43        BREG1  REG
+NODE   44         DAT8  REG
+NODE   45         DAT2  REG
+NODE   46         R46_      PAIR       SEG3_E
+NODE   47         R47_      PAIR       SEG3_G
+NODE   48         DAT6  REG
+NODE   49         DAT1  REG
+NODE   50         R50_      PAIR       SEG4_B
+NODE   51         R51_      PAIR       SEG4_A
+NODE   52        DAT14  REG
+NODE   53        DAT10  REG
+NODE   54         R54_      PAIR       SEG4_F
+NODE   55         R55_      PAIR       SEG4_G
+NODE   56        DAT13  REG
+NODE   57         DAT7  REG
+NODE   58         R58_      PAIR       SEG4_D
+NODE   59        DAT15  REG
+NODE   60        DAT12  REG
+NODE   61         DAT4  REG
+NODE   62         R62_      PAIR       SEG4_E
+NODE   63         R63_      PAIR       SEG4_C
+NODE   64        DAT11  REG
+NODE   65        DAT16  REG
+NODE   66       BREG18  REG
+NODE  114        R114_      PAIR     CLOCKOUT
+NODE  115       BREG15  REG
+NODE  116       BREG11  REG
+NODE  117        BREG7  REG
+NODE  118        BREG3  REG
+NODE  119       BREG14  REG
+NODE  120       BREG10  REG
+NODE  121        BREG6  REG
+NODE  122        BREG2  REG
+NODE  123       BREG13  REG
+NODE  124        BREG9  REG
+NODE  125        BREG5  REG
+NODE  126       BREG16  REG
+NODE  127       BREG12  REG
+NODE  128        BREG8  REG
+NODE  129       BREG17  REG
+
+SIGNATURE     = #B00000000000000000000000000000000;  JTAG USERCODE
+
+EQUATIONS
+
+SEG1_A         = /DAT16 * /DAT14 * DAT13 * /DAT15
+               + DAT16 * /DAT14 * DAT13 * DAT15
+               + /DAT16 * /DAT14 * /DAT13 * DAT15
+               + DAT16 * DAT14 * DAT13 * /DAT15
+               + SW1 * /DAT16 * /DAT14 * /DAT13
+R3_            = {SEG1_A}
+SEG1_B         = DAT14 * /DAT13 * DAT15
+               + DAT16 * DAT14 * DAT13
+               + DAT16 * /DAT13 * DAT15
+               + /DAT16 * /DAT14 * DAT13 * DAT15
+               + SW1 * /DAT16 * /DAT14 * /DAT13 * /DAT15
+R6_            = {SEG1_B}
+SEG1_C         = DAT16 * /DAT13 * DAT15
+               + DAT16 * DAT14 * DAT15
+               + SW1 * /DAT16 * /DAT13 * /DAT15
+               + /DAT16 * DAT14 * /DAT13 * /DAT15
+R7_            = {SEG1_C}
+SEG1_D         = /DAT16 * /DAT14 * DAT13 * /DAT15
+               + /DAT16 * /DAT14 * /DAT13 * DAT15
+               + SW1 * /DAT16 * /DAT14 * /DAT13
+               + DAT14 * DAT13 * DAT15
+               + DAT16 * DAT14 * /DAT13 * /DAT15
+R10_           = {SEG1_D}
+SEG1_E         = SW1 * /DAT16 * /DAT14
+               + /DAT16 * DAT13
+               + /DAT14 * DAT13 * /DAT15
+               + /DAT16 * /DAT14 * DAT15
+R14_           = {SEG1_E}
+SEG1_F         = DAT16 * /DAT14 * DAT13 * DAT15
+               + /DAT16 * DAT14 * DAT13
+               + SW1 * /DAT16 * /DAT15
+               + /DAT16 * DAT13 * /DAT15
+               + /DAT16 * DAT14 * /DAT15
+R2_            = {SEG1_F}
+SEG1_G         = /DAT16 * /DAT14 * /DAT15
+               + /DAT16 * DAT14 * DAT13 * DAT15
+               + DAT16 * /DAT14 * /DAT13 * DAT15
+R15_           = {SEG1_G}
+SEG2_G         = /DAT11 * /DAT10 * /DAT12
+               + DAT9 * DAT11 * DAT10 * /DAT12
+               + /DAT9 * DAT11 * /DAT10 * DAT12
+R23_           = {SEG2_G}
+SEG2_F         = DAT9 * DAT11 * /DAT10 * DAT12
+               + DAT9 * DAT10 * /DAT12
+               + RPO1 * /DAT11 * /DAT12
+               + DAT9 * /DAT11 * /DAT12
+               + /DAT11 * DAT10 * /DAT12
+R22_           = {SEG2_F}
+SEG2_E         = RPO1 * /DAT10 * /DAT12
+               + DAT9 * /DAT12
+               + DAT9 * /DAT11 * /DAT10
+               + DAT11 * /DAT10 * /DAT12
+R30_           = {SEG2_E}
+SEG2_D         = DAT9 * /DAT11 * /DAT10 * /DAT12
+               + RPO1 * /DAT9 * /DAT10 * /DAT12
+               + /DAT9 * DAT11 * /DAT10 * /DAT12
+               + DAT9 * DAT11 * DAT10
+               + /DAT9 * /DAT11 * DAT10 * DAT12
+R26_           = {SEG2_D}
+SEG2_C         = /DAT9 * DAT11 * DAT12
+               + DAT11 * DAT10 * DAT12
+               + RPO1 * /DAT9 * /DAT11 * /DAT12
+               + /DAT9 * /DAT11 * DAT10 * /DAT12
+R31_           = {SEG2_C}
+SEG2_B         = /DAT9 * DAT11 * DAT10
+               + DAT9 * DAT10 * DAT12
+               + /DAT9 * DAT11 * DAT12
+               + DAT9 * DAT11 * /DAT10 * /DAT12
+               + RPO1 * /DAT9 * /DAT11 * /DAT10 * /DAT12
+R18_           = {SEG2_B}
+SEG2_A         = DAT9 * /DAT11 * /DAT10 * /DAT12
+               + DAT9 * DAT11 * /DAT10 * DAT12
+               + RPO1 * /DAT9 * /DAT10 * /DAT12
+               + DAT9 * /DAT11 * DAT10 * DAT12
+               + /DAT9 * DAT11 * /DAT10 * /DAT12
+R19_           = {SEG2_A}
+SEG3_A         = DAT5 * /DAT6 * /DAT7 * /DAT8
+               + DAT5 * /DAT6 * DAT7 * DAT8
+               + /DAT5 * /DAT6 * DAT7 * /DAT8
+               + DAT5 * DAT6 * /DAT7 * DAT8
+               + /DAT5 * RPO2 * /DAT6 * /DAT8
+R35_           = {SEG3_A}
+SEG3_B         = /DAT5 * DAT6 * DAT7
+               + DAT5 * DAT6 * DAT8
+               + /DAT5 * DAT7 * DAT8
+               + DAT5 * /DAT6 * DAT7 * /DAT8
+               + /DAT5 * RPO2 * /DAT6 * /DAT7 * /DAT8
+R38_           = {SEG3_B}
+SEG3_C         = /DAT5 * DAT7 * DAT8
+               + DAT6 * DAT7 * DAT8
+               + /DAT5 * RPO2 * /DAT7 * /DAT8
+               + /DAT5 * DAT6 * /DAT7 * /DAT8
+R39_           = {SEG3_C}
+SEG3_D         = DAT5 * /DAT6 * /DAT7 * /DAT8
+               + /DAT5 * /DAT6 * DAT7 * /DAT8
+               + /DAT5 * RPO2 * /DAT6 * /DAT8
+               + DAT5 * DAT6 * DAT7
+               + /DAT5 * DAT6 * /DAT7 * DAT8
+R42_           = {SEG3_D}
+SEG3_E         = RPO2 * /DAT6 * /DAT8
+               + DAT5 * /DAT8
+               + DAT5 * /DAT6 * /DAT7
+               + /DAT6 * DAT7 * /DAT8
+R46_           = {SEG3_E}
+SEG3_F         = DAT5 * /DAT6 * DAT7 * DAT8
+               + DAT5 * DAT6 * /DAT8
+               + RPO2 * /DAT7 * /DAT8
+               + DAT5 * /DAT7 * /DAT8
+               + DAT6 * /DAT7 * /DAT8
+R34_           = {SEG3_F}
+SEG3_G         = /DAT6 * /DAT7 * /DAT8
+               + DAT5 * DAT6 * DAT7 * /DAT8
+               + /DAT5 * /DAT6 * DAT7 * DAT8
+R47_           = {SEG3_G}
+SEG4_G         = /DAT4 * /DAT3 * /DAT2
+               + /DAT4 * DAT1 * DAT3 * DAT2
+               + DAT4 * /DAT1 * DAT3 * /DAT2
+R55_           = {SEG4_G}
+SEG4_F         = DAT4 * DAT1 * DAT3 * /DAT2
+               + /DAT4 * /DAT3 * DAT2
+               + /DAT4 * DAT1 * DAT2
+               + /DAT4 * DAT1 * /DAT3
+R54_           = {SEG4_F}
+SEG4_E         = /DAT4 * DAT1
+               + /DAT4 * DAT3 * /DAT2
+               + DAT1 * /DAT3 * /DAT2
+R62_           = {SEG4_E}
+SEG4_D         = /DAT4 * DAT1 * /DAT3 * /DAT2
+               + /DAT4 * /DAT1 * DAT3 * /DAT2
+               + DAT1 * DAT3 * DAT2
+               + DAT4 * /DAT1 * /DAT3 * DAT2
+R58_           = {SEG4_D}
+SEG4_C         = DAT4 * /DAT1 * DAT3
+               + DAT4 * DAT3 * DAT2
+               + /DAT4 * /DAT1 * /DAT3 * DAT2
+R63_           = {SEG4_C}
+SEG4_B         = /DAT1 * DAT3 * DAT2
+               + DAT4 * DAT1 * DAT2
+               + DAT4 * /DAT1 * DAT3
+               + /DAT4 * DAT1 * DAT3 * /DAT2
+R50_           = {SEG4_B}
+SEG4_A         = DAT4 * DAT1 * DAT3 * /DAT2
+               + /DAT4 * DAT1 * /DAT3 * /DAT2
+               + DAT4 * DAT1 * /DAT3 * DAT2
+               + /DAT4 * /DAT1 * DAT3 * /DAT2
+R51_           = {SEG4_A}
+CLOCKOUT       = BREG18 * SW0
+               + BREG13 * /SW0
+R114_          = {CLOCKOUT}
+RPO1           = SW1 * /DAT16 * /DAT14 * /DAT13 * /DAT15
+RPO2           = RPO1 * /DAT9 * /DAT11 * /DAT10 * /DAT12
+BREG4.T        =  GND
+               :+: BREG1 * BREG3 * BREG2
+BREG4.CLKF     = CLOCK1
+BREG4.RSTF     = /RESET
+DAT5.T         =  GND
+               :+: DAT4 * DAT1 * DAT3 * DAT2
+DAT5.CLKF      = CLOCK2
+DAT5.RSTF      = /RESET
+DAT9.T         =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT6 * DAT7 * DAT3 * DAT8 * DAT2
+DAT9.CLKF      = CLOCK2
+DAT9.RSTF      = /RESET
+DAT3.T         =  GND
+               :+: DAT1 * DAT2
+DAT3.CLKF      = CLOCK2
+DAT3.RSTF      = /RESET
+BREG1.T        =  GND
+               :+: VCC
+BREG1.CLKF     = CLOCK1
+BREG1.RSTF     = /RESET
+DAT8.T         =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT6 * DAT7 * DAT3 * DAT2
+DAT8.CLKF      = CLOCK2
+DAT8.RSTF      = /RESET
+DAT2.T         =  GND
+               :+: DAT1
+DAT2.CLKF      = CLOCK2
+DAT2.RSTF      = /RESET
+DAT6.T         =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT3 * DAT2
+DAT6.CLKF      = CLOCK2
+DAT6.RSTF      = /RESET
+DAT1.T         =  GND
+               :+: VCC
+DAT1.CLKF      = CLOCK2
+DAT1.RSTF      = /RESET
+DAT14.T        =  GND
+               :+: DAT12 * DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9
+                 * DAT11 * DAT10 * DAT13 * DAT8 * DAT2
+DAT14.CLKF     = CLOCK2
+DAT14.RSTF     = /RESET
+DAT10.T        =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9 * DAT8
+                 * DAT2
+DAT10.CLKF     = CLOCK2
+DAT10.RSTF     = /RESET
+DAT13.T        =  GND
+               :+: DAT12 * DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9
+                 * DAT11 * DAT10 * DAT8 * DAT2
+DAT13.CLKF     = CLOCK2
+DAT13.RSTF     = /RESET
+DAT7.T         =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT2
+DAT7.CLKF      = CLOCK2
+DAT7.RSTF      = /RESET
+DAT15.T        =  GND
+               :+: DAT12 * DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9
+                 * DAT11 * DAT10 * DAT13 * DAT8 * DAT14 * DAT2
+DAT15.CLKF     = CLOCK2
+DAT15.RSTF     = /RESET
+DAT12.T        =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9 * DAT11
+                 * DAT10 * DAT8 * DAT2
+DAT12.CLKF     = CLOCK2
+DAT12.RSTF     = /RESET
+DAT4.T         =  GND
+               :+: DAT1 * DAT3 * DAT2
+DAT4.CLKF      = CLOCK2
+DAT4.RSTF      = /RESET
+DAT11.T        =  GND
+               :+: DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9 * DAT10
+                 * DAT8 * DAT2
+DAT11.CLKF     = CLOCK2
+DAT11.RSTF     = /RESET
+DAT16.T        =  GND
+               :+: DAT12 * DAT4 * DAT5 * DAT1 * DAT3 * DAT6 * DAT7 * DAT9
+                 * DAT11 * DAT15 * DAT10 * DAT13 * DAT8 * DAT14 * DAT2
+DAT16.CLKF     = CLOCK2
+DAT16.RSTF     = /RESET
+BREG18.T       = BREG5 * BREG4 * BREG1 * BREG11 * BREG13 * BREG17 * BREG16
+                 * BREG15 * BREG7 * BREG8 * BREG14 * BREG9 * BREG12 * BREG6
+                 * BREG10 * BREG3 * BREG2
+BREG18.CLKF   = CLOCK1
+BREG18.RSTF   = /RESET
+BREG15.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG14 * BREG13 * BREG7 * BREG8
+                 * BREG11 * BREG9 * BREG12 * BREG6 * BREG10 * BREG3 * BREG2
+BREG15.CLKF   = CLOCK1
+BREG15.RSTF   = /RESET
+BREG11.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG8 * BREG9 * BREG6
+                 * BREG10 * BREG3 * BREG2
+BREG11.CLKF   = CLOCK1
+BREG11.RSTF   = /RESET
+BREG7.T        =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG6 * BREG3 * BREG2
+BREG7.CLKF     = CLOCK1
+BREG7.RSTF     = /RESET
+BREG3.T        =  GND
+               :+: BREG1 * BREG2
+BREG3.CLKF     = CLOCK1
+BREG3.RSTF     = /RESET
+BREG14.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG13 * BREG7 * BREG8 * BREG11
+                 * BREG9 * BREG12 * BREG6 * BREG10 * BREG3 * BREG2
+BREG14.CLKF   = CLOCK1
+BREG14.RSTF   = /RESET
+BREG10.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG8 * BREG9 * BREG6
+                 * BREG3 * BREG2
+BREG10.CLKF   = CLOCK1
+BREG10.RSTF   = /RESET
+BREG6.T        =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG3 * BREG2
+BREG6.CLKF     = CLOCK1
+BREG6.RSTF     = /RESET
+BREG2.T        =  GND
+               :+: BREG1
+BREG2.CLKF     = CLOCK1
+BREG2.RSTF     = /RESET
+BREG13.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG8 * BREG11 * BREG9
+                 * BREG12 * BREG6 * BREG10 * BREG3 * BREG2
+BREG13.CLKF   = CLOCK1
+BREG13.RSTF   = /RESET
+BREG9.T        =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG8 * BREG6 * BREG3
+                 * BREG2
+BREG9.CLKF     = CLOCK1
+BREG9.RSTF     = /RESET
+BREG5.T        =  GND
+               :+: BREG4 * BREG1 * BREG3 * BREG2
+BREG5.CLKF     = CLOCK1
+BREG5.RSTF     = /RESET
+BREG16.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG14 * BREG13 * BREG15 * BREG7
+                 * BREG8 * BREG11 * BREG9 * BREG12 * BREG6 * BREG10 * BREG3
+                 * BREG2
+BREG16.CLKF   = CLOCK1
+BREG16.RSTF   = /RESET
+BREG12.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG8 * BREG11 * BREG9
+                 * BREG6 * BREG10 * BREG3 * BREG2
+BREG12.CLKF   = CLOCK1
+BREG12.RSTF   = /RESET
+BREG8.T        =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG7 * BREG6 * BREG3 * BREG2
+BREG8.CLKF     = CLOCK1
+BREG8.RSTF     = /RESET
+BREG17.T       =  GND
+               :+: BREG5 * BREG4 * BREG1 * BREG14 * BREG13 * BREG16 * BREG15
+                 * BREG7 * BREG8 * BREG11 * BREG9 * BREG12 * BREG6 * BREG10
+                 * BREG3 * BREG2
+BREG17.CLKF   = CLOCK1
+BREG17.RSTF   = /RESET

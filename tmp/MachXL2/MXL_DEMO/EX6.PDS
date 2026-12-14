@@ -1,0 +1,417 @@
+;PALASM Design Description
+
+;---------------------------------- Declaration Segment ------------
+TITLE    Counter and 7Seg-Decoder with Leading Zero Supression
+PATTERN  A
+REVISION 1.0
+AUTHOR   Wolfgang Reis
+COMPANY  Advanced Micro Devices GmbH
+DATE     10/10/94
+
+CHIP  ex6 MACH445
+
+;---------------------------------- PIN Declarations ---------------
+
+PIN  93         SEG1_A     COMB ; I/O 0
+PIN  94         SEG1_B     COMB ; I/O 1
+PIN  95         SEG1_C     COMB ; I/O 2
+PIN  96         SEG1_D     COMB ; I/O 3
+PIN  97         SEG1_E     COMB ; I/O 4
+PIN  98         SEG1_F     COMB ; I/O 5
+PIN  99         SEG1_G     COMB ; I/O 6
+PIN  100        SEG1_DP    COMB ; I/O 7
+;
+PIN   1         GND             ;
+PIN   2         GND             ;
+; PIN 3         TDI             ; JTAG Data In
+PIN   4         RESET           ;  I5 (Input from TL7705)
+
+PIN   5         SEG2_A     COMB ; I/O 8
+PIN   6         SEG2_B     COMB ; I/O 9
+PIN   7         SEG2_C     COMB ; I/O 10
+PIN   8         SEG2_D     COMB ; I/O 11
+PIN   9         SEG2_E     COMB ; I/O 12
+PIN  10         SEG2_F     COMB ; I/O 13
+PIN  11         SEG2_G     COMB ; I/O 14
+PIN  12         SEG2_DP    COMB ; I/O 15
+
+PIN  13         CLOCK1          ; CLK0/I0 (Oszillator)
+PIN  14         VCC             ;
+PIN  15         VCC             ;
+PIN  16         GND             ;
+PIN  17         GND             ;
+PIN  18         J3_32           ; CLK1/I1 (Future-Connector)
+
+PIN  19         SEG3_A      COMB ; I/O 16
+PIN  20         SEG3_B      COMB ; I/O 17
+PIN  21         SEG3_C      COMB ; I/O 18
+PIN  22         SEG3_D      COMB ; I/O 19
+PIN  23         SEG3_E      COMB ; I/O 20
+PIN  24         SEG3_F      COMB ; I/O 21
+PIN  25         SEG3_G      COMB ; I/O 22
+PIN  26         SEG3_DP     COMB ; I/O 23
+
+; PIN 27        TMS             ; JTAG Mode Select
+; PIN 28        TCK             ; JTAG Data Clock
+PIN  29         GND             ;
+PIN  30         GND             ;
+
+PIN  31         SEG4_A      COMB ; I/O 24
+PIN  32         SEG4_B      COMB ; I/O 25
+PIN  33         SEG4_C      COMB ; I/O 26
+PIN  34         SEG4_D      COMB ; I/O 27
+PIN  35         SEG4_E      COMB ; I/O 28
+PIN  36         SEG4_F      COMB ; I/O 29
+PIN  37         SEG4_G      COMB ; I/O 30
+PIN  38         SEG4_DP     COMB ; I/O 31
+
+PIN  39         VCC             ;
+PIN  40         GND             ;
+PIN  41         GND             ;
+PIN  42         VCC             ;
+
+PIN  43         SW1             ; I/O 32 (Input-Switches)
+PIN  44         SW2             ; I/O 33
+PIN  45         SW3             ; I/O 34
+PIN  46         SW4             ; I/O 35
+PIN  47         SW5             ; I/O 36
+PIN  48         SW6             ; I/O 37
+PIN  49         SW7             ; I/O 38
+PIN  50         SW8             ; I/O 39
+
+PIN  51         GND             ;
+PIN  52         GND             ;
+; PIN 53        ENABLE          ; Serial Programing Pulse
+PIN  54         SW0             ;  I2 (Taster)
+
+PIN  55         J3_31           ; I/O 40 (Future-Connector)
+PIN  56         J3_29           ; I/O 41
+PIN  57         J3_27           ; I/O 42
+PIN  58         J3_25           ; I/O 43
+PIN  59         J3_23           ; I/O 44
+PIN  60         J3_21           ; I/O 45
+PIN  61         J3_19           ; I/O 46
+PIN  62         J3_17           ; I/O 47
+
+PIN  63         J3_28           ; I3/CLK2
+PIN  64         VCC             ;
+PIN  65         VCC             ;
+PIN  66         GND             ;
+PIN  67         GND             ;
+PIN  68         CLOCK2          ; I4/CLK3 (conn. to I/O 58,CLOCKOUT)
+
+PIN  69         J3_15           ; I/O 48 (Future Connector)
+PIN  70         J3_13           ; I/O 49 (Future Connector)
+PIN  71         J3_11           ; I/O 50 (Future Connector)
+PIN  72         J3_9            ; I/O 51 (Future Connector)
+PIN  73         J3_7            ; I/O 52 (Future Connector)
+PIN  74         J3_5            ; I/O 53 (Future Connector)
+PIN  75         J3_3            ; I/O 54 (Future Connector)
+PIN  76         J3_1            ; I/O 55 (Future Connector)
+
+; PIN 77        TRST            ; JTAG Test Reset
+; PIN 78        TDO             ; JTAG Data Out
+PIN  79         GND             ;
+PIN  80         GND             ;
+
+PIN  81         J3_30           ; I/O 56
+PIN  82         J3_34           ; I/O 57
+PIN  83         CLOCKOUT        ; I/O 58 (conn. to I4/Clk3,CLOCK2)
+PIN  84         NC1             ; I/O 59
+PIN  85         NC2             ; I/O 60
+PIN  86         NC3             ; I/O 61
+PIN  87         NC4             ; I/O 62
+PIN  88         NC5             ; I/O 63
+
+PIN  89         VCC             ;
+PIN  90         GND             ;
+PIN  91         GND             ;
+PIN  92         VCC             ;
+
+NODE  1         GLOBAL          ; globaler RESET/PRESET
+
+NODE  ?         DAT1        REG ;
+NODE  ?         DAT2        REG ;
+NODE  ?         DAT3        REG ;
+NODE  ?         DAT4        REG ;
+NODE  ?         DAT5        REG ;
+NODE  ?         DAT6        REG ;
+NODE  ?         DAT7        REG ;
+NODE  ?         DAT8        REG ;
+NODE  ?         DAT9        REG ;
+NODE  ?         DAT10       REG ;
+NODE  ?         DAT11       REG ;
+NODE  ?         DAT12       REG ;
+NODE  ?         DAT13       REG ;
+NODE  ?         DAT14       REG ;
+NODE  ?         DAT15       REG ;
+NODE  ?         DAT16       REG ;
+ 
+NODE  ?         BREG1       REG ; PreCounter from Oszillator
+NODE  ?         BREG2       REG ;
+NODE  ?         BREG3       REG ;
+NODE  ?         BREG4       REG ;
+NODE  ?         BREG5       REG ;
+NODE  ?         BREG6       REG ;
+NODE  ?         BREG7       REG ;
+NODE  ?         BREG8       REG ;
+NODE  ?         BREG9       REG ;
+NODE  ?         BREG10      REG ;
+NODE  ?         BREG11      REG ;
+NODE  ?         BREG12      REG ;
+NODE  ?         BREG13      REG ;
+NODE  ?         BREG14      REG ;
+NODE  ?         BREG15      REG ;
+NODE  ?         BREG16      REG ;
+NODE  ?         BREG17      REG ;
+NODE  ?         BREG18      REG ;
+NODE  ?         RPO1       COMB ;
+NODE  ?         RPO2       COMB ;
+
+GROUP   DAT   DAT1 DAT2 DAT3 DAT4 DAT5 DAT6 DAT7 DAT8 DAT9 DAT10 DAT11
+              DAT12 DAT13 DAT14 DAT15 DAT16
+
+GROUP   BREG  BREG1 BREG2 BREG3 BREG4 BREG5 BREG6 BREG7 BREG8 BREG9
+              BREG10 BREG11 BREG12 BREG13 BREG14 BREG15 BREG16 BREG17 BREG18
+
+GROUP   SEG1  SEG1_A SEG1_B SEG1_C SEG1_D SEG1_E SEG1_F SEG1_G
+GROUP   SEG2  SEG2_A SEG2_B SEG2_C SEG2_D SEG2_E SEG2_F SEG2_G
+GROUP   SEG3  SEG3_A SEG3_B SEG3_C SEG3_D SEG3_E SEG3_F SEG3_G
+GROUP   SEG4  SEG4_A SEG4_B SEG4_C SEG4_D SEG4_E SEG4_F SEG4_G
+
+;----------------------------------- Boolean Equation Segment ------
+EQUATIONS
+
+GLOBAL.RSTF     = /RESET
+;SEG1.TRST =  BREG11 ; Pulsing with 50% - 500 Hz
+;SEG2.TRST =  BREG11
+;SEG3.TRST =  BREG11
+;SEG4.TRST =  BREG11
+
+;------1ST DISPLAY----
+
+   SEG1_A  = /DAT16  * /DAT15  * /DAT14  *  DAT13
+           + /DAT16  *  DAT15  * /DAT14  * /DAT13
+           +  DAT16  * /DAT15  *  DAT14  *  DAT13
+           +  DAT16  *  DAT15  * /DAT14  *  DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_B  = /DAT16  *  DAT15  * /DAT14  *  DAT13
+           +  DAT16  *            DAT14  *  DAT13
+           +  DAT16  *  DAT15  *           /DAT13
+           +            DAT15  *  DAT14  * /DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_C  =  DAT16  *  DAT15  *           /DAT13
+           + /DAT16  * /DAT15  *  DAT14  * /DAT13
+           +  DAT16  *  DAT15  *  DAT14
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_D  = /DAT16  * /DAT15  * /DAT14  *  DAT13
+           + /DAT16  *  DAT15  * /DAT14  * /DAT13
+           +            DAT15  *  DAT14  *  DAT13
+           +  DAT16  * /DAT15  *  DAT14  * /DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_E  = /DAT16  *                      DAT13
+           + /DAT16  *  DAT15  * /DAT14
+           +           /DAT15  * /DAT14  *  DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_F  =  DAT16  *  DAT15  * /DAT14  *  DAT13
+           + /DAT16  * /DAT15  *  DAT14
+           + /DAT16  *            DAT14  *  DAT13
+           + /DAT16  * /DAT15  *            DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   SEG1_G  = /DAT16  * /DAT15  * /DAT14
+           + /DAT16  *  DAT15  *  DAT14  *  DAT13
+           +  DAT16  *  DAT15  * /DAT14  * /DAT13
+           + /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1 ; zero suppression
+
+   RPO1    = /DAT16  * /DAT15  * /DAT14  * /DAT13  * SW1
+
+
+;------2ST DISPLAY----
+
+   SEG2_A  = /DAT12  * /DAT11  * /DAT10  *  DAT9
+           + /DAT12  *  DAT11  * /DAT10  * /DAT9
+           +  DAT12  * /DAT11  *  DAT10  *  DAT9
+           +  DAT12  *  DAT11  * /DAT10  *  DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_B  = /DAT12  *  DAT11  * /DAT10  *  DAT9
+           +  DAT12  *            DAT10  *  DAT9
+           +  DAT12  *  DAT11  *           /DAT9
+           +            DAT11  *  DAT10  * /DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_C  =  DAT12  *  DAT11  *           /DAT9
+           + /DAT12  * /DAT11  *  DAT10  * /DAT9
+           +  DAT12  *  DAT11  *  DAT10
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_D  = /DAT12  * /DAT11  * /DAT10  *  DAT9
+           + /DAT12  *  DAT11  * /DAT10  * /DAT9
+           +            DAT11  *  DAT10  *  DAT9
+           +  DAT12  * /DAT11  *  DAT10  * /DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_E  = /DAT12  *                      DAT9
+           + /DAT12  *  DAT11  * /DAT10
+           +           /DAT11  * /DAT10  *  DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_F  =  DAT12  *  DAT11  * /DAT10  *  DAT9
+           + /DAT12  * /DAT11  *  DAT10
+           + /DAT12  *            DAT10  *  DAT9
+           + /DAT12  * /DAT11  *            DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   SEG2_G  = /DAT12  * /DAT11  * /DAT10
+           + /DAT12  *  DAT11  *  DAT10  *  DAT9
+           +  DAT12  *  DAT11  * /DAT10  * /DAT9
+           + /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+   RPO2    = /DAT12  * /DAT11  * /DAT10  * /DAT9  * RPO1 ; zero suppression
+
+;------3ST DISPLAY----
+
+   SEG3_A  = /DAT8   * /DAT7   * /DAT6   *  DAT5
+           + /DAT8   *  DAT7   * /DAT6   * /DAT5
+           +  DAT8   * /DAT7   *  DAT6   *  DAT5
+           +  DAT8   *  DAT7   * /DAT6   *  DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_B  = /DAT8   *  DAT7   * /DAT6   *  DAT5
+           +  DAT8   *            DAT6   *  DAT5
+           +  DAT8   *  DAT7   *           /DAT5
+           +            DAT7   *  DAT6   * /DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_C  =  DAT8   *  DAT7   *           /DAT5
+           + /DAT8   * /DAT7   *  DAT6   * /DAT5
+           +  DAT8   *  DAT7   *  DAT6
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_D  = /DAT8   * /DAT7   * /DAT6   *  DAT5
+           + /DAT8   *  DAT7   * /DAT6   * /DAT5
+           +            DAT7   *  DAT6   *  DAT5
+           +  DAT8   * /DAT7   *  DAT6   * /DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_E  = /DAT8   *                      DAT5
+           + /DAT8   *  DAT7   * /DAT6
+           +           /DAT7   * /DAT6   *  DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_F  =  DAT8   *  DAT7   * /DAT6   *  DAT5
+           + /DAT8   * /DAT7   *  DAT6
+           + /DAT8   *            DAT6   *  DAT5
+           + /DAT8   * /DAT7   *            DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+   SEG3_G  = /DAT8   * /DAT7   * /DAT6
+           + /DAT8   *  DAT7   *  DAT6   *  DAT5
+           +  DAT8   *  DAT7   * /DAT6   * /DAT5
+           + /DAT8   * /DAT7   * /DAT6   * /DAT5  * RPO2 ; zero suppression
+
+
+;------4ST DISPLAY----
+
+   SEG4_A  = /DAT4   * /DAT3   * /DAT2   *  DAT1
+           + /DAT4   *  DAT3   * /DAT2   * /DAT1
+           +  DAT4   * /DAT3   *  DAT2   *  DAT1
+           +  DAT4   *  DAT3   * /DAT2   *  DAT1   ;
+
+   SEG4_B  = /DAT4   *  DAT3   * /DAT2   *  DAT1
+           +  DAT4   *            DAT2   *  DAT1
+           +  DAT4   *  DAT3   *           /DAT1
+           +            DAT3   *  DAT2   * /DAT1   ;
+
+   SEG4_C  =  DAT4   *  DAT3   *           /DAT1
+           + /DAT4   * /DAT3   *  DAT2   * /DAT1
+           +  DAT4   *  DAT3   *  DAT2             ;
+
+   SEG4_D  = /DAT4   * /DAT3   * /DAT2   *  DAT1
+           + /DAT4   *  DAT3   * /DAT2   * /DAT1
+           +            DAT3   *  DAT2   *  DAT1
+           +  DAT4   * /DAT3   *  DAT2   * /DAT1   ;
+
+   SEG4_E  = /DAT4   *                      DAT1
+           + /DAT4   *  DAT3   * /DAT2
+           +           /DAT3   * /DAT2   *  DAT1   ;
+
+   SEG4_F  =  DAT4   *  DAT3   * /DAT2   *  DAT1
+           + /DAT4   * /DAT3   *  DAT2
+           + /DAT4   *            DAT2   *  DAT1
+           + /DAT4   * /DAT3   *            DAT1   ;
+
+   SEG4_G  = /DAT4   * /DAT3   * /DAT2
+           + /DAT4   *  DAT3   *  DAT2   *  DAT1
+           +  DAT4   *  DAT3   * /DAT2   * /DAT1   ;
+
+
+;Counter
+
+DAT.CLKF = CLOCK2        ; DAT from Precounter
+
+DAT1.T   = VCC
+DAT2.T   = DAT1
+DAT3.T   = DAT2*DAT1
+DAT4.T   = DAT3*DAT2*DAT1
+DAT5.T   = DAT4*DAT3*DAT2*DAT1
+DAT6.T   = DAT5*DAT4*DAT3*DAT2*DAT1
+DAT7.T   = DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT8.T   = DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT9.T   = DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT10.T  = DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT11.T  = DAT10*DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT12.T  = DAT11*DAT10*DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT13.T  = DAT12*DAT11*DAT10*DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT14.T  = DAT13*DAT12*DAT11*DAT10
+           *DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT15.T  = DAT14*DAT13*DAT12*DAT11*DAT10
+           *DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+DAT16.T  = DAT15*DAT14*DAT13*DAT12*DAT11*DAT10
+           *DAT9*DAT8*DAT7*DAT6*DAT5*DAT4*DAT3*DAT2*DAT1
+
+;Precounter
+
+BREG.CLKF = CLOCK1        ; BREG from Oszillator                  ; 1MHz
+
+BREG1.T   = VCC                                                   ; 500kHz
+BREG2.T   = BREG1                                                 ; 250kHz
+BREG3.T   = BREG2*BREG1                                           ; 125kHz
+BREG4.T   = BREG3*BREG2*BREG1                                     ; 62,5 kHz
+BREG5.T   = BREG4*BREG3*BREG2*BREG1                               ; 32 kHz
+BREG6.T   = BREG5*BREG4*BREG3*BREG2*BREG1                         ; 16 kHz
+BREG7.T   = BREG6*BREG5*BREG4*BREG3*BREG2*BREG1                   ; 8 kHz
+BREG8.T   = BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1             ; 4 kHz
+BREG9.T   = BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1       ; 2 kHz
+BREG10.T  = BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1 ; 1 kHz
+BREG11.T  = BREG10                                                ; 500 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG12.T  = BREG11*BREG10                                         ; 250 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG13.T  = BREG12*BREG11*BREG10                                  ; 125 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG14.T  = BREG13*BREG12*BREG11*BREG10                           ; 63 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG15.T  = BREG14*BREG13*BREG12*BREG11*BREG10                    ; 32 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG16.T  = BREG15*BREG14*BREG13*BREG12*BREG11*BREG10             ; 16 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG17.T  = BREG16*BREG15*BREG14*BREG13*BREG12*BREG11*BREG10      ; 8 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+BREG18.T  = BREG17*BREG16*BREG15*BREG14*BREG13*BREG12*BREG11*BREG10 ; 4 Hz
+           *BREG9*BREG8*BREG7*BREG6*BREG5*BREG4*BREG3*BREG2*BREG1
+
+CLOCKOUT  = BREG18 *  SW0         ; 4 Hz
+          + BREG13 * /SW0         ; 125 Hz
+
+;----------------------------------- Simulation Segment ------------
+SIMULATION
+
+;------------------------------------------------------------------
+
