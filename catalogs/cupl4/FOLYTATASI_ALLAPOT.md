@@ -78,6 +78,8 @@ Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, kon
 
 ## Külső dokumentumokból származó részleges megerősítés
 
+A gyártói típusnév-külső bizonyíték táblában jelenleg 12 tétel van: National, Cypress, Signetics, Altera, Intel és Exel források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú, a többi gyártói adatkönyv vagy termékdokumentum.
+
 - A `p16r4` belső célhoz találtam egy 1990-es CUPL 4.XX mintát, amely JED fájlt készít. A mintakönyvtár DLIB-d-26-11, míg a CUPL4 4.0a DLIB-h, ezért ez nem tekinthető azonos verziójú bizonyítéknak.
 - A National 1990 databook külsőleg megerősíti a README PAL1016C4 és PAL1016PE8 típuscsalád-neveit; a PAL1020RP4-re nem adott találatot.
 
