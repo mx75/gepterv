@@ -181,3 +181,5 @@
 - A példákban szereplő `Allowable Target Device Types` / `Target Devices` megjegyzéseket is külön rögzítettem a `pelda_celazonositok.tsv` utolsó oszlopában. Ezeket nem kezeltem automatikusan a `Device` fejléc belső azonosítójának aliasaként: egyes megjegyzések több alternatív célra utalnak, így a kapcsolat csak kompatibilitási/névjelölt bizonyíték.
 
 - Korrekció: a `CUPLC.EXE` 45 belső mnemonic–PAL/PMS névpárját a `.pds` és `PDS2XNF` szövegkörnyezet alapján export-specifikus táblának kell tekinteni. Ezek nem igazolják, hogy a párok a CUPL4 JED-fordításában általános gyártói aliasok. A katalógusban ezért külön fájlba kerültek, és nem emelik a bizonyított gyártói típusnév-számot.
+
+- A 35 példafájl `Partno`, `Company` és `Device` fejlécmezőit is rögzítettem. A `Partno` mezőt nem kezelem automatikusan rendelési kódként vagy gyártói eszköznévként. A `CYP_CNT.PLD` (`Device p7c330`, `Partno CY7C330`, `Company Cypress Semiconductor`) és a `VMESLAVE.PLD` (`Device plx448`, `Company PLX Technology`, `Allowable Target Device Types: PLX448`) alapján a CY7C330 és PLX448 névkapcsolat külön jelöltként szerepel.
