@@ -171,11 +171,11 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46-os kezdeti nyitott csoportból eddig **26 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 8 GAL-módváltozathoz és 3 F18V8Z-módváltozathoz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`, `f18v8zd`, `f18v8zs`, `g16z8ma`, `g16z8ms`, `g16z8s`. A korábbi GAL-kutatással együtt a mostani kutatási körben 26, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **20**; a 20 elemű nyitott listát az eredeti 46 alapazonosító és a 26 feloldott azonosító halmazkülönbségeként számoltam. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból eddig **25 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 MegaPAL-típushoz, 8 GAL-módváltozathoz és 3 F18V8Z-módváltozathoz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`, `f18v8zd`, `f18v8zs`, `g16z8ma`, `g16z8ms`, `g16z8s`. A korábbi GAL-kutatással együtt a mostani kutatási körben 26, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **21**; a 20 elemű nyitott listát az eredeti 46 alapazonosító és a 26 feloldott azonosító halmazkülönbségeként számoltam. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
 A korábban rögzített 46 nyitott azonosítóból 26 dokumentált megfeleltetés kivonása után fennmaradó, 20 elemes nyitott halmaz:
-`f16v8`, `f16v8d`, `f16v8s`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
+`f16v8`, `f16v8d`, `f16v8s`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`, `pa7024`.
 
 
 ## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
@@ -196,7 +196,7 @@ Az Altera 1995-ös **EP312 & EP324 Classic EPLDs** adatlapja a két eszköz pont
 
 ### ICT/Gould PA7024
 
-A CUPL32 `pa7024` belső azonosítóhoz pontosan egyező gyártói típusnév került elő. Az ICT 1993/1994-es PEEL Products Data Book a PA7024-et a PEEL Array termékcsalád részeként tárgyalja, és a fejlesztőeszközöknél kifejezetten megnevezi a CUPL-to-PEEL Advanced Fittert, valamint a CUPL-támogatást. A korábbi, 1989. novemberi Gould AMI adatlap szintén PA7024 néven dokumentálja ugyanezt a terméket. Mindkét gyártói megnevezést külön sorban rögzítettem; a rendelési kódokat és tokváltozatokat ebben a fázisban nem bontottam ki.
+A CUPL32 `pa7024` belső azonosítója és a gyártói PA7024 terméknév szövege egyezik, de a JEDEC-kimenethez szükséges technikai kapcsolat nem bizonyított. Az ICT 1993/1994-es PEEL Products Data Book a PA7024-hez CUPL-to-PEEL Advanced Fittert dokumentál; a fitter leírása kifejezetten CUPL 4.4 vagy újabb verziót követel. Ezért a CUPL 3.2 környezet PA7024-re történő JED-előállítását nem tekintem igazoltnak. A korábbi Gould AMI adatlap ugyanazt a fizikai PA7024 terméket dokumentálja, de a verziókorlátot nem oldja fel. A két gyártói név most a külső jelöltek fájlban szerepel, a `pa7024` pedig visszakerült a nyitott azonosítók közé.
 
 
 ### MMI PAL64R32 – 88 lábú PGA-változat
