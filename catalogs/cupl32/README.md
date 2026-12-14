@@ -123,9 +123,12 @@ A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `
 
 A közvetlen CUPLC-kereszttáblával nem rendelkező belső azonosítókra külön, nem végleges jelöltjegyzék készült: `catalogs/cupl32/gyartoi_tipusnevek_jeloltek.tsv`.
 
-- 124 jelölt gyártó/típusnév sor, 71 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz.
+- 172 jelölt gyártó/típusnév sor, 112 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz. Ebből 124 sor 71 azonosítót a gyártói előtag normalizálásával kapcsol össze; további 48 kézi család-/funkcióegyezés alapján került be, 41 további azonosítóhoz.
 - A jelöltek a gyártói típusnév ismert előtagjának normalizálásával és a fő TSV típuscsalád-megnevezésével való egyezéssel készültek. Minden sor egyértelműen jelöltként van megjelölve, és tartalmazza az MCUPL forrásbeli eltolását.
 - Ezek nem kerültek át a `gyartoi_tipusnevek.tsv` ellenőrzött jegyzékbe. Külön ellenőrzés szükséges hozzájuk, mert a `CUPLC.EXE` nem ad hozzájuk közvetlen belsőazonosító–típusnév párt.
-- A 206 különböző, csomagjelölés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 71 szerepel a jelöltjegyzékben; 90 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
+- A 206 különböző, `lcc`/`mlcc` végződés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 112 szerepel a jelöltjegyzékben; 49 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
 
 A két jegyzéket szándékosan külön tartom: a megerősített családszintű kapcsolat nem keveredik a további vizsgálatot igénylő jelöltekkel.
+
+
+A kézi jelöltek között különösen óvatosan kezelendő a `p1020eg8` és `p1020ev8`: az MCUPL gyártói táblája `AMPAL10H20EG8` és `AMPAL10H20EV8` neveket tartalmaz, miközben a jelenlegi alapjegyzék `PAL1020EG8` és `PAL1020EV8` alakot használ. Ezeket a fő TSV-ben nem javítottam automatikusan; a jelöltfájlban névstruktúra-eltérésként szerepelnek. Ugyanígy jelölt, nem végleges kapcsolat a `PAL1012C4A` és a `p1012c4`, illetve az A-végződésű `p20rp...a`/`p22p10a` célok és a végződés nélküli AMD/MMI nevek között.
