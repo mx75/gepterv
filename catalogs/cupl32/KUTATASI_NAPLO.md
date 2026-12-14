@@ -313,3 +313,27 @@ A korábban használt exact-token lekérdezések változatlan ismétlése helyet
 - Új, JED/JEDEC kimenetet és valamelyik 21 nyitott azonosítót együtt igazoló forrás: nincs.
 - A 21 nyitott azonosító változatlan.
 - A katalógus TSV-k és a README nem változtak; ez a kör csak a kutatási naplót egészíti ki.
+
+
+
+## 12. Kiegészítő keresési kör – 2026-12-14 (pontos tokenek, szabadalmi és adatlaparchívumok)
+
+### Új keresési műveletek
+A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő forrásirányú keresések történtek:
+- `"Device f16v8"`, `"Device f20v8"`, `"Device f22v8z"`, `"Device f405"` kifejezések régi PLD/CUPL forráskód- és dokumentumkörnyezetben;
+- `"Device p16p8v"`, `"Device p16rp6v"` és más VLSI P-tokenek CUPL-környezetben;
+- Google Patents célzott lekérdezések a `f16v8`, `f20v8`, `f22v8z`, `p16rp6v`, `p16p8v`, `g20v8s` belső tokenekre és CUPL-re;
+- Datasheet Archive alternatív indexében F16V8/F20V8/F22V8Z családnevek, CUPL és eszköztámogatási kifejezések.
+
+### Találatok értékelése
+- A pontos `Device f16v8/f20v8/f22v8z/f405` és VLSI P-token keresések nem adtak olyan régi forráskódot vagy kézikönyvet, amely a CUPL 3.2 verziót, a belső tokent és a fizikai típust együtt igazolná.
+- A célzott Google Patents keresések nem adtak találatot a megadott nyitott tokenekre CUPL-környezetben.
+- A Datasheet Archive F16V8 keresési eredményei főként későbbi Atmel WinCUPL dokumentációt, 1999/2000-es programozói támogatási listákat és modern ATF16V8/ATF20V8 eszközöket hoztak. Ezek programozói támogatási vagy WinCUPL-adatok, nem DOS CUPL 3.2 compiler-adatbázisok.
+- Az adatbázisban megjelenő F16V8B/F16V8C szövegek egyes Atmel programozói listákban a programozható eszközök/programozó családnevek környezetében szerepelnek; nem igazolják a régi CUPL belső `f16v8` azonosítót.
+- A keresési találatokban szereplő későbbi WinCUPL eszközök és programozói listák ezért kizárva; a korábbi jelöltek státusza nem változik.
+
+### Eredmény
+- Új közvetlen CUPL 3.2 crosswalk: nincs.
+- Új, CUPL 3.2-höz kötött JED/JEDEC-bizonyíték valamelyik nyitott ID-hez: nincs.
+- A nyitott halmaz továbbra is 21 ID.
+- A katalógus TSV-k és README nem módosultak; ez a kör csak a keresési naplóba került.
