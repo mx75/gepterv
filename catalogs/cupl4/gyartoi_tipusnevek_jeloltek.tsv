@@ -14,3 +14,5 @@ p20p2	nem megadott a CUPL4 forrásban	PAL20P2	PTOC.EXE 3.2a típusnév-lista + 0
 p20p8	nem megadott a CUPL4 forrásban	PAL20P8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
 p20s10	nem megadott a CUPL4 forrásban	PAL20S10	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
 p20rs8	nem megadott a CUPL4 forrásban	PAL20RS8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+v2500	nem megadott a CUPL4 forrásban	ATV2500	README említi az ATV2500-at; a 0DEV.LST és README v2500 belső azonosítót tartalmaz, de explicit párosítás nincs	csak jelölt; gyártó/típuskapcsolat további bizonyítást igényel
+v2500lcc	nem megadott a CUPL4 forrásban	ATV2500 LCC	README említi az ATV2500-at és külön v2500lcc revíziót; explicit típusnév–azonosító kapcsolat nincs	csak jelölt; az LCC a belső azonosítóban explicit, de a teljes típusnév nem bizonyított
