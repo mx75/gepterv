@@ -123,6 +123,12 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg egyetlen, külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi jelölt az `eszközjelöltek.tsv` fájlban marad.
 
+## JED-előszűrés előkészítve
+
+- `JEDPROBE.BAT`: 327 parancssori fordítási kísérlet, a pin-számhoz választott CUPL4 saját példafájllal.
+- `JEDPROBE.md`: futtatás és eredményértelmezés.
+- A script még nem futott le; az elemző környezetben nincs DOS futtató. A `JED_FOUND` pozitív eredmény, a `NO_JED_FILE + 0015cb` negatív, más hiba feloldatlan.
+
 ## Következő konkrét lépések
 
 1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
