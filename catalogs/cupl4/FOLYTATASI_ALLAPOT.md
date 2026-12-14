@@ -1,6 +1,6 @@
 # CUPL4 – folytatási állapotlap
 
-**Állapot:** folyamatban – a forrásazonosítás és a device-library leltár első osztályozása lezárva; JED-eszközszintű igazolás és alias-kutatás folyamatban.
+**Állapot:** folyamatban – a forrásazonosítás, a teljes device-library leltár és a gyártói README-aliasok első feldolgozása lezárva; a 327 PLD-cél JED-támogatásának egyedi igazolása nyitott.
 
 ## Rögzített forrásazonosítás
 
@@ -53,6 +53,10 @@
 - PROMS.DL: 14 `ra...` memória/PROM cél, kizárandó.
 - Összesen: 342 különböző azonosító; 327 fizikai PLD marad a főlistában.
 
+## Támogatási státusz – fontos korlátozás
+
+A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
+
 ## Következő konkrét lépések
 
 1. A teljes `0DEV.LST` feldolgozása belső azonosító + lábszám szerint, az eredeti sorrend és ismétlődések megőrzésével.
@@ -72,4 +76,4 @@
 
 ## Jelenlegi adatállományok
 
-A TSV-fájlok jelenleg csak fejlécet tartalmaznak. Ez szándékos: a főlista nem tölthető fel olyan eszközökkel, amelyeknél a CUPL4-es JEDEC-kimeneti támogatás még nincs igazolva.
+A főlista csak fejlécet tartalmaz, mert egyetlen cél JED-kimeneti képességét sem ellenőriztük még eszközönként. A 327 fizikai device-library azonosító külön jelöltállományban van.
