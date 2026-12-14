@@ -21,6 +21,8 @@
 
 - `README` – verzió, kiadási megjegyzések, egyes gyártói típusnevek és belső mnemonic-példák.
 - `CUPL.EXE` – parancssori meghajtóprogram; a `-j` opciót a `CUPL0.TXT` JEDEC-kimenetként dokumentálja.
+- `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` könyvtárlista, `-b` build.
+- `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; a binárisok ellenőrizve, de külön célazonosító-listát nem találtam bennük.
 - `CUPLC.EXE` – fordító; közvetlen belső azonosító–PAL/PMS névpárok és JEDEC-map készítésre utaló üzenet.
 - `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
@@ -36,6 +38,7 @@
 - `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`, `PROMS.DL` – a belső azonosítók bináris forráskönyvtárai; a 0DEV.LST összes sora ezekből egyeztethető.
 - `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
 - `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
+- `EXAMPLES/*.PLD` – 35 saját példafájl Device fejlécének feldolgozása; eredménye `pelda_celazonositok.tsv`.
 - `CUPL0.TXT` – a parancssori súgó, a `-j` opció kifejezetten JEDEC download formatként szerepel.
 - `SMALL.BLD`, `TRANSFER.BAT`, `PALASM.OPR` – a csökkentett könyvtárépítés és a PALASM→CUPL segédfolyamat ellenőrzése.
 
@@ -75,6 +78,8 @@
 
 ## Adatállományok aktuális számai
 
+- Saját CUPL4 `.PLD` példák: 35; 31 fizikai PLD-cél, 3 PROM-cél, 1 cél nélkül.
+
 - Fizikai PLD-jelöltek: 327.
 - Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
@@ -104,6 +109,13 @@ A gyártói típusnév-külső bizonyíték táblában jelenleg 12 tétel van: N
 ## Device-library aliasvizsgálat
 
 A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 142 üres típusnév-mezőből 13-hoz van MCUPL-alapú aliasjelölt, 129-hez nincs.
+
+## Saját példafájlok ellenőrzése
+
+- 35 `.PLD` példa; 31 fizikai PLD-jelölt azonosítója egyezik a `0DEV.LST`-vel.
+- 3 `ra...` PROM-cél kizárva; 1 példa nem tartalmaz `Device` fejlécet.
+- A példák nem JED-futtatási tesztek, csak a CUPL4 által deklarált célazonosítók bizonyítékai.
+- A `pelda_celazonositok.tsv` tartalmazza a teljes egyeztetést.
 
 ## Támogatási státusz – fontos korlátozás
 
