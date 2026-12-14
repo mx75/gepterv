@@ -1,0 +1,8 @@
+belső_azonosító	CUPL32_menümegnevezés	gyártó	gyártói_típusnév	megfeleltetés	külső_forrás	megjegyzés
+g16v8	G16V8	Lattice	GAL16V8	CUPL auto-select típusnév közvetlenül megfelel a GAL16V8 családnak	Lattice GAL16V8 adatlap, 3. oldal	A CUPL32 menüben G16V8; a Lattice adatlap CUPL sorában Auto Mode Select = G16V8.
+g16v8ma	G16V8MA	Lattice	GAL16V8	CUPL complex módnév közvetlenül megfelel a GAL16V8 családnak	Lattice GAL16V8 adatlap, 3. oldal	A CUPL adatlap-táblázat Complex = G16V8MA.
+g16v8ms	G16V8MS	Lattice	GAL16V8	CUPL registered módnév közvetlenül megfelel a GAL16V8 családnak	Lattice GAL16V8 adatlap, 3. oldal	A CUPL adatlap-táblázat Registered = G16V8MS.
+g20v8	G20V8	Lattice	GAL20V8	CUPL auto-select típusnév közvetlenül megfelel a GAL20V8 családnak	Lattice GAL20V8 adatlap, 4. oldal	A CUPL32 menüben G20V8; a Lattice adatlap CUPL sorában Auto Mode Select = G20V8.
+g20v8ma	G20V8MA	Lattice	GAL20V8	CUPL complex módnév közvetlenül megfelel a GAL20V8 családnak	Lattice GAL20V8 adatlap, 4. oldal	A CUPL adatlap-táblázat Complex = G20V8MA.
+g20v8ms	G20V8MS	Lattice	GAL20V8	CUPL registered módnév közvetlenül megfelel a GAL20V8 családnak	Lattice GAL20V8 adatlap, 4. oldal	A CUPL adatlap-táblázat Registered = G20V8MS.
+g16z8	G16Z8	SGS-Thomson	GAL16Z8	CUPL32 Device Selection Guide név és gyártói eszköznév egyezése	SGS-Thomson GAL Programmable Logic Manual, 1988, 55–60. oldal	A CUPL32 MCUPL menü G16Z8 bejegyzése azonos a belső g16z8 tokennel; az SGS-Thomson adatlap GAL16Z8 néven azonosítja a 24 lábú eszközt, és a fejlesztőrendszerek között CUPL V2.15-öt is felsorol.
