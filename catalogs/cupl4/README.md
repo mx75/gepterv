@@ -1,0 +1,26 @@
+# CUPL4 katalógus
+
+Önálló, CUPL4 4.0a forrásokra épülő kutatás a `mx75/gepterv` repozitórium `main` ágán. A katalógusban szereplő minden belső azonosító és megfeleltetés a `apps_extracted/CUPL4/` fájlokból származik. Más fejlesztőkörnyezetből származó eszközadat nincs átvéve.
+
+## Adatállományok
+
+- `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg üres, amíg a JED-kimenet nincs egyedileg igazolva.
+- `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; még nem végleges támogatási lista.
+- `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
+- `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső bizonyítékhoz kötött gyártói típusnév-megfeleltetések (jelenleg nincs megerősített külső alias).
+- `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
+- `KUTATASI_NAPLO.md` – lezárt vizsgálatok, negatív eredmények és döntések.
+- `FOLYTATASI_ALLAPOT.md` – a következő konkrét teendők és a kutatás pillanatnyi állapota.
+
+## Forrásazonosítás
+
+- Archívum: `apps/CUPL4.zip` (962 089 bájt).
+- Kibontott forrás: `apps_extracted/CUPL4/`.
+- Verzió: CUPL 4.0a, 1990-10-19 (saját `README`).
+- Device library: `CUPL.DL rev: DLIB-h` (`0DEV.LST`).
+- A teljes eszközkönyvtár buildláncát a `CUPL.BLD`, `BUILD.BAT`, `SMT.BLD` és `BUILDSMT.BAT` írja le.
+
+## Fontos határ
+
+A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-cél ezért addig jelölt, amíg a JED-kimenet eszközönként nincs igazolva. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva.
