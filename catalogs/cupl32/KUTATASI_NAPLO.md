@@ -591,3 +591,11 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Az eredeti CBLD 3.2a program megtalálva és verziója közvetlenül igazolva.
 - A CUPL32 könyvtárépítő lánc (ARC → CBLD → CUPL.DL) a saját BAT/BLD fájlokkal dokumentált.
 - A 21 külső gyártói megfeleltetési nyitott azonosító változatlan; ez a felfedezés a forráskörnyezetet és a további vizsgálati lehetőségeket tisztázza, nem új alias-megfeleltetés.
+
+## 23. 1991 Philips/Signetics PLD Data Handbook – PLC16V8/PLC20V8/PLC22V8Z névellenőrzés – 2026-12-14
+
+- A Bitsaversen elérhető teljes 1991-es Philips Components–Signetics PLD Data Handbook szövegében külön keresést végeztem a `PLC16V8`, `PLC20V8` és `22V8Z` nevekre.
+- Egyik megnevezésre sem volt találat. A kézikönyv tartalomjegyzéke és termékfejezetei ugyanakkor részletesen felsorolják a PLUS16XX/PLUS20XX PAL-családokat, a PLC18V8Z-t, a PLS/PLUS szekvencereket, köztük a PLUS405-öt, valamint több más PAL/PLA terméket.
+- A PLC18V8Z külön szerepel, és a kézikönyv a PLUS16XX és PLQ20XX családokhoz explicit CUPL-szoftvertámogatást is közöl; ez nem vihető át automatikusan a PLC16V8/PLC20V8/PLC22V8Z családokra.
+- Forrás: [Philips Components–Signetics, Programmable Logic Devices Data Handbook, 1991](https://www.bitsavers.org/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf), különösen a termékjegyzék és a PAL-típusú eszközök fejezetei.
+- Eredmény: a 1991-es kézikönyv nem ad új közvetlen CUPL32 belsőtoken-megfeleltetést. Az `f16v8`, `f20v8` és `f22v8z` csoportok továbbra is nyitottak; a korábbi Signetics/Philips családjelöltek nem lépnek át bizonyított státuszba.
