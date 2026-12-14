@@ -115,7 +115,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 - 35 `.PLD` példa; 31 fizikai PLD-jelölt azonosítója egyezik a `0DEV.LST`-vel.
 - 3 `ra...` PROM-cél kizárva; 1 példa nem tartalmaz `Device` fejlécet.
 - A példák nem JED-futtatási tesztek, csak a CUPL4 által deklarált célazonosítók bizonyítékai.
-- A `pelda_celazonositok.tsv` tartalmazza a teljes egyeztetést.
+- A `pelda_celazonositok.tsv` tartalmazza a teljes egyeztetést és az eredeti `Allowable Target Device Types` megjegyzéseket. Ezek nem automatikus alias-megfeleltetések.
 
 ## Támogatási státusz – fontos korlátozás
 
