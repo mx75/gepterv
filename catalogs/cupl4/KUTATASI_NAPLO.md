@@ -183,3 +183,12 @@
 - Korrekció: a `CUPLC.EXE` 45 belső mnemonic–PAL/PMS névpárját a `.pds` és `PDS2XNF` szövegkörnyezet alapján export-specifikus táblának kell tekinteni. Ezek nem igazolják, hogy a párok a CUPL4 JED-fordításában általános gyártói aliasok. A katalógusban ezért külön fájlba kerültek, és nem emelik a bizonyított gyártói típusnév-számot.
 
 - A 35 példafájl `Partno`, `Company` és `Device` fejlécmezőit is rögzítettem. A `Partno` mezőt nem kezelem automatikusan rendelési kódként vagy gyártói eszköznévként. A `CYP_CNT.PLD` (`Device p7c330`, `Partno CY7C330`, `Company Cypress Semiconductor`) és a `VMESLAVE.PLD` (`Device plx448`, `Company PLX Technology`, `Allowable Target Device Types: PLX448`) alapján a CY7C330 és PLX448 névkapcsolat külön jelöltként szerepel.
+
+
+## 2026-12-14 – Első eszközszintű JED-támogatás igazolása
+
+- A `turn924081view0` forrásként feldolgozott Elektronika Praktika 2/94 cikk 1. listája tényleges JED-állományt közöl: CUPL 4.0a, `Device g16v8s`, `Library DLIB-h-26-9`, JEDEC fejléc és fuse-map rekordok.
+- A saját `apps_extracted/CUPL4/0DEV.LST` ugyanezt a `g16v8s` belső azonosítót tartalmazza 20 pin-es célként. A belső ID és a pin-szám egyezik; a repo csak `DLIB-h` jelölést mutat, a külső cikk ennek `-26-9` alverzióját közli.
+- A `g16v8s` bekerült a `tamogatott_eszközök.tsv` főlistába `KÜLSŐ JED-PÉLDÁVAL IGAZOLT` státusszal. Ez az első nem pusztán könyvtári jelenléten alapuló, eszközazonosító-szintű támogatási tétel.
+- A gyártói típusnév külön kérdés: a SGS-Thomson 1988 GAL kézikönyv a CUPL `G16V8S` mnemonicot a GAL16V8 családdal kapcsolja össze, de régebbi CUPL 2.11b / DLIB-f verzióból származik. Ezért `g16v8s` → `GAL16V8` külön külső jelölt, nem CUPL4-bizonyított alias.
+- A 327 PLD-jelöltből jelenleg 1 került a főlistába; 326 továbbra is egyedi JED-bizonyítékra vár.
