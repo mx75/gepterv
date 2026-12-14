@@ -135,7 +135,7 @@ A kézi jelöltek között különösen óvatosan kezelendő a `p1020eg8` és `p
 
 ## A még le nem fedett belső azonosítók célzott ellenőrzése
 
-A 49 korábban megfeleltetés nélkül maradt alapazonosítót ismét összevetettem a CUPL 3.2 `MCUPL.EXE` binárisával. A vizsgálat elkülönítette a Device Selection Guide menüjében szereplő belső/családneveket a külön gyártó–típus rekordoktól: a menüben látható név önmagában nem gyártói alias.
+A 46 korábban megfeleltetés nélkül maradt alapazonosítót ismét összevetettem a CUPL 3.2 `MCUPL.EXE` binárisával. A vizsgálat elkülönítette a Device Selection Guide menüjében szereplő belső/családneveket a külön gyártó–típus rekordoktól: a menüben látható név önmagában nem gyártói alias.
 
 Három új kapcsolat került a külön jelöltjegyzékbe:
 
@@ -143,6 +143,21 @@ Három új kapcsolat került a külön jelöltjegyzékbe:
 - `pc508` – a menü belső neve `PC508`; a gyártói rekordtáblában Intel `85C508` szerepel (eltolás: `0x1193a`). Ugyanilyen okból jelölt.
 - `plx448` – a menüben `PLX448`, a gyártói rekordban PLX `PLX448` szerepel (eltolás: `0x11958`). A név egyezik, de a CUPLC közvetlen token–típusnév táblája nem tartalmazza ezt az azonosítót, ezért ez is a jelöltfájlban marad.
 
-A többi 46 azonosítóhoz a vizsgált MCUPL-forrás nem adott olyan egyértelmű gyártói rekordot, amelyet a fenti szabályok szerint hozzá lehetne rendelni. Különösen az `EP312/EP324`, az `F...` családváltozatok, a `GAL...MA/MS/S` változatok és a PAL `...V/H` változatok menübejegyzései nem tekinthetők önmagukban gyártói típusnév-bizonyítéknak. Ezeket nem kötöttem automatikusan más családok aliasaihoz.
+A fennmaradó 46 azonosítóhoz a vizsgált MCUPL-forrás nem adott olyan egyértelmű gyártói rekordot, amelyet a korábbi szabályok szerint hozzá lehetett volna rendelni. Különösen az `EP312/EP324`, az `F...` családváltozatok, a `GAL...MA/MS/S` változatok és a PAL `...V/H` változatok menübejegyzései nem tekinthetők önmagukban gyártói típusnév-bizonyítéknak. Ezeket nem kötöttem automatikusan más családok aliasaihoz.
 
 A három új sor jelöltként szerepel, nem került át az ellenőrzött aliasjegyzékbe. A 206 alapazonosítóból így továbbra is 45-öt fed le a közvetlen CUPLC-horgonyú ellenőrzött jegyzék, 115 szerepel a jelöltjegyzékben, és 46 marad gyártói megfeleltetés nélkül. A 104 LCC/MLCC csomagváltozat kezelése változatlan.
+
+
+## Külső elsődleges dokumentumokkal igazolt GAL-megfeleltetések
+
+A CUPL 3.2 csomagon kívüli, de közvetlenül a CUPL eszközneveit tárgyaló korabeli gyártói dokumentumokkal néhány korábban jelölt GAL-kapcsolat egyértelművé vált. Ezeket külön fájlba rögzítettem: `gyartoi_tipusnevek_kulso_bizonyitek.tsv`. Nem kevertem őket a CUPLC.EXE-alapú, 45 közvetlen belső párt tartalmazó aliasjegyzékbe, mert más bizonyítékláncon alapulnak.
+
+- A Lattice GAL16V8 adatlapjának „Compiler Device Types by OLMC Mode” táblázata a CUPL fordítóhoz név szerint rendeli a `G16V8MS` (registered), `G16V8MA` (complex), `G16V8AS` (simple) és `G16V8` (auto) alakokat. A CUPL32 `0.LST` és az MCUPL menü alapján a `g16v8`, `g16v8ma` és `g16v8ms` belső azonosítók pontosan megfelelnek a táblázatban szereplő első, második és negyedik névnek. Ezért a `g16v8ma` és `g16v8ms` most már külső, közvetlen CUPL-módnév-bizonyítékkal alátámasztott; a `g16v8s` nem lett automatikusan azonosítva a `G16V8AS` alakkal.
+- A Lattice GAL20V8 adatlapjának megfelelő táblázata a `G20V8MS`, `G20V8MA`, `G20V8AS` és `G20V8` CUPL-neveket rendeli a GAL20V8 családhoz. Ennek alapján a `g20v8ma` és `g20v8ms` megfeleltetés igazolt; a `g20v8s` és a `G20V8AS` azonosságát külön bizonyíték nélkül nem állítom.
+- Az SGS-Thomson 1988-as GAL-termék kézikönyve a fizikai eszközt `GAL16Z8` néven írja le, és a fejlesztőeszközök táblázatában a CUPL V2.15-öt is felsorolja. A CUPL32 saját MCUPL eszközválasztó menüjében `G16Z8` szerepel, ami egyezik a `CUPL.DL` `g16z8` belső azonosítójával. Ez alátámasztja a `g16z8` → SGS-Thomson `GAL16Z8` kapcsolatot. A `g16z8ma`, `g16z8ms` és `g16z8s` változatokat azonban nem terjesztettem ki erre automatikusan.
+
+A fenti források a gyártói típuscsalád és a CUPL fordítóeszköz-nevek közötti kapcsolatot bizonyítják; rendelési kódot, tokozási változatot vagy sebességfokozatot nem. A három módkódos GAL16V8/GAL20V8 kapcsolat, valamint az alap GAL16Z8-kapcsolat ezért külön, külső bizonyítékú fájlban szerepel, és nem módosítja a 310 soros alap eszközlistát.
+
+A dokumentációs könyvtár további ellenőrzése során a `DOK/DEMO.CDT`, `LEV1.CDT`–`LEV5.CDT`, `SDS.CDT` és a hozzájuk tartozó `.COD` állományok a CUPL Programmable Logic User's Guide összeállított képernyő-/súgóadatainak bizonyultak. A szöveges tartalomban nem találtam belsőazonosító–gyártói típusnév megfeleltetést. A `DOK/README` a `PLUG` program futtatását írja le; ez a dokumentációs felület nem további eszközadatbázis.
+
+A CUPL32 MCUPL Device Selection Guide menüje ugyanakkor családcsoportokat is megnevez: FPLA Series, FPLS Series, FPSG Series, továbbá külön MISC blokkot. Ez segít a rövid F-azonosítók csoportosításában, de a menübejegyzés önmagában nem gyártói típusnév, ezért a fennmaradó F-családtagokat nem emeltem át megerősített aliasnak.
