@@ -128,7 +128,7 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
 2. A 327 PLD-jelölt közül azok azonosítása, amelyekhez a CUPL4 4.0a DLIB-h könyvtárral tényleges `.JED` állomány keletkezik; csak ezek kerülhetnek át a főlistába.
 3. A 142 olyan fizikai PLD-azonosító típusnév-mezőjének feloldása, amelyhez jelenleg nincs kitöltött `tipusnev`; kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak jelöltek maradnak.
-4. A 486 típusnév-jelöltből a közvetlen CUPL4-kapcsolatok és a családszintű MCUPL-megfeleltetések további feloldása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
+4. A 488 típusnév-jelöltből a közvetlen CUPL4-kapcsolatok és a családszintű MCUPL-megfeleltetések további feloldása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
 5. A 12 külső gyártói bizonyíték erősségének és hiányainak további bővítése; különösen a TI, AMD/MMI, SGS-Thomson, Exel és Intel típusnevek.
 6. Az explicit LCC/PGA jelölések és egyéb tokozásinformációk ellenőrzése a CUPL4 saját forrásaiban; a lábszámból továbbra sem következtetünk tokozásra.
 
