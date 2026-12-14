@@ -20,15 +20,17 @@
 
 - `README` – verzió, kiadási megjegyzések, egyes gyártói típusnevek és belső mnemonic-példák.
 - `0DEV.LST` – CBLD 4.0a eszközkönyvtár-lista, belső azonosítók, revíziók, lábszámok.
-- `CUPL.BLD` – a `CUPL.DL` felépítése a négy PLD-könyvtárból és a PROM-könyvtárból.
+- `CUPL.BLD` – az alap `CUPL.DL` felépítése a négy PLD-könyvtárból és a PROM-könyvtárból.
+- `BUILDSMT.BAT` és `SMT.BLD` – külön bővítési útvonal a `PLD28SMT.DL` és `PLD44SMT.DL` könyvtárakkal.
 - `BUILD.BAT` – a könyvtárépítő parancs.
 - `CQRG.TXT` – parancssori fordítási alak, `.JED` kimenet leírása.
+- `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`, `PROMS.DL` – a belső azonosítók bináris forráskönyvtárai; a 0DEV.LST összes sora ezekből egyeztethető.
 - `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
 - `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
 
 ## Jelenlegi leltár
 
-- `0DEV.LST` összes eszközsora: 342.
+- `0DEV.LST` összes eszközsora: 342 (a hét forráskönyvtár mindegyik azonosítója egyeztetve).
 - Fizikai PLD-ként kezelt device-library célazonosító: 327.
 - `PROMS.DL` memória/PROM célazonosító: 14 (`ra...`), kizárva.
 - Virtuális cél: 1 (`virtual`), kizárva.
@@ -39,6 +41,17 @@
 - A CUPLC.EXE közvetlen belső azonosító–PAL/PMS típusnév párokat tartalmaz; ezek a főlista típusnév mezőjébe kerültek.
 - A CUPL4 README gyártó–mnemonic táblázatából 29 külön gyártói típusnév-sor került a `gyartoi_tipusnevek.tsv` fájlba.
 - Az aliasok nem a CUPL32-ből származnak; minden kapcsolat a CUPL4 saját README vagy CUPLC.EXE állományából ered.
+
+## Device-library egyeztetés lezárva
+
+- PLD20.DL: 69 azonosító.
+- PLD24.DL: 115 azonosító.
+- PLD28.DL: 18 azonosító.
+- PLD40.DL: 12 azonosító, ebből `virtual` kizárandó.
+- PLD28SMT.DL: 109 azonosító.
+- PLD44SMT.DL: 5 azonosító.
+- PROMS.DL: 14 `ra...` memória/PROM cél, kizárandó.
+- Összesen: 342 különböző azonosító; 327 fizikai PLD marad a főlistában.
 
 ## Következő konkrét lépések
 
