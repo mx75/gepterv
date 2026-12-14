@@ -5,7 +5,6 @@ ep600	EP600	Altera	EP600	azonos típusnév	0xdbbf	családszintű jelölt; nincs 
 ep900	EP900	Altera	EP900	azonos típusnév	0xdc23	családszintű jelölt; nincs CUPLC közvetlen pár
 ep1200	EP1200	Altera	EP1200	azonos típusnév	0xdc73	családszintű jelölt; nincs CUPLC közvetlen pár
 ep1800	EP1800	Altera	EP1800	azonos típusnév	0xdc9d	családszintű jelölt; nincs CUPLC közvetlen pár
-g16v8	GAL16V8	Signetics	PLC16V8	gyártói előtag normalizálása	0xe809	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	Signetics	PLC20V8	gyártói előtag normalizálása	0xe837	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	AMD/MMI	PALCE16V8	gyártói előtag normalizálása	0xe867	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	National	GAL16V8	azonos típusnév	0xe895	családszintű jelölt; nincs CUPLC közvetlen pár
