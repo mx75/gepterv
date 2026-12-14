@@ -786,3 +786,13 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A CUPL 4.x kézikönyvekben található későbbi `p16rp4` Device-példát sem vetítettem vissza a CUPL32 `p16rp4v` tokenjére: a név és a dokumentált verzió eltér.
 - Forrás: National Semiconductor, *Programmable Logic Design Guide*, 1986, 6.3 „Other Software”, 112–115. oldal: https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=135
 - Következtetés: a dokumentum a korai CUPL univerzális termékpozicionálását és JEDEC-kimenetét igazolja, de a jelen katalógusban nincs új bizonyított vagy jelölt belső ID–gyártói típus kapcsolat. A 21 nyitott azonosító változatlan.
+
+
+
+## 36. Gyártói archívumok és korabeli CUPL-említések záró exact-token ellenőrzése – 2026-12-14
+
+- A Philips/Signetics `f405`/PLUS405 lehetséges megfeleltetésére külön exact-token keresés történt: `f405`, `F405`, `Device F405`, `F405 PLUS405 CUPL`. Nem került elő olyan korabeli forrás, amely a CUPL32 belső `f405` azonosítót közvetlenül a PLUS405 vagy PLS405 típushoz rendeli. A PLUS405 architektúra és CUPL-szoftvertámogatás korábbi adatlapjai továbbra is csak a már dokumentált erős jelölt státuszt támasztják alá.
+- A Philips/Signetics F16V8/F20V8/F22V8Z családra, valamint a VLSI/Harris `P16P8V`, `P16RP4V`, `P16RP6V`, `P16RP8V`, `P16P8H` tokenekre új, pontos névkeresés történt. Nem találtam közvetlen CUPL 3.2/3.2a/3.2b Device-tokenes JEDEC-példát vagy gyártói crosswalkot.
+- A kereső által felhozott 2012-es CUPL Reference Guide `p16rp4` példája CUPL 4.XX/WinCUPL dokumentációból származik, és a belső tokenből hiányzik a CUPL32-listában szereplő `v` végződés. Nem vettem át a CUPL32 `p16rp4v` megfeleltetésére.
+- A kereső által felhozott 1986-os National Semiconductor CUPL ismertető és az 1988-as AMD/MMI CUPL-fejezet korai, általános CUPL-támogatást és néhány „Allowable Target Device Types” megjegyzést mutat, de egyik sem közöl CUPL32-verziójú belső Device-tokeneket a most nyitott azonosítókhoz.
+- Új bizonyított megfeleltetés: nincs. Új, érdemi jelölt: nincs. A 21 nyitott azonosító és a 310 soros alaplista változatlan.
