@@ -533,3 +533,33 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A nyitott azonosítók száma változatlanul 21.
 - A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
 - A korai P-CAD/AmCUPL és Assisted Technology CUPL termékeket nem keverjük a jelenlegi Logical Devices CUPL 3.2 célkörnyezetével.
+
+## 21. CUPL.DL bináris könyvtárstruktúra közvetlen dekódolása és WinCUPL 5.0a összevetés – 2026-12-14
+
+### A helyi CUPL32 CUPL.DL közvetlen bináris ellenőrzése
+- A GitHubon tárolt `apps_extracted/CUPL/CUPL.DL` bináris fájlt base64 formában lekértem, és közvetlenül dekódoltam. Nem a későbbi LinCUPL könyvtárolvasóját futtattam rá: annak 5.0a formátumparaméterei eltérnek a régi fájltól.
+- A helyi fájl mérete 1 686 234 bájt.
+- A fejléc:
+  - magic: `0xD431`
+  - access key: `0x0019`
+  - könyvtárnév: `cupl`
+  - revíziószöveg: `DLIB-h`
+  - leírás: `Copyright (C) 1983,1989 Logical Devices, Inc.`
+- A régi könyvtárban 350 darab, 24 bájtos címtárhely van; a címtár a 199 bájtos fejléc után kezdődik, az adatblokk kezdete 8599 bájt. A régi bejegyzésben a név 16 bájt, az aktív jelző a 17. bájt, a képméret 16 bites mező a 18. bájttól, a képadat abszolút fájleltolása pedig 32 bites mező a 20. bájttól.
+- A 350 címtárhelyből 326 aktív; ezek 325 különböző eszközazonosítót adnak. Az egyetlen ismételt azonosító `p1016et6`, azonos tartalmú bejegyzéssel.
+- Ez pontosan egyezik a korábban `0.LST`-ből és az ARC archívumokból felépített eredménnyel: 326 előfordulás, 325 egyedi azonosító. A 21 jelenleg nyitott azonosító mindegyike szerepel a tényleges CUPL32 `CUPL.DL` címtárában.
+- Következtetés: a 0.LST/ARC-lista és a tényleges CUPL32 bináris eszközkönyvtár egymástól függetlenül, pontosan megerősíti ugyanazt a 325-ös azonosítóhalmazt. Ez a könyvtár jelenlétét/támogatását igazolja, de önmagában nem ad gyártói rendelési kódot vagy aliasnevet.
+
+### A későbbi WinCUPL 5.0a könyvtár – csak verzióközi kontroll
+- A LinCUPL nyilvános forráskódja a saját `devices/cupl/manifest.json` fájljában egy 624 bejegyzéses, későbbi `cupl.dl` katalógus forrás-SHA256 értékét és címtárpozícióit rögzíti: `3e196c45c1dc55c902a89619f823664201bfe1fe8db2b903be183d233ce02e49`.
+- A projekt `wincupl-extract-data` segédprogramjának leírása a hivatalos Microchip/Atmel WinCUPL 5.0a telepítőből történő kinyerést nevezi meg; a `make_lincupl_dl.cmake` pedig a későbbi `Atmel.dl` és `cupl.dl` könyvtárak CBLD-vel történő összeépítését dokumentálja.
+- A 21 nyitott CUPL32-azonosító közül 17 megtalálható ebben a 5.0a katalógusban. Négy hiányzik: `f22v8z`, `f22v8zd`, `f22v8zs`, `pa7024`.
+- A későbbi könyvtárban a `f16v8`/ `f20v8` tokenek PLC16V8/PLC20V8 családként, a `g20v8s` GAL20V8 simple módnévként jelennek meg; a `f405` belső családbesorolása IFL. A VLSI P-tokenek PAL-családként szerepelnek, de a katalógus nem nevez meg hozzájuk gyártót.
+- Ez a 5.0a adatbázis hasznos verzióközi nyom, de nem CUPL32-bizonyíték. A bináris formátumok is különböznek: a helyi 1989-es könyvtár access key értéke `0x19`, címtárbejegyzése 24 bájtos; a LinCUPL 5.0a olvasója `0x28` kulcsot és 26 bájtos, 1000 bejegyzéses címtárat vár. A két könyvtár nem csereszabatos, és a későbbi mappingeket nem emeljük át bizonyított CUPL32 megfeleltetésként.
+- A helyi CUPL32 `CUPL.DL` SHA256 értéke: `884320dfaa2a3579729dc192264fe8371e1418ec000e477aee45c7fbd39dbbe7`; ez nem egyezik a későbbi WinCUPL 5.0a katalógus forrás-SHA256 értékével.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- A nyitott azonosítók száma változatlanul 21.
+- A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
+- Új, lezárt belső ellenőrzés: a CUPL32 tényleges `CUPL.DL` címtára pontosan 326 aktív bejegyzést / 325 egyedi azonosítót tartalmaz, és a 21 nyitott azonosító mind benne van.
