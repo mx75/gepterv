@@ -21,6 +21,14 @@
 - Device library: `CUPL.DL rev: DLIB-h` (`0DEV.LST`).
 - A teljes eszközkönyvtár buildláncát a `CUPL.BLD`, `BUILD.BAT`, `SMT.BLD` és `BUILDSMT.BAT` írja le.
 
+## Jelenlegi leltár
+
+- 327 fizikai PLD device-library jelölt.
+- 65 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic.
+- 29 közvetlen README-alapú gyártói típusnév.
+- 17 külön típusnév-jelölt.
+- A végleges támogatott főlista jelenleg üres; a JED-kimenet eszközönkénti igazolása nyitott.
+
 ## Fontos határ
 
 A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-cél ezért addig jelölt, amíg a JED-kimenet eszközönként nincs igazolva. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva.
