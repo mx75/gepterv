@@ -1,0 +1,125 @@
+belső_azonosító	alapjegyzék_típus	gyártó	gyártói_típusnév	megfeleltetés	MCUPL.EXE_offset	állapot
+ep300	EP300	Altera	EP300	azonos típusnév	0xdb1d	családszintű jelölt; nincs CUPLC közvetlen pár
+ep320	EP320	Altera	EP320	azonos típusnév	0xdb82	családszintű jelölt; nincs CUPLC közvetlen pár
+ep600	EP600	Altera	EP600	azonos típusnév	0xdbbf	családszintű jelölt; nincs CUPLC közvetlen pár
+ep900	EP900	Altera	EP900	azonos típusnév	0xdc23	családszintű jelölt; nincs CUPLC közvetlen pár
+ep1200	EP1200	Altera	EP1200	azonos típusnév	0xdc73	családszintű jelölt; nincs CUPLC közvetlen pár
+ep1800	EP1800	Altera	EP1800	azonos típusnév	0xdc9d	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	Signetics	PLC16V8	gyártói előtag normalizálása	0xe809	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	Signetics	PLC20V8	gyártói előtag normalizálása	0xe837	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	AMD/MMI	PALCE16V8	gyártói előtag normalizálása	0xe867	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	Lattice	GAL16V8	azonos típusnév	0xe87f	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	National	GAL16V8	azonos típusnév	0xe895	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	SGS-Thompson	GAL16V8	azonos típusnév	0xe8ab	családszintű jelölt; nincs CUPLC közvetlen pár
+g16v8	GAL16V8	VLSI Tech.	VP16V8E	gyártói előtag normalizálása	0xe8c1	családszintű jelölt; nincs CUPLC közvetlen pár
+g16z8	GAL16Z8	Lattice	GAL16Z8	azonos típusnév	0xe8d7	családszintű jelölt; nincs CUPLC közvetlen pár
+g16z8	GAL16Z8	SGS-Thompson	GAL16Z8	azonos típusnév	0xe8ed	családszintű jelölt; nincs CUPLC közvetlen pár
+g18v10	GAL18V10	Lattice	GAL18V10	azonos típusnév	0xe904	családszintű jelölt; nincs CUPLC közvetlen pár
+g20ra10	GAL20RA10	Lattice	GAL20RA10	azonos típusnév	0xe91d	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	AMD/MMI	PALCE20V8	gyártói előtag normalizálása	0xe937	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	Lattice	GAL20V8	azonos típusnév	0xe94f	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	National	GAL20V8	azonos típusnév	0xe965	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	SGS-Thompson	GAL20V8	azonos típusnév	0xe97b	családszintű jelölt; nincs CUPLC közvetlen pár
+g20v8	GAL20V8	VLSI Tech.	VP20V8E	gyártói előtag normalizálása	0xe991	családszintű jelölt; nincs CUPLC közvetlen pár
+g22v10	GAL22V10	AMD/MMI	PALCE22V10	gyártói előtag normalizálása	0xe9aa	családszintű jelölt; nincs CUPLC közvetlen pár
+g22v10	GAL22V10	Lattice	GAL22V10	azonos típusnév	0xe9c4	családszintű jelölt; nincs CUPLC közvetlen pár
+g22v10	GAL22V10	National	GAL22V10	azonos típusnév	0xe9dc	családszintű jelölt; nincs CUPLC közvetlen pár
+g26cv12	GAL26CV12	Lattice	GAL26CV12	azonos típusnév	0xe9f5	családszintű jelölt; nincs CUPLC közvetlen pár
+g6001	GAL6001	Lattice	GAL6001	azonos típusnév	0xea0d	családszintű jelölt; nincs CUPLC közvetlen pár
+g6001	GAL6001	National	GAL6001	azonos típusnév	0xea23	családszintű jelölt; nincs CUPLC közvetlen pár
+p10p8	PAL10P8	Lattice	RAL10P8	gyártói előtag normalizálása	0xeb8a	családszintű jelölt; nincs CUPLC közvetlen pár
+p10p8	PAL10P8	SGS-Thompson	RAL10P8	gyártói előtag normalizálása	0xeba1	családszintű jelölt; nincs CUPLC közvetlen pár
+p10p8	PAL10P8	Ricoh	EPL10P8	gyártói előtag normalizálása	0xebb8	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016et6	PAL1016ET6	National	PAL1016ET6	azonos típusnév	0xed17	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016ld4	PAL1016LD4	National	PAL1016LD4	azonos típusnév	0xed53	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016ld8	PAL1016LD8	National	PAL1016LD8	azonos típusnév	0xed8f	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016lm4	PAL1016LM4	National	PAL1016LM4	azonos típusnév	0xedcb	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016p4	PAL1016P4	National	PAL1016P4	azonos típusnév	0xee06	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016p8	PAL1016P8	National	PAL1016P8	azonos típusnév	0xee3e	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016rd4	PAL1016RD4	National	PAL1016RD4	azonos típusnév	0xeebd	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016rd8	PAL1016RD8	National	PAL1016RD8	azonos típusnév	0xeef9	családszintű jelölt; nincs CUPLC közvetlen pár
+p1016rm4	PAL1016RM4	National	PAL1016RM4	azonos típusnév	0xef35	családszintű jelölt; nincs CUPLC közvetlen pár
+p12p6	PAL12P6	Lattice	RAL12P6	gyártói előtag normalizálása	0xf25d	családszintű jelölt; nincs CUPLC közvetlen pár
+p12p6	PAL12P6	SGS-Thompson	RAL12P6	gyártói előtag normalizálása	0xf274	családszintű jelölt; nincs CUPLC közvetlen pár
+p12p6	PAL12P6	Ricoh	EPL12P6	gyártói előtag normalizálása	0xf28b	családszintű jelölt; nincs CUPLC közvetlen pár
+p12p10	PAL12P10	AMD/MMI	PAL12P10	azonos típusnév	0xf2a3	családszintű jelölt; nincs CUPLC közvetlen pár
+p14p4	PAL14P4	Lattice	RAL14P4	gyártói előtag normalizálása	0xf4b0	családszintű jelölt; nincs CUPLC közvetlen pár
+p14p4	PAL14P4	SGS-Thompson	RAL14P4	gyártói előtag normalizálása	0xf4c7	családszintű jelölt; nincs CUPLC közvetlen pár
+p14p4	PAL14P4	Ricoh	EPL14P4	gyártói előtag normalizálása	0xf4de	családszintű jelölt; nincs CUPLC közvetlen pár
+p14p8	PAL14P8	Lattice	RAL14P8	gyártói előtag normalizálása	0xf4f5	családszintű jelölt; nincs CUPLC közvetlen pár
+p14p8	PAL14P8	SGS-Thompson	RAL14P8	gyártói előtag normalizálása	0xf50c	családszintű jelölt; nincs CUPLC közvetlen pár
+p16h8	PAL16H8	AMD/MMI	AMPAL16H8	gyártói előtag normalizálása	0xf797	családszintű jelölt; nincs CUPLC közvetlen pár
+p16h8	PAL16H8	Harris	HPL16H8	gyártói előtag normalizálása	0xf7b0	családszintű jelölt; nincs CUPLC közvetlen pár
+p16h8	PAL16H8	Lattice	RAL16H8	gyártói előtag normalizálása	0xf7c7	családszintű jelölt; nincs CUPLC közvetlen pár
+p16h8	PAL16H8	SGS-Thompson	RAL16H8	gyártói előtag normalizálása	0xf7de	családszintű jelölt; nincs CUPLC közvetlen pár
+p16h8	PAL16H8	Texas Instr.	TIBPAL16H8	gyártói előtag normalizálása	0xf7f8	családszintű jelölt; nincs CUPLC közvetlen pár
+p16hd8	PAL16HD8	AMD/MMI	AMPAL16HD8	gyártói előtag normalizálása	0xf815	családszintű jelölt; nincs CUPLC közvetlen pár
+p16hd8	PAL16HD8	Texas Instr.	TIBPAL16HD8	gyártói előtag normalizálása	0xf833	családszintű jelölt; nincs CUPLC közvetlen pár
+p16ld8	PAL16LD8	AMD/MMI	AMPAL16LD8	gyártói előtag normalizálása	0xf9e8	családszintű jelölt; nincs CUPLC közvetlen pár
+p16ld8	PAL16LD8	Texas Instr.	TIBPAL16LD8	gyártói előtag normalizálása	0xfa06	családszintű jelölt; nincs CUPLC közvetlen pár
+p16n8	PAL16N8	Texas Instr.	TIBPAD16N8	gyártói előtag normalizálása	0xfa24	családszintű jelölt; nincs CUPLC közvetlen pár
+p16p2	PAL16P2	Lattice	RAL16P2	gyártói előtag normalizálása	0xfa3e	családszintű jelölt; nincs CUPLC közvetlen pár
+p16p2	PAL16P2	SGS-Thompson	RAL16P2	gyártói előtag normalizálása	0xfa55	családszintű jelölt; nincs CUPLC közvetlen pár
+p16p2	PAL16P2	Ricoh	EPL16P2	gyártói előtag normalizálása	0xfa6c	családszintű jelölt; nincs CUPLC közvetlen pár
+p16p6	PAL16P6	Lattice	RAL16P6	gyártói előtag normalizálása	0xfa83	családszintű jelölt; nincs CUPLC közvetlen pár
+p16p6	PAL16P6	SGS-Thompson	RAL16P6	gyártói előtag normalizálása	0xfa9a	családszintű jelölt; nincs CUPLC közvetlen pár
+p16sp8	PAL16SP8	Texas Instr.	TICPAL16SP8	gyártói előtag normalizálása	0xfb70	családszintű jelölt; nincs CUPLC közvetlen pár
+p16rsp4	PAL16RSP4	Texas Instr.	TICPAL16RSP4	gyártói előtag normalizálása	0x1015b	családszintű jelölt; nincs CUPLC közvetlen pár
+p16rsp6	PAL16RSP6	Texas Instr.	TICPAL16RSP6	gyártói előtag normalizálása	0x1017b	családszintű jelölt; nincs CUPLC közvetlen pár
+p16rsp8	PAL16RSP8	Texas Instr.	TICPAL16RSP8	gyártói előtag normalizálása	0x1019b	családszintű jelölt; nincs CUPLC közvetlen pár
+p18cv8	PAL18CV8	Gould	PEEL18CV8	gyártói előtag normalizálása	0x1027a	családszintű jelölt; nincs CUPLC közvetlen pár
+p18cv8	PAL18CV8	ICT	PEEL18CV8	gyártói előtag normalizálása	0x10295	családszintű jelölt; nincs CUPLC közvetlen pár
+p18n8	PAL18N8	Texas Instr.	TIBPAD18N8	gyártói előtag normalizálása	0x10325	családszintű jelölt; nincs CUPLC közvetlen pár
+p18p4	PAL18P4	Lattice	RAL18P4	gyártói előtag normalizálása	0x1033f	családszintű jelölt; nincs CUPLC közvetlen pár
+p18p4	PAL18P4	SGS-Thompson	RAL18P4	gyártói előtag normalizálása	0x10356	családszintű jelölt; nincs CUPLC közvetlen pár
+p18p8	PAL18P8	AMD/MMI	AMPAL18P8	gyártói előtag normalizálása	0x1036f	családszintű jelölt; nincs CUPLC közvetlen pár
+p18p8	PAL18P8	Signetics	PLHS18P8	gyártói előtag normalizálása	0x10389	családszintű jelölt; nincs CUPLC közvetlen pár
+p18u8	PAL18U8	AMD/MMI	PALC18U8	gyártói előtag normalizálása	0x103a2	családszintű jelölt; nincs CUPLC közvetlen pár
+p18v8	PAL18V8	Texas Instr.	TICPAL18V8	gyártói előtag normalizálása	0x103bd	családszintű jelölt; nincs CUPLC közvetlen pár
+p20cg10	PAL20CG10	ICT	PEEL20CG10	gyártói előtag normalizálása	0x1078e	családszintű jelölt; nincs CUPLC közvetlen pár
+p20g10	PAL20G10	Cypress	C20G10	gyártói előtag normalizálása	0x107a7	családszintű jelölt; nincs CUPLC közvetlen pár
+p20p2	PAL20P2	Lattice	RAL20P2	gyártói előtag normalizálása	0x1097a	családszintű jelölt; nincs CUPLC közvetlen pár
+p20p2	PAL20P2	SGS-Thompson	RAL20P2	gyártói előtag normalizálása	0x10991	családszintű jelölt; nincs CUPLC közvetlen pár
+p20p8	PAL20P8	Fairchild	F20P8	gyártói előtag normalizálása	0x109a7	családszintű jelölt; nincs CUPLC közvetlen pár
+p20p8	PAL20P8	Lattice	RAL20P8	gyártói előtag normalizálása	0x109bc	családszintű jelölt; nincs CUPLC közvetlen pár
+p20p8	PAL20P8	SGS-Thompson	RAL20P8	gyártói előtag normalizálása	0x109d3	családszintű jelölt; nincs CUPLC közvetlen pár
+p20sp8	PAL20SP8	Texas Instr.	TIBPAL20SP8	gyártói előtag normalizálása	0x10a07	családszintű jelölt; nincs CUPLC közvetlen pár
+p20xrp4	PAL20XRP4	AMD/MMI	AMPAL20XRP4	gyártói előtag normalizálása	0x10b32	családszintű jelölt; nincs CUPLC közvetlen pár
+p20xrp6	PAL20XRP6	AMD/MMI	AMPAL20XRP6	gyártói előtag normalizálása	0x10b51	családszintű jelölt; nincs CUPLC közvetlen pár
+p20xrp8	PAL20XRP8	AMD/MMI	AMPAL20XRP8	gyártói előtag normalizálása	0x10b70	családszintű jelölt; nincs CUPLC közvetlen pár
+p20xrp10	PAL20XRP10	AMD/MMI	AMPAL20XRP10	gyártói előtag normalizálása	0x10b90	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp4	PAL20RP4	Fairchild	F20RP4	gyártói előtag normalizálása	0x1101f	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp4	PAL20RP4	Lattice	RAL20RP4	gyártói előtag normalizálása	0x11036	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp4	PAL20RP4	National	DMPAL20RP4	gyártói előtag normalizálása	0x11051	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp4	PAL20RP4	SGS-Thompson	RAL20RP4	gyártói előtag normalizálása	0x1106c	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp4	PAL20RP4	AMD/MMI	AMPAL20RP4	gyártói előtag normalizálása	0x11087	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp6	PAL20RP6	Fairchild	F20RP6	gyártói előtag normalizálása	0x110a0	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp6	PAL20RP6	Lattice	RAL20RP6	gyártói előtag normalizálása	0x110b7	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp6	PAL20RP6	National	DMPAL20RP6	gyártói előtag normalizálása	0x110d2	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp6	PAL20RP6	SGS-Thompson	RAL20RP6	gyártói előtag normalizálása	0x110ed	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp6	PAL20RP6	AMD/MMI	AMPAL20RP6	gyártói előtag normalizálása	0x11108	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp8	PAL20RP8	Fairchild	F20RP8	gyártói előtag normalizálása	0x11121	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp8	PAL20RP8	Lattice	RAL20RP8	gyártói előtag normalizálása	0x11138	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp8	PAL20RP8	National	DMPAL20RP8	gyártói előtag normalizálása	0x11153	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp8	PAL20RP8	SGS-Thompson	RAL20RP8	gyártói előtag normalizálása	0x1116e	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rp8	PAL20RP8	AMD/MMI	AMPAL20RP8	gyártói előtag normalizálása	0x11189	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rs8	PAL20RS8	AMD/MMI	PAL20RS8	azonos típusnév	0x11231	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rsp4	PAL20RSP4	Texas Instr.	TIBPAL20RSP4	gyártói előtag normalizálása	0x11269	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rsp6	PAL20RSP6	Texas Instr.	TIBPAL20RSP6	gyártói előtag normalizálása	0x1128a	családszintű jelölt; nincs CUPLC közvetlen pár
+p20rsp8	PAL20RSP8	Texas Instr.	TIBPAL20RSP8	gyártói előtag normalizálása	0x112ab	családszintű jelölt; nincs CUPLC közvetlen pár
+p22cv10	PAL22CV10	AMD/MMI	AMPAL22CV10	gyártói előtag normalizálása	0x113a4	családszintű jelölt; nincs CUPLC közvetlen pár
+p22cv10z	PAL22CV10Z	Gould	PEEL22CV10Z	gyártói előtag normalizálása	0x113c3	családszintű jelölt; nincs CUPLC közvetlen pár
+p22cv10z	PAL22CV10Z	ICT	PEEL22CV10Z	gyártói előtag normalizálása	0x113e2	családszintű jelölt; nincs CUPLC közvetlen pár
+p22ip6	PAL22IP6	AMD/MMI	AMPAL22IP6	gyártói előtag normalizálása	0x11400	családszintű jelölt; nincs CUPLC közvetlen pár
+p22cv10	PAL22CV10	Gould	PEEL22CV10	gyártói előtag normalizálása	0x114b9	családszintű jelölt; nincs CUPLC közvetlen pár
+p22cv10	PAL22CV10	ICT	PEEL22CV10	gyártói előtag normalizálása	0x114d6	családszintű jelölt; nincs CUPLC közvetlen pár
+p22vp10	PAL22VP10	Gazelle	GA22VP10	gyártói előtag normalizálása	0x11529	családszintű jelölt; nincs CUPLC közvetlen pár
+p22vp10	PAL22VP10	Texas Instr.	TIBPAL22VP10	gyártói előtag normalizálása	0x11546	családszintű jelölt; nincs CUPLC közvetlen pár
+p22xp10	PAL22XP10	AMD/MMI	AMPAL22XP10	gyártói előtag normalizálása	0x11566	családszintű jelölt; nincs CUPLC közvetlen pár
+p8l14	PAL8L14	AMD/MMI	PAL8L14	azonos típusnév	0x1177b	családszintű jelölt; nincs CUPLC közvetlen pár
+p23s8	PAL23S8	AMD/MMI	AMPAL23S8	gyártói előtag normalizálása	0x11794	családszintű jelölt; nincs CUPLC közvetlen pár
+p23s8	PAL23S8	Gazelle	GA23S8	gyártói előtag normalizálása	0x117ac	családszintű jelölt; nincs CUPLC közvetlen pár
+p24l10	PAL24L10	AMD/MMI	PAL24L10	azonos típusnév	0x117da	családszintű jelölt; nincs CUPLC közvetlen pár
+p24r10	PAL24R10	AMD/MMI	PAL24R10	azonos típusnév	0x117f3	családszintű jelölt; nincs CUPLC közvetlen pár
+p26v12	PAL26V12	AMD/MMI	AMPAL26V12	gyártói előtag normalizálása	0x1180e	családszintű jelölt; nincs CUPLC közvetlen pár
+pld9000	PLD9000	Logical Dev.	PLD9000	azonos típusnév	0x11956	családszintű jelölt; nincs CUPLC közvetlen pár
