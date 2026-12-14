@@ -47,7 +47,7 @@ p16p2v		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device
 p16p8	PAL16P8	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p16p8h		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p16p8v		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
-p16r4	PAL16R4	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
+p16r4	PAL16R4	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	KÜLSŐ CUPL 4.XX JED példa; a pontos 4.0a DLIB-h verzió még nincs igazolva	A külső referencia 1990-08-20-i, DLIB-d-26-11 könyvtárat mutat; a CUPL4 4.0a saját listájában p16r4 szerepel, de verzióazonos futtatási teszt nincs.
 p16r6	PAL16R6	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p16r8	PAL16R8	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p16rp4	PAL16RP4	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
