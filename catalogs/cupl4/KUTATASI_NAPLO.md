@@ -121,3 +121,11 @@
 - Az Altera 1990 adatkönyv a EP330 és EP630 eszközöket Classic EPLD-ként sorolja fel, alátámasztva a CUPL4 README gyártói típusneveit.
 - Egy külső programozó-kompatibilitási táblázat Intel PLD-ként sorolja a 85C060/090/220/224 neveket; ez másodlagos bizonyíték, nem gyártói adatlap.
 - Egy Datasheet Archive OCR találat az XL78C800-at Exel/Rohn multi-level E2PLD-ként azonosítja; az eredeti Exel adatlap felkutatása továbbra is nyitott.
+
+
+## 2026-12-14 – MCUPL.EXE belső Device List egyeztetése
+
+- A `MCUPL.EXE` saját menüszövege `Device Selection Guide` és `Device List` funkciókat nevez meg. A belső menüben 180 eszközbejegyzés/menüpont található.
+- A menü 177 egyedi belső mnemonicja pontosan egyezik a `0DEV.LST` fizikai vagy virtuális eszközazonosítóival. A fennmaradó menüelemek között két `MISC` kategória és a `P23SV8` szerepel; a `p23sv8` nincs a CUPL4 `0DEV.LST`-ben, ezért nem került be.
+- A 327 fizikai PLD-jelölt közül 177-hez közvetlenül megtalálható a menüben a nagybetűs mnemonic; ezt új `mcupl_menu_mnemonic` oszlopban rögzítettem. 150 további fizikai könyvtári azonosító nincs a menülistában, de a `0DEV.LST` és `.DL` forráskönyvtárak továbbra is tartalmazzák őket.
+- A menü gyártói Device Selection Guide része számos további gyártói típusszámot tartalmaz. A gyártói nevek és a belső mnemonic menü külön szövegtáblában jelenik meg; ezért a kettő közötti kapcsolatot csak jelöltként szabad felvenni, amíg az explicit összerendelés nem található meg.
