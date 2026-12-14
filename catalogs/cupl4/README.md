@@ -18,7 +18,8 @@
 
 ## Forrásazonosítás
 
-- Archívum: `apps/CUPL4.zip` (962 089 bájt).
+- Archívum: `apps/CUPL4.zip` (962 089 bájt; 106 fájl és 2 könyvtárbejegyzés).
+- A ZIP és az `apps_extracted/CUPL4/` fájlútvonalai teljesen egyeznek (106/106); a kibontás teljessége ellenőrzött.
 - Kibontott forrás: `apps_extracted/CUPL4/`.
 - Verzió: CUPL 4.0a, 1990-10-19 (saját `README`).
 - Device library: `CUPL.DL rev: DLIB-h` (`0DEV.LST`).
