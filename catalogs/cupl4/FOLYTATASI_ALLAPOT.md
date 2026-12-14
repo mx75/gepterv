@@ -68,7 +68,7 @@
 ## Adatállományok aktuális számai
 
 - Fizikai PLD-jelöltek: 327.
-- Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142.
+- Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 486 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
@@ -101,7 +101,7 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 
 1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
 2. A 327 PLD-jelölt közül azok azonosítása, amelyekhez a CUPL4 4.0a DLIB-h könyvtárral tényleges `.JED` állomány keletkezik; csak ezek kerülhetnek át a főlistába.
-3. A 259 olyan fizikai PLD-azonosító típusnév-mezőjének feloldása, amelyhez jelenleg nincs kitöltött `tipusnev`; kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak jelöltek maradnak.
+3. A 142 olyan fizikai PLD-azonosító típusnév-mezőjének feloldása, amelyhez jelenleg nincs kitöltött `tipusnev`; kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak jelöltek maradnak.
 4. A 486 típusnév-jelöltből a közvetlen CUPL4-kapcsolatok és a családszintű MCUPL-megfeleltetések további feloldása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
 5. A 12 külső gyártói bizonyíték erősségének és hiányainak további bővítése; különösen a TI, AMD/MMI, SGS-Thomson, Exel és Intel típusnevek.
 6. Az explicit LCC/PGA jelölések és egyéb tokozásinformációk ellenőrzése a CUPL4 saját forrásaiban; a lábszámból továbbra sem következtetünk tokozásra.
