@@ -146,7 +146,6 @@
 - `SMALL.BLD` egy csökkentett `SMALLIB.DL` könyvtárat állít elő; a `TRANSFER.BAT` ezt átmenetileg `CUPL.DL` néven telepíti. Ez alternatív, szűkített könyvtárépítés, nem új eszközforrás és nem ad új célazonosítókat.
 - `PALASM.OPR` a `PTOC.EXE` PALASM→CUPL fordító opciófájlja; önmagában nem eszközlista és nem JEDEC-bizonyíték.
 - A `CUPLX.EXE`, `WCSIM.EXE`, `MCUPL.EXE`, `EZEDIT.EXE`, `CSIM.EXE`, `CSIMA.EXE` és `ARCE.COM` szövegállományait is átvizsgáltam. A gyártói Device Selection Guide és a belső Device List a `MCUPL.EXE`-ben található; a többi segédprogramban nem találtam új, 0DEV.LST-hez kapcsolható célazonosító-listát.
-- A `0DEV.LST` 342 sora közül egyetlen eszköznél sincs nulla revízió, nulla fuse-szám vagy nulla pterm-szám. Ez a könyvtárdefiníció teljességét támasztja alá, de önmagában továbbra sem bizonyítja az eszközönkénti JED-kimenetet.
 
 
 ## 2026-12-14 – Az eredeti archívum és a kibontott könyvtár azonossága
