@@ -11,6 +11,7 @@
 | Eredeti archívum | `apps/CUPL4.zip` |
 | Archívum mérete | 962 089 bájt |
 | Kibontott gyökér | `apps_extracted/CUPL4/` |
+| Archívum/kibontás egyezése | 106/106 fájlútvonal, teljes egyezés |
 | Kibontott könyvtár Git-faazonosítója | `969196f110cf11e3ab2f5054db568ce9a9623082` |
 | Verzió | CUPL 4.0a |
 | Verziódátum | 1990-10-19 |
