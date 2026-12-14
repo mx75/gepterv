@@ -221,7 +221,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 42 gyártói típusnév-sor, 29 különböző CUPL32 belső azonosító; ezek közül 25 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 24 belső azonosító (a `g20v8s` → Atmel `ATF20V8B` új, kizárólag további vizsgálati jelöltként felvéve). A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 24 belső azonosító (a `g20v8s` → Atmel `ATF20V8B` új, kizárólag további vizsgálati jelöltként felvéve). A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f159` alternatív 82S-változata, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
 
 
 ### CUPL 3.2b közvetlen F155 → 82S155 bizonyíték
