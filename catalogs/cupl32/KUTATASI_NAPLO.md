@@ -80,7 +80,7 @@ A következő fájlok a `catalogs/cupl32/` alatt tartalmazzák az eredményeket:
 
 A legutóbbi összesített ellenőrzéskor:
 - külső bizonyíték TSV: 42 adatsor / 29 különböző belső ID;
-- külső jelölt TSV: 27 adatsor / 24 különböző belső ID;
+- külső jelölt TSV: 33 adatsor / 29 különböző belső ID;
 - a bizonyított és jelölt fájl ID-halmazai átfedhetnek, mert egy belső ID több gyártói típussal/alternatívával is összefügghet;
 - a README szerinti kezdeti 46-os nyitott csoportból 25 feloldott, 21 nyitott.
 
