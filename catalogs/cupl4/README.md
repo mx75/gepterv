@@ -56,3 +56,6 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 ## Fontos határ
 
 A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
+
+
+A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
