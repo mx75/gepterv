@@ -123,7 +123,7 @@ A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `
 
 A közvetlen CUPLC-kereszttáblával nem rendelkező belső azonosítókra külön, nem végleges jelöltjegyzék készült: `catalogs/cupl32/gyartoi_tipusnevek_jeloltek.tsv`.
 
-- 175 jelölt gyártó/típusnév sor, 115 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz. Ebből 124 sor 71 azonosítót a gyártói előtag normalizálásával kapcsol össze; további 48 kézi család-/funkcióegyezés alapján került be, 41 további azonosítóhoz. A célzott MCUPL-ellenőrzés során még három jelölt kapcsolat került hozzá: `pc220` → Intel `85C220`, `pc508` → Intel `85C508`, valamint `plx448` → PLX `PLX448`.
+- 171 jelölt gyártó/típusnév sor, 115 különböző további alap (nem `lcc`/`mlcc`) belső azonosítóhoz. A jelöltek gyártói előtag-normalizálásból, illetve kézi család-/funkcióegyezésből származnak; a célzott MCUPL-ellenőrzés során három további jelölt kapcsolat került be: `pc220` → Intel `85C220`, `pc508` → Intel `85C508`, valamint `plx448` → PLX `PLX448`.
 - A jelöltek a gyártói típusnév ismert előtagjának normalizálásával és a fő TSV típuscsalád-megnevezésével való egyezéssel készültek. Minden sor egyértelműen jelöltként van megjelölve, és tartalmazza az MCUPL forrásbeli eltolását.
 - Ezek nem kerültek át a `gyartoi_tipusnevek.tsv` ellenőrzött jegyzékbe. Külön ellenőrzés szükséges hozzájuk, mert a `CUPLC.EXE` nem ad hozzájuk közvetlen belsőazonosító–típusnév párt.
 - A 206 különböző, `lcc`/`mlcc` végződés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 115 szerepel a jelöltjegyzékben; 46 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
@@ -186,7 +186,7 @@ A korábban rögzített 46 nyitott azonosítóból 26 dokumentált megfelelteté
 - **`g16z8ma`, `g16z8ms`, `g16z8s`**: a fizikai SGS GAL16Z8 alias már igazolt a három 24 lábú CUPL32 módváltozathoz. A Lattice `ispGAL16Z8` változat továbbra is csak jelölt, mert a gyártói kézikönyv `G16V8MA/MS/S` módneveket ad, nem `G16Z8MA/MS/S` alakot.
 - **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
 
-Ezeket a találatokat nem számoltam a 21 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 20 elem.
+Ezeket a találatokat nem számoltam a 26 igazolt belsőazonosító-megfeleltetés közé; a nyitott halmaz továbbra is 20 elem.
 
 
 ### Altera EP312/EP324
@@ -204,7 +204,7 @@ A CUPL32 `pa7024` belső azonosítóhoz pontosan egyező gyártói típusnév ke
 A korábban nyitva hagyott `p64r32pga` esetében most már a gyártói csomagadat is előkerült. Az 1985-ös Monolithic Memories LSI Databook a PAL64R32 eszközt 84 lábú LCC és 88 lábú PGA kivitelben dokumentálja. A CUPL32 `0.LST` azonosítója kifejezetten `p64r32pga`, és 88 lábat jelez; ez a gyártói adatkönyvvel együtt közvetlenül feloldja a korábbi csomagváltozat-bizonytalanságot. Az MMI, illetve a CUPL32 MCUPL-táblában megjelenő AMD/MMI gyártómegnevezést külön sorban rögzítettem.
 
 
-A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 25 elemű nyitott listában.
+A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 20 elemű nyitott listában.
 
 
 ### Külső P-család device-file jelöltek – még nem feloldott kapcsolatok
@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 43 gyártói típusnév-sor, 30 különböző CUPL32 belső azonosító; ezek közül 26 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 25 jelöltsor, 23 belső azonosító; egyik sem számít feloldottnak a 20-as nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 25 jelöltsor, 23 belső azonosító. A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -238,7 +238,7 @@ Az `EXAMPLES.ARC` archívum 65 bejegyzését fejlécszinten összevetettem az `E
 Az Atmel 1990-es évekbeli szoftvertámogatási táblázata CUPL 3.0 támogatást jelez az ATF16V8B és ATF20V8B eszközökhöz, de a gyártói adatlapok a CUPL módneveket `G16V8...` és `G20V8...` alakban adják meg. Ezért az előzetes `f16v8`→ATF16V8B és `f20v8`→ATF20V8B jelölteket visszavontam: a hasonló alapszám önmagában nem elegendő, és a CUPL32 belső azonosító nem egyezik a gyártói adatlap CUPL-mnemonicjával.
 
 
-A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 25-ös halmazt.
+A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 20-as halmazt.
 
 
 ### Atmel ATF16V8B és ATF20V8B – gyártónként eltérő CUPL módnevek
