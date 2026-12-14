@@ -1,0 +1,48 @@
+# CUPL4 – folytatási állapotlap
+
+**Állapot:** folyamatban – forrásazonosítás lezárva, eszközazonosítók osztályozása következik.
+
+## Rögzített forrásazonosítás
+
+| Elem | Érték |
+|---|---|
+| Repozitórium | `mx75/gepterv` |
+| Ág | `main` |
+| Eredeti archívum | `apps/CUPL4.zip` |
+| Archívum mérete | 962 089 bájt |
+| Kibontott gyökér | `apps_extracted/CUPL4/` |
+| Kibontott könyvtár Git-faazonosítója | `969196f110cf11e3ab2f5054db568ce9a9623082` |
+| Verzió | CUPL 4.0a |
+| Verziódátum | 1990-10-19 |
+| Device library revízió | `CUPL.DL rev: DLIB-h` |
+
+## Közvetlenül ellenőrzött CUPL4-fájlok
+
+- `README` – verzió, kiadási megjegyzések, egyes gyártói típusnevek és belső mnemonic-példák.
+- `0DEV.LST` – CBLD 4.0a eszközkönyvtár-lista, belső azonosítók, revíziók, lábszámok.
+- `CUPL.BLD` – a `CUPL.DL` felépítése a négy PLD-könyvtárból és a PROM-könyvtárból.
+- `BUILD.BAT` – a könyvtárépítő parancs.
+- `CQRG.TXT` – parancssori fordítási alak, `.JED` kimenet leírása.
+- `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
+- `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
+
+## Következő konkrét lépések
+
+1. A teljes `0DEV.LST` feldolgozása belső azonosító + lábszám szerint, az eredeti sorrend és ismétlődések megőrzésével.
+2. A `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PROMS.DL` könyvtárak külön vizsgálata; a PROM és virtuális célok kizárása a PLD-főlistából.
+3. A `CUPL.DL` belső szerkezetének és a fordító/fitter eszközazonosító-feloldásának vizsgálata.
+4. A `.JED` kimenet eszközönkénti igazolása, amennyire a CUPL4 saját programjaival és adataival lehetséges.
+5. A `README` típusnév–mnemonic megfeleltetéseinek külön, bizonyítékszint szerinti feldolgozása.
+6. Az explicit LCC/PGA/egyéb tokozásjelölések külön azonosítása; a lábszám nem tokozásbizonyíték.
+
+## Korlátok és tiltások
+
+- Kizárólag `apps/CUPL4.zip` és `apps_extracted/CUPL4/` CUPL4-forrásai használhatók a támogatás igazolására.
+- A CUPL32 csak fájlnév- és formátummintaként szolgál; a CUPL32 tartalma nem forrás.
+- ABEL, PALASM, egyéb fejlesztőkörnyezet és a `tools/` könyvtár nem használható a CUPL4-adatok kiegészítésére.
+- Pterm, fuse, fusemap, OLMC, rendelési kód és részletes architektúra-elemzés ebben a fázisban nem feladat.
+- A `0DEV.LST`-ben való szereplés önmagában még nem elég a főlistába vételhez.
+
+## Jelenlegi adatállományok
+
+A TSV-fájlok jelenleg csak fejlécet tartalmaznak. Ez szándékos: a főlista nem tölthető fel olyan eszközökkel, amelyeknél a CUPL4-es JEDEC-kimeneti támogatás még nincs igazolva.
