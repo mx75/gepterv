@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 37 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 15 jelöltsor, 13 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 18 jelöltsor, 16 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -251,3 +251,6 @@ Az Atmel ATF20V8B adatlapján a CUPL-módnevek eltérnek: `G20V8MS` (Registered)
 ### Signetics F18V8Z / PLC18V8Z
 
 A 1991-es gyártói PLD Data Handbook a `PLC18V8Z` eszköz támogatott fejlesztőrendszerei között kifejezetten felsorolja a CUPL-t. A CUPL32 belső listájában szereplő `f18v8z` azonosító azonos 18V8Z architektúrát jelöl, ezért a `PLC18V8Z` alias bekerült a külső bizonyítékfájlba. A `f18v8zd` és `f18v8zs` változatokat nem vontam össze automatikusan az alapváltozattal; ezek csak jelöltek, mert a gyártói adatlap nem fejti meg a D/S végződést.
+
+
+A `f22v8z`, `f22v8zd`, `f22v8zs` csoporthoz a későbbi Philips/Signetics eszközlistákban megtaláltam a `PLC22V8Z` terméket. A CUPL32-ben igazolt `f18v8z` → `PLC18V8Z` kapcsolat hasonló névmintát mutat, de a 22V8Z-re nem találtam közvetlen CUPL-támogatási táblát. Ezért a három F22V8Z kapcsolat csak jelölt, a 25-ös nyitott darabszám változatlan.
