@@ -93,6 +93,10 @@ A gyártói típusnév-külső bizonyíték táblában jelenleg 12 tétel van: N
 - A `p16r4` belső célhoz találtam egy 1990-es CUPL 4.XX mintát, amely JED fájlt készít. A mintakönyvtár DLIB-d-26-11, míg a CUPL4 4.0a DLIB-h, ezért ez nem tekinthető azonos verziójú bizonyítéknak.
 - A National 1990 databook külsőleg megerősíti a README PAL1016C4 és PAL1016PE8 típuscsalád-neveit; a PAL1020RP4-re nem adott találatot.
 
+## Device-library aliasvizsgálat
+
+A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 142 üres típusnév-mezőből 13-hoz van MCUPL-alapú aliasjelölt, 129-hez nincs.
+
 ## Támogatási státusz – fontos korlátozás
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
