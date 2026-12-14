@@ -623,3 +623,11 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A dokumentum nem a CUPL 3.2 eszközkönyvtárának listája, nem tartalmazza a 21 nyitott CUPL32 belső azonosító pontos Device-token ↔ gyártói típus kapcsolatát, és nem azonosít fordítóverziót a példákhoz.
 - Az `SDS.CDT` egyes karakterláncai között szerepel a „Device selection: P16R4 12 Inputs?” kérdés, de a fájl tartalma nem alkot megbízható gyártói kereszttáblát; a `SDS.EXE` saját `SDS.COD`/`SDS.CDT` adatfájlokat váró külön segédprogram.
 - Eredmény: a DOK/PLUG anyag általános oktatási dokumentáció, nem használható a CUPL32 gyártói aliasok bizonyítására. A 21 nyitott azonosító és a katalógus státusza változatlan.
+
+## 26. MCUPL.CFG és a DPxx funkciókódok ellenőrzése – 2026-12-14
+
+- A `apps_extracted/CUPL/MCUPL.CFG` fájl tartalmát külön ellenőriztem. A fájl gépazonosítót, könyvtárútvonalat, munkakönyvtárat, szövegszerkesztőt, menüszíneket és F6–F9 funkcióbillentyű-hozzárendeléseket tartalmaz.
+- A példák: `DP67 → P16L8`, `DP71 → P16R4`, `DP72 → P16R6`, `DP73 → P16R8`. Ezek a MCUPL menüjében eszközválasztó funkciókódok; nem gyártói rendelési kódok.
+- A fájlban szereplő `d:\apps\CUPL\LIB\`, `d:\work\z180brd` és `c:\system\edit.exe` útvonalak helyi gép-/felhasználói konfigurációra utalnak, ezért a fájlt nem kezeljük eredeti gyártói eszközkereszttáblaként.
+- A `MCUPL.EXE` binárisban a `DP67`/ `DP71` alakok nyomtatható karakterláncként nem találhatók meg; a négy példából nem rekonstruálható a teljes menükód–eszközlista kapcsolat.
+- Eredmény: nincs új belső ID ↔ gyártói típus megfeleltetés; a 21 nyitott azonosító változatlan.
