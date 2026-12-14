@@ -198,3 +198,4 @@
 - Az eredeti példafájlok egyetlen `Allowable Target Device Types` megnevezést tartalmazó eseteiből öt új aliasjelöltet külön rögzítettem: `p22v10`→PAL22V10, `p19l8r`→PAL19L8R, `f507`→PSG507 (TI), `g20ra10`→PAL20RA10, `p19r6t`→PALT19R6. Ezek továbbra is jelöltek, nem kerültek a bizonyított típusnév-listába.
 
 - A teljes 106 fájlos `apps_extracted/CUPL4/` Git-fa kiterjesztéseit is ellenőriztem. Nincs benne `.JED`, `.HEX`, `.ABS`, `.DOC`, `.MX`, `.PLA` vagy `.XNF` kimeneti példa; az egyetlen `.LST` a `0DEV.LST`. A 35 `.PLD` és 33 `.SI` fájl forrás/példa, nem előre elkészített fordítási eredmény. Ezért a repó önmagában nem tartalmaz eszközönkénti JED-futtatási bizonyítékot.
+- A `JEDPROBE.BAT` tartalmi ellenőrzése: a 327 jelölt belső azonosító mindegyike pontosan egyszer szerepel benne; nincs kihagyott vagy ismételt cél. A sablonmegoszlás: 69 ADDER, 115 COUNT8, 127 CYP_CNT, 16 COUNT13 próba. Ez csak a script lefedettségét igazolja, nem a futtatás eredményét.
