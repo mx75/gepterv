@@ -1,0 +1,326 @@
+belső_azonosító	típus	tokozás
+ep1200	EP1200	nincs megadva (40 láb)
+ep1800	EP1800	nincs megadva (68 láb)
+ep300	EP300	nincs megadva (20 láb)
+ep312	EP312	nincs megadva (24 láb)
+ep320	EP320	nincs megadva (20 láb)
+ep324	EP324	nincs megadva (40 láb)
+ep600	EP600	nincs megadva (24 láb)
+ep600lcc	EP600	LCC28
+ep900	EP900	nincs megadva (40 láb)
+ep900lcc	EP900	LCC44
+f100	F100	nincs megadva (28 láb)
+f103	F103	nincs megadva (28 láb)
+f105	F105	nincs megadva (28 láb)
+f151	F151	nincs megadva (20 láb)
+f153	F153	nincs megadva (20 láb)
+f155	F155	nincs megadva (20 láb)
+f157	F157	nincs megadva (20 láb)
+f159	F159	nincs megadva (20 láb)
+f161	F161	nincs megadva (24 láb)
+f162	F162	nincs megadva (24 láb)
+f163	F163	nincs megadva (24 láb)
+f167	F167	nincs megadva (24 láb)
+f167lcc	F167	LCC28
+f168	F168	nincs megadva (24 láb)
+f168lcc	F168	LCC28
+f16v8	F16V8	nincs megadva (20 láb)
+f16v8d	F16V8D	nincs megadva (20 láb)
+f16v8s	F16V8S	nincs megadva (20 láb)
+f173	F173	nincs megadva (24 láb)
+f173lcc	F173	LCC28
+f179	F179	nincs megadva (24 láb)
+f179lcc	F179	LCC28
+f18v8z	F18V8Z	nincs megadva (20 láb)
+f18v8zd	F18V8ZD	nincs megadva (20 láb)
+f18v8zs	F18V8ZS	nincs megadva (20 láb)
+f20v8	F20V8	nincs megadva (24 láb)
+f20v8d	F20V8D	nincs megadva (24 láb)
+f20v8s	F20V8S	nincs megadva (24 láb)
+f22v8z	F22V8Z	nincs megadva (24 láb)
+f22v8zd	F22V8ZD	nincs megadva (24 láb)
+f22v8zs	F22V8ZS	nincs megadva (24 láb)
+f253	F253	nincs megadva (20 láb)
+f273	F273	nincs megadva (24 láb)
+f30k12	F30K12	nincs megadva (28 láb)
+f30s16	F30S16	nincs megadva (28 láb)
+f405	F405	nincs megadva (28 láb)
+f415	F415	nincs megadva (28 láb)
+f42va12	F42VA12	nincs megadva (24 láb)
+f473	F473	nincs megadva (24 láb)
+f473lcc	F473	LCC28
+f501	F501	nincs megadva (52 láb)
+f502	F502	nincs megadva (64 láb)
+f502lcc	F502	LCC68
+f506	F506	nincs megadva (24 láb)
+f506lcc	F506	LCC28
+f507	F507	nincs megadva (24 láb)
+f507lcc	F507	LCC28
+f529	F529	nincs megadva (20 láb)
+f839	F839	nincs megadva (24 láb)
+f9800	F9800	nincs megadva (20 láb)
+g16v8	GAL16V8	nincs megadva (20 láb)
+g16v8ma	GAL16V8MA	nincs megadva (20 láb)
+g16v8ms	GAL16V8MS	nincs megadva (20 láb)
+g16v8s	GAL16V8S	nincs megadva (20 láb)
+g16z8	GAL16Z8	nincs megadva (24 láb)
+g16z8ma	GAL16Z8MA	nincs megadva (24 láb)
+g16z8ms	GAL16Z8MS	nincs megadva (24 láb)
+g16z8s	GAL16Z8S	nincs megadva (24 láb)
+g18v10	GAL18V10	nincs megadva (20 láb)
+g20ra10	GAL20RA10	nincs megadva (24 láb)
+g20v8	GAL20V8	nincs megadva (24 láb)
+g20v8lcc	GAL20V8	LCC28
+g20v8ma	GAL20V8MA	nincs megadva (24 láb)
+g20v8malcc	GAL20V8MA	LCC28
+g20v8ms	GAL20V8MS	nincs megadva (24 láb)
+g20v8mslcc	GAL20V8MS	LCC28
+g20v8s	GAL20V8S	nincs megadva (24 láb)
+g20v8slcc	GAL20V8S	LCC28
+g22v10	GAL22V10	nincs megadva (24 láb)
+g26cv12	GAL26CV12	nincs megadva (28 láb)
+g6001	GAL6001	nincs megadva (24 láb)
+g6001lcc	GAL6001	LCC28
+p1012c4	PAL1012C4	nincs megadva (24 láb)
+p1016et6	PAL1016ET6	nincs megadva (24 láb)
+p1016ld4	PAL1016LD4	nincs megadva (24 láb)
+p1016ld4lcc	PAL1016LD4	LCC28
+p1016ld8	PAL1016LD8	nincs megadva (24 láb)
+p1016ld8lcc	PAL1016LD8	LCC28
+p1016lm4	PAL1016LM4	nincs megadva (24 láb)
+p1016p4	PAL1016P4	nincs megadva (24 láb)
+p1016p8	PAL1016P8	nincs megadva (24 láb)
+p1016rd4	PAL1016RD4	nincs megadva (24 láb)
+p1016rd4lcc	PAL1016RD4	LCC24
+p1016rd8	PAL1016RD8	nincs megadva (24 láb)
+p1016rd8lcc	PAL1016RD8	LCC28
+p1016rm4	PAL1016RM4	nincs megadva (24 láb)
+p1020eg8	PAL1020EG8	nincs megadva (24 láb)
+p1020eg8lcc	PAL1020EG8	LCC28
+p1020ev8	PAL1020EV8	nincs megadva (24 láb)
+p1020ev8lcc	PAL1020EV8	LCC28
+p1020g8	PAL1020G8	nincs megadva (24 láb)
+p1020g8lcc	PAL1020G8	LCC28
+p1020p8	PAL1020P8	nincs megadva (24 láb)
+p1020p8lcc	PAL1020P8	LCC28
+p10h8	PAL10H8	nincs megadva (20 láb)
+p10l8	PAL10L8	nincs megadva (20 láb)
+p10p8	PAL10P8	nincs megadva (20 láb)
+p10p8v	PAL10P8V	nincs megadva (20 láb)
+p12h6	PAL12H6	nincs megadva (20 láb)
+p12l10	PAL12L10	nincs megadva (24 láb)
+p12l10lcc	PAL12L10	LCC28
+p12l10mlcc	PAL12L10	MLCC28
+p12l6	PAL12L6	nincs megadva (20 láb)
+p12p10	PAL12P10	nincs megadva (24 láb)
+p12p10lcc	PAL12P10	LCC28
+p12p6	PAL12P6	nincs megadva (20 láb)
+p12p6v	PAL12P6V	nincs megadva (20 láb)
+p14h4	PAL14H4	nincs megadva (20 láb)
+p14l4	PAL14L4	nincs megadva (20 láb)
+p14l8	PAL14L8	nincs megadva (24 láb)
+p14l8lcc	PAL14L8	LCC28
+p14l8mlcc	PAL14L8	MLCC28
+p14p4	PAL14P4	nincs megadva (20 láb)
+p14p4v	PAL14P4V	nincs megadva (20 láb)
+p14p8	PAL14P8	nincs megadva (24 láb)
+p14p8lcc	PAL14P8	LCC28
+p14r21	PAL14R21	nincs megadva (24 láb)
+p16c1	PAL16C1	nincs megadva (20 láb)
+p16h2	PAL16H2	nincs megadva (20 láb)
+p16h8	PAL16H8	nincs megadva (20 láb)
+p16hd8	PAL16HD8	nincs megadva (20 láb)
+p16l2	PAL16L2	nincs megadva (20 láb)
+p16l6	PAL16L6	nincs megadva (24 láb)
+p16l6lcc	PAL16L6	LCC28
+p16l6mlcc	PAL16L6	MLCC28
+p16l8	PAL16L8	nincs megadva (20 láb)
+p16ld8	PAL16LD8	nincs megadva (20 láb)
+p16n8	PAL16N8	nincs megadva (20 láb)
+p16p2	PAL16P2	nincs megadva (20 láb)
+p16p2v	PAL16P2V	nincs megadva (20 láb)
+p16p6	PAL16P6	nincs megadva (24 láb)
+p16p6lcc	PAL16P6	LCC28
+p16p8	PAL16P8	nincs megadva (20 láb)
+p16p8h	PAL16P8H	nincs megadva (20 láb)
+p16p8v	PAL16P8V	nincs megadva (20 láb)
+p16r4	PAL16R4	nincs megadva (20 láb)
+p16r6	PAL16R6	nincs megadva (20 láb)
+p16r8	PAL16R8	nincs megadva (20 láb)
+p16ra8	PAL16RA8	nincs megadva (20 láb)
+p16rp4	PAL16RP4	nincs megadva (20 láb)
+p16rp4v	PAL16RP4V	nincs megadva (20 láb)
+p16rp6	PAL16RP6	nincs megadva (20 láb)
+p16rp6v	PAL16RP6V	nincs megadva (20 láb)
+p16rp8	PAL16RP8	nincs megadva (20 láb)
+p16rp8v	PAL16RP8V	nincs megadva (20 láb)
+p16rsp4	PAL16RSP4	nincs megadva (20 láb)
+p16rsp6	PAL16RSP6	nincs megadva (20 láb)
+p16rsp8	PAL16RSP8	nincs megadva (20 láb)
+p16sp8	PAL16SP8	nincs megadva (20 láb)
+p18cv8	PAL18CV8	nincs megadva (20 láb)
+p18l4	PAL18L4	nincs megadva (24 láb)
+p18l4lcc	PAL18L4	LCC28
+p18l4mlcc	PAL18L4	MLCC28
+p18n8	PAL18N8	nincs megadva (20 láb)
+p18p4	PAL18P4	nincs megadva (24 láb)
+p18p4lcc	PAL18P4	LCC28
+p18p8	PAL18P8	nincs megadva (20 láb)
+p18u8	PAL18U8	nincs megadva (20 láb)
+p18v8	PAL18V8	nincs megadva (20 láb)
+p19l8r	PAL19L8R	nincs megadva (24 láb)
+p19l8rlcc	PAL19L8R	LCC28
+p19l8t	PAL19L8T	nincs megadva (24 láb)
+p19l8tlcc	PAL19L8T	LCC28
+p19r4r	PAL19R4R	nincs megadva (24 láb)
+p19r4rlcc	PAL19R4R	LCC28
+p19r4t	PAL19R4T	nincs megadva (24 láb)
+p19r4tlcc	PAL19R4T	LCC28
+p19r6r	PAL19R6R	nincs megadva (24 láb)
+p19r6rlcc	PAL19R6R	LCC28
+p19r6t	PAL19R6T	nincs megadva (24 láb)
+p19r6tlcc	PAL19R6T	LCC28
+p19r8r	PAL19R8R	nincs megadva (24 láb)
+p19r8rlcc	PAL19R8R	LCC28
+p19r8t	PAL19R8T	nincs megadva (24 láb)
+p19r8tlcc	PAL19R8T	LCC28
+p20c1	PAL20C1	nincs megadva (24 láb)
+p20c1lcc	PAL20C1	LCC28
+p20c1mlcc	PAL20C1	MLCC28
+p20cg10	PAL20CG10	nincs megadva (24 láb)
+p20g10	PAL20G10	nincs megadva (24 láb)
+p20g10lcc	PAL20G10	LCC28
+p20l10	PAL20L10	nincs megadva (24 láb)
+p20l10lcc	PAL20L10	LCC28
+p20l10mlcc	PAL20L10	MLCC28
+p20l2	PAL20L2	nincs megadva (24 láb)
+p20l2lcc	PAL20L2	LCC28
+p20l2mlcc	PAL20L2	MLCC28
+p20l8	PAL20L8	nincs megadva (24 láb)
+p20l8lcc	PAL20L8	LCC28
+p20l8mlcc	PAL20L8	MLCC28
+p20p2	PAL20P2	nincs megadva (24 láb)
+p20p2lcc	PAL20P2	LCC28
+p20p8	PAL20P8	nincs megadva (24 láb)
+p20p8lcc	PAL20P8	LCC28
+p20r4	PAL20R4	nincs megadva (24 láb)
+p20r4lcc	PAL20R4	LCC28
+p20r4mlcc	PAL20R4	MLCC28
+p20r6	PAL20R6	nincs megadva (24 láb)
+p20r6lcc	PAL20R6	LCC28
+p20r6mlcc	PAL20R6	MLCC28
+p20r8	PAL20R8	nincs megadva (24 láb)
+p20r8lcc	PAL20R8	LCC28
+p20r8mlcc	PAL20R8	MLCC28
+p20ra10	PAL20RA10	nincs megadva (24 láb)
+p20ra10lcc	PAL20RA10	LCC28
+p20ra10mlcc	PAL20RA10	MLCC28
+p20rp10a	PAL20RP10A	nincs megadva (24 láb)
+p20rp10alcc	PAL20RP10A	LCC28
+p20rp4	PAL20RP4	nincs megadva (24 láb)
+p20rp4a	PAL20RP4A	nincs megadva (24 láb)
+p20rp4alcc	PAL20RP4A	LCC28
+p20rp4lcc	PAL20RP4	LCC28
+p20rp6	PAL20RP6	nincs megadva (24 láb)
+p20rp6a	PAL20RP6A	nincs megadva (24 láb)
+p20rp6alcc	PAL20RP6A	LCC28
+p20rp6lcc	PAL20RP6	LCC28
+p20rp8	PAL20RP8	nincs megadva (24 láb)
+p20rp8a	PAL20RP8A	nincs megadva (24 láb)
+p20rp8alcc	PAL20RP8A	LCC28
+p20rp8lcc	PAL20RP8	LCC28
+p20rs10	PAL20RS10	nincs megadva (24 láb)
+p20rs10lcc	PAL20RS10	LCC28
+p20rs10mlcc	PAL20RS10	MLCC28
+p20rs4	PAL20RS4	nincs megadva (24 láb)
+p20rs4lcc	PAL20RS4	LCC28
+p20rs4mlcc	PAL20RS4	MLCC28
+p20rs8	PAL20RS8	nincs megadva (24 láb)
+p20rs8lcc	PAL20RS8	LCC28
+p20rs8mlcc	PAL20RS8	MLCC28
+p20rsp4	PAL20RSP4	nincs megadva (24 láb)
+p20rsp4lcc	PAL20RSP4	LCC28
+p20rsp6	PAL20RSP6	nincs megadva (24 láb)
+p20rsp6lcc	PAL20RSP6	LCC28
+p20rsp8	PAL20RSP8	nincs megadva (24 láb)
+p20rsp8lcc	PAL20RSP8	LCC28
+p20s10	PAL20S10	nincs megadva (24 láb)
+p20s10lcc	PAL20S10	LCC28
+p20s10mlcc	PAL20S10	MLCC28
+p20sp8	PAL20SP8	nincs megadva (24 láb)
+p20sp8lcc	PAL20SP8	LCC28
+p20x10	PAL20X10	nincs megadva (24 láb)
+p20x10lcc	PAL20X10	LCC28
+p20x10mlcc	PAL20X10	MLCC28
+p20x4	PAL20X4	nincs megadva (24 láb)
+p20x4lcc	PAL20X4	LCC28
+p20x4mlcc	PAL20X4	MLCC28
+p20x8	PAL20X8	nincs megadva (24 láb)
+p20x8lcc	PAL20X8	LCC28
+p20x8mlcc	PAL20X8	MLCC28
+p20xrp10	PAL20XRP10	nincs megadva (24 láb)
+p20xrp10lcc	PAL20XRP10	LCC28
+p20xrp4	PAL20XRP4	nincs megadva (24 láb)
+p20xrp4lcc	PAL20XRP4	LCC28
+p20xrp6	PAL20XRP6	nincs megadva (24 láb)
+p20xrp6lcc	PAL20XRP6	LCC28
+p20xrp8	PAL20XRP8	nincs megadva (24 láb)
+p20xrp8lcc	PAL20XRP8	LCC28
+p22cv10	PAL22CV10	nincs megadva (24 láb)
+p22cv10lcc	PAL22CV10	LCC28
+p22cv10z	PAL22CV10Z	nincs megadva (24 láb)
+p22ip6	PAL22IP6	nincs megadva (24 láb)
+p22p10a	PAL22P10A	nincs megadva (24 láb)
+p22p10alcc	PAL22P10A	LCC28
+p22rx8	PAL22RX8	nincs megadva (24 láb)
+p22rx8lcc	PAL22RX8	LCC28
+p22v10	PAL22V10	nincs megadva (24 láb)
+p22v10lcc	PAL22V10	LCC28
+p22vp10	PAL22VP10	nincs megadva (24 láb)
+p22vp10lcc	PAL22VP10	LCC28
+p22xp10	PAL22XP10	nincs megadva (24 láb)
+p22xp10lcc	PAL22XP10	LCC28
+p23s8	PAL23S8	nincs megadva (20 láb)
+p24l10	PAL24L10	nincs megadva (28 láb)
+p24r10	PAL24R10	nincs megadva (28 láb)
+p26v12	PAL26V12	nincs megadva (28 láb)
+p29m16	PAL29M16	nincs megadva (24 láb)
+p29m16lcc	PAL29M16	LCC28
+p29ma16	PAL29MA16	nincs megadva (24 láb)
+p29ma16lcc	PAL29MA16	LCC28
+p32r16	PAL32R16	nincs megadva (40 láb)
+p32r16lcc	PAL32R16	LCC44
+p32vx10	PAL32VX10	nincs megadva (24 láb)
+p32vx10lcc	PAL32VX10	LCC28
+p64r32	PAL64R32	nincs megadva (84 láb)
+p64r32pga	PAL64R32	PGA88
+p6l16	PAL6L16	nincs megadva (24 láb)
+p7c330	PAL7C330	nincs megadva (28 láb)
+p7c331	PAL7C331	nincs megadva (28 láb)
+p7c332	PAL7C332	nincs megadva (28 láb)
+p8l14	PAL8L14	nincs megadva (24 láb)
+pa7024	PALA7024	nincs megadva (24 láb)
+pc220	PALC220	nincs megadva (20 láb)
+pc220lcc	PALC220	LCC20
+pc508	PALC508	nincs megadva (28 láb)
+pld9000	PALLD9000	nincs megadva (100 láb)
+plx448	PALLX448	nincs megadva (24 láb)
+ra10p4	RA10P4	nincs megadva (18 láb)
+ra10p8	RA10P8	nincs megadva (24 láb)
+ra11p4	RA11P4	nincs megadva (18 láb)
+ra11p8	RA11P8	nincs megadva (24 láb)
+ra12p4	RA12P4	nincs megadva (20 láb)
+ra12p8	RA12P8	nincs megadva (24 láb)
+ra13p8	RA13P8	nincs megadva (24 láb)
+ra5p16	RA5P16	nincs megadva (24 láb)
+ra5p8	RA5P8	nincs megadva (16 láb)
+ra6p16	RA6P16	nincs megadva (24 láb)
+ra8p4	RA8P4	nincs megadva (16 láb)
+ra8p8	RA8P8	nincs megadva (20 láb)
+ra9p4	RA9P4	nincs megadva (16 láb)
+ra9p8	RA9P8	nincs megadva (20 láb)
+v2500	V2500	nincs megadva (40 láb)
+v2500lcc	V2500	LCC44
+v750	V750	nincs megadva (24 láb)
+v750lcc	V750	LCC28
+virtual	VIRTUAL	nincs megadva (200 láb)
