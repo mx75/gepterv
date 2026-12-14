@@ -218,7 +218,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 
 ### Külső kutatási fájlok állapota
 
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 31 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 37 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
 - `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 15 jelöltsor, 13 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
 
 
@@ -239,3 +239,10 @@ A külső jelöltek között megjelent két Atmel-kapcsolat is: az Atmel 1990-es
 
 
 A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 26-os halmazt.
+
+
+### Atmel ATF16V8B és ATF20V8B – gyártónként eltérő CUPL módnevek
+
+Az Atmel saját ATF16V8B adatlapja a CUPL fordítóhoz név szerint rendeli a `G16V8MS` (Registered), `G16V8MA` (Complex), `G16V8AS` (Simple) és `G16V8` (Auto Select) módokat. Ez közvetlenül alátámasztja az Atmel `ATF16V8B` aliasokat a CUPL32 `g16v8ma`, `g16v8ms` és `g16v8` azonosítókhoz.
+
+Az Atmel ATF20V8B adatlapján a CUPL-módnevek eltérnek: `G20V8MS` (Registered), `G20V8MA` (Complex), `G20V8` (Simple), `G20V8A` (Auto Select). Ez alátámasztja az Atmel `ATF20V8B` aliasokat a `g20v8ms`, `g20v8ma` és `g20v8` azonosítókhoz. A Lattice GAL20V8 adatlapja ezzel szemben a Simple módra `G20V8AS`, az Auto Selectre `G20V8` alakot ad. Ezért a `g20v8s` belső azonosítót nem normalizáltam automatikusan sem `G20V8`, sem `G20V8AS` alakra.
