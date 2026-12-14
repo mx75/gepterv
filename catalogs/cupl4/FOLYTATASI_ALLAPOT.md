@@ -1,6 +1,6 @@
 # CUPL4 – folytatási állapotlap
 
-**Állapot:** folyamatban – a forrásazonosítás, a teljes device-library leltár és a gyártói README-aliasok első feldolgozása lezárva; a 327 PLD-cél JED-támogatásának egyedi igazolása nyitott.
+**Állapot:** folyamatban – a CUPL4 saját forrásainak és a teljes device-library leltárnak az elemzése; a JEDPROBE nem kötelező munkalépés. A 327 fizikai PLD-cél könyvtári jelenléte igazolt, de a teljes JED-támogatásra vonatkozó célonkénti bizonyítékok továbbra is részlegesek.
 
 ## Rögzített forrásazonosítás
 
@@ -123,20 +123,20 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg egyetlen, külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi jelölt az `eszközjelöltek.tsv` fájlban marad.
 
-## JED-előszűrés előkészítve
+## JEDPROBE – opcionális, nem kötelező segédeszköz
 
-- `JEDPROBE.BAT`: 327 parancssori fordítási kísérlet, a pin-számhoz választott CUPL4 saját példafájllal.
-- `JEDPROBE.md`: futtatás és eredményértelmezés.
-- A script még nem futott le; az elemző környezetben nincs DOS futtató. A teljes 106 fájlos eredeti CUPL4 könyvtárban sem található kész `.JED` vagy `.ABS` kimenet, így az eszközönkénti futtatási bizonyítékot a DOS-os próba fogja szolgáltatni. A `JED_FOUND` pozitív eredmény, a `NO_JED_FILE + 0015cb` negatív, más hiba feloldatlan.
+- `JEDPROBE.BAT` és `JEDPROBE.md` előkészített, de le nem futtatott állományok. A batch 327 célon próbafordítást készítene, azonban ez nem része a kötelező kutatási módszernek.
+- A CUPL32 kutatásához hasonló statikus bizonyítékalapú feldolgozás önmagában folytatható; nem szükséges minden célra DOS-fordítást indítani.
+- A JEDPROBE később opcionális ellenőrző eszközként használható, ha egy konkrét, statikusan fel nem oldható cél miatt indokolt. A jelenlegi feladatban nem kell futtatni.
 
 ## Következő konkrét lépések
 
-1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
-2. A 327 PLD-jelölt közül azok azonosítása, amelyekhez a CUPL4 4.0a DLIB-h könyvtárral tényleges `.JED` állomány keletkezik; csak ezek kerülhetnek át a főlistába.
-3. A 142 olyan fizikai PLD-azonosító típusnév-mezőjének feloldása, amelyhez jelenleg nincs kitöltött `tipusnev`; kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak jelöltek maradnak.
-4. A 488 típusnév-jelöltből a közvetlen CUPL4-kapcsolatok és a családszintű MCUPL-megfeleltetések további feloldása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
-5. A 12 külső gyártói bizonyíték erősségének és hiányainak további bővítése; különösen a TI, AMD/MMI, SGS-Thomson, Exel és Intel típusnevek.
-6. Az explicit LCC/PGA jelölések és egyéb tokozásinformációk ellenőrzése a CUPL4 saját forrásaiban; a lábszámból továbbra sem következtetünk tokozásra.
+1. A hét eredeti `.DL` forrás és a végső `CUPL.DL` struktúrájának további statikus vizsgálata: rekordhatárok, belső azonosítók, könyvtári metaadatok és a CBLD által használt struktúra.
+2. A `0015cb device not yet fully supported` hibakód előfeltételeinek vizsgálata a CUPL4 saját fitter/compiler nyomaiból; az általános hibaüzenetet nem szabad automatikusan minden célra érvényesnek tekinteni.
+3. A típusnév nélküli fizikai PLD-azonosítók feloldása kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak elkülönített jelöltek maradnak.
+4. A MCUPL Device Selection Guide és a belső mnemoniclista közötti, jelenleg csak jelölt kapcsolatokat tovább bontani; a több gyártói nevet/mnemonicot tartalmazó eseteket nem szabad sorrend alapján párosítani.
+5. Az explicit LCC/PGA jelölések és egyéb, CUPL4-forrásban ténylegesen megadott tokozási információk ellenőrzése; a lábszámból továbbra sem következtetünk tokozásra.
+6. A statikus bizonyítékok alapján a főlista státuszainak felülvizsgálata. JEDPROBE csak konkrétan indokolt, feloldatlan cél esetén használható opcionális kiegészítésként.
 
 ## Korlátok és tiltások
 
