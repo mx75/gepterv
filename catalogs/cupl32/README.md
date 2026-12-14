@@ -132,3 +132,17 @@ A két jegyzéket szándékosan külön tartom: a megerősített családszintű 
 
 
 A kézi jelöltek között különösen óvatosan kezelendő a `p1020eg8` és `p1020ev8`: az MCUPL gyártói táblája `AMPAL10H20EG8` és `AMPAL10H20EV8` neveket tartalmaz, miközben a jelenlegi alapjegyzék `PAL1020EG8` és `PAL1020EV8` alakot használ. Ezeket a fő TSV-ben nem javítottam automatikusan; a jelöltfájlban névstruktúra-eltérésként szerepelnek. Ugyanígy jelölt, nem végleges kapcsolat a `PAL1012C4A` és a `p1012c4`, illetve az A-végződésű `p20rp...a`/`p22p10a` célok és a végződés nélküli AMD/MMI nevek között.
+
+## A még le nem fedett belső azonosítók célzott ellenőrzése
+
+A 49 korábban megfeleltetés nélkül maradt alapazonosítót ismét összevetettem a CUPL 3.2 `MCUPL.EXE` binárisával. A vizsgálat elkülönítette a Device Selection Guide menüjében szereplő belső/családneveket a külön gyártó–típus rekordoktól: a menüben látható név önmagában nem gyártói alias.
+
+Három új kapcsolat került a külön jelöltjegyzékbe:
+
+- `pc220` – a menü belső neve `PC220`; a gyártói rekordtáblában Intel `85C220` szerepel (MCUPL-eltolás: `0x11924`). A közös 220-as családkód erős kapcsolat, de az eltérő gyártói típusjelölés miatt jelölt marad.
+- `pc508` – a menü belső neve `PC508`; a gyártói rekordtáblában Intel `85C508` szerepel (eltolás: `0x1193a`). Ugyanilyen okból jelölt.
+- `plx448` – a menüben `PLX448`, a gyártói rekordban PLX `PLX448` szerepel (eltolás: `0x11958`). A név egyezik, de a CUPLC közvetlen token–típusnév táblája nem tartalmazza ezt az azonosítót, ezért ez is a jelöltfájlban marad.
+
+A többi 46 azonosítóhoz a vizsgált MCUPL-forrás nem adott olyan egyértelmű gyártói rekordot, amelyet a fenti szabályok szerint hozzá lehetne rendelni. Különösen az `EP312/EP324`, az `F...` családváltozatok, a `GAL...MA/MS/S` változatok és a PAL `...V/H` változatok menübejegyzései nem tekinthetők önmagukban gyártói típusnév-bizonyítéknak. Ezeket nem kötöttem automatikusan más családok aliasaihoz.
+
+A három új sor jelöltként szerepel, nem került át az ellenőrzött aliasjegyzékbe. A 206 alapazonosítóból így továbbra is 45-öt fed le a közvetlen CUPLC-horgonyú ellenőrzött jegyzék, 115 szerepel a jelöltjegyzékben, és 46 marad gyártói megfeleltetés nélkül. A 104 LCC/MLCC csomagváltozat kezelése változatlan.
