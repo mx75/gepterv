@@ -218,3 +218,11 @@
 - A rekordok száma és sorrendje a forráskönyvtárakban pontosan egyezik a `0DEV.LST` megfelelő részhalmazával: PLD20 69, PLD24 115, PLD28 18, PLD40 12 (a `virtual` céllal együtt), PLD28SMT 109, PLD44SMT 5, PROMS 14. Mind a hét fájlban nulla az eltérés.
 - A végső `CUPL.DL` ugyanilyen 24 bájtos indexet tartalmaz offset 199-től; 342 rekordja sorrendben és név szerint 342/342 egyezik a teljes `0DEV.LST` táblával.
 - Ez közvetlen bináris bizonyíték arra, hogy a 0DEV.LST azonosítólistája a CUPL4 saját device-library adatstruktúrájához tartozik, és a forráskönyvtárakból a végső könyvtárba átkerül. Nem bizonyítja önmagában, hogy mind a 327 fizikai PLD cél teljes JEDEC-kimeneti támogatással rendelkezik.
+
+
+## 2026-12-14 – Tokozásjelölések pontosítása a belső azonosítókban
+
+- A 327 fizikai PLD-jelölt belső azonosítóit újraellenőriztem az explicit végződésekre. 94 azonosító `LCC`, 19 `MLCC`, 1 pedig `PGA` végződésű.
+- A jelöltek táblájában a lábszám mellett csak a belső azonosítóban szó szerint szereplő végződést rögzítem; nem bontom ki és nem normalizálom más tokozásnévvé.
+- A korábbi táblában a 19 `MLCC` végződés tévesen `LCC`-ként szerepelt. Javítottam: most `MLCC végződéssel` olvasható, a nyers belső azonosító változatlan.
+- A `PGA` jelölés egyetlen jelenlegi előfordulása: `p64r32pga` (88 pin). Az `LCC` és `MLCC` jelölések külön maradnak; az `MLCC` jelentését nem találgatom.
