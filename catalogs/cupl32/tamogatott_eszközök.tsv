@@ -99,9 +99,9 @@ p1020eg8	PAL1020EG8	nincs megadva (24 láb)
 p1020eg8lcc	PAL1020EG8	LCC28
 p1020ev8	PAL1020EV8	nincs megadva (24 láb)
 p1020ev8lcc	PAL1020EV8	LCC28
-p1020g8	PAL1020G8	nincs megadva (24 láb)
+p1020g8	PAL10H20G8	nincs megadva (24 láb)
 p1020g8lcc	PAL1020G8	LCC28
-p1020p8	PAL1020P8	nincs megadva (24 láb)
+p1020p8	PAL10H20P8	nincs megadva (24 láb)
 p1020p8lcc	PAL1020P8	LCC28
 p10h8	PAL10H8	nincs megadva (20 láb)
 p10l8	PAL10L8	nincs megadva (20 láb)
@@ -125,7 +125,7 @@ p14p4	PAL14P4	nincs megadva (20 láb)
 p14p4v	PAL14P4V	nincs megadva (20 láb)
 p14p8	PAL14P8	nincs megadva (24 láb)
 p14p8lcc	PAL14P8	LCC28
-p14r21	PAL14R21	nincs megadva (24 láb)
+p14r21	PMS14R21	nincs megadva (24 láb)
 p16c1	PAL16C1	nincs megadva (20 láb)
 p16h2	PAL16H2	nincs megadva (20 láb)
 p16h8	PAL16H8	nincs megadva (20 láb)
