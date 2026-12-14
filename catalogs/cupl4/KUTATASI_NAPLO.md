@@ -50,3 +50,12 @@
 - Az `xl78c800` → `XL78C800` kapcsolatot nem a bináris szomszédos karakterláncokból, hanem a CUPL4 saját README-jének Exel-sorából vettem át.
 - A README gyártó–belső mnemonic megfeleltetései külön táblába kerültek; a perjel által összefogott gyártói megnevezéseket külön sorokra bontottam.
 - A README kifejezetten közli, hogy az SGS-Thomson GAL36V18 neve GAL6001-re változott; mindkét névváltozatot megőriztem a `g6001` belső azonosító alatt.
+
+
+## 2026-12-14 – A teljes device-library buildlánc ellenőrzése
+
+- A `CUPL.BLD` a normál alapkönyvtárat építi a `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL` és `PROMS.DL` forrásokból.
+- A `BUILDSMT.BAT` és a `SMT.BLD` külön kiterjesztési útvonalat mutat: a korábbi `CUPL.DL`-hez hozzáadja a `PLD28SMT.DL` és `PLD44SMT.DL` könyvtárakat.
+- A bináris könyvtárak karakterláncainak egyeztetése a `0DEV.LST` minden sorát lefedte: PLD20.DL 69, PLD24.DL 115, PLD28.DL 18, PLD40.DL 12, PLD28SMT.DL 109, PLD44SMT.DL 5, PROMS.DL 14 azonosító. A hét könyvtár összesen 342 különböző azonosítót fed le; hiányzó vagy idegen sor nem maradt.
+- A `0DEV.LST` 342 azonosítójából 14 a `PROMS.DL` `ra...` célja, 1 a `PLD40.DL` virtuális eszköze, és 327 a négy alap PLD + két SMT PLD könyvtár fizikai célazonosítója.
+- A `0DEV.LST` a `CUPL.DL rev: DLIB-h` állapotát jelzi; a build fájlok alapján az SMT-kiterjesztés beépítése külön lépés. A 0DEV.LST ezért a készülő főlista teljes leltárának közvetlen forrása, a könyvtárfájlok pedig az egyes azonosítók forráskönyvtári jelenlétét igazolják.
