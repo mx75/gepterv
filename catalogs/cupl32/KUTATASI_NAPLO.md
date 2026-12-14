@@ -563,3 +563,31 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A nyitott azonosítók száma változatlanul 21.
 - A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
 - Új, lezárt belső ellenőrzés: a CUPL32 tényleges `CUPL.DL` címtára pontosan 326 aktív bejegyzést / 325 egyedi azonosítót tartalmaz, és a 21 nyitott azonosító mind benne van.
+
+## 22. Az eredeti CBLD 3.2a program előkerült a CUPL32-csomagból – 2026-12-14
+
+### Közvetlen helyi bizonyíték
+- A teljes GitHub-könyvtárlista ellenőrzésekor előkerült az eddig külön nem kiemelt `apps_extracted/CUPL/CBLD.EXE` állomány.
+- Méret: 31 520 bájt; Git blob SHA: `10c5267a345e13e7ae7f0e8906dc202a69416741`.
+- A DOS MZ bináris karakterlánc-táblája tartalmazza a teljes programazonosítót: `CBLD CUPL Device Library Management Program 3.2a`, továbbá a `Copyright (C) 1983,1989 Logical Devices, Inc.` megjelölést.
+- A bináris súgószövege:
+  - `-b`: generate library using build file
+  - `-e`: list valid extensions
+  - `-l`: list long contents of library
+  - `-m`: list allowable macros by pin
+  - `-t`: list contents of library
+  - `-u`: use specified library for listings
+- A `0.LST` fejlécében ugyanaz a CBLD 3.2a programnév, verzió és szerzői jogi megjelölés szerepel. Ez a fájl a könyvtár tartalomjegyzékének kimenete.
+- A `BUILD.BAT` több helyen közvetlenül `CBLD -B CUPL.BLD` parancsot futtat. A `CUPL.BLD` a `TEMP1.DL` és `TEMP2.DL` forráskönyvtárak összes bejegyzését a `TEMP3.DL` célkönyvtárba másolja; a `BUILDSMT.BAT` a két SMT-archívumot illeszti hozzá.
+- Ez közvetlenül bizonyítja, hogy az eredeti CBLD 3.2a program a vizsgált CUPL32-csomag része; nem kell külső CBLD-lemezképet keresni a program azonosításához.
+
+### Következő, korlátozott vizsgálati lehetőségek
+- A `-t` listázás eredménye már rendelkezésre áll `0.LST` néven; a tényleges `CUPL.DL` címtár közvetlen dekódolása ezt 326 aktív bejegyzéssel és 325 egyedi azonosítóval függetlenül megerősítette.
+- A `-e` kiterjesztéslista még új, jelenlegi fázisba illő információt adhat a CUPL által elfogadott tok-/változatjelölésekről; ezt a következő célzott lépésben lehet vizsgálni.
+- A `-l` részletes könyvtárlista és a `-m` lábankénti makrólista pterm-/OLMC-/belső szerkezeti irányba vezet; ezeket a jelenlegi fázisban nem futtatjuk és nem dolgozzuk fel.
+- A külső CBLD 5.0a forráskód-tár továbbra is csak későbbi verziójú összehasonlító anyag; az eredeti 3.2a program most már helyben megvan.
+
+### Eredmény
+- Az eredeti CBLD 3.2a program megtalálva és verziója közvetlenül igazolva.
+- A CUPL32 könyvtárépítő lánc (ARC → CBLD → CUPL.DL) a saját BAT/BLD fájlokkal dokumentált.
+- A 21 külső gyártói megfeleltetési nyitott azonosító változatlan; ez a felfedezés a forráskörnyezetet és a további vizsgálati lehetőségeket tisztázza, nem új alias-megfeleltetés.
