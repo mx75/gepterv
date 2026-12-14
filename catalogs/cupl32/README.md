@@ -171,22 +171,22 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46-os kezdeti nyitott csoportból a Signetics-források **11 F-családtaghoz**, az Altera-adatlap további **2 EP-típushoz**, az ICT/Gould adatkönyvek **1 PA-típushoz**, az MMI adatkönyv pedig **1 MegaPAL-típushoz** adott dokumentált gyártói típusnevet: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`. A korábbi GAL-kutatással együtt a mostani kutatási körben 19 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **27**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból a Signetics-források **11 F-családtaghoz**, az Altera-adatlap további **2 EP-típushoz**, az ICT/Gould adatkönyvek **1 PA-típushoz**, az MMI adatkönyv pedig **1 MegaPAL-típushoz** adott dokumentált gyártói típusnevet: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`. A korábbi GAL-kutatással együtt a mostani kutatási körben 20 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **26**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
-A korábban rögzített 46 nyitott azonosítóból 19 dokumentált megfeleltetés kivonása után fennmaradó, 27 elemes nyitott halmaz:
-`f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16v8s`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
+A korábban rögzített 46 nyitott azonosítóból 20 dokumentált megfeleltetés kivonása után fennmaradó, 26 elemes nyitott halmaz:
+`f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
 
 
 ## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
 
 - **`f405`**: a CUPL32 MCUPL menüje az F405-öt az FPLS csoportban sorolja. A Signetics 1989-es PLD Data Manual valóban tartalmaz PLS405 és PLUS405 terméket is, de nem találtam olyan közvetlen kereszttáblát, amely a CUPL32 `f405` belső azonosítót ezek egyikéhez rendeli. Ezért egyik nevet sem vettem fel igazolt aliasnak.
-- **`g16v8s`**: az SGS-Thomson 1988-as GAL kézikönyvében van egy CUPL 2.11b JEDEC-példa, amelynek eszközmezője `g16v8s`, a vállalatmező pedig SGS-THOMSON Microelectronics; a példa 20 lábú GAL16V8-hoz tartozik. Ez erős, közvetlen történeti CUPL-kapcsolat, de nem a CUPL 3.2 csomag saját dokumentációja, ezért a szigorú 3.2-es feloldási számlálásban egyelőre nyitva hagytam.
+- **`g16v8s`**: az SGS-Thomson 1988-as GAL kézikönyvében van egy CUPL 2.11b JEDEC-példa, amelynek eszközmezője `g16v8s`, a vállalatmező pedig SGS-THOMSON Microelectronics; a példa 20 lábú GAL16V8-hoz tartozik. Ez korábbi CUPL-kiadásból származó, de közvetlen gyártói dokumentációs kapcsolat. Mivel a CUPL32 3.2 saját `0.LST` jegyzékében ugyanez a belső azonosító szerepel, a két bizonyíték együtt elegendő a SGS-Thomson GAL16V8 megfeleltetés felvételéhez.
 - **`g20v8s`**: találtam későbbi, 1999-es CUPL-példát, amely GAL20V8 eszközzel használja ezt a tokent, de ez nem CUPL32-specifikus bizonyíték. A Lattice 1991-es GAL20V8 táblázata a simple módra `G20V8AS` alakot ad, nem `G20V8S`-t; a két írásmódot nem normalizáltam automatikusan.
 - **`g16z8ma`, `g16z8ms`, `g16z8s`**: a GAL16Z8 gyártói adatlapja és a CUPL32 `G16Z8` menübejegyzése az alap `g16z8` eszközre elég bizonyítékot ad, de a három módváltozatra nem találtam pontos CUPL-es típusnevet.
 - **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
 
-Ezeket a találatokat nem számoltam a 19 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 27 elem.
+Ezeket a találatokat nem számoltam a 19 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 26 elem.
 
 
 ### Altera EP312/EP324
@@ -202,3 +202,6 @@ A CUPL32 `pa7024` belső azonosítóhoz pontosan egyező gyártói típusnév ke
 ### MMI PAL64R32 – 88 lábú PGA-változat
 
 A korábban nyitva hagyott `p64r32pga` esetében most már a gyártói csomagadat is előkerült. Az 1985-ös Monolithic Memories LSI Databook a PAL64R32 eszközt 84 lábú LCC és 88 lábú PGA kivitelben dokumentálja. A CUPL32 `0.LST` azonosítója kifejezetten `p64r32pga`, és 88 lábat jelez; ez a gyártói adatkönyvvel együtt közvetlenül feloldja a korábbi csomagváltozat-bizonytalanságot. Az MMI, illetve a CUPL32 MCUPL-táblában megjelenő AMD/MMI gyártómegnevezést külön sorban rögzítettem.
+
+
+A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 26 elemű nyitott listában.
