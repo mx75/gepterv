@@ -23,7 +23,7 @@
 - `CUPL.EXE` – parancssori meghajtóprogram; a `-j` opciót a `CUPL0.TXT` JEDEC-kimenetként dokumentálja.
 - `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` könyvtárlista, `-b` build.
 - `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; a binárisok ellenőrizve, de külön célazonosító-listát nem találtam bennük.
-- `CUPLC.EXE` – fordító; közvetlen belső azonosító–PAL/PMS névpárok és JEDEC-map készítésre utaló üzenet.
+- `CUPLC.EXE` – fordító; JEDEC-map készítésre utaló üzenet, továbbá 45 párból álló, PDS2XNF-exporthoz kötődő PAL/PMS névtábla (`cuplc_pds2xnf_nevtabla.tsv`), amely nem általános JED-alias bizonyíték.
 - `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
 - `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
