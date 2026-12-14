@@ -583,7 +583,7 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 
 ### Következő, korlátozott vizsgálati lehetőségek
 - A `-t` listázás eredménye már rendelkezésre áll `0.LST` néven; a tényleges `CUPL.DL` címtár közvetlen dekódolása ezt 326 aktív bejegyzéssel és 325 egyedi azonosítóval függetlenül megerősítette.
-- A `-e` kiterjesztéslista még új, jelenlegi fázisba illő információt adhat a CUPL által elfogadott tok-/változatjelölésekről; ezt a következő célzott lépésben lehet vizsgálni.
+- A `-e` kapcsoló nem tokozási kiterjesztéseket listáz: a későbbi WinCUPL kézikönyv 2.2.3 fejezete szerint az adott eszközhöz használható változó-kiterjesztéseket (például flip-flop- és output-enable funkciókat). Ez OLMC-/makrócellaszintű téma, ezért a jelenlegi fázisban ezt sem futtatjuk és nem dolgozzuk fel. Forrás: [Microchip/Atmel WinCUPL User’s Manual, 2.2.3](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/doc0737.pdf#page=15).
 - A `-l` részletes könyvtárlista és a `-m` lábankénti makrólista pterm-/OLMC-/belső szerkezeti irányba vezet; ezeket a jelenlegi fázisban nem futtatjuk és nem dolgozzuk fel.
 - A külső CBLD 5.0a forráskód-tár továbbra is csak későbbi verziójú összehasonlító anyag; az eredeti 3.2a program most már helyben megvan.
 
