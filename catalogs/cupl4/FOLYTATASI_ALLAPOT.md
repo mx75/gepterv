@@ -84,7 +84,7 @@
 - Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 487 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
-- Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
+- Végleges támogatott főlista: 1 sor (`g16v8s`); a többi 326 fizikai PLD-jelölt JED-kimenetének egyedi igazolása nyitott.
 
 ## MCUPL menüegyeztetés
 
@@ -100,6 +100,8 @@ A `CUPL.DL` végső binárisban a 0DEV.LST mind a 342 azonosítója megtalálhat
 Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, konkrét CUPL4 azonosítókat nem nevez meg, ezért önmagában nem alapja a 327 jelölt kizárásának. A PA7024 külön kivétel: a README csak CUPL-386 jövőbeli támogatásaként említi, és nincs CUPL4 device-library bejegyzése.
 
 ## Külső dokumentumokból származó részleges megerősítés
+
+- A `g16v8s` belső azonosítóhoz CUPL 4.0a / DLIB-h-26-9 környezetből teljes JED-példa került elő. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
 
 A gyártói típusnév-külső bizonyíték táblában jelenleg 12 tétel van: National, Cypress, Signetics, Altera, Intel és Exel források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú, a többi gyártói adatkönyv vagy termékdokumentum.
 
@@ -119,7 +121,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 ## Támogatási státusz – fontos korlátozás
 
-A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
+A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg egyetlen, külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi jelölt az `eszközjelöltek.tsv` fájlban marad.
 
 ## Következő konkrét lépések
 
