@@ -615,3 +615,11 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A kézikönyv példái szerint `P10L8` a PAL10L8, `F100` pedig a Signetics 82S100 eszköz mnemonicja. A prefix tehát nem gyártóazonosító; ugyanaz az F/P prefix több eltérő architektúra-családot fed le.
 - Forrás: [LDI CUPL Programmer's Reference Guide, Table 2.1](https://ece-classes.usc.edu/ee459/library/documents/CUPL_Reference.pdf#page=81), Rev. 10/23/12.
 - Ez későbbi CUPL-dokumentáció, nem közvetlen CUPL32-megfeleltetés. A jelenlegi 21 nyitott azonosító esetében továbbra sem szabad pusztán az `f` vagy `p` prefixből gyártót következtetni. A VLSI/Harris/Signetics jelöltek státusza nem változik.
+
+## 25. A DOK/PLUG „Programmable Logic User's Guide” tartalmának ellenőrzése – 2026-12-14
+
+- A `apps_extracted/CUPL/DOK/README` szerint a `PLUG` program egy külön, DOS 2.0+ környezetben futó „Programmable Logic User's Guide” interaktív nézője. A könyvtár `PLUG.EXE` és `SDS.EXE` fájljai azonos méretű, külön adatfájlokat (`.CDT` és `.COD`) megnyitó segédprogramok.
+- A `LEV1.CDT`–`LEV5.CDT`, `MAIN.CDT` és `SDS.CDT` tartalmak karakterlánc-szintű vizsgálatakor általános PLD-oktatási témák, eszközválasztási fejezetek és példák kerültek elő. Példák: PAL20R8, PAL22V10, PAL20RS8, GAL20V8 és EP600; a dokumentum a Signetics AMAZE szoftver nevét is említi.
+- A dokumentum nem a CUPL 3.2 eszközkönyvtárának listája, nem tartalmazza a 21 nyitott CUPL32 belső azonosító pontos Device-token ↔ gyártói típus kapcsolatát, és nem azonosít fordítóverziót a példákhoz.
+- Az `SDS.CDT` egyes karakterláncai között szerepel a „Device selection: P16R4 12 Inputs?” kérdés, de a fájl tartalma nem alkot megbízható gyártói kereszttáblát; a `SDS.EXE` saját `SDS.COD`/`SDS.CDT` adatfájlokat váró külön segédprogram.
+- Eredmény: a DOK/PLUG anyag általános oktatási dokumentáció, nem használható a CUPL32 gyártói aliasok bizonyítására. A 21 nyitott azonosító és a katalógus státusza változatlan.
