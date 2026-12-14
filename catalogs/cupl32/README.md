@@ -204,7 +204,7 @@ A CUPL32 `pa7024` belső azonosítóhoz pontosan egyező gyártói típusnév ke
 A korábban nyitva hagyott `p64r32pga` esetében most már a gyártói csomagadat is előkerült. Az 1985-ös Monolithic Memories LSI Databook a PAL64R32 eszközt 84 lábú LCC és 88 lábú PGA kivitelben dokumentálja. A CUPL32 `0.LST` azonosítója kifejezetten `p64r32pga`, és 88 lábat jelez; ez a gyártói adatkönyvvel együtt közvetlenül feloldja a korábbi csomagváltozat-bizonytalanságot. Az MMI, illetve a CUPL32 MCUPL-táblában megjelenő AMD/MMI gyártómegnevezést külön sorban rögzítettem.
 
 
-A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 26 elemű nyitott listában.
+A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 25 elemű nyitott listában.
 
 
 ### Külső P-család device-file jelöltek – még nem feloldott kapcsolatok
@@ -238,7 +238,7 @@ Az `EXAMPLES.ARC` archívum 65 bejegyzését fejlécszinten összevetettem az `E
 Az Atmel 1990-es évekbeli szoftvertámogatási táblázata CUPL 3.0 támogatást jelez az ATF16V8B és ATF20V8B eszközökhöz, de a gyártói adatlapok a CUPL módneveket `G16V8...` és `G20V8...` alakban adják meg. Ezért az előzetes `f16v8`→ATF16V8B és `f20v8`→ATF20V8B jelölteket visszavontam: a hasonló alapszám önmagában nem elegendő, és a CUPL32 belső azonosító nem egyezik a gyártói adatlap CUPL-mnemonicjával.
 
 
-A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 26-os halmazt.
+A CUPL32 példákban szereplő `WAITGEN.PLD` (PAL16R4, 82S155) és `SHFTCNT4.PLD` (82S159) további Signetics FPLS-típusneveket adnak. Mivel az első fájl belső Device mezője `P16R4`, a másodikban pedig nincs Device mező, a `f155`/`f159` kapcsolatok nem közvetlenek; ezért a 82S155 és 82S159 nevek csak külső jelöltként szerepelnek, nem csökkentik a nyitott 25-ös halmazt.
 
 
 ### Atmel ATF16V8B és ATF20V8B – gyártónként eltérő CUPL módnevek
