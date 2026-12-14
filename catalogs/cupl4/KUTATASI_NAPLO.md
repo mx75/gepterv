@@ -77,7 +77,7 @@
 - A CUPLC.EXE közvetlen PAL-név párokkal már igazolt neveit nem duplikáltam jelöltként. A PTOC-listából fennmaradó, 0DEV.LST azonosítóval névformailag egyező, de CUPLC.EXE-ben nem párosított neveket külön jelöltként rögzítettem. Ezek nem kerültek a megerősített gyártói típusnév-listába.
 - A PTOC.EXE puszta jelenléte vagy PAL-típusneveinek listája nem bizonyítja, hogy az adott eszköz a CUPL4 4.0a fitterében JEDEC-kimenetre alkalmas.
 - Negatív találat: `f7024` karakterlánc szerepel a `CUPLC.EXE`-ben, de nem szerepel a 0DEV.LST-ben és egyik CUPL4 `.DL` forráskönyvtárban sem. A CUPL4 README azt írja, hogy PA7024-támogatás CUPL-386-ban lesz elérhető; ezért a `f7024` nem CUPL4 4.0a cél.
-- Negatív találat: a README megemlíti az Intel 5AC312/5AC324 és Altera EP512 architektúrákat, de ezeknek nincs belső azonosítójuk a 0DEV.LST-ben és a CUPL4 device-library forrásokban. Nem kerültek be a céljelöltek közé.
+- Pontosítás a MCUPL Device Selection Guide feldolgozása után: az Intel 5AC312 és 5AC324 típusnevekhez a menü/családsorrend alapján `ep312` és `ep324` belső azonosító-jelölt tartozik; ezek az azonosítók a 0DEV.LST-ben léteznek, de a kapcsolat továbbra is csak jelölt. Az Altera EP512-nek nincs CUPL4-es belső PLD-azonosítója, ezért kizárva.
 
 - Külön névjelöltként felvettem az `ATV2500` ↔ `v2500` és az `ATV2500 LCC` ↔ `v2500lcc` kapcsolatot: a CUPL4 README mind az ATV2500 nevet, mind a v2500/v2500lcc mnemonic revíziókat említi, de a megfeleltetés nincs kifejezetten kimondva, ezért csak jelölt.
 
@@ -139,3 +139,11 @@
 - A nyers lista és a jelölt párosítás külön fájlban marad; egyik sem bizonyítja önmagában a JEDEC-kimenetet.
 
 - A nyers `MCUPL.EXE` Device Selection Guide sorok és a 177 belső menü-mnemonic indexpozíciója külön is rögzítve lett: `mcupl_gyartoi_lista.tsv` és `mcupl_belso_menulista.tsv`. A nyers gyártói jegyzék tartalmazza a karakterlánc-indexet is, így az egyes jelöltek visszakereshetők a binárisban.
+
+
+## 2026-12-14 – A teljes CUPL4 csomag további segédprogramjainak ellenőrzése
+
+- `SMALL.BLD` egy csökkentett `SMALLIB.DL` könyvtárat állít elő; a `TRANSFER.BAT` ezt átmenetileg `CUPL.DL` néven telepíti. Ez alternatív, szűkített könyvtárépítés, nem új eszközforrás és nem ad új célazonosítókat.
+- `PALASM.OPR` a `PTOC.EXE` PALASM→CUPL fordító opciófájlja; önmagában nem eszközlista és nem JEDEC-bizonyíték.
+- A `CUPLX.EXE`, `WCSIM.EXE`, `MCUPL.EXE`, `EZEDIT.EXE`, `CSIM.EXE`, `CSIMA.EXE` és `ARCE.COM` szövegállományait is átvizsgáltam. A gyártói Device Selection Guide és a belső Device List a `MCUPL.EXE`-ben található; a többi segédprogramban nem találtam új, 0DEV.LST-hez kapcsolható célazonosító-listát.
+- A `0DEV.LST` 342 sora közül egyetlen eszköznél sincs nulla revízió, nulla fuse-szám vagy nulla pterm-szám. Ez a könyvtárdefiníció teljességét támasztja alá, de önmagában továbbra sem bizonyítja az eszközönkénti JED-kimenetet.
