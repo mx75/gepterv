@@ -67,7 +67,7 @@
 - Fizikai PLD-jelöltek: 327.
 - Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal: 65; feloldatlan típusnév: 262.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 29.
-- Külön típusnév-jelöltek: 17.
+- Külön típusnév-jelöltek: 21 (17 korábbi + 4 külső útmutatóval jelölt név).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
 
 ## Végső könyvtár-egyeztetés
@@ -75,6 +75,11 @@
 A `CUPL.DL` végső binárisban a 0DEV.LST mind a 342 azonosítója megtalálható (az `ep300` egy `Eep300` karakterláncba ágyazva). A forráskönyvtárak és a végső `CUPL.DL` egyezése teljes.
 
 Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, konkrét CUPL4 azonosítókat nem nevez meg, ezért önmagában nem alapja a 327 jelölt kizárásának. A PA7024 külön kivétel: a README csak CUPL-386 jövőbeli támogatásaként említi, és nincs CUPL4 device-library bejegyzése.
+
+## Külső dokumentumokból származó részleges megerősítés
+
+- A `p16r4` belső célhoz találtam egy 1990-es CUPL 4.XX mintát, amely JED fájlt készít. A mintakönyvtár DLIB-d-26-11, míg a CUPL4 4.0a DLIB-h, ezért ez nem tekinthető azonos verziójú bizonyítéknak.
+- A National 1990 databook külsőleg megerősíti a README PAL1016C4 és PAL1016PE8 típuscsalád-neveit; a PAL1020RP4-re nem adott találatot.
 
 ## Támogatási státusz – fontos korlátozás
 
