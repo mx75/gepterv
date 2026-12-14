@@ -53,6 +53,12 @@
 - PROMS.DL: 14 `ra...` memória/PROM cél, kizárandó.
 - Összesen: 342 különböző azonosító; 327 fizikai PLD marad a főlistában.
 
+## PTOC és további névjelöltek
+
+- A `PTOC.EXE` 3.2a verziójú PALASM→CUPL fordító; 54 PAL típusnevet tartalmaz.
+- 48 név belső azonosítóval névformailag egyeztethető; a CUPLC.EXE-ben közvetlenül párosítottakon túli nevek csak jelöltként szerepelnek.
+- `f7024` / PA7024, valamint 5AC312, 5AC324 és EP512 nem szerepelnek a CUPL4 eszközkönyvtárban; kizárva.
+
 ## Támogatási státusz – fontos korlátozás
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
