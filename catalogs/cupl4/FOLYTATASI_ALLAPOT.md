@@ -56,7 +56,8 @@
 ## PTOC és további névjelöltek
 
 - A `PTOC.EXE` 3.2a verziójú PALASM→CUPL fordító; 54 PAL típusnevet tartalmaz.
-- 48 név belső azonosítóval névformailag egyeztethető; a CUPLC.EXE-ben közvetlenül párosítottakon túli nevek csak jelöltként szerepelnek.
+- 48 név belső azonosítóval névformailag egyeztethető; a CUPLC.EXE-ben közvetlenül párosítottakon túli nevek közül 15 került jelöltként a külön táblába.
+- További 2 ATV2500/ATV2500 LCC névjelölt szerepel a `v2500` és `v2500lcc` azonosítókhoz; a kapcsolat nem explicit.
 - `f7024` / PA7024, valamint 5AC312, 5AC324 és EP512 nem szerepelnek a CUPL4 eszközkönyvtárban; kizárva.
 
 ## Támogatási státusz – fontos korlátozás
