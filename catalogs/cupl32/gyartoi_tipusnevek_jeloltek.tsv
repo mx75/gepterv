@@ -8,16 +8,13 @@ ep1800	EP1800	Altera	EP1800	azonos típusnév	0xdc9d	családszintű jelölt; nin
 g16v8	GAL16V8	Signetics	PLC16V8	gyártói előtag normalizálása	0xe809	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	Signetics	PLC20V8	gyártói előtag normalizálása	0xe837	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	AMD/MMI	PALCE16V8	gyártói előtag normalizálása	0xe867	családszintű jelölt; nincs CUPLC közvetlen pár
-g16v8	GAL16V8	Lattice	GAL16V8	azonos típusnév	0xe87f	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	National	GAL16V8	azonos típusnév	0xe895	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	SGS-Thompson	GAL16V8	azonos típusnév	0xe8ab	családszintű jelölt; nincs CUPLC közvetlen pár
 g16v8	GAL16V8	VLSI Tech.	VP16V8E	gyártói előtag normalizálása	0xe8c1	családszintű jelölt; nincs CUPLC közvetlen pár
 g16z8	GAL16Z8	Lattice	GAL16Z8	azonos típusnév	0xe8d7	családszintű jelölt; nincs CUPLC közvetlen pár
-g16z8	GAL16Z8	SGS-Thompson	GAL16Z8	azonos típusnév	0xe8ed	családszintű jelölt; nincs CUPLC közvetlen pár
 g18v10	GAL18V10	Lattice	GAL18V10	azonos típusnév	0xe904	családszintű jelölt; nincs CUPLC közvetlen pár
 g20ra10	GAL20RA10	Lattice	GAL20RA10	azonos típusnév	0xe91d	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	AMD/MMI	PALCE20V8	gyártói előtag normalizálása	0xe937	családszintű jelölt; nincs CUPLC közvetlen pár
-g20v8	GAL20V8	Lattice	GAL20V8	azonos típusnév	0xe94f	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	National	GAL20V8	azonos típusnév	0xe965	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	SGS-Thompson	GAL20V8	azonos típusnév	0xe97b	családszintű jelölt; nincs CUPLC közvetlen pár
 g20v8	GAL20V8	VLSI Tech.	VP20V8E	gyártói előtag normalizálása	0xe991	családszintű jelölt; nincs CUPLC közvetlen pár
