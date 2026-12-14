@@ -653,3 +653,30 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Nyitott azonosítók: változatlanul 21.
 - A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
 - Ez a bejegyzés a keresési nyomvonalat egészíti ki; nem módosítja a bizonyítottsági állapotot.
+
+
+## 28. CUPL 3.2a JEDEC-ben előforduló V750 cél – verzióhatár ellenőrzése – 2026-12-14
+
+### Közvetlen CUPL-bizonyíték
+- Az 1994. október 11-i US5530483A szabadalom U43 watchdog PLD-jének tényleges JEDEC-kimenetét közli.
+- A JEDEC fejléc: `CUPL 3.2a Serial# MD-32A-6506`, `Device v750`, `Library DLIB-h-25-2`; a fejlécet közvetlenül követi a JEDEC fuse-adat (`*QP24`, `*QF14394`).
+- A szabadalom szövege U43-at kifejezetten watchdog PLD-ként azonosítja. Ez tehát nem pusztán forráskód-példa, hanem valós CUPL 3.2a JED-kimenet.
+- Forrás: https://patents.justia.com/patent/5530483 (Description, U43 watchdog PLD; a releváns rész a 170–184. sor körül).
+
+### Fizikai típusazonosítás
+- Az Atmel gyártói alkalmazási jegyzete a CUPL device-neveket közvetlenül összerendeli a fizikai típussal:
+  - `V750` → `ATV750 DIP`
+  - `V750LCC` → `ATV750 PLCC`
+  - `V750B` → `ATV750B DIP`
+  - `V750BLCC` → `ATV750B PLCC`
+- A szabadalmi JEDEC `Device v750` tokenje és az Atmel-táblázat `V750` CUPL neve azonos (kis-/nagybetű eltérés figyelmen kívül hagyásával). Így a CUPL 3.2a JEDEC-példa fizikai típusa: **Atmel ATV750 DIP, 24 láb**.
+- A 24 lábat a JEDEC `*QP24` mezője és az Atmel 1990-es adatkönyvének ATV750 kiválasztási táblája is megerősíti; az adatkönyv 24 DIP és 28 LCC kivitelt különböztet meg.
+- Források:
+  - Atmel, *Using the ATV750, ATV750B, and ATF750C Erasable Programmable Logic Device*, Table 1-1: https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf#page=1
+  - Atmel, *1990 Atmel Data Book*, ATV750 selection guide: https://www.bitsavers.org/components/atmel/_dataBooks/1990_Atmel_Data_Book.pdf#page=68
+
+### Hatókör és katalóguskezelés
+- A `v750` nem szerepel a jelenlegi CUPL 3.2 csomag `0.LST` állományának 325 egyedi belső azonosítója között, és a hét mellékelt ARC-könyvtár 326 tokenelőfordulása között sem.
+- A bizonyíték egy külön, későbbi/eltérő `CUPL 3.2a` futásból és `DLIB-h-25-2` könyvtárból származik. Ezért a `v750` fontos, verzióhatárt jelző külső találat, de **nem szabad hozzáadni a jelenlegi CUPL 3.2 csomag 310 soros fő TSV-jéhez**, és nem szabad a 0.LST/ARC teljességi számokat módosítani.
+- Ez a találat nem old fel a korábbi 21 nyitott azonosítóból egyet sem; az eredeti 21-es nyitott halmaz változatlan.
+- A CUPL 3.2a-bizonyítékot külön kell kezelni a csomagolt CUPL 3.2 tartalmától. Ha később külön 3.2a/3.2b katalógus készül, a `v750 → ATV750 DIP` megfeleltetés átvehető oda, a forrásokkal együtt.
