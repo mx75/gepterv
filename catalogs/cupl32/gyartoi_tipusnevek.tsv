@@ -1,0 +1,183 @@
+belső_azonosító	CUPLC_típusnév	gyártó	gyártói_típusnév	megfeleltetés	CUPLC.EXE_offset	MCUPL.EXE_offset
+p10h8	PAL10H8	AMD/MMI	PAL10H8	közvetlen névegyezés	0x1be9b	0xeaca
+p10h8	PAL10H8	Lattice	RAL10H8	gyártói előtag normalizálása	0x1be9b	0xeae1
+p10h8	PAL10H8	National	DMPAL10H8	gyártói előtag normalizálása	0x1be9b	0xeafa
+p10h8	PAL10H8	SGS-Thompson	RAL10H8	gyártói előtag normalizálása	0x1be9b	0xeb13
+p10l8	PAL10L8	AMD/MMI	PAL10L8	közvetlen névegyezés	0x1bea9	0xeb2a
+p10l8	PAL10L8	Lattice	RAL10L8	gyártói előtag normalizálása	0x1bea9	0xeb41
+p10l8	PAL10L8	National	DMPAL10L8	gyártói előtag normalizálása	0x1bea9	0xeb5a
+p10l8	PAL10L8	SGS-Thompson	RAL10L8	gyártói előtag normalizálása	0x1bea9	0xeb73
+p12h6	PAL12H6	AMD/MMI	PAL12H6	közvetlen névegyezés	0x1beb7	0xf152
+p12h6	PAL12H6	Lattice	RAL12H6	gyártói előtag normalizálása	0x1beb7	0xf169
+p12h6	PAL12H6	National	DMPAL12H6	gyártói előtag normalizálása	0x1beb7	0xf182
+p12h6	PAL12H6	SGS-Thompson	RAL12H6	gyártói előtag normalizálása	0x1beb7	0xf19b
+p12l6	PAL12L6	AMD/MMI	PAL12L6	közvetlen névegyezés	0x1bec5	0xf1b2
+p12l6	PAL12L6	Lattice	RAL12L6	gyártói előtag normalizálása	0x1bec5	0xf1c9
+p12l6	PAL12L6	National	DMPAL12L6	gyártói előtag normalizálása	0x1bec5	0xf1e2
+p12l6	PAL12L6	SGS-Thompson	RAL12L6	gyártói előtag normalizálása	0x1bec5	0xf1fb
+p14h4	PAL14H4	AMD/MMI	PAL14H4	közvetlen névegyezés	0x1bed3	0xf37c
+p14h4	PAL14H4	Lattice	RAL14H4	gyártói előtag normalizálása	0x1bed3	0xf393
+p14h4	PAL14H4	National	DMPAL14H4	gyártói előtag normalizálása	0x1bed3	0xf3ac
+p14h4	PAL14H4	SGS-Thompson	RAL14H4	gyártói előtag normalizálása	0x1bed3	0xf3c5
+p14l4	PAL14L4	AMD/MMI	PAL14L4	közvetlen névegyezés	0x1bee1	0xf3dc
+p14l4	PAL14L4	Lattice	RAL14L4	gyártói előtag normalizálása	0x1bee1	0xf3f3
+p14l4	PAL14L4	National	DMPAL14L4	gyártói előtag normalizálása	0x1bee1	0xf40c
+p14l4	PAL14L4	SGS-Thompson	RAL14L4	gyártói előtag normalizálása	0x1bee1	0xf425
+p16h2	PAL16H2	AMD/MMI	PAL16H2	közvetlen névegyezés	0x1beef	0xf735
+p16h2	PAL16H2	Lattice	RAL16H2	gyártói előtag normalizálása	0x1beef	0xf74c
+p16h2	PAL16H2	National	DMPAL16H2	gyártói előtag normalizálása	0x1beef	0xf765
+p16h2	PAL16H2	SGS-Thompson	RAL16H2	gyártói előtag normalizálása	0x1beef	0xf77e
+p16l2	PAL16L2	AMD/MMI	PAL16L2	közvetlen névegyezés	0x1befd	0xf84e
+p16l2	PAL16L2	Lattice	RAL16L2	gyártói előtag normalizálása	0x1befd	0xf865
+p16l2	PAL16L2	National	DMPAL16L2	gyártói előtag normalizálása	0x1befd	0xf87e
+p16l2	PAL16L2	SGS-Thompson	RAL16L2	gyártói előtag normalizálása	0x1befd	0xf897
+p16l8	PAL16L8	AMD/MMI	PAL16L8	közvetlen névegyezés	0x1bf0b	0xf922
+p16l8	PAL16L8	Cypress	C16L8	gyártói előtag normalizálása	0x1bf0b	0xf938
+p16l8	PAL16L8	Lattice	RAL16L8	gyártói előtag normalizálása	0x1bf0b	0xf94d
+p16l8	PAL16L8	National	DMPAL16L8	gyártói előtag normalizálása	0x1bf0b	0xf966
+p16l8	PAL16L8	Samsung	CPL16L8	gyártói előtag normalizálása	0x1bf0b	0xf97f
+p16l8	PAL16L8	Signetics	PLHS16L8	gyártói előtag normalizálása	0x1bf0b	0xf997
+p16l8	PAL16L8	Texas Instr.	TIBPAL16L8	gyártói előtag normalizálása	0x1bf0b	0xf9cb
+p16p8	PAL16P8	AMD/MMI	PAL16P8	közvetlen névegyezés	0x1bf19	0xfab1
+p16p8	PAL16P8	Fairchild	F16P8	gyártói előtag normalizálása	0x1bf19	0xfac7
+p16p8	PAL16P8	Lattice	RAL16P8	gyártói előtag normalizálása	0x1bf19	0xfadc
+p16p8	PAL16P8	National	DMPAL16P8	gyártói előtag normalizálása	0x1bf19	0xfaf5
+p16p8	PAL16P8	SGS-Thompson	RAL16P8	gyártói előtag normalizálása	0x1bf19	0xfb0e
+p16p8	PAL16P8	Ricoh	EPL16P8	gyártói előtag normalizálása	0x1bf19	0xfb55
+p16c1	PAL16C1	AMD/MMI	PAL16C1	közvetlen névegyezés	0x1bf27	0xf6d5
+p16c1	PAL16C1	Lattice	RAL16C1	gyártói előtag normalizálása	0x1bf27	0xf6ec
+p16c1	PAL16C1	National	DMPAL16C1	gyártói előtag normalizálása	0x1bf27	0xf705
+p16c1	PAL16C1	SGS-Thompson	RAL16C1	gyártói előtag normalizálása	0x1bf27	0xf71e
+p16r4	PAL16R4	AMD/MMI	PAL16R4	közvetlen névegyezés	0x1bf35	0xfcdc
+p16r4	PAL16R4	Cypress	C16R4	gyártói előtag normalizálása	0x1bf35	0xfcf2
+p16r4	PAL16R4	Harris	HPL16R4	gyártói előtag normalizálása	0x1bf35	0xfd07
+p16r4	PAL16R4	Lattice	RAL16R4	gyártói előtag normalizálása	0x1bf35	0xfd1e
+p16r4	PAL16R4	National	DMPAL16R4	gyártói előtag normalizálása	0x1bf35	0xfd37
+p16r4	PAL16R4	Samsung	CPL16R4	gyártói előtag normalizálása	0x1bf35	0xfd50
+p16r4	PAL16R4	Signetics	PLUS16R4	gyártói előtag normalizálása	0x1bf35	0xfd68
+p16r4	PAL16R4	Texas Instr.	TIBPAL16R4	gyártói előtag normalizálása	0x1bf35	0xfd83
+p16r6	PAL16R6	AMD/MMI	PAL16R6	közvetlen névegyezés	0x1bf43	0xfd9d
+p16r6	PAL16R6	Cypress	C16R6	gyártói előtag normalizálása	0x1bf43	0xfdb3
+p16r6	PAL16R6	Harris	HPL16R6	gyártói előtag normalizálása	0x1bf43	0xfdc8
+p16r6	PAL16R6	Lattice	RAL16R6	gyártói előtag normalizálása	0x1bf43	0xfddf
+p16r6	PAL16R6	National	DMPAL16R6	gyártói előtag normalizálása	0x1bf43	0xfdf8
+p16r6	PAL16R6	Samsung	CPL16R6	gyártói előtag normalizálása	0x1bf43	0xfe11
+p16r6	PAL16R6	Signetics	PLUS16R6	gyártói előtag normalizálása	0x1bf43	0xfe29
+p16r6	PAL16R6	Texas Instr.	TIBPAL16R6	gyártói előtag normalizálása	0x1bf43	0xfe44
+p16r8	PAL16R8	AMD/MMI	PAL16R8	közvetlen névegyezés	0x1bf51	0xfe5e
+p16r8	PAL16R8	Cypress	C16R8	gyártói előtag normalizálása	0x1bf51	0xfe74
+p16r8	PAL16R8	Harris	HPL16R8	gyártói előtag normalizálása	0x1bf51	0xfe89
+p16r8	PAL16R8	Lattice	RAL16R8	gyártói előtag normalizálása	0x1bf51	0xfea0
+p16r8	PAL16R8	National	DMPAL16R8	gyártói előtag normalizálása	0x1bf51	0xfeb9
+p16r8	PAL16R8	Samsung	CPL16R8	gyártói előtag normalizálása	0x1bf51	0xfed2
+p16r8	PAL16R8	Signetics	PLUS16R8	gyártói előtag normalizálása	0x1bf51	0xfeea
+p16r8	PAL16R8	Texas Instr.	TIBPAL16R8	gyártói előtag normalizálása	0x1bf51	0xff05
+p16ra8	PAL16RA8	AMD/MMI	PAL16RA8	közvetlen névegyezés	0x1bf5f	0xff20
+p16ra8	PAL16RA8	National	DMPAL16RA8	gyártói előtag normalizálása	0x1bf5f	0xff3b
+p16rp4	PAL16RP4	AMD/MMI	PAL16RP4	közvetlen névegyezés	0x1bf6f	0xff56
+p16rp4	PAL16RP4	Fairchild	F16RP4	gyártói előtag normalizálása	0x1bf6f	0xff6d
+p16rp4	PAL16RP4	Lattice	RAL16RP4	gyártói előtag normalizálása	0x1bf6f	0xff9d
+p16rp4	PAL16RP4	National	DMPAL16RP4	gyártói előtag normalizálása	0x1bf6f	0xffb8
+p16rp4	PAL16RP4	SGS-Thompson	RAL16RP4	gyártói előtag normalizálása	0x1bf6f	0xffd3
+p16rp4	PAL16RP4	Ricoh	EPL16RP4	gyártói előtag normalizálása	0x1bf6f	0xffeb
+p16rp6	PAL16RP6	AMD/MMI	PAL16RP6	közvetlen névegyezés	0x1bf7f	0x10003
+p16rp6	PAL16RP6	Fairchild	F16RP6	gyártói előtag normalizálása	0x1bf7f	0x1001a
+p16rp6	PAL16RP6	Lattice	RAL16RP6	gyártói előtag normalizálása	0x1bf7f	0x10049
+p16rp6	PAL16RP6	National	DMPAL16RP6	gyártói előtag normalizálása	0x1bf7f	0x10063
+p16rp6	PAL16RP6	SGS-Thompson	RAL16RP6	gyártói előtag normalizálása	0x1bf7f	0x1007d
+p16rp6	PAL16RP6	Ricoh	EPL16RP6	gyártói előtag normalizálása	0x1bf7f	0x10095
+p16rp8	PAL16RP8	AMD/MMI	PAL16RP8	közvetlen névegyezés	0x1bf8f	0x100ad
+p16rp8	PAL16RP8	National	DMPAL16RP8	gyártói előtag normalizálása	0x1bf8f	0x1010d
+p16rp8	PAL16RP8	SGS-Thompson	RAL16RP8	gyártói előtag normalizálása	0x1bf8f	0x10127
+p16rp8	PAL16RP8	Ricoh	EPL16RP8	gyártói előtag normalizálása	0x1bf8f	0x1013f
+p6l16	PAL6L16	AMD/MMI	PAL6L16	közvetlen névegyezés	0x1bf9f	0x11763
+p12l10	PAL12L10	AMD/MMI	PAL12L10	közvetlen névegyezés	0x1bfad	0xf213
+p12l10	PAL12L10	Cypress	C12L10	gyártói előtag normalizálása	0x1bfad	0xf22a
+p12l10	PAL12L10	National	DMPAL12L10	gyártói előtag normalizálása	0x1bfad	0xf243
+p14l8	PAL14L8	AMD/MMI	PAL14L8	közvetlen névegyezés	0x1bfbd	0xf43c
+p14l8	PAL14L8	Cypress	C14L8	gyártói előtag normalizálása	0x1bfbd	0xf452
+p14l8	PAL14L8	Lattice	RAL14L8	gyártói előtag normalizálása	0x1bfbd	0xf467
+p14l8	PAL14L8	National	DMPAL14L8	gyártói előtag normalizálása	0x1bfbd	0xf480
+p14l8	PAL14L8	SGS-Thompson	RAL14L8	gyártói előtag normalizálása	0x1bfbd	0xf499
+p16l6	PAL16L6	AMD/MMI	PAL16L6	közvetlen névegyezés	0x1bfcb	0xf8ae
+p16l6	PAL16L6	Cypress	C16L6	gyártói előtag normalizálása	0x1bfcb	0xf8c4
+p16l6	PAL16L6	Lattice	RAL16L6	gyártói előtag normalizálása	0x1bfcb	0xf8d9
+p16l6	PAL16L6	National	DMPAL16L6	gyártói előtag normalizálása	0x1bfcb	0xf8f2
+p16l6	PAL16L6	SGS-Thompson	RAL16L6	gyártói előtag normalizálása	0x1bfcb	0xf90b
+p18l4	PAL18L4	AMD/MMI	PAL18L4	közvetlen névegyezés	0x1bfd9	0x102ae
+p18l4	PAL18L4	Cypress	C18L4	gyártói előtag normalizálása	0x1bfd9	0x102c4
+p18l4	PAL18L4	Lattice	RAL18L4	gyártói előtag normalizálása	0x1bfd9	0x102d9
+p18l4	PAL18L4	National	DMPAL18L4	gyártói előtag normalizálása	0x1bfd9	0x102f2
+p18l4	PAL18L4	SGS-Thompson	RAL18L4	gyártói előtag normalizálása	0x1bfd9	0x1030b
+p20l2	PAL20L2	AMD/MMI	PAL20L2	közvetlen névegyezés	0x1bfe7	0x107bd
+p20l2	PAL20L2	Cypress	C20L2	gyártói előtag normalizálása	0x1bfe7	0x107d3
+p20l2	PAL20L2	Lattice	RAL20L2	gyártói előtag normalizálása	0x1bfe7	0x107e8
+p20l2	PAL20L2	National	DMPAL20L2	gyártói előtag normalizálása	0x1bfe7	0x10801
+p20l2	PAL20L2	SGS-Thompson	RAL20L2	gyártói előtag normalizálása	0x1bfe7	0x1081a
+p20c1	PAL20C1	AMD/MMI	PAL20C1	közvetlen névegyezés	0x1bff5	0x10759
+p20c1	PAL20C1	National	DMPAL20C1	gyártói előtag normalizálása	0x1bff5	0x10772
+p20l8	PAL20L8	AMD/MMI	PAL20L8	közvetlen névegyezés	0x1c003	0x10831
+p20l8	PAL20L8	Cypress	PALC20L8	gyártói előtag normalizálása	0x1c003	0x10849
+p20l8	PAL20L8	Lattice	RAL20L8	gyártói előtag normalizálása	0x1c003	0x10861
+p20l8	PAL20L8	National	DMPAL20L8	gyártói előtag normalizálása	0x1c003	0x1087a
+p20l8	PAL20L8	Samsung	CPL20L8	gyártói előtag normalizálása	0x1c003	0x10893
+p20l8	PAL20L8	SGS-Thompson	RAL20L8	gyártói előtag normalizálása	0x1c003	0x108aa
+p20l8	PAL20L8	Signetics	PLUS20L8	gyártói előtag normalizálása	0x1c003	0x108c2
+p20l8	PAL20L8	Texas Instr.	TIBPAL20L8	gyártói előtag normalizálása	0x1c003	0x108dd
+p20l10	PAL20L10	AMD/MMI	PAL20L10	közvetlen névegyezés	0x1c011	0x108f8
+p20l10	PAL20L10	Cypress	C20L10	gyártói előtag normalizálása	0x1c011	0x1090f
+p20l10	PAL20L10	National	DMPAL20L10	gyártói előtag normalizálása	0x1c011	0x10928
+p20l10	PAL20L10	Samsung	CPL20L10	gyártói előtag normalizálása	0x1c011	0x10943
+p20l10	PAL20L10	Texas Instr.	TIBPAL20L10	gyártói előtag normalizálása	0x1c011	0x1095f
+p20x4	PAL20X4	AMD/MMI	PAL20X4	közvetlen névegyezés	0x1c021	0x10a22
+p20x4	PAL20X4	National	DMPAL20X4	gyártói előtag normalizálása	0x1c021	0x10a3b
+p20x4	PAL20X4	Texas Instr.	TIBPAL20X4	gyártói előtag normalizálása	0x1c021	0x10a57
+p20x8	PAL20X8	AMD/MMI	PAL20X8	közvetlen névegyezés	0x1c02f	0x10a71
+p20x8	PAL20X8	National	DMPAL20X8	gyártói előtag normalizálása	0x1c02f	0x10a8a
+p20x8	PAL20X8	Texas Instr.	TIBPAL20X8	gyártói előtag normalizálása	0x1c02f	0x10abf
+p20x10	PAL20X10	AMD/MMI	PAL20X10	közvetlen névegyezés	0x1c03d	0x10ada
+p20x10	PAL20X10	National	DMPAL20X10	gyártói előtag normalizálása	0x1c03d	0x10af5
+p20x10	PAL20X10	Texas Instr.	TIBPAL20X10	gyártói előtag normalizálása	0x1c03d	0x10b13
+p20r4	PAL20R4	AMD/MMI	PAL20R4	közvetlen névegyezés	0x1c04d	0x10d75
+p20r4	PAL20R4	Cypress	C20R4	gyártói előtag normalizálása	0x1c04d	0x10d8b
+p20r4	PAL20R4	Harris	HPL20R4	gyártói előtag normalizálása	0x1c04d	0x10da0
+p20r4	PAL20R4	Lattice	RAL20R4	gyártói előtag normalizálása	0x1c04d	0x10db7
+p20r4	PAL20R4	National	DMPAL20R4	gyártói előtag normalizálása	0x1c04d	0x10dd0
+p20r4	PAL20R4	Samsung	CPL20R4	gyártói előtag normalizálása	0x1c04d	0x10de9
+p20r4	PAL20R4	Signetics	PLUS20R4	gyártói előtag normalizálása	0x1c04d	0x10e01
+p20r4	PAL20R4	Texas Instr.	TIBPAL20R4	gyártói előtag normalizálása	0x1c04d	0x10e1c
+p20r6	PAL20R6	AMD/MMI	PAL20R6	közvetlen névegyezés	0x1c05b	0x10e36
+p20r6	PAL20R6	Cypress	C20R6	gyártói előtag normalizálása	0x1c05b	0x10e4c
+p20r6	PAL20R6	Harris	HPL20R6	gyártói előtag normalizálása	0x1c05b	0x10e61
+p20r6	PAL20R6	Lattice	RAL20R6	gyártói előtag normalizálása	0x1c05b	0x10e78
+p20r6	PAL20R6	National	DMPAL20R6	gyártói előtag normalizálása	0x1c05b	0x10e91
+p20r6	PAL20R6	Samsung	CPL20R6	gyártói előtag normalizálása	0x1c05b	0x10eaa
+p20r6	PAL20R6	Signetics	PLUS20R6	gyártói előtag normalizálása	0x1c05b	0x10ec2
+p20r6	PAL20R6	Texas Instr.	TIBPAL20R6	gyártói előtag normalizálása	0x1c05b	0x10edd
+p20r8	PAL20R8	AMD/MMI	PAL20R8	közvetlen névegyezés	0x1c069	0x10ef7
+p20r8	PAL20R8	Cypress	C20R8	gyártói előtag normalizálása	0x1c069	0x10f0d
+p20r8	PAL20R8	Harris	HPL20R8	gyártói előtag normalizálása	0x1c069	0x10f22
+p20r8	PAL20R8	Lattice	RAL20R8	gyártói előtag normalizálása	0x1c069	0x10f39
+p20r8	PAL20R8	National	DMPAL20R8	gyártói előtag normalizálása	0x1c069	0x10f52
+p20r8	PAL20R8	Samsung	CPL20R8	gyártói előtag normalizálása	0x1c069	0x10f6b
+p20r8	PAL20R8	Signetics	PLUS20R8	gyártói előtag normalizálása	0x1c069	0x10f83
+p20r8	PAL20R8	Texas Instr.	TIBPAL20R8	gyártói előtag normalizálása	0x1c069	0x10f9e
+p20ra10	PAL20RA10	AMD/MMI	PAL20RA10	közvetlen névegyezés	0x1c077	0x10fba
+p20ra10	PAL20RA10	Cypress	C20RA10	gyártói előtag normalizálása	0x1c077	0x10fd3
+p20ra10	PAL20RA10	National	DMPAL20RA10	gyártói előtag normalizálása	0x1c077	0x10fee
+p20s10	PAL20s10	AMD/MMI	PAL20S10	közvetlen névegyezés	0x1c089	0x109eb
+p20rs4	PAL20RS4	AMD/MMI	PAL20RS4	közvetlen névegyezés	0x1c099	0x11218
+p20rs10	PAL20RS10	AMD/MMI	PAL20RS10	közvetlen névegyezés	0x1c0a9	0x1124b
+p22v10	PAL22V10	AMD/MMI	AMPAL22V10	gyártói előtag normalizálása	0x1c0bb	0x11453
+p22v10	PAL22V10	Atmel	AT22V10	gyártói előtag normalizálása	0x1c0bb	0x1146d
+p22v10	PAL22V10	Cypress	PALC22V10	gyártói előtag normalizálása	0x1c0bb	0x11486
+p22v10	PAL22V10	Gazelle	GA22V10	gyártói előtag normalizálása	0x1c0bb	0x1149f
+p22v10	PAL22V10	Samsung	CPL22V10	gyártói előtag normalizálása	0x1c0bb	0x114f1
+p22v10	PAL22V10	Texas Instr.	TIBPAL22V10	gyártói előtag normalizálása	0x1c0bb	0x1150d
+p1020p8	PAL10H20P8	AMD/MMI	AMPAL10H20P8	gyártói előtag normalizálása	0x1c0cb	0xf08d
+p1020g8	PAL10H20G8	AMD/MMI	AMPAL10H20G8	gyártói előtag normalizálása	0x1c0de	0xf06e
+p32vx10	PAL32VX10	AMD/MMI	PAL32VX10	közvetlen névegyezés	0x1c0f1	0x11883
+p22rx8	PAL22RX8	AMD/MMI	PAL22RX8	közvetlen névegyezés	0x1c103	0x11438
+p32r16	PAL32R16	AMD/MMI	PAL32R16	közvetlen névegyezés	0x1c125	0x11869
+p64r32	PAL64R32	AMD/MMI	PAL64R32	közvetlen névegyezés	0x1c135	0x1189d
+p14r21	PMS14R21	AMD/MMI	PMS14R21	közvetlen névegyezés	0x1c145	0xf524
