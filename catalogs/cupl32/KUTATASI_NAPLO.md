@@ -272,3 +272,44 @@ Ez gyártó–CAD eszköz beszállítói szintű iparági áttekintés, nem bels
 - Új, közvetlen CUPL 3.2 `Device` token + fizikai típus crosswalk: nincs.
 - A 21 nyitott azonosító változatlan.
 - A katalógus TSV-k változatlanok; csak ez a kutatási napló kapott új keresési bejegyzést.
+
+
+
+## 11. Kiegészítő kutatási kör – 2026-12-14 (korabeli kézikönyv- és szaklaparchívumok)
+
+### Új keresési irány
+A korábban használt exact-token lekérdezések változatlan ismétlése helyett korabeli forrásarchívumokban és gyártói kézikönyvekben kerestem:
+- Logical Devices CUPL 3.2 DOS kézikönyvek és céladatbázisok;
+- CUPL + VLSI/FPLS/PAL eszközök 1980-as/1990-es évekbeli szakirodalmi előfordulásai;
+- a nyitott F- és VLSI-azonosítók más archívumokban, régi forráskódokban és szabadalmi példákban;
+- PA7024-hez CUPL 3.2-es fitter/JEDEC útvonal.
+
+### Újonnan megnyitott források és értékelésük
+
+1. **AMD/MMI 1988 PAL Device Data Book**, CUPL-rész, 3-44 és következő oldalak.
+   - Archív másolat: `https://archive.decromancer.ca/bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf`
+   - A 3-44. oldal bemutatja a CUPL logikai leírási/fordítási szemléletét.
+   - A következő példa „Allowable Target Device Types” listája: PAL16L8, 82S153, EP300.
+   - A forrás nem nevezi meg a CUPL compiler verzióját, nem tartalmazza a vizsgált belső ID-ket (`f16v8*`, `f20v8*`, `f22v8z*`, `f405`, `g20v8s`, VLSI P-tokenek vagy `pa7024`), és nem kapcsolja ezeket a fizikai eszközökhöz.
+   - A dokumentum általános CUPL-használati háttérforrás, nem verzióspecifikus CUPL 3.2 crosswalk; a 21 nyitott tételből egyet sem old fel.
+
+2. **Electronics, 1990. december – Logical Devices CUPL hirdetés.**
+   - Archív PDF: `https://www.worldradiohistory.com/Archive-Electronics/90s/90/Electronics-1990-12.pdf#page=77`
+   - A hirdetés a CUPL PLD compiler MS-DOS, Apollo, Sun VAX és UNIX platformokon való elérhetőségét állítja.
+   - Nem ad compiler-verziót, belső Device tokent, gyártói eszközlistát vagy konkrét JEDEC-mintát; ezért nem használható nyitott ID feloldására.
+
+3. **Electronics, 1990. június és 1991. augusztus – korabeli CUPL hirdetések.**
+   - A keresési találatok hasonló Logical Devices hirdetéseket mutattak.
+   - Ezek általános termék-/platformhirdetések, nem verzióspecifikus eszközadatbázisok; a fenti 1990. decemberi példán túl nem adtak új bizonyítékot.
+
+### Kizárt / nem releváns találatok
+- A CUPL Programmer's Reference Guide Rev. 10/23/12, valamint az Advanced PLD3 változata CUPL 4.XX mintát tartalmaz; nem használható a DOS-os CUPL 3.2 ID-k feloldására.
+- A WinCUPL kézikönyvek 1996-os/Windows-kori mintái nem bizonyítják a CUPL 3.2-es támogatást.
+- Az AMD FusionPLD katalógus „well over 2,000 devices” állítása későbbi/általános CUPL-adatbázisra vonatkozik; nem közöl CUPL 3.2 belső Device-token crosswalkot.
+- A PA7024-hez előkerült CUPL-to-PEEL anyag továbbra is 4.5 vagy újabb CUPL-t követel; nem változtat a korábban dokumentált kizáráson.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 Device-token + fizikai típus crosswalk: nincs.
+- Új, JED/JEDEC kimenetet és valamelyik 21 nyitott azonosítót együtt igazoló forrás: nincs.
+- A 21 nyitott azonosító változatlan.
+- A katalógus TSV-k és a README nem változtak; ez a kör csak a kutatási naplót egészíti ki.
