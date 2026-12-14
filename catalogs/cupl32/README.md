@@ -220,3 +220,13 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 28 gyártói típusnév-sor, 23 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
 - `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 11 jelöltsor, 9 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
+
+
+### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
+
+A teljes `apps_extracted/CUPL/EXAMPLES` könyvtár `.PLD` fájljait is átvizsgáltam. Ezekben a `Device` mező és az `Allowable Target Device Types` megjegyzés közvetlen belső ID–célmegnevezés kapcsolatot ad:
+- `KEYBOARD.PLD`: `Device F100` → `Signetics 82S100`.
+- `DECADE.PLD`: `Device f157` → `82S157`; a Signetics 1981-es adatkönyve a 82S157-et saját FPLS eszközként sorolja fel.
+- `BUSARB.PLD`: `Device f105` → `82S105`; a Signetics adatkönyv ezt is saját FPLS eszközként azonosítja. Ez az ID nem volt része a kezdeti 46-os nyitott csoportnak.
+
+A 82S100 és 82S157 további gyártói aliasokként bekerültek a külső bizonyítékfájlba. Ezek a CUPL32 saját példafájljain alapulnak, tehát erősebbek a külső programozói listából származó puszta architektúrakód-egyezésnél. A `.PLD` fájlok `Company` mezője a példát készítő tervező/cég adata, nem feltétlenül a chip gyártója; ezért a gyártói típust az `Allowable Target Device Types` megjegyzésből vettem.
