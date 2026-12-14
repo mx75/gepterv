@@ -218,7 +218,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 
 ### Külső kutatási fájlok állapota
 
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 28 gyártói típusnév-sor, 23 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 31 gyártói típusnév-sor, 24 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
 - `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 11 jelöltsor, 9 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
 
 
@@ -230,3 +230,6 @@ A teljes `apps_extracted/CUPL/EXAMPLES` könyvtár `.PLD` fájljait is átvizsg�
 - `BUSARB.PLD`: `Device f105` → `82S105`; a Signetics adatkönyv ezt is saját FPLS eszközként azonosítja. Ez az ID nem volt része a kezdeti 46-os nyitott csoportnak.
 
 A 82S100 és 82S157 további gyártói aliasokként bekerültek a külső bizonyítékfájlba. Ezek a CUPL32 saját példafájljain alapulnak, tehát erősebbek a külső programozói listából származó puszta architektúrakód-egyezésnél. A `.PLD` fájlok `Company` mezője a példát készítő tervező/cég adata, nem feltétlenül a chip gyártója; ezért a gyártói típust az `Allowable Target Device Types` megjegyzésből vettem.
+
+
+Az `EXAMPLES.ARC` archívum 65 bejegyzését fejlécszinten összevetettem az `EXAMPLES/` kibontott könyvtárával: a két fájlnévhalmaz pontosan egyezik (65/65, hiányzó és többlet nincs). A 30 körüli `.PLD` és `.SI` példafájlban külön átnéztem a `Device`, `Company` és `Allowable Target Device Types` mezőket; a fenti három közvetlen F100/F105/F157 megfeleltetésen kívül nem került elő új, a kezdeti 46-os nyitott csoportba tartozó közvetlen belső ID–gyártói típusnév kapcsolat.
