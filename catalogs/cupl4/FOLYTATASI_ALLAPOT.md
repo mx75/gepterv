@@ -70,6 +70,13 @@
 - Külön típusnév-jelöltek: 33 (a Cypress csoportos megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
 
+## MCUPL menüegyeztetés
+
+- MCUPL.EXE belső Device List menüelemek: 180.
+- 0DEV.LST-vel egyező belső mnemonicok: 177.
+- Nem egyező elemek: két MISC kategória és P23SV8 (utóbbi nincs a CUPL4 device library-ben).
+- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic.
+
 ## Végső könyvtár-egyeztetés
 
 A `CUPL.DL` végső binárisban a 0DEV.LST mind a 342 azonosítója megtalálható (az `ep300` egy `Eep300` karakterláncba ágyazva). A forráskönyvtárak és a végső `CUPL.DL` egyezése teljes.
