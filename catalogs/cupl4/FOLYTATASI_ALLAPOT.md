@@ -70,6 +70,12 @@
 - Külön típusnév-jelöltek: 17.
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
 
+## Végső könyvtár-egyeztetés
+
+A `CUPL.DL` végső binárisban a 0DEV.LST mind a 342 azonosítója megtalálható (az `ep300` egy `Eep300` karakterláncba ágyazva). A forráskönyvtárak és a végső `CUPL.DL` egyezése teljes.
+
+Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, konkrét CUPL4 azonosítókat nem nevez meg, ezért önmagában nem alapja a 327 jelölt kizárásának. A PA7024 külön kivétel: a README csak CUPL-386 jövőbeli támogatásaként említi, és nincs CUPL4 device-library bejegyzése.
+
 ## Támogatási státusz – fontos korlátozás
 
 A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg üres, a jelöltek az `eszközjelöltek.tsv` fájlban vannak.
