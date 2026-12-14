@@ -35,3 +35,16 @@ A 19-es családnál a CUPL útmutató PALR19 és PALT19 családneveket említ. E
 ## Hatókör
 
 Ez a fájl csak a belső azonosítót, a típuscsalád megnevezését és a CUPL-forrásból kinyerhető tokozási információt tartalmazza. Fuse-, pterm- és OLMC-adatok, valamint rendelési kódok nem részei ennek a munkafázisnak.
+
+
+## Adatbázis- és archívumellenőrzés
+
+A `CUPL.DL` bináris adatbázisban végzett eszközazonosító-token ellenőrzés 325 olyan azonosítót talált, amely pontosan megegyezik a `0.LST` 325 egyedi eszközazonosítójával. Két további rövid belső karakterlánc (`fig`, `fbmux`) nem szerepel a CBLD eszközjegyzékében, ezért nem került a célazonosítók közé. Ez a vizsgálat a `0.LST` lista teljességét ellenőrzi, nem új eszközöket ad hozzá.
+
+A csomag saját építőfájljai az archívumok szerepét is rögzítik:
+
+- A `BUILD.BAT` a `PLD20.ARC`, `PLD24.ARC`, `PLD28.ARC`, `PLD40.ARC` és `PROMS.ARC` könyvtárakat egyesíti a normál `CUPL.DL` felépítéséhez.
+- A külön `BUILDSMT.BAT` a `PLD28SMT.ARC` és `PLD44SMT.ARC` könyvtárakat adja hozzá a már felépített adatbázishoz.
+- A `CUPL.BLD` és `SMT.BLD` leírófájlok megerősítik a fenti forráskönyvtár-összeállítást.
+
+Az archívumok tartalmának tényleges kibontása és a bennük lévő eszközrekordok külön ellenőrzése még nyitott feladat. A fenti építőfájlok alapján az archívumok funkciója és a normál, illetve SMT könyvtárak elkülönítése már igazolt; ez önmagában nem oldja fel az `LCC` és `MLCC` jelölések pontos fizikai tokformáját.
