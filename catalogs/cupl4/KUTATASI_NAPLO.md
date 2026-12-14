@@ -42,3 +42,11 @@
 - A `CUPLC.EXE` karakterláncai tartalmazzák a `creating jedec map` műveletet, `.jed` kimeneti jelölést, valamint több belső azonosító és PAL-típusnév egymás melletti párját (például `p20x8` → `PAL20X8`). Ez közvetlen CUPL4-programbizonyíték a belső név–típusnév kapcsolatokra.
 - A `CUPL.EXE` parancssori súgója rögzíti a `-j` opciót mint JEDEC letöltési formátumot; a `CQRG.TXT` a `.JED` fájlt JEDEC letöltési fájlként definiálja.
 - A főlista most a 327 fizikai PLD-könyvtári célazonosítót tartalmazza. A CUPLC.EXE-ben explicit típusnév-párként megtalált neveket kitöltöttük; a többi típusnév üresen maradt, nem lett találgatással kiegészítve. Az eszközönkénti JED-generálás külön futtatási tesztje még nyitott.
+
+
+## 2026-12-14 – CUPLC.EXE aliasok és README gyártói megfeleltetések
+
+- A `CUPLC.EXE` karakterlánc-párjait újraszűrtem: csak a tényleges PAL/PMS típusnévként felismert párok kerültek a főlista `tipusnev` mezőjébe. A korábbi tágabb szűrésből származó három téves párt (f7024→xl78c800, xl78c800→ep312, ep312→ep324) eltávolítottam.
+- Az `xl78c800` → `XL78C800` kapcsolatot nem a bináris szomszédos karakterláncokból, hanem a CUPL4 saját README-jének Exel-sorából vettem át.
+- A README gyártó–belső mnemonic megfeleltetései külön táblába kerültek; a perjel által összefogott gyártói megnevezéseket külön sorokra bontottam.
+- A README kifejezetten közli, hogy az SGS-Thomson GAL36V18 neve GAL6001-re változott; mindkét névváltozatot megőriztem a `g6001` belső azonosító alatt.
