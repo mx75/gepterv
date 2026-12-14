@@ -6,10 +6,26 @@ A jegyzék kizárólag a repository `apps_extracted/CUPL/` könyvtárában talá
 
 - `apps/CUPL.zip` – a csomag azonosítása CUPL 3.2-ként.
 - `apps_extracted/CUPL/CUPL.DL` – a CUPL 3.2 eszközadatbázisa.
-- `apps_extracted/CUPL/0.LST` – a CBLD által kiírt eszközjegyzék (Device, Rev, Pins, Fuses, Pterms).
-- `apps_extracted/CUPL/BUILD.BAT`, `CUPL.BLD`, `BUILDSMT.BAT`, `SMT.BLD` – az adatbázis felépítésének forrásai.
+- `apps_extracted/CUPL/CBLD.EXE` – az eredeti CUPL Device Library Management Program, a bináris fejlécszövege szerint CBLD 3.2a.
+- `apps_extracted/CUPL/0.LST` – a CBLD 3.2a által kiírt eszközjegyzék (Device, Rev, Pins, Fuses, Pterms).
+- `apps_extracted/CUPL/BUILD.BAT`, `CUPL.BLD`, `BUILDSMT.BAT`, `SMT.BLD` – az adatbázis felépítésének forrásai; a kötegelt fájlok közvetlenül a `CBLD -B` parancsot hívják.
 - `apps_extracted/CUPL/DOK/LEV2.CDT`, `LEV4.CDT` – a CUPL saját felhasználói útmutatójának eszköz- és családpéldái.
 - `apps_extracted/CUPL/CQRG.DOC` – a CUPL Quick Reference Guide; a `.JED` kimenetet kifejezetten JEDEC letöltési fájlként írja le, fuse- és opcionális tesztvektor-adatokkal.
+
+
+## Eredeti CBLD 3.2a
+
+A csomagban megtalálható az eredeti `CBLD.EXE` (31 520 bájt). A bináris saját szövegtáblájában ez szerepel: `CBLD CUPL Device Library Management Program 3.2a`, valamint a Logical Devices 1983/1989 szerzői jogi megjelölése. A parancssori súgó a következő műveleteket nevezi meg:
+
+- `-b`: eszközkönyvtár létrehozása build fájlból;
+- `-t`: a könyvtár tartalmának listázása;
+- `-l`: a könyvtár részletes tartalmának listázása;
+- `-e`: érvényes kiterjesztések listázása;
+- `-m`: lábanként megengedett makrók listázása;
+- `-u`: a listázáshoz használandó könyvtár megadása.
+
+A `BUILD.BAT` a hét ARC-forráskönyvtárból a `CBLD -B CUPL.BLD` hívásokkal építi fel a `CUPL.DL` fájlt; a `BUILDSMT.BAT` a két SMT-könyvtárat illeszti hozzá. A `0.LST` fejlécében ugyanez a CBLD 3.2a programnév és verzió szerepel, a listázás pedig 326 bejegyzést tartalmaz. Ez közvetlenül azonosítja a csomagban lévő eredeti könyvtárkezelő programot. A későbbi `-l` és `-m` részletes lekérdezések tartalma nem része ennek a fázisnak.
+
 
 ## Szűrés
 
