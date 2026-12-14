@@ -854,3 +854,29 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Következtetés: a `p12p6v` továbbra is nyitott, és a külső jelöltjegyzékben nem kapott gyártó/típus sort. Ez szándékos forráskritikai döntés; a hiányzó megfeleltetést nem pótoltam találgatással.
 - A keresési kör nem módosítja a 310 soros fő eszközlistát, a 42 soros bizonyított külső fájlt vagy a 33 soros külső jelöltfájlt. A kezdeti 46-os nyitott csoport változatlanul 21 azonosítót tartalmaz.
 - Kiegészítő, nem CUPL32-bizonyítékként kezelt találatok: ABEL 6.2 (1996) Device Support List – `P12P6`; *Computer Craft*, 1993. június, „PAL & GAL Devices” – GAL16V8 mint PAL12P6 funkcionális helyettesítő; ezek a források csak azt szemléltetik, hogy a PAL12P6 architektúra létezett és más eszközök emulálhatták, nem oldják fel a CUPL32 belső tokent.
+
+
+## 41. Harris CUPL-eszközkapcsolat és a P16P8H-jelölt újraértékelése – 2026-12-14
+
+### Újonnan azonosított korabeli források
+
+A Computer History Museum Dataquest-archívumában található, 1987. áprilisi SUIS hírlevél „Programmable Logic Device Toolmaker Suppliers” táblázata a Harris Semiconductor sort kifejezetten így adja meg: HELP – Harris; ABEL – Data I/O; **CUPL – PCAD Systems**; VDS160 – Valley Data Sciences. Ez új, korabeli, gyártó–fejlesztőrendszer kapcsolatot igazol: a Harris PLD-termékekhez a CUPL is támogatott fejlesztőeszköz volt, a PCAD Systems közreműködésével. A táblázat azonban nem nevezi meg a CUPL verzióját, nem sorolja fel a támogatott konkrét Harris típusokat, és nem közöl CUPL Device-tokeneket.
+
+A Harris 1989-es *Products Guide* „CMOS Programmable Logic” része a HPL-16LC8 és HPL-16RC8 termékeket saját CMOS programozható logikai eszközként dokumentálja. A 16LC8-at 16L8, a 16RC8-at 16R8 architektúraként írja le. Ez megerősíti, hogy a Harris általános CUPL-támogatása és a jelöltként vizsgált 16LC8/16RC8 termékcsalád időben és gyártói szempontból összetartozó kontextusban létezett. A guide nem bizonyítja, hogy a CUPL 3.2 ezeket a modelleket támogatta, és nem kapcsolja őket a belső `p16p8h` tokenhez.
+
+A B&C Microsystems 1992. július 20-i PROTÉUS 2.1f támogatási listája külön felsorolja a Harris 16LC8, 16LC8L, 16RC8 és 16RC8L modelleket. Ez programozói támogatási adat, nem compiler-bizonyíték; ugyanakkor megerősíti a két L-végű fizikai modell létezését. A Data I/O 1991-es Wall Chart korábban rögzített P16P8 device-file kódja továbbra sem azonos a CUPL32 belső azonosítójával.
+
+### Értékelés a `p16p8h` tételre
+
+- A Harris mint PLD-gyártó és a CUPL mint támogatott fejlesztőrendszer közötti kapcsolat 1987-ből igazolt.
+- A Harris HPL-16LC8 és HPL-16RC8 termékcsalád 1989-ből igazolt.
+- A 16LC8L és 16RC8L konkrét modellek 1992-es programozói támogatási listában szerepelnek.
+- A CUPL32 `p16p8h` belső azonosító és a Harris 16LC8L/16RC8L közötti közvetlen kapcsolat továbbra sincs bizonyítva. A 1987-es táblázat nem nevez meg verziót vagy konkrét eszközt; a 1989-es Harris guide nem ad CUPL-tokeneket; a 1992-es lista programozói, nem fordítói támogatást rögzít.
+
+Következésképpen a két Harris modell a külső jelöltfájlban marad. A jelöltek forrásjegyzéke és magyarázata bővült, de **új bizonyított megfeleltetés nem született; a nyitott azonosítók száma 21 marad**. A 310 soros fő eszközlista és annak fájlja változatlan.
+
+### Források
+- Computer History Museum, Dataquest, *Semiconductor User Information Service*, 1987. április, Table 4 „Programmable Logic Device Toolmaker Suppliers”, Harris Semiconductor sor: https://archive.computerhistory.org/resources/access/text/2013/04/102723435-05-01-acc.pdf (a dokumentum 5–6. nyomtatott oldala; PDF-ben a 199. oldal környéke).
+- Harris Semiconductor, *A Short-Form Reference to Harris Semiconductor Products Guide ’89*, „CMOS Programmable Logic”, HPL-16LC8 és HPL-16RC8: https://ftpmirror.your.org/pub/misc/bitsavers/components/harris/1989_Harris_Products_Guide_89.pdf
+- B&C Microsystems, *PROTÉUS Supported Programmable Devices*, 1992-07-20, Harris PALC-lista: https://manuals.plus/m/396fee0b0c545d6e7f4064292987ff76f51e58c1356ec967c43bcc8280f6fecc.pdf
+- Data I/O, *1991 Wall Chart*, CMOS PLDs, 18. oldal – a P16P8 device-file kód és Harris modellek korábban rögzített, de nem CUPL32-tokenes kapcsolata.
