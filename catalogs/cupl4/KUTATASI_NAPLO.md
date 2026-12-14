@@ -155,3 +155,5 @@
 - Ezzel igazolt, hogy az `apps_extracted/CUPL4/` az `apps/CUPL4.zip` teljes és pontos kibontása; a vizsgált CUPL4 forráskörnyezet nem keveredik más alkalmazással.
 
 - A MCUPL.EXE Device List 177 belső mnemonicja közül 117 olyan fizikai PLD-sorban töltötte ki a `tipusnev` mezőt, ahol korábban nem volt típusnév. A 60 már kitöltött sor eredeti CUPLC/README típusnevét megtartottam. A menü-mnemonic külön oszlopban is megmaradt, ezért az eredet visszakövethető.
+
+- A 327 eszközjelölt közül 185 sor `tipusnev` mezője most kitöltött (CUPLC/README/MCUPL mnemonic vagy korábban elkülönített névjelölt alapján), 142 soré üres. A 142 üresből 13 belső azonosítóhoz van legalább egy külön gyártói aliasjelölt, 129-hez jelenleg nincs ilyen jelölt.
