@@ -59,3 +59,12 @@
 - A bináris könyvtárak karakterláncainak egyeztetése a `0DEV.LST` minden sorát lefedte: PLD20.DL 69, PLD24.DL 115, PLD28.DL 18, PLD40.DL 12, PLD28SMT.DL 109, PLD44SMT.DL 5, PROMS.DL 14 azonosító. A hét könyvtár összesen 342 különböző azonosítót fed le; hiányzó vagy idegen sor nem maradt.
 - A `0DEV.LST` 342 azonosítójából 14 a `PROMS.DL` `ra...` célja, 1 a `PLD40.DL` virtuális eszköze, és 327 a négy alap PLD + két SMT PLD könyvtár fizikai célazonosítója.
 - A `0DEV.LST` a `CUPL.DL rev: DLIB-h` állapotát jelzi; a build fájlok alapján az SMT-kiterjesztés beépítése külön lépés. A 0DEV.LST ezért a készülő főlista teljes leltárának közvetlen forrása, a könyvtárfájlok pedig az egyes azonosítók forráskönyvtári jelenlétét igazolják.
+
+
+## 2026-12-14 – A könyvtári jelenlét és a tényleges támogatás szétválasztása
+
+- A külső CUPL hibaüzenet-dokumentáció a `0015cb device not yet fully supported` hibát végzetesnek definiálja: a device library tartalmazza az eszközt, de a CUPL verzió nem támogatja teljesen. Ez megerősíti, hogy a könyvtári jelenlét önmagában nem elegendő a főlistához.
+- A külső hibadokumentáció a JEDEC kimenet hiányát is példázza PROM célokra. Ez összhangban van azzal, hogy a CUPL4 saját `PROMS.DL` könyvtára nem része a fizikai PLD-főlistának.
+- Emiatt a 327 fizikai PLD device-library azonosítót ideiglenesen a `eszközjelöltek.tsv` fájlba helyeztem. A `tamogatott_eszközök.tsv` csak fejlécet tartalmaz, amíg az eszközönkénti JED-kimeneti képesség nincs igazolva.
+- A jelölttábla minden sorához rögzítettem, hogy az azonosító melyik CUPL4 saját `.DL` forráskönyvtárban található. A hét könyvtár és a 0DEV.LST egyeztetése teljes: 342/342 azonosító lefedett.
+- A külső hibaüzenet-dokumentum csak általános korlátbizonyíték; nem használható egyetlen konkrét CUPL4 cél támogatott/nem támogatott besorolására.
