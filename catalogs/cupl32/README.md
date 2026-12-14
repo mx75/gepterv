@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 38 gyártói típusnév-sor, 25 különböző CUPL32 belső azonosító; ezek közül 21 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 30 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -260,3 +260,6 @@ A `f16v8`/`f20v8` családnál most erős, de még nem közvetlen kapcsolatjelöl
 
 
 A `g16z8ma/ms/s` változatokhoz a Lattice 1991-es GAL Data Book további, de nem közvetlen nyomot ad: az `ispGAL16Z8` a GAL16V8 JEDEC-fájllal programozható, a CUPL módnevek pedig `G16V8MA/MS/S`. A CUPL32 belső azonosítók viszont `G16Z8MA/MS/S` alakúak, ezért ezeket a Lattice GAL16Z8-hoz csak jelöltként rögzítettem; a Z8 token eltérését nem normalizáltam.
+
+
+A `g16z8ma/ms/s` módváltozatokhoz a 24 lábú SGS GAL16Z8 is jelöltként bekerült. Az 1988-as gyártói kézikönyv a GAL16Z8-at 24 lábú eszközként írja le, és CUPL V2.15 fejlesztőeszköz-támogatást sorol fel. A CUPL32 belső célok szintén 24 lábúak, de a kézikönyv nem nevezi meg külön a három módazonosítót, ezért ez a kapcsolat továbbra sem igazolt.
