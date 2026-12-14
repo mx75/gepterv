@@ -101,7 +101,7 @@
 
 ## 2026-12-14 – Külső dokumentációs kereszthivatkozások
 
-- A National Semiconductor 1990 PLD Data Book a PAL1016C4-2/PAL10016C4-2 és PAL1016PE8-3/PAL10016PE8-3 neveket tartalmazza. Ezek a CUPL4 README saját P1016C4 és P1016PE8 mnemonic-megfeleltetéseit külső gyártói termékadatként támasztják alá.
+- A National Semiconductor 1990 PLD Data Book a PAL1016C4/PAL10016C4 és PAL1016PE8/PAL10016PE8 neveket tartalmazza. Ezek a CUPL4 README saját P1016C4 és P1016PE8 mnemonic-megfeleltetéseit külső gyártói termékadatként támasztják alá.
 - Ugyanez a National 1990 adatkönyv nem adott pontos találatot a PAL1020RP4 vagy 10020RP4 nevekre. Ez nem cáfolat; a CUPL4 README-ben szereplő belső megfeleltetés marad, külső megerősítés nélkül.
 - A CUPL Programmer's Reference Guide mintafuttatása `cupl -jaxfl p16r4 sample` parancsot, SAMPLE.JED JEDEC kimenetet és CUPL 4.XX / DLIB-d-26-11 adatot mutat 1990-08-20 dátummal. A dokumentum maga WinCUPL 5.0 súgóból készült, a bemutatott 4.XX minta régebbi DLIB revíziójú, mint a CUPL4 4.0a DLIB-h. Ezért a p16r4 erős külső JED-jelölt, de nem végleges 4.0a bizonyíték.
 - A referencia mintafájl-listájából további 4 típusnév-jelöltet rögzítettem (CY7C330, EP600, GAL16V8, PAL23S8), de csak ott, ahol a megfelelő belső azonosító a CUPL4 saját 0DEV.LST listájában is szerepel. A dokumentumban szereplő, CUPL4-ből hiányzó 82S..., PALR19L8 és PALT19R6 célokat nem vettem fel.
