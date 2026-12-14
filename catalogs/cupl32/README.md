@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 38 gyártói típusnév-sor, 25 különböző CUPL32 belső azonosító; ezek közül 21 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 24 jelöltsor, 22 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -257,3 +257,6 @@ A `f22v8z`, `f22v8zd`, `f22v8zs` csoporthoz a későbbi Philips/Signetics eszkö
 
 
 A `f16v8`/`f20v8` családnál most erős, de még nem közvetlen kapcsolatjelöltek kerültek elő: a Signetics 1989-es gyártói adatkönyve dokumentálja a `PLC16V8` és `PLC20V8` eszközöket, a CUPL32 belső listája pedig `F16V8` és `F20V8` azonosítókat tartalmaz. A már igazolt `f18v8z` → `PLC18V8Z` kapcsolat ugyanebbe az FxxV8Z/PLCxxV8Z mintába illeszkedik. A `f16v8d/s` és `f20v8d/s` módváltozatok pontos jelentése továbbra sem ismert, ezért mind a hat kapcsolat csak jelölt. A 1994-es PLC20V8 alkalmazási cikk CUPL 4.0-t használ; ezt nem vettem CUPL32-bizonyítéknak.
+
+
+A `g16z8ma/ms/s` változatokhoz a Lattice 1991-es GAL Data Book további, de nem közvetlen nyomot ad: az `ispGAL16Z8` a GAL16V8 JEDEC-fájllal programozható, a CUPL módnevek pedig `G16V8MA/MS/S`. A CUPL32 belső azonosítók viszont `G16Z8MA/MS/S` alakúak, ezért ezeket a Lattice GAL16Z8-hoz csak jelöltként rögzítettem; a Z8 token eltérését nem normalizáltam.
