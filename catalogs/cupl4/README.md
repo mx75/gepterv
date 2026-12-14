@@ -25,8 +25,8 @@
 
 - 327 fizikai PLD device-library jelölt.
 - 68 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic vagy külön jelölt külső típusnév.
-- 29 közvetlen README-alapú gyártói típusnév.
-- 21 külön típusnév-jelölt.
+- 25 közvetlen README-alapú gyártói típusnév.
+- 33 külön típusnév-jelölt.
 - A végleges támogatott főlista jelenleg üres; a JED-kimenet eszközönkénti igazolása nyitott.
 
 ## Fontos határ
