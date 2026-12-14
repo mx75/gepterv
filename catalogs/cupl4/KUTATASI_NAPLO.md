@@ -187,7 +187,7 @@
 
 ## 2026-12-14 – Első eszközszintű JED-támogatás igazolása
 
-- A `turn924081view0` forrásként feldolgozott Elektronika Praktika 2/94 cikk 1. listája tényleges JED-állományt közöl: CUPL 4.0a, `Device g16v8s`, `Library DLIB-h-26-9`, JEDEC fejléc és fuse-map rekordok.
+- A az Elektronika Praktika 2/94 cikk (https://ep.com.pl/files/7251.pdf#page=1) 1. listája tényleges JED-állományt közöl: CUPL 4.0a, `Device g16v8s`, `Library DLIB-h-26-9`, JEDEC fejléc és tényleges programozási adatblokkok.
 - A saját `apps_extracted/CUPL4/0DEV.LST` ugyanezt a `g16v8s` belső azonosítót tartalmazza 20 pin-es célként. A belső ID és a pin-szám egyezik; a repo csak `DLIB-h` jelölést mutat, a külső cikk ennek `-26-9` alverzióját közli.
 - A `g16v8s` bekerült a `tamogatott_eszközök.tsv` főlistába `KÜLSŐ JED-PÉLDÁVAL IGAZOLT` státusszal. Ez az első nem pusztán könyvtári jelenléten alapuló, eszközazonosító-szintű támogatási tétel.
 - A gyártói típusnév külön kérdés: a SGS-Thomson 1988 GAL kézikönyv a CUPL `G16V8S` mnemonicot a GAL16V8 családdal kapcsolja össze, de régebbi CUPL 2.11b / DLIB-f verzióból származik. Ezért `g16v8s` → `GAL16V8` külön külső jelölt, nem CUPL4-bizonyított alias.
