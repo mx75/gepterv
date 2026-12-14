@@ -9,6 +9,7 @@ A jegyzék kizárólag a repository `apps_extracted/CUPL/` könyvtárában talá
 - `apps_extracted/CUPL/0.LST` – a CBLD által kiírt eszközjegyzék (Device, Rev, Pins, Fuses, Pterms).
 - `apps_extracted/CUPL/BUILD.BAT`, `CUPL.BLD`, `BUILDSMT.BAT`, `SMT.BLD` – az adatbázis felépítésének forrásai.
 - `apps_extracted/CUPL/DOK/LEV2.CDT`, `LEV4.CDT` – a CUPL saját felhasználói útmutatójának eszköz- és családpéldái.
+- `apps_extracted/CUPL/CQRG.DOC` – a CUPL Quick Reference Guide; a `.JED` kimenetet kifejezetten JEDEC letöltési fájlként írja le, fuse- és opcionális tesztvektor-adatokkal.
 
 ## Szűrés
 
@@ -35,6 +36,8 @@ A 19-es családnál a CUPL útmutató PALR19 és PALT19 családneveket említ. E
 ## Hatókör
 
 Ez a fájl csak a belső azonosítót, a típuscsalád megnevezését és a CUPL-forrásból kinyerhető tokozási információt tartalmazza. Fuse-, pterm- és OLMC-adatok, valamint rendelési kódok nem részei ennek a munkafázisnak.
+
+A CUPL 3.2 Quick Reference Guide a `.JED` kimenetet JEDEC letöltési fájlként azonosítja, és leírja, hogy a kimenet a fuse-adatok mellett tesztvektorokat is tartalmazhat. Ez igazolja a fejlesztőkörnyezet JED-kimeneti képességét; a jelen jegyzék eszközsorai ettől függetlenül a CUPL saját eszközadatbázisából származnak.
 
 
 ## Adatbázis- és archívumellenőrzés
