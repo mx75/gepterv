@@ -420,3 +420,23 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új, közvetlen CUPL 3.2 belső Device-token + fizikai típus megfeleltetés: nincs.
 - A 21 nyitott azonosító változatlan.
 - A katalógus TSV-k és README nem módosultak; ez a kör csak a kutatási naplót egészíti ki.
+
+
+
+## 16. Korabeli CUPL Starter Kit elsődleges szaklapforrásának ellenőrzése – 2026-12-14
+
+### Elektor, 188. szám, 1994. február – CUPL 4.2 Starter Kit
+- Elsődleges forrás: `https://www.ma62.fr/LIVRE_ELEKTOR/Elektor%20N%C2%B0188%20-%20F%C3%A9vrier%201994.pdf#page=45`
+- A tartalomjegyzék kifejezetten „CUPL version 4.2” cikket jelez; a cikk maga is „CUPL version 4.2 — Starter Kit” címmel szerepel.
+- A cikk szerint a csomag LDI diszkettát és 114 oldalas kézikönyvet tartalmaz, a PLUG.EXE pedig a JEDEC-generálás lépéseit szemlélteti.
+- A Starter Kit kilenc alap PAL-típust támogat. A cikk nem sorolja fel a kilenc típust, és nem ad CUPL 3.2 Device-tokeneket.
+- Következtetés: a forrás a CUPL 4.2 Starter Kit korabeli működését és JEDEC-folyamatát dokumentálja; a jelen katalógus CUPL 3.2 célazonosítóinak feloldására nem használható. A PALexpert/ST-CUPL/PLDmaster/TotalDesigner említések más termékek, nem kerülnek a CUPL32 kutatás scope-jába.
+
+### A keresés során újra előkerült, már korábban naplózott adat
+- A Praktyczny Elektronik 6/99 OSCYLO4 cikke ugyanabban a forrásban mutatja a `Device g20v8s` deklarációt és a GAL20V8 fizikai alkatrészt. Ez a korábbi jelöltadat ismételt előkerülése, nem új bizonyíték; a compiler verziója továbbra sincs megadva.
+- A WinCUPL 5.0 Programmer's Reference Guide „Sample PLD Files” felsorolása 2012-es/WinCUPL 5.0 dokumentáció, nem CUPL 3.2.
+
+### Célzott keresések eredménye
+- Új keresési változatokkal ellenőrizve: `f16v8`, `f20v8`, `f22v8z` módváltozatai, `g20v8s`, `f405`, valamint a VLSI P-család (`p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8v`, `p16rp4v`).
+- A találatok között nem került elő olyan korabeli forrás, amely egyszerre megadná a CUPL 3.2 verziót, a belső Device tokent és a fizikai gyártói típust.
+- Új közvetlen megfeleltetés nincs; a 21 nyitott azonosító változatlan. A katalógus TSV-k és README nem módosultak.
