@@ -147,3 +147,10 @@
 - `PALASM.OPR` a `PTOC.EXE` PALASM→CUPL fordító opciófájlja; önmagában nem eszközlista és nem JEDEC-bizonyíték.
 - A `CUPLX.EXE`, `WCSIM.EXE`, `MCUPL.EXE`, `EZEDIT.EXE`, `CSIM.EXE`, `CSIMA.EXE` és `ARCE.COM` szövegállományait is átvizsgáltam. A gyártói Device Selection Guide és a belső Device List a `MCUPL.EXE`-ben található; a többi segédprogramban nem találtam új, 0DEV.LST-hez kapcsolható célazonosító-listát.
 - A `0DEV.LST` 342 sora közül egyetlen eszköznél sincs nulla revízió, nulla fuse-szám vagy nulla pterm-szám. Ez a könyvtárdefiníció teljességét támasztja alá, de önmagában továbbra sem bizonyítja az eszközönkénti JED-kimenetet.
+
+
+## 2026-12-14 – Az eredeti archívum és a kibontott könyvtár azonossága
+
+- Az `apps/CUPL4.zip` központi ZIP-könyvtárát ellenőriztem: 108 bejegyzés, ebből 106 fájl és 2 könyvtár.
+- Az `apps_extracted/CUPL4/` Git-fa 106 fájlt tartalmaz. A ZIP-ben lévő 106 fájlútvonal és a kibontott Git-fa 106 útvonala pontosan egyezik; nincs hiányzó vagy többletfájl.
+- Ezzel igazolt, hogy az `apps_extracted/CUPL4/` az `apps/CUPL4.zip` teljes és pontos kibontása; a vizsgált CUPL4 forráskörnyezet nem keveredik más alkalmazással.
