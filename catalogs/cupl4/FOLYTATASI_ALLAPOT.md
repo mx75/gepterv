@@ -1,6 +1,6 @@
 # CUPL4 – folytatási állapotlap
 
-**Állapot:** folyamatban – forrásazonosítás lezárva, eszközazonosítók osztályozása következik.
+**Állapot:** folyamatban – a forrásazonosítás és a device-library leltár első osztályozása lezárva; JED-eszközszintű igazolás és alias-kutatás folyamatban.
 
 ## Rögzített forrásazonosítás
 
@@ -25,6 +25,14 @@
 - `CQRG.TXT` – parancssori fordítási alak, `.JED` kimenet leírása.
 - `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
 - `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
+
+## Jelenlegi leltár
+
+- `0DEV.LST` összes eszközsora: 341.
+- Fizikai PLD-ként kezelt device-library célazonosító: 326.
+- `PROMS.DL` memória/PROM célazonosító: 14 (`ra...`), kizárva.
+- Virtuális cél: 1 (`virtual`), kizárva.
+- A főlista 326 sort tartalmaz; a közvetlen CUPLC.EXE névpárok kitöltöttek, a többi név feloldásra vár.
 
 ## Következő konkrét lépések
 
