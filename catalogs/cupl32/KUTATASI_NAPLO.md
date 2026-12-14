@@ -844,3 +844,13 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott.
 - Külső bizonyított megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
 - A fő eszközlista továbbra is 310 soros.
+
+## 40. A hiányzó külső jelölt: p12p6v célzott forrásellenőrzése – 2026-12-14
+
+- A 21 nyitott azonosító külső jelöltjegyzékének lefedettség-ellenőrzésekor a `p12p6v` volt az egyetlen olyan ID, amelyhez nem tartozott külső jelölt sor. Ezért külön, csak erre a tokenre irányuló kutatási kör történt.
+- A pontos `P12P6V`, `P12P6` és `Device p12p6v` keresések nem adtak olyan korabeli CUPL 3.2/3.2a/3.2b dokumentumot, amely a belső tokent gyártói típushoz kapcsolná.
+- A keresés talált általános `PAL12P6` család-előfordulásokat, illetve későbbi ABEL-eszközlistát, amelyben a `P12P6` szerepel. Ezek nem CUPL32-források, nem tartalmazzák a CUPL32 belső `p12p6v` tokent, és a záró `v` jelentését sem magyarázzák. A GAL16V8 programozói listákban szereplő „PAL12P6 emuláció” szintén architektúra-kompatibilitás, nem CUPL32-eszköznév-megfeleltetés.
+- A korábbi Data I/O 1991 Wall Chart vizsgálat a VLSI P-család több más tagjánál talált azonos device-file kódokat, de a jelen keresési körben nem került elő olyan P12P6-bejegyzés, amely a `p12p6v` tokent VLSI-hez vagy más gyártóhoz kötné. A hasonló név és a 20 lábas architektúra önmagában nem elegendő jelölt felvételéhez.
+- Következtetés: a `p12p6v` továbbra is nyitott, és a külső jelöltjegyzékben nem kapott gyártó/típus sort. Ez szándékos forráskritikai döntés; a hiányzó megfeleltetést nem pótoltam találgatással.
+- A keresési kör nem módosítja a 310 soros fő eszközlistát, a 42 soros bizonyított külső fájlt vagy a 33 soros külső jelöltfájlt. A kezdeti 46-os nyitott csoport változatlanul 21 azonosítót tartalmaz.
+- Kiegészítő, nem CUPL32-bizonyítékként kezelt találatok: ABEL 6.2 (1996) Device Support List – `P12P6`; *Computer Craft*, 1993. június, „PAL & GAL Devices” – GAL16V8 mint PAL12P6 funkcionális helyettesítő; ezek a források csak azt szemléltetik, hogy a PAL12P6 architektúra létezett és más eszközök emulálhatták, nem oldják fel a CUPL32 belső tokent.
