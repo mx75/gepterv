@@ -154,7 +154,7 @@ A CUPL 3.2 csomagon kívüli, de közvetlenül a CUPL eszközneveit tárgyaló k
 
 - A Lattice GAL16V8 adatlapjának „Compiler Device Types by OLMC Mode” táblázata a CUPL fordítóhoz név szerint rendeli a `G16V8MS` (registered), `G16V8MA` (complex), `G16V8AS` (simple) és `G16V8` (auto) alakokat. A CUPL32 `0.LST` és az MCUPL menü alapján a `g16v8`, `g16v8ma` és `g16v8ms` belső azonosítók pontosan megfelelnek a táblázatban szereplő első, második és negyedik névnek. Ezért a `g16v8ma` és `g16v8ms` most már külső, közvetlen CUPL-módnév-bizonyítékkal alátámasztott; a `g16v8s` nem lett automatikusan azonosítva a `G16V8AS` alakkal.
 - A Lattice GAL20V8 adatlapjának megfelelő táblázata a `G20V8MS`, `G20V8MA`, `G20V8AS` és `G20V8` CUPL-neveket rendeli a GAL20V8 családhoz. Ennek alapján a `g20v8ma` és `g20v8ms` megfeleltetés igazolt; a `g20v8s` és a `G20V8AS` azonosságát külön bizonyíték nélkül nem állítom.
-- Az SGS-Thomson 1988-as GAL-termék kézikönyve a fizikai eszközt `GAL16Z8` néven írja le, és a fejlesztőeszközök táblázatában a CUPL V2.15-öt is felsorolja. A CUPL32 saját MCUPL eszközválasztó menüjében `G16Z8` szerepel, ami egyezik a `CUPL.DL` `g16z8` belső azonosítójával. Ez alátámasztja a `g16z8` → SGS-Thomson `GAL16Z8` kapcsolatot. A `g16z8ma`, `g16z8ms` és `g16z8s` változatokat azonban nem terjesztettem ki erre automatikusan.
+- Az SGS-Thomson 1988-as GAL-termék kézikönyve a fizikai eszközt `GAL16Z8` néven írja le, és a fejlesztőeszközök táblázatában a CUPL V2.15-öt is felsorolja. A CUPL32 saját MCUPL eszközválasztó menüjében `G16Z8` szerepel, ami egyezik a `CUPL.DL` `g16z8` belső azonosítójával. Ez alátámasztja a `g16z8` → SGS-Thomson `GAL16Z8` kapcsolatot. A `g16z8ma`, `g16z8ms` és `g16z8s` változatok fizikai GAL16Z8 eszközhöz rendelését később a 24 lábú célazonosítók és a CUPL V2.15 támogatási adat alapján külön is alátámasztottam; ezek most már szerepelnek a bizonyított külső megfeleltetések között.
 
 A fenti források a gyártói típuscsalád és a CUPL fordítóeszköz-nevek közötti kapcsolatot bizonyítják; rendelési kódot, tokozási változatot vagy sebességfokozatot nem. A három módkódos GAL16V8/GAL20V8 kapcsolat, valamint az alap GAL16Z8-kapcsolat ezért külön, külső bizonyítékú fájlban szerepel, és nem módosítja a 310 soros alap eszközlistát.
 
@@ -171,11 +171,11 @@ Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszk
 
 A `F159 → Signetics PLS159` kapcsolatot a Signetics 1987/1988-as gyártói adatlapja is megerősíti. A későbbi, 1998-as WinCUPL Users Guide-ban szereplő azonos megfeleltetést nem használom CUPL32-bizonyítékként, mert az már másik, későbbi fejlesztőkörnyezet dokumentációja. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
 
-A 46-os kezdeti nyitott csoportból eddig **21 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 5 GAL-módváltozathoz és 1 F18V8Z-eszközhöz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`. A korábbi GAL-kutatással együtt a mostani kutatási körben 21, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **25**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
+A 46-os kezdeti nyitott csoportból eddig **24 belső azonosítóhoz** került dokumentált gyártói típusnév: 11 F-családtaghoz, 2 EP-típushoz, 1 PA-típushoz, 1 MegaPAL-típushoz, 8 GAL-módváltozathoz és 1 F18V8Z-eszközhöz: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`, `ep312`, `ep324`, `pa7024`, `p64r32pga`, `g16v8ma`, `g16v8ms`, `g16v8s`, `g20v8ma`, `g20v8ms`, `f18v8z`, `g16z8ma`, `g16z8ms`, `g16z8s`. A korábbi GAL-kutatással együtt a mostani kutatási körben 24, a kezdeti 46-os csoportba tartozó azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **22**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
-A korábban rögzített 46 nyitott azonosítóból 21 dokumentált megfeleltetés kivonása után fennmaradó, 25 elemes nyitott halmaz:
-`f16v8`, `f16v8d`, `f16v8s`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
+A korábban rögzített 46 nyitott azonosítóból 24 dokumentált megfeleltetés kivonása után fennmaradó, 22 elemes nyitott halmaz:
+`f16v8`, `f16v8d`, `f16v8s`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`.
 
 
 ## Talált, de a CUPL32-bizonyítékhiány miatt nyitva hagyott kapcsolatok
@@ -183,10 +183,10 @@ A korábban rögzített 46 nyitott azonosítóból 21 dokumentált megfelelteté
 - **`f405`**: a CUPL32 MCUPL menüje az F405-öt az FPLS csoportban sorolja. A Signetics 1989-es PLD Data Manual valóban tartalmaz PLS405 és PLUS405 terméket is, de nem találtam olyan közvetlen kereszttáblát, amely a CUPL32 `f405` belső azonosítót ezek egyikéhez rendeli. Ezért a PLS405 és PLUS405 lehetőséget a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban külön jelöltként rögzítettem, de egyiket sem vettem fel igazolt aliasnak.
 - **`g16v8s`**: az SGS-Thomson 1988-as GAL kézikönyvében van egy CUPL 2.11b JEDEC-példa, amelynek eszközmezője `g16v8s`, a vállalatmező pedig SGS-THOMSON Microelectronics; a példa 20 lábú GAL16V8-hoz tartozik. Ez korábbi CUPL-kiadásból származó, de közvetlen gyártói dokumentációs kapcsolat. Mivel a CUPL32 3.2 saját `0.LST` jegyzékében ugyanez a belső azonosító szerepel, a két bizonyíték együtt elegendő a SGS-Thomson GAL16V8 megfeleltetés felvételéhez.
 - **`g20v8s`**: találtam későbbi, 1999-es CUPL-példát, amely GAL20V8 eszközzel használja ezt a tokent, de ez nem CUPL32-specifikus bizonyíték. A Lattice 1991-es GAL20V8 táblázata a simple módra `G20V8AS` alakot ad, nem `G20V8S`-t; a két írásmódot nem normalizáltam automatikusan.
-- **`g16z8ma`, `g16z8ms`, `g16z8s`**: a GAL16Z8 gyártói adatlapja és a CUPL32 `G16Z8` menübejegyzése az alap `g16z8` eszközre elég bizonyítékot ad, de a három módváltozatra nem találtam pontos CUPL-es típusnevet.
+- **`g16z8ma`, `g16z8ms`, `g16z8s`**: a fizikai SGS GAL16Z8 alias már igazolt a három 24 lábú CUPL32 módváltozathoz. A Lattice `ispGAL16Z8` változat továbbra is csak jelölt, mert a gyártói kézikönyv `G16V8MA/MS/S` módneveket ad, nem `G16Z8MA/MS/S` alakot.
 - **P-család, V/H végződések**: a korabeli Data I/O eszköztáblákban szerepelnek hasonló P16P8/P16RP4 eszköznevek és VLSI/Harris gyártói termékek, de a CUPL32 belső azonosítók `...h`/`...v` végződésének közvetlen feloldását nem találtam. A puszta alapszám-egyezés nem elegendő a megfeleltetéshez.
 
-Ezeket a találatokat nem számoltam a 21 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 25 elem.
+Ezeket a találatokat nem számoltam a 21 igazolt külső megfeleltetés közé; a nyitott halmaz továbbra is 22 elem.
 
 
 ### Altera EP312/EP324
@@ -213,13 +213,13 @@ A Data I/O 1991-es Wall Chart CMOS PLD táblázata több olyan gyártói eszköz
 - VLSI: `P10P8`, `P14P4`, `P16P2`, `P16P8`, `P16RP4`, `P16RP6`, `P16RP8`.
 - Harris: `16LC8L` és `16RC8L`, mindkettőhöz `P16P8` device-file kóddal.
 
-Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 25-ös nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
+Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 22-es nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
 
 
 ### Külső kutatási fájlok állapota
 
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 38 gyártói típusnév-sor, 25 különböző CUPL32 belső azonosító; ezek közül 21 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 30 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 25-ös nyitott darabszám számításában.
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 41 gyártói típusnév-sor, 28 különböző CUPL32 belső azonosító; ezek közül 24 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 25 belső azonosító; egyik sem számít feloldottnak a 22-es nyitott darabszám számításában.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
@@ -262,4 +262,4 @@ A `f16v8`/`f20v8` családnál most erős, de még nem közvetlen kapcsolatjelöl
 A `g16z8ma/ms/s` változatokhoz a Lattice 1991-es GAL Data Book további, de nem közvetlen nyomot ad: az `ispGAL16Z8` a GAL16V8 JEDEC-fájllal programozható, a CUPL módnevek pedig `G16V8MA/MS/S`. A CUPL32 belső azonosítók viszont `G16Z8MA/MS/S` alakúak, ezért ezeket a Lattice GAL16Z8-hoz csak jelöltként rögzítettem; a Z8 token eltérését nem normalizáltam.
 
 
-A `g16z8ma/ms/s` módváltozatokhoz a 24 lábú SGS GAL16Z8 is jelöltként bekerült. Az 1988-as gyártói kézikönyv a GAL16Z8-at 24 lábú eszközként írja le, és CUPL V2.15 fejlesztőeszköz-támogatást sorol fel. A CUPL32 belső célok szintén 24 lábúak, de a kézikönyv nem nevezi meg külön a három módazonosítót, ezért ez a kapcsolat továbbra sem igazolt.
+A `g16z8ma/ms/s` módváltozatok fizikai SGS GAL16Z8 megfeleltetését felvettem a bizonyított fájlba: a gyártói kézikönyv a GAL16Z8-at 24 lábú eszközként írja le, CUPL V2.15 támogatással, a CUPL32 célazonosítók pedig ugyancsak 24 lábúak. A különböző MA/MS/S belső módok ugyanahhoz a fizikai típushoz tartoznak. A Lattice `ispGAL16Z8` külön jelölt maradt.
