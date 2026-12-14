@@ -827,7 +827,7 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 
 ### Állapotváltozás
 - Külső jelöltjegyzék: 32 adatsor / 29 belső azonosító (a 37. fejezet utáni 27 / 24 állapothoz képest +5 sor / +5 ID).
-- A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott; ezek közül öt most már rendelkezik Lattice GAL-családszintű jelölttel.
+- A kezdeti 46-os nyitott csoport továbbra is 21 azonosítót tartalmaz; az itt felsorolt öt token nem része ennek a 46-os csoportnak, hanem a fő 310-es listában már szereplő, korábban is családszintű belső jelöltekkel rendelkező GAL-célokhoz ad új külső gyártói támpontot.
 - Külső bizonyított megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
 - A fő eszközlista továbbra is 310 soros.
 
