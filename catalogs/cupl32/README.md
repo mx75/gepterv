@@ -123,10 +123,10 @@ A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `
 
 A közvetlen CUPLC-kereszttáblával nem rendelkező belső azonosítókra külön, nem végleges jelöltjegyzék készült: `catalogs/cupl32/gyartoi_tipusnevek_jeloltek.tsv`.
 
-- 172 jelölt gyártó/típusnév sor, 112 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz. Ebből 124 sor 71 azonosítót a gyártói előtag normalizálásával kapcsol össze; további 48 kézi család-/funkcióegyezés alapján került be, 41 további azonosítóhoz.
+- 175 jelölt gyártó/típusnév sor, 115 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz. Ebből 124 sor 71 azonosítót a gyártói előtag normalizálásával kapcsol össze; további 48 kézi család-/funkcióegyezés alapján került be, 41 további azonosítóhoz. A célzott MCUPL-ellenőrzés során még három jelölt kapcsolat került hozzá: `pc220` → Intel `85C220`, `pc508` → Intel `85C508`, valamint `plx448` → PLX `PLX448`.
 - A jelöltek a gyártói típusnév ismert előtagjának normalizálásával és a fő TSV típuscsalád-megnevezésével való egyezéssel készültek. Minden sor egyértelműen jelöltként van megjelölve, és tartalmazza az MCUPL forrásbeli eltolását.
 - Ezek nem kerültek át a `gyartoi_tipusnevek.tsv` ellenőrzött jegyzékbe. Külön ellenőrzés szükséges hozzájuk, mert a `CUPLC.EXE` nem ad hozzájuk közvetlen belsőazonosító–típusnév párt.
-- A 206 különböző, `lcc`/`mlcc` végződés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 112 szerepel a jelöltjegyzékben; 49 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
+- A 206 különböző, `lcc`/`mlcc` végződés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 115 szerepel a jelöltjegyzékben; 46 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
 
 A két jegyzéket szándékosan külön tartom: a megerősített családszintű kapcsolat nem keveredik a további vizsgálatot igénylő jelöltekkel.
 
