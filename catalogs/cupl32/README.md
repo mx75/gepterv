@@ -24,7 +24,7 @@ A csomagban megtalálható az eredeti `CBLD.EXE` (31 520 bájt). A bináris saj�
 - `-m`: lábanként megengedett makrók listázása;
 - `-u`: a listázáshoz használandó könyvtár megadása.
 
-A `BUILD.BAT` a hét ARC-forráskönyvtárból a `CBLD -B CUPL.BLD` hívásokkal építi fel a `CUPL.DL` fájlt; a `BUILDSMT.BAT` a két SMT-könyvtárat illeszti hozzá. A `0.LST` fejlécében ugyanez a CBLD 3.2a programnév és verzió szerepel, a listázás pedig 326 bejegyzést tartalmaz. Ez közvetlenül azonosítja a csomagban lévő eredeti könyvtárkezelő programot. A későbbi `-l` és `-m` részletes lekérdezések tartalma nem része ennek a fázisnak.
+A `BUILD.BAT` a hét ARC-forráskönyvtárból a `CBLD -B CUPL.BLD` hívásokkal építi fel a `CUPL.DL` fájlt; a `BUILDSMT.BAT` a két SMT-könyvtárat illeszti hozzá. A `0.LST` fejlécében ugyanez a CBLD 3.2a programnév és verzió szerepel, a listázás pedig 326 bejegyzést tartalmaz. Ez közvetlenül azonosítja a csomagban lévő eredeti könyvtárkezelő programot. A későbbi `-l` és `-m` részletes lekérdezések tartalma nem része ennek a fázisnak. A csomagban található `CUPLM.EXE` ettől különálló modul: az LDI 1998-as felhasználói kézikönyve a CUPLM-et logikai minimalizálóként, a CUPLC-t eszközillesztőként/fitterként azonosítja; a CBLD külön könyvtárkezelő program.
 
 
 ## Szűrés
