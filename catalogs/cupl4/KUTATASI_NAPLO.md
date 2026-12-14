@@ -68,3 +68,13 @@
 - Emiatt a 327 fizikai PLD device-library azonosítót ideiglenesen a `eszközjelöltek.tsv` fájlba helyeztem. A `tamogatott_eszközök.tsv` csak fejlécet tartalmaz, amíg az eszközönkénti JED-kimeneti képesség nincs igazolva.
 - A jelölttábla minden sorához rögzítettem, hogy az azonosító melyik CUPL4 saját `.DL` forráskönyvtárban található. A hét könyvtár és a 0DEV.LST egyeztetése teljes: 342/342 azonosító lefedett.
 - A külső hibaüzenet-dokumentum csak általános korlátbizonyíték; nem használható egyetlen konkrét CUPL4 cél támogatott/nem támogatott besorolására.
+
+
+## 2026-12-14 – A PTOC.EXE külön vizsgálata és negatív eredmény
+
+- A `PTOC.EXE` a CUPL4 csomagban található, de saját verziósztringje `3.2a`, copyrightja 1983/1989. A bináris saját megnevezése `PALASM to CUPL Translator`; nem a CUPL4 fő fordító/fitter.
+- A PTOC.EXE 54 PAL-típusnevet tartalmazó szöveges listát tartalmaz. Ezek közül 48 név szabályos névformával megfeleltethető egy 0DEV.LST belső azonosítónak, de a PTOC-ben nincs explicit belső azonosító–típusnév pár.
+- A CUPLC.EXE közvetlen PAL-név párokkal már igazolt neveit nem duplikáltam jelöltként. A PTOC-listából fennmaradó, 0DEV.LST azonosítóval névformailag egyező, de CUPLC.EXE-ben nem párosított neveket külön jelöltként rögzítettem. Ezek nem kerültek a megerősített gyártói típusnév-listába.
+- A PTOC.EXE puszta jelenléte vagy PAL-típusneveinek listája nem bizonyítja, hogy az adott eszköz a CUPL4 4.0a fitterében JEDEC-kimenetre alkalmas.
+- Negatív találat: `f7024` karakterlánc szerepel a `CUPLC.EXE`-ben, de nem szerepel a 0DEV.LST-ben és egyik CUPL4 `.DL` forráskönyvtárban sem. A CUPL4 README azt írja, hogy PA7024-támogatás CUPL-386-ban lesz elérhető; ezért a `f7024` nem CUPL4 4.0a cél.
+- Negatív találat: a README megemlíti az Intel 5AC312/5AC324 és Altera EP512 architektúrákat, de ezeknek nincs belső azonosítójuk a 0DEV.LST-ben és a CUPL4 device-library forrásokban. Nem kerültek be a céljelöltek közé.
