@@ -199,3 +199,13 @@
 
 - A teljes 106 fájlos `apps_extracted/CUPL4/` Git-fa kiterjesztéseit is ellenőriztem. Nincs benne `.JED`, `.HEX`, `.ABS`, `.DOC`, `.MX`, `.PLA` vagy `.XNF` kimeneti példa; az egyetlen `.LST` a `0DEV.LST`. A 35 `.PLD` és 33 `.SI` fájl forrás/példa, nem előre elkészített fordítási eredmény. Ezért a repó önmagában nem tartalmaz eszközönkénti JED-futtatási bizonyítékot.
 - A `JEDPROBE.BAT` tartalmi ellenőrzése: a 327 jelölt belső azonosító mindegyike pontosan egyszer szerepel benne; nincs kihagyott vagy ismételt cél. A sablonmegoszlás: 69 ADDER, 115 COUNT8, 127 CYP_CNT, 16 COUNT13 próba. Ez csak a script lefedettségét igazolja, nem a futtatás eredményét.
+
+
+## 2026-12-14 – A JEDPROBE státuszának pontosítása és a könyvtárépítési útvonalak elkülönítése
+
+- A CUPL4 saját `CUPL.BLD` fájlja az alap `CUPL.DL` könyvtárat öt forrásból építi: `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL` és `PROMS.DL`. A `BUILD.BAT` ezt a `CBLD -B CUPL.BLD` paranccsal indítja.
+- A felületszerelt eszközök külön kiegészítő útvonalon kerülnek be: a `BUILDSMT.BAT` átnevezi a meglévő `CUPL.DL`-t, majd a `SMT.BLD` az összes korábbi bejegyzéshez hozzáadja a `PLD28SMT.DL` és `PLD44SMT.DL` tartalmát. A két SMT-forrás tehát nem része a normál `CUPL.BLD` építésnek, hanem külön bővítés.
+- A `0DEV.LST` 342 bejegyzése a hét forráskönyvtárból áll össze: PLD20 69, PLD24 115, PLD28 18, PLD40 12, PLD28SMT 109, PLD44SMT 5, PROMS 14. Ebből 327 fizikai PLD, 14 PROM/memória és 1 virtuális cél.
+- A `0DEV.LST` pin oszlopa explicit lábszám, nem tokozásmegjelölés. Az `LCC`/`PGA` végződésű belső azonosítókat csak ott lehet tokozásjelölésként rögzíteni, ahol a saját CUPL4-forrás egyértelműen így használja; puszta lábszámból tokot nem következtetünk.
+- A `JEDPROBE.BAT` és `JEDPROBE.md` előkészített, de le nem futtatott segédeszköz marad. Nem része a kötelező kutatási módszernek, és nem feltétele a CUPL4 statikus forrásainak feldolgozásához. A 327 célon végrehajtandó kötelező DOS-fordítási sorozatot töröltem a következő lépések közül.
+- A kutatás a CUPL32-nél alkalmazott statikus bizonyítékalapú eljárást követi: CUPL4 saját adatbázisok, compiler/fitter nyomok, menü- és dokumentációs források. A `0015cb` hiba általános jelentését nem szabad minden célra automatikusan rávetíteni; konkrét célhoz csak célazonosító-szintű bizonyíték rendelhető.
