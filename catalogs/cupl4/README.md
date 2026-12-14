@@ -5,7 +5,7 @@
 ## Adatállományok
 
 - `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg 1 sor: `g16v8s` (külső CUPL 4.0a / DLIB-h-26-9 JED-példa és saját 0DEV.LST egyezés).
-- `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; még nem végleges támogatási lista.
+- `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; a lábszám mellett az azonosítóban explicit `LCC`, `MLCC` vagy `PGA` végződés is külön jelölve; még nem végleges támogatási lista.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
 - `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
