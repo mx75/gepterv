@@ -30,3 +30,15 @@
 - A belső azonosítókhoz rendelt gyártói típusnevek CUPL4-forrásból történő feltárása.
 - Az explicit tokozásjelölések elkülönítése a puszta lábszámtól.
 - A jelöltek és külső bizonyítékok különálló rögzítése.
+
+
+## 2026-12-14 – A teljes device-library leltár első osztályozása
+
+- A `0DEV.LST` gépi feldolgozása 342 sort adott a device-táblában.
+- Ebből 327 belső azonosító nem tartozik a PROM-könyvtárhoz (`ra...`) és nem virtuális cél.
+- A `PROMS.DL` saját bináris tartalmában pontosan 14 `ra...` azonosító található; ezek nem kerülnek a PLD-főlistába.
+- A `PLD40.DL` tartalmazza a `virtual` azonosítót; ezt a CUPL4 README kifejezetten virtuális eszközként kezeli, PLA kimenettel, ezért nem fizikai PLD és kizárandó.
+- A `CUPL.DL` bináris karakterláncai visszaigazolják a négy PLD-könyvtárból származó eszközazonosítókat, a `PROMS.DL` 14 `ra...` célja külön szerepel.
+- A `CUPLC.EXE` karakterláncai tartalmazzák a `creating jedec map` műveletet, `.jed` kimeneti jelölést, valamint több belső azonosító és PAL-típusnév egymás melletti párját (például `p20x8` → `PAL20X8`). Ez közvetlen CUPL4-programbizonyíték a belső név–típusnév kapcsolatokra.
+- A `CUPL.EXE` parancssori súgója rögzíti a `-j` opciót mint JEDEC letöltési formátumot; a `CQRG.TXT` a `.JED` fájlt JEDEC letöltési fájlként definiálja.
+- A főlista most a 326 fizikai PLD-könyvtári célazonosítót tartalmazza. A CUPLC.EXE-ben explicit típusnév-párként megtalált neveket kitöltöttük; a többi típusnév üresen maradt, nem lett találgatással kiegészítve. Az eszközönkénti JED-generálás külön futtatási tesztje még nyitott.
