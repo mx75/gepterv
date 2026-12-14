@@ -240,3 +240,35 @@ Célzott webes keresések történtek a nyitott F- és VLSI-azonosítókra:
 - Nyitott tételek: változatlanul 21.
 - Katalógus TSV-k: nem módosultak.
 - Ez a kiegészítés kizárólag a keresési nyomvonalat rögzíti; nem változtatja meg a bizonyítottsági állapotot.
+
+
+## 10. Kiegészítő keresési kör – 2026-12-14 (második naplózott kör)
+
+### Célzott keresések
+- `"CUPL 3.2" "p16rp4v" OR "p16rp6v" OR "p16rp8v"`
+- `"CUPL 3.2" "p10p8v" OR "p12p6v" OR "p14p4v" OR "p16p2v"`
+- `"CUPL 3.2" "f16v8" OR "f20v8" OR "f22v8z" OR "f405"`
+- `"Device p16rp4v" OR "Device p16rp6v" OR "Device p16rp8v"`
+- `"Device f16v8" OR "Device f20v8" OR "Device f22v8z" OR "Device f405"`
+- Kiegészítő lassú keresések: exact P-család tokenek + CUPL; exact F-család tokenek + CUPL; VLSI + CUPL 3.2 + PAL/JEDEC.
+
+### Újra előkerült, de nem új megfeleltetés
+A Computer History Museum Dataquest SUIS 1987. áprilisi, „CMOS Programmable Logic Devices: The Watchword is Alternatives” jelentésének 5–7. oldali Table 4 táblázata közvetlenül sorolja a korabeli eszközfejlesztői beszállítókat:
+- Lattice Semiconductor — CUPL — PCAD Systems;
+- Monolithic Memories — CUPL — PCAD Systems;
+- Signetics — CUPL — PCAD Systems;
+- Texas Instruments — CUPL — PCAD Systems;
+- VLSI Technology sorában nincs CUPL; más eszközszállítók szerepelnek.
+Forrás: Computer History Museum, Dataquest SUIS, 1987 április, PDF-ben a jelentés 5–7. oldala; stabil URL: `https://archive.computerhistory.org/resources/access/text/2013/04/102723435-05-01-acc.pdf#page=198`.
+Ez gyártó–CAD eszköz beszállítói szintű iparági áttekintés, nem belső CUPL Device-token lista és nem a konkrét CUPL 3.2 telepítés verzióspecifikus támogatási táblázata. A VLSI-re vonatkozó negatív támpont már korábban ismert volt; a mostani megnyitás pontosította a jelentés táblázatsorait, de nem új feloldás.
+
+### Kizárt találatok
+- USC CUPL Programmer's Reference Guide: a talált JEDEC-példa fejlécében `CUPL 4.XX` szerepel, ezért nem használható CUPL 3.2-es bizonyítékként.
+- Advanced PLD3 dokumentáció: a megjelenített példa ugyanazt a CUPL 4.XX-es fejlécet tartalmazza; kizárva.
+- WinCUPL/modern CUPL útmutatók és modern implementációk (például GitHub-os CUPL compiler, webes PLD labor) a jelenlegi vagy későbbi mnemonic-szabályokat mutatják, nem a DOS-os CUPL 3.2 belső céladatbázisát.
+- A találatokban előforduló „F405” drónvezérlő/STM32F405 megnevezések nem kapcsolódnak a CUPL `f405` belső azonosítóhoz; zajtalálatokként kizárva.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 `Device` token + fizikai típus crosswalk: nincs.
+- A 21 nyitott azonosító változatlan.
+- A katalógus TSV-k változatlanok; csak ez a kutatási napló kapott új keresési bejegyzést.
