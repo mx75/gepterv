@@ -12,6 +12,7 @@
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (12 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
+- `pelda_celazonositok.tsv` – mind a 35 eredeti CUPL4 `.PLD` példa Device fejlécének és a belső könyvtárnak az egyeztetése.
 - A `SMALL.BLD`, `TRANSFER.BAT` és `PALASM.OPR` segédfájlokat is ellenőriztem; ezek nem bővítik a CUPL4 fizikai PLD-célkészletét.
 - `KUTATASI_NAPLO.md` – lezárt vizsgálatok, negatív eredmények és döntések.
 - `FOLYTATASI_ALLAPOT.md` – a következő konkrét teendők és a kutatás pillanatnyi állapota.
@@ -19,6 +20,8 @@
 ## Ellenőrzött főprogramok
 
 - `CUPL.EXE` – parancssori meghajtóprogram; a `-j` opciót a `CUPL0.TXT` JEDEC-kimenetként dokumentálja.
+- `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` rövid könyvtárlista, `-b` könyvtárépítés.
+- `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; binárisuk ellenőrizve, de új célazonosító-listát nem adtak.
 - `CUPLC.EXE` – fordító; közvetlen belső azonosító–PAL/PMS névpárok és JEDEC-map készítésre utaló üzenet.
 - `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
@@ -35,6 +38,10 @@
 - Verzió: CUPL 4.0a, 1990-10-19 (saját `README`).
 - Device library: `CUPL.DL rev: DLIB-h` (`0DEV.LST`).
 - A teljes eszközkönyvtár buildláncát a `CUPL.BLD`, `BUILD.BAT`, `SMT.BLD` és `BUILDSMT.BAT` írja le.
+
+## Saját példafájlok
+
+A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PLD-jelölt, 3 PROM-cél és 1 Device fejléc nélküli példa. Lásd `pelda_celazonositok.tsv`. Ezek a fájlok célazonosító-bizonyítékok, nem JED-futtatási eredmények.
 
 ## Jelenlegi leltár
 
