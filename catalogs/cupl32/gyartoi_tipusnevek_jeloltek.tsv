@@ -171,3 +171,6 @@ p7c331	PAL7C331	Cypress	CY7C331	családkód-egyezés	0x118ce	jelölt – ellenő
 p7c332	PAL7C332	Cypress	CY7C332	családkód-egyezés	0x118e6	jelölt – ellenőrizendő
 v750	V750	Atmel	ATV750	gyártói előtag + családkód-egyezés	0xdcf0	jelölt – ellenőrizendő
 v2500	V2500	Atmel	ATV2500	gyártói előtag + családkód-egyezés	0xdd06	jelölt – ellenőrizendő
+pc220	PC220	Intel	85C220	azonos családkód; gyártói típusnév eltérő	0x11924	jelölt – ellenőrizendő
+pc508	PC508	Intel	85C508	azonos családkód; gyártói típusnév eltérő	0x1193a	jelölt – ellenőrizendő
+plx448	PLX448	PLX	PLX448	közvetlen névegyezés	0x11958	jelölt – ellenőrizendő
