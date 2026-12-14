@@ -68,7 +68,7 @@
 ## Adatállományok aktuális számai
 
 - Fizikai PLD-jelöltek: 327.
-- Jelölt eszközsorok kitöltött CUPL4 típusnévvel/mnemonic-kal vagy külső jelölt névvel: 68; feloldatlan típusnév: 259.
+- Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 486 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
 - Végleges támogatott főlista: 0 sor; a JED-kimenet eszközönkénti igazolása még nyitott.
@@ -78,7 +78,7 @@
 - MCUPL.EXE belső Device List menüelemek: 180.
 - 0DEV.LST-vel egyező belső mnemonicok: 177.
 - Nem egyező elemek: két MISC kategória és P23SV8 (utóbbi nincs a CUPL4 device library-ben).
-- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic. A MCUPL gyártói útmutatóból 531 egyedi gyártó–típusnév pár származik; 473 lehetséges belső azonosító-kapcsolat került külön jelöltként rögzítésre. A 177 menü-mnemonic közül a 0DEV.LST-vel egyezőket külön `mcupl_belso_menulista.tsv` tárolja.
+- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic; ezek közül 117 korábban üres `tipusnev` mezőt töltött ki. A MCUPL gyártói útmutatóból 531 egyedi gyártó–típusnév pár származik; 473 lehetséges belső azonosító-kapcsolat került külön jelöltként rögzítésre. A 177 menü-mnemonic közül a 0DEV.LST-vel egyezőket külön `mcupl_belso_menulista.tsv` tárolja.
 
 ## Végső könyvtár-egyeztetés
 
