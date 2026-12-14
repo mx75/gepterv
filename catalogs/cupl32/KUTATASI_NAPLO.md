@@ -631,3 +631,23 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A fájlban szereplő `d:\apps\CUPL\LIB\`, `d:\work\z180brd` és `c:\system\edit.exe` útvonalak helyi gép-/felhasználói konfigurációra utalnak, ezért a fájlt nem kezeljük eredeti gyártói eszközkereszttáblaként.
 - A `MCUPL.EXE` binárisban a `DP67`/ `DP71` alakok nyomtatható karakterláncként nem találhatók meg; a négy példából nem rekonstruálható a teljes menükód–eszközlista kapcsolat.
 - Eredmény: nincs új belső ID ↔ gyártói típus megfeleltetés; a 21 nyitott azonosító változatlan.
+
+
+## 27. Új exact-token keresési kör – nyitott CUPL32-azonosítók – 2026-12-14
+
+### Keresések
+- Exact "Device f16v8" és "Device f20v8" keresés CUPL 3.2/3.2a/3.2b verziójelöléssel.
+- Exact "Device f22v8z", "Device f405", "Device g20v8s" és a nyitott VLSI P-család tokenjeinek keresése CUPL/JEDEC környezetben.
+- Külön exact-token keresések: p10p8v, p12p6v, p14p4v, p16p2v, p16p8h, p16p8v, p16rp4v, p16rp6v, p16rp8v.
+
+### Találatok és értékelésük
+- Újra előkerült egy 1999-es GAL20V8-terv, amelyben a forrás "Device g20v8s" sort tartalmaz. A dokumentum a fizikai GAL20V8 eszközt is megnevezi, de a használt CUPL fordító verzióját nem azonosítja CUPL 3.2-ként. Ezért nem közvetlen bizonyíték a régi DOS-os CUPL32 belső adatbázisára, és nem oldja fel a g20v8s tételt. Forrás: https://www.zanotowane.pl/1013/9334/.
+- Az ICT 1994 PEEL Products Data Book PA7024-táblázata ismét előkerült. A PA7024 mellett feltüntetett CUPL 4.2 támogatás külön ICT CUPL-to-PEEL fittert igényel; a fitter dokumentációja CUPL 4.4 vagy újabb verziót követel. Ez megerősíti a korábban rögzített verziókorlátot, nem bizonyít CUPL 3.2-es JED-útvonalat. Források: https://archive.decromancer.ca/bitsavers.org/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=120 és https://ftpmirror.your.org/pub/misc/bitsavers/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=114.
+- A többi exact-token keresés nem adott használható, verzióspecifikus CUPL32 Device-token ↔ fizikai gyártói típus kapcsolatot.
+- A korábbi naplóban már szereplő 1999-es GAL20V8-példa és PA7024 fitter-korlát ismételt előkerülése nem új megfeleltetés; a korábbi következtetéseket nem változtatja meg.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- Nyitott azonosítók: változatlanul 21.
+- A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
+- Ez a bejegyzés a keresési nyomvonalat egészíti ki; nem módosítja a bizonyítottsági állapotot.
