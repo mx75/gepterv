@@ -830,3 +830,17 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott; ezek közül öt most már rendelkezik Lattice GAL-családszintű jelölttel.
 - Külső bizonyított megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
 - A fő eszközlista továbbra is 310 soros.
+
+## 39. SGS-Thomson GAL6001 példa – CUPL 4.0a verzióhatár – 2026-12-14
+
+- Az SGS-Thomson 1992-es *GAL Programmable Logic Devices Databook* első kiadásának 126. oldalán GAL6001 programozási példa szerepel. A dokumentáció fejlécében a compiler verziója `CUPL 4.0a Serial# ST-15000002`, a célmező `Device g6001`, a gyártómező pedig `SGS-THOMSON Microelectronics`.
+- Ez közvetlen kapcsolatot mutat a `g6001` Device-token, az SGS-Thomson gyártó és a GAL6001 fizikai eszköz között, de **CUPL 4.0a** környezetben. A jelen vizsgálat tárgya a repo CUPL 3.2 csomagja; a későbbi verziójú példa nem bizonyítja automatikusan, hogy a CUPL 3.2 azonos tokenje ugyanezt a gyártói eszközt jelenti vagy arra JED-kimenetet készít.
+- A `g6001` belső azonosítóhoz már felvett Lattice GAL6001 családjelölt mellé ezért külön SGS-Thomson GAL6001 jelöltet is rögzítettem. Ez a második gyártói kapcsolat külön, későbbi CUPL-verzióból származik; nem kerül a bizonyított fájlba.
+- A Lattice 1991-es GAL-adatkönyve külön, 1991-es compiler-support mátrixban Logical Devices CUPL-t jelez a GAL6001-nél, de nem ad belső G6001 token-crosswalkot. A két gyártói dokumentum együtt is csak jelölt szinten hagyja a CUPL32 `g6001` → GAL6001 kapcsolatot.
+- Forrás: SGS-Thomson, *GAL Programmable Logic Devices Databook*, 1st Edition, 1992, „Programming the GAL6001”, 126. oldal: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=127 .
+
+### Állapotváltozás
+- Külső jelöltjegyzék: 33 adatsor / 29 belső azonosító (a 38. fejezet utáni 32 / 29 állapothoz képest +1 alternatív gyártói sor).
+- A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott.
+- Külső bizonyított megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
+- A fő eszközlista továbbra is 310 soros.
