@@ -811,3 +811,22 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott; a `g20v8s` jelölt státusza nem jelenti a kérdés lezárását.
 - Bizonyított külső megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
 - A 310 soros fő eszközlista és a bizonyított aliasjegyzék nem változik.
+
+## 38. Lattice 1991 GAL-fejlesztőeszköz mátrix – további CUPL-családjelöltek – 2026-12-14
+
+- A Lattice 1991-es *GAL Data Book* 7-1. oldalán a „Logic Compiler Support” mátrix a Logical Devices / CUPL sort a következő GAL-eszközoszlopok mindegyikénél támogatottnak jelöli: GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001.
+- A GAL20V8A/B támogatás és a pontos CUPL módnevek külön már dokumentálva vannak a 37. fejezetben. A GAL16V8 család több pontos CUPL-módnévvel szerepel a bizonyított fájlban. A mostani mátrix viszont további CUPL32-listában szereplő belső tokenekhez ad családszintű, gyártói támogatási támpontot:
+  - `g18v10` → Lattice GAL18V10;
+  - `g20ra10` → Lattice GAL20RA10;
+  - `g22v10` → Lattice GAL22V10/B;
+  - `g26cv12` → Lattice GAL26CV12;
+  - `g6001` → Lattice GAL6001.
+- Mind az öt belső token szerepel a CUPL32 0.LST-ben, és a fő TSV-ben fizikai PLD-célként van nyilvántartva. A gyártói mátrix azonban nem írja ki a CUPL által használt belső Device-tokeneket, ezért a típusazonos architektúra- és családnév-egyezés nem teljes crosswalk. Az öt kapcsolat csak külső jelöltként került be; a bizonyított fájl és a fő 310 soros TSV nem változik.
+- A táblázat 1991. májusi támogatási állapotot jelöl, de nem nevezi meg a Logical Devices CUPL pontos verzióját. Ezért a forrás a CUPL-gyártói családtámogatást igazolja, nem önmagában a jelen csomagolt CUPL 3.2 verzió konkrét belső tokenjeinek elfogadását.
+- Forrás: Lattice Semiconductor, *1991 GAL Data Book*, „Logic Compiler Support (as of May 1991)”, 7-1. oldal: https://www.scribd.com/document/410716525/GAL-Databook-1991-pdf .
+
+### Állapotváltozás
+- Külső jelöltjegyzék: 32 adatsor / 29 belső azonosító (a 37. fejezet utáni 27 / 24 állapothoz képest +5 sor / +5 ID).
+- A kezdeti 46-os nyitott csoportból továbbra is 21 azonosító marad nyitott; ezek közül öt most már rendelkezik Lattice GAL-családszintű jelölttel.
+- Külső bizonyított megfeleltetések: változatlanul 42 adatsor / 29 belső azonosító.
+- A fő eszközlista továbbra is 310 soros.
