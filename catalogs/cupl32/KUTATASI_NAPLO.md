@@ -440,3 +440,31 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új keresési változatokkal ellenőrizve: `f16v8`, `f20v8`, `f22v8z` módváltozatai, `g20v8s`, `f405`, valamint a VLSI P-család (`p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8v`, `p16rp4v`).
 - A találatok között nem került elő olyan korabeli forrás, amely egyszerre megadná a CUPL 3.2 verziót, a belső Device tokent és a fizikai gyártói típust.
 - Új közvetlen megfeleltetés nincs; a 21 nyitott azonosító változatlan. A katalógus TSV-k és README nem módosultak.
+
+
+
+## 17. CBLD-eszközkönyvtár és korabeli GAL-példák – 2026-12-14
+
+### 1987 Radio-Electronics: CBLD
+- Forrás: *Radio-Electronics*, 1987. március, CUPL ismertető.
+- URL: `https://electronicsandbooks.com/edt/manual/Magazine/R/Radio%20Electronics%20US/198703%20%5B124%5D.pdf#page=30`
+- A cikk a DOS-os P-CAD CUPL-t ismerteti, és külön megnevezi a CBLD programot, amely a device-specification könyvtár karbantartására és felépítésére szolgál.
+- Ez megerősíti, hogy a CUPL cél-eszközállománya szerkeszthető/kiterjeszthető könyvtárként létezett; a cikk viszont nem ad könyvtárfájlt, eszközlistát, belső Device-tokeneket vagy compiler-verziót.
+- Következtetés: a CBLD a jövőbeni elsődleges kutatási irány egyik lehetséges kulcsa, de a 21 nyitott tétel egyikét sem oldja fel.
+
+### 1988 SGS-Thomson GAL kézikönyv – CUPL/JEDEC példa
+- Forrás: *1988 SGS-Thomson Programmable Logic Manual, GAL Products*, GAL Device Applications.
+- URL: `https://bitsavers.org/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=102`
+- A kézikönyv a GAL16V8 példát CUPL-lel és ABEL-lel is lefordítja; a CUPL-rész JEDEC fájlt mutat, a bemeneti példában `Available Target Device Types: G16V8` szerepel.
+- A forrás nem közöl CUPL verziót, és a G16V8 család nem új nyitott tétel. Ez független, korabeli CUPL/GAL/JEDEC kontextus, nem a CUPL32 belső ID-k új crosswalkja.
+
+### Újra előkerült, de verzió miatt kizárt anyagok
+- Az Oakland University WinCUPL-példájában a JEDEC fejléc `4.0a`, `Device g16v8s`, 1991. július 18-i létrehozással. Ez nem CUPL 3.2; a G16V8 család ráadásul már nem tartozik a 21 nyitott azonosítóhoz.
+- A 1996/1997-es CUPL Users Guide és a WinCUPL 4.7a/4.8a dokumentumok CBLD-használatot írnak le, de verziójuk későbbi, ezért nem vetíthetők vissza a CUPL32 könyvtárára.
+- A 1991-es Lattice GAL támogatási táblázat ismételt találata nem új bizonyíték; a korábbi naplóbejegyzésekben már szerepel.
+
+### Eredmény és folytatási nyom
+- Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- A nyitott azonosítók száma változatlanul 21.
+- A fő katalógus és a jelölt/bizonyított TSV-k nem változtak.
+- Új kutatási nyom: a CBLD program és az eredeti CUPL device-library állomány/építési folyamat megszerzése. Csak az eredeti CUPL 3.2 csomaghoz köthető fájl vagy dokumentáció lehet döntő; a későbbi 4.x/WinCUPL library nem helyettesíti.
