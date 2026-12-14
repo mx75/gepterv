@@ -34,9 +34,11 @@
 - Fizikai PLD-ként kezelt device-library célazonosító: 327.
 - `PROMS.DL` memória/PROM célazonosító: 14 (`ra...`), kizárva.
 - Virtuális cél: 1 (`virtual`), kizárva.
-- A főlista 327 fizikai PLD-azonosítót tartalmaz; a közvetlen CUPLC.EXE névpárok kitöltöttek, a többi név feloldásra vár.
+- A jelöltlista 327 fizikai PLD-azonosítót tartalmaz; a közvetlen CUPLC.EXE névpárok kitöltöttek, a többi név feloldásra vár.
 
 ## Típusnév-megfeleltetések első eredményei
+
+- A CUPL4 README-ből közvetlenül származó CUPL mnemonicok a jelölt eszközlista típusnév mezőjébe is bekerültek; a gyártói típusszámok külön állományban maradnak.
 
 - A CUPLC.EXE közvetlen belső azonosító–PAL/PMS típusnév párokat tartalmaz; ezek a főlista típusnév mezőjébe kerültek.
 - A CUPL4 README gyártó–mnemonic táblázatából 29 külön gyártói típusnév-sor került a `gyartoi_tipusnevek.tsv` fájlba.
