@@ -468,3 +468,25 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A nyitott azonosítók száma változatlanul 21.
 - A fő katalógus és a jelölt/bizonyított TSV-k nem változtak.
 - Új kutatási nyom: a CBLD program és az eredeti CUPL device-library állomány/építési folyamat megszerzése. Csak az eredeti CUPL 3.2 csomaghoz köthető fájl vagy dokumentáció lehet döntő; a későbbi 4.x/WinCUPL library nem helyettesíti.
+
+
+
+## 18. CBLD könyvtárkezelés – 1996-os verzióhatár és régi DOS-csomag – 2026-12-14
+
+### 1996-os CUPL ismertető – CBLD és 5000+ eszköz
+- Forrás: Всеволод Разевиг, „Компилятор программируемой логики CUPL”, IT Week, 1996. január 30.
+- URL: `https://www.itweek.ru/themes/detail.php?ID=80227`
+- A cikk a CUPL DOS-os PC 386/486 változatát is felsorolja, és azt írja, hogy a CUPL eszközkönyvtára több mint 5000 CMOS PAL, PROM, IFL, FPGA, ERASIC, GAL, EPLD, EEPLD, PEEL, FPLA és LCA típust tartalmaz; a CBLD segédprogrammal saját könyvtárak hozhatók létre.
+- A cikk szerzője kifejezetten a Logical Devices új verzióit ismerte meg, de nem adja meg a DOS compiler pontos verziószámát, és nem közli az 5000+ eszköz tételes listáját.
+- Következtetés: a 5000+ eszközszámot nem szabad a helyi CUPL 3.2 telepítésre vetíteni. A forrás csak azt bizonyítja, hogy a későbbi 1996-os CUPL-csomagokban is létezett CBLD-vel bővíthető könyvtár.
+
+### CBLD parancssori lekérdezés – verziókorlát
+- A WinCUPL User's Manual későbbi dokumentációja a `CBLD -e` kapcsolót említi a device-specifikus változó-kiterjesztések listázására, és a CBLD-t nevezi meg a device-lista lekérdezésére.
+- Ez a Windows/Atmel dokumentáció nem bizonyítja, hogy ugyanaz a kapcsoló vagy teljes parancssor a CUPL 3.2 DOS-os CBLD-ben is létezett; a CUPL32-re nem alkalmazzuk ellenőrzés nélkül.
+- A későbbi CUPL Error Reference a könyvtár verzióazonosító és interfész-kompatibilitási hibáit részletezi. Ez alátámasztja, hogy a compiler és a device library verziópárja kötött, ezért más verziójú könyvtárból nem lehet biztonságosan visszakövetkeztetni a CUPL 3.2 eszközkészletére.
+
+### Eredmény
+- Új közvetlen CUPL 3.2 belső Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- A nyitott azonosítók száma változatlanul 21.
+- A fő katalógus és a proof/candidate TSV-k nem változtak.
+- A következő elsődleges cél továbbra is az eredeti CUPL 3.2-höz tartozó CBLD és annak saját device-library állománya; a 4.x/WinCUPL library nem helyettesítő forrás.
