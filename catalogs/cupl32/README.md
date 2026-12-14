@@ -74,3 +74,16 @@ A gyártói aliasok és a CUPL belső azonosítói közötti közvetlen kapcsola
 - A `DOK/LEV1.CDT`–`LEV5.CDT`, `DOK/SDS.CDT` és `CQRG.DOC` dokumentációs anyagokban vannak eszközcsalád-példák és általános célválasztási leírások, de nem találtam bennük a teljes belsőazonosító–gyártói típusnév megfeleltetést.
 
 Következtetés: a `MCUPL.EXE` gyártói táblája megbízható forrás a gyártó/típusnév párokra, és a blokkok a választott eszközcsaládot jelölik. A blokkok belső CUPL-tokenhez rendelése viszont jelenleg csak családnév-alapú értelmezéssel végezhető el, nem közvetlen, géppel olvasható kulccsal. A külön aliasjegyzék létrehozását ezért addig halasztom, amíg a blokkazonosítás és a belső tokenekhez rendelés módszere további ellenőrzéssel nem igazolható. A 310 soros alapjegyzék változatlan marad.
+
+
+### Az MCUPL gyártói táblájának bináris rekordformátuma
+
+A `MCUPL.EXE` teljes gyártó/típusnév-adatterületének bájtszintű vizsgálata pontosította a korábbi megállapítást:
+
+- A rekordok szöveges formája változó behúzásból, egy 14 bájtos, szóközökkel kitöltött gyártónévmezőből, majd egy nullával lezárt típusnévből áll. Például a `AMD/MMI       PAL20X8\0` rekord gyártómezője `AMD/MMI`, a típusnév pedig `PAL20X8`.
+- A teljes táblában 375 gyártó/típusnév rekordot lehetett ilyen formátummal azonosítani, 327 különböző típusnév-szöveggel. Ez nyers bináris rekorddarabszám, nem 375 PLD-alias: a táblában EPROM-, PROM-, FPGA- és egyéb, a jelen katalógus hatókörén kívüli eszközök is vannak.
+- A gyártó/típus rekordok között nincs explicit CUPL belső eszközazonosító-mező. A `CUPL.DL` tartalmazza például a `p20x8`, `p22v10`, `p22cv10` és `p22cv10z` belső azonosítókat, de nem tartalmazza mellettük a gyártói neveket; a `CUPL.EXE`-ben sem találhatók meg a vizsgált gyártói típusnév-karakterláncok.
+- A táblázat sorrendje családjellegű csoportosítást mutat, de a rekordok között nincs olyan explicit csoportazonosító vagy határjelölés, amely minden esetben egyetlen belső tokenhez kötné őket. Például a `p22cv10` és `p22cv10z` belső célokhoz közeli táblarészben az `AMPAL22CV10` és a `PEEL22CV10Z` nevek egyaránt megjelennek; pusztán a szomszédság alapján nem bizonyítható, hogy az aliasok hogyan oszlanak meg a két belső cél között.
+- Egy egyértelmű családpélda a `p20x8`: a táblában `PAL20X8`, `DMPAL20X8`, `SPL20XC8` és `TIBPAL20X8` gyártói típusnevek szerepelnek. A `p22v10` környezetében `AMPAL22V10`, `AT22V10`, `PALC22V10`, `GA22V10`, `PEEL22CV10`, `CPL22V10` és `TIBPAL22V10` olvasható. Ezek erős családszintű jelöltek, de a bináris állomány önmagában nem ad teljes, géppel ellenőrizhető belsőazonosító-kulcsot.
+
+Következmény: a gyártómező és a típusnév szétválasztása most már reprodukálható, de ez még nem oldja meg a belső CUPL-tokenhez rendelést. A családszintű, kézzel ellenőrzött megfeleltetés és a tok-/változat-azonosítókra való kiterjesztés külön bizonyítást igényel. Ezért továbbra sem készült automatikusan generált aliasjegyzék, és a 310 soros alapjegyzék változatlan.
