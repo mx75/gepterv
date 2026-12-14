@@ -214,3 +214,9 @@ A Data I/O 1991-es Wall Chart CMOS PLD táblázata több olyan gyártói eszköz
 - Harris: `16LC8L` és `16RC8L`, mindkettőhöz `P16P8` device-file kóddal.
 
 Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 26-os nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
+
+
+### Külső kutatási fájlok állapota
+
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 28 gyártói típusnév-sor, 23 különböző CUPL32 belső azonosító; ezek közül 20 szerepel az eredeti 46-os nyitott csoportban, további 3 alapazonosító (G16V8, G20V8, G16Z8) a megfeleltetések kontextusához került be.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 11 jelöltsor, 9 belső azonosító; egyik sem számít feloldottnak a 26-os nyitott darabszám számításában.
