@@ -219,7 +219,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 43 gyártói típusnév-sor, 30 különböző CUPL32 belső azonosító; ezek közül 26 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 25 jelöltsor, 23 belső azonosító. A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 26 jelöltsor, 24 belső azonosító (a `g20v8s` → Atmel `ATF20V8B` új, kizárólag további vizsgálati jelöltként felvéve). A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f155`/`f159` alternatív 82S-változatai, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
 
 
 ### A CUPL32 saját EXAMPLES könyvtárának célmegnevezései
