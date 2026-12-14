@@ -373,3 +373,8 @@ Egy 1994-es szabadalomban tényleges **CUPL 3.2a** JEDEC-kimenet szerepel `Devic
 Ez a bizonyíték **CUPL 3.2a-ra és a DLIB-h-25-2 könyvtárra** vonatkozik. A `v750` nem található meg a jelenlegi, repóban lévő CUPL 3.2 csomag `0.LST`/ARC eszközlistájában, ezért nem került be a 310 soros CUPL 3.2 fő TSV-be, és nem módosítja annak teljességi számait. Külön 3.2a katalógus esetén a `v750 → Atmel ATV750 DIP (24 pin)` megfeleltetés felhasználható.
 
 Források: [US5530483A – CUPL 3.2a JEDEC, Device v750](https://patents.justia.com/patent/5530483); [Atmel ATV750/ATV750B/ATF750C alkalmazási jegyzet, 1. táblázat](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf#page=1); [Atmel 1990 Data Book, ATV750 kiválasztási táblázat](https://www.bitsavers.org/components/atmel/_dataBooks/1990_Atmel_Data_Book.pdf#page=68).
+
+
+### Kiegészítő kutatás: Harris–CUPL kapcsolat és a `p16p8h` jelöltek
+
+A Dataquest 1987. áprilisi PLD-eszközszállítói táblázata a Harris Semiconductor számára a CUPL-t is felsorolja, PCAD Systems eszközszállítóval. A Harris 1989-es Products Guide a HPL-16LC8 és HPL-16RC8 termékeket dokumentálja, a B&C Microsystems 1992-es PROTÉUS-listája pedig a 16LC8L és 16RC8L modelleket is felsorolja. Ezek a források megerősítik a Harris–CUPL történeti kontextust és a két modell létezését, de egyik sem ad CUPL32-verziójú belső Device-tokenes megfeleltetést. Ezért a `p16p8h` → Harris 16LC8L/16RC8L kapcsolatok továbbra is külső jelöltek, nem bizonyított aliasok. Részletes forráskritika: a `KUTATASI_NAPLO.md` 41. fejezete.
