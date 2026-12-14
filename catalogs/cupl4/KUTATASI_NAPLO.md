@@ -78,3 +78,5 @@
 - A PTOC.EXE puszta jelenléte vagy PAL-típusneveinek listája nem bizonyítja, hogy az adott eszköz a CUPL4 4.0a fitterében JEDEC-kimenetre alkalmas.
 - Negatív találat: `f7024` karakterlánc szerepel a `CUPLC.EXE`-ben, de nem szerepel a 0DEV.LST-ben és egyik CUPL4 `.DL` forráskönyvtárban sem. A CUPL4 README azt írja, hogy PA7024-támogatás CUPL-386-ban lesz elérhető; ezért a `f7024` nem CUPL4 4.0a cél.
 - Negatív találat: a README megemlíti az Intel 5AC312/5AC324 és Altera EP512 architektúrákat, de ezeknek nincs belső azonosítójuk a 0DEV.LST-ben és a CUPL4 device-library forrásokban. Nem kerültek be a céljelöltek közé.
+
+- Külön névjelöltként felvettem az `ATV2500` ↔ `v2500` és az `ATV2500 LCC` ↔ `v2500lcc` kapcsolatot: a CUPL4 README mind az ATV2500 nevet, mind a v2500/v2500lcc mnemonic revíziókat említi, de a megfeleltetés nincs kifejezetten kimondva, ezért csak jelölt.
