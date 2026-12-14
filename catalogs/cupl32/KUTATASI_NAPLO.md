@@ -392,3 +392,31 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új közvetlen CUPL 3.2 ID–fizikai típus crosswalk: nincs.
 - A 21 nyitott azonosító változatlan.
 - A katalógus TSV-k és README nem módosultak; ez a bejegyzés a keresési napló folytatása.
+
+
+
+## 15. Kiegészítő keresési kör – 2026-12-14 (korabeli CUPL-oktatási anyagok és iparági áttekintés)
+
+### Új források
+
+1. **Digital Designing with Programmable Logic Devices**, 5. fejezet: „Programming PLD Circuits with CUPL”.
+   - Elérhető szöveges másolat: `https://dokumen.pub/digital-designing-with-programmable-logic-devices-1nbsped-0133737217-9780133737219.html`
+   - A fejezet CUPL-forrásmintát mutat `Device P16L8` deklarációval, és a Logical Devices CUPL adatkönyvére hivatkozik.
+   - A könyvkiadásból a vizsgált CUPL DOS bináris verziója nem állapítható meg; a példa nem tartalmazza a 21 nyitott belső ID egyikét, és nem azonosítja a 0.LST tokenjeit.
+   - Következtetés: általános CUPL-nyelvi/korabeli PAL-példa, nem CUPL 3.2 belső crosswalk.
+
+2. **ITRN / IT Channel News, „Компилятор программируемой логики CUPL”**, 1996. január 30.
+   - URL: `https://www.itrn.ru/review/detail.php?id=3679`
+   - A cikk a CUPL DOS-változatát PC 386/486 platformra is felsorolja, és általánosan azt írja, hogy a csomagot külföldi PLD-gyártók támogatják.
+   - Nem nevezi meg a compiler 3.2-es verzióját, nem sorol fel Device-tokeneket, és nem ad gyártói típus–belső azonosító megfeleltetést.
+   - Következtetés: platform- és piaci háttéradat, nem használható a 21 nyitott ID feloldására.
+
+### Ismét előkerült, de nem új bizonyíték
+- A Lattice 1991 GAL Databook „Logic Compiler Support” táblázata ismét mutatja a Logical Devices CUPL támogatását a GAL-családoknál. Ez a családszintű támogatás már dokumentált a 4.3 szakaszban; a táblázat nem adja meg a CUPL belső mód-tokeneket, és nem bizonyítja külön a `g20v8s` kapcsolatot.
+- A WinCUPL User's Manual 1996-os mintája `CUPL(WM) 4.7a` fejlécet tartalmaz, ezért nem használható CUPL 3.2 bizonyítékként.
+- A Signetics 1989 Data I/O Device Programmer Reference Guide PLC16V8/PLC20V8 sorai programozói eszköztámogatást mutatnak, nem CUPL compiler támogatást; ezeket a korábbi kizárási szabály szerint nem tekintjük crosswalknak.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 belső Device-token + fizikai típus megfeleltetés: nincs.
+- A 21 nyitott azonosító változatlan.
+- A katalógus TSV-k és README nem módosultak; ez a kör csak a kutatási naplót egészíti ki.
