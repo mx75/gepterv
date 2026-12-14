@@ -161,3 +161,14 @@ A fenti források a gyártói típuscsalád és a CUPL fordítóeszköz-nevek k�
 A dokumentációs könyvtár további ellenőrzése során a `DOK/DEMO.CDT`, `LEV1.CDT`–`LEV5.CDT`, `SDS.CDT` és a hozzájuk tartozó `.COD` állományok a CUPL Programmable Logic User's Guide összeállított képernyő-/súgóadatainak bizonyultak. A szöveges tartalomban nem találtam belsőazonosító–gyártói típusnév megfeleltetést. A `DOK/README` a `PLUG` program futtatását írja le; ez a dokumentációs felület nem további eszközadatbázis.
 
 A CUPL32 MCUPL Device Selection Guide menüje ugyanakkor családcsoportokat is megnevez: FPLA Series, FPLS Series, FPSG Series, továbbá külön MISC blokkot. Ez segít a rövid F-azonosítók csoportosításában, de a menübejegyzés önmagában nem gyártói típusnév, ezért a fennmaradó F-családtagokat nem emeltem át megerősített aliasnak.
+
+
+## FPLA/FPLS megfeleltetések – 1990-es gyártói eszközlista
+
+A 46 nyitott azonosító célzott külső vizsgálata során előkerült az Intertek, Inc. 1990. október 15-i **SUPER-EX PROGRAMMER – Programming Device List** dokumentuma. A Signetics gyártói fejezet külön oszlopban adja meg a gyártót, az eredeti eszköznevet és az architektúrakódot. A következő kód–név párok szerepelnek benne: `F100 → PLS100`, `F103 → PLS103`, `F151 → PLS151`, `F155 → PLS155`, `F157 → PLS157`, `F159 → PLS159 / PLS159A`, `F161 → PLS161`, `F162 → PLS162`, `F163 → PLS163`, `F179 → PLS179`, valamint `F473 → PLC473 / PLHS473`.
+
+Ezek a rövid F-kódok a CUPL32 `0.LST` belső azonosítóival és az MCUPL eszközválasztó menüjében szereplő FPLA/FPLS családnevekkel egyeznek. Ez a programozói lista nem CUPL-forrás és nem használom fejlesztőkörnyezetként; kizárólag korabeli gyártó–eszköz–architektúra kereszttáblaként szolgál a már CUPL32-ben meglévő célokhoz. A célazonosítókat nem bővíti, és nem bizonyít JED-generálási képességet – azt továbbra is a CUPL32 saját forrásai igazolják.
+
+A `F159 → Signetics PLS159` kapcsolatot ezen felül a CUPL Users Guide is szó szerint megadja („F159 (Signetics PLS159)”), ezért ez különösen erős, közvetlen CUPL-dokumentációs megfeleltetés. A `F473` kapcsolatot a Signetics 1988-as PLC473 adatlap és a Data I/O 1991-es eszköztáblája is megerősíti.
+
+A 46 nyitott azonosítóból ezzel **11-hez** került legalább egy dokumentált gyártói típusnév: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`. A korábbi GAL-kutatással együtt a mostani kutatási körben 15 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **35**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
