@@ -103,3 +103,17 @@ A további binárisvizsgálat során a korábban ellenőrzött `CUPL.EXE` mellet
 - A táblázat nem fedi le mind a 310 belső azonosítót, ezért a fennmaradó soroknál továbbra is a korábbi, forrással alátámasztott családnév-képzési szabályok érvényesek. A `CUPLC.EXE` táblája belső token → kanonikus típusnév kapcsolatot ad, nem teljes gyártói aliaslistát.
 
 Ez a közvetlen megfeleltetés most már használható horgonyként a `MCUPL.EXE` gyártó/típus táblájának családszintű összekapcsolásához. A gyártói sorokat továbbra is csak ott lehet egy belső azonosítóhoz rendelni, ahol a családhatár és a kapcsolat egyértelmű; a csomagváltozatok automatikus szétosztása nem következik ebből a táblából.
+
+
+## Első ellenőrzött gyártói típusnév-jegyzék
+
+A `CUPLC.EXE` közvetlen belsőazonosító–típusnév tábláját összekapcsoltam a `MCUPL.EXE` gyártó/típus rekordjaival. Az eredmény külön fájlba került: `catalogs/cupl32/gyartoi_tipusnevek.tsv`.
+
+- 182 egyedi gyártó/típusnév sor szerepel benne, 45 különböző CUPL belső azonosítóhoz.
+- Minden sor megőrzi a CUPLC-beli belsőazonosító–kanonikus típusnév pár és az MCUPL-beli gyártó/típus rekord fájlon belüli hexadecimális pozícióját.
+- A `közvetlen névegyezés` azt jelenti, hogy az MCUPL gyártói rekord típusneve azonos a CUPLC kanonikus típusnevével (a kis-/nagybetű eltérés figyelmen kívül hagyásával). A `gyártói előtag normalizálása` a gyártó által használt névelőtag leválasztását jelöli, amely után a maradék típuscsalád a CUPLC közvetlen táblájának típusnevével egyezik.
+- A jegyzék csak azokat a kapcsolatokat tartalmazza, amelyek ezzel a szabályrendszerrel egyértelműen visszavezethetők a CUPLC táblájára. Nem tartalmazza a bizonytalan, eltérő családjelölésű neveket. Példák a nyitva hagyott jelöltekre: `SPL20XC8`, `SPL16LC8`, `PEEL22CV10`, `PEEL22CV10Z`, illetve a GAL/PALCE családok, amelyekhez a CUPLC-ben nincs megfelelő közvetlen token–típusnév pár.
+- Az MCUPL-ben a `F16RP6` és a `RAL16RP6` rekord kétszer is előfordul. A külön jegyzékben a duplikált gyártó/típus sorokat egyszer tartottam meg, az első előfordulás forráseltolásával.
+- A 182 soros aliasjegyzék nem osztja szét a gyártói neveket a `lcc`/ `mlcc` csomagváltozatok között. A megfeleltetés a CUPL belső családazonosítójának szintjén érvényes; a konkrét tokváltozat és rendelési kód későbbi munkafázis.
+
+A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `CUPLC.EXE` közvetlen táblája alapján három típusmegnevezés javult benne: `p1020p8 → PAL10H20P8`, `p1020g8 → PAL10H20G8`, `p14r21 → PMS14R21`. A gyártói aliasok külön fájlban maradnak.
