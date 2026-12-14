@@ -688,3 +688,28 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A CUPL 3.2b keresés ismert JEDEC-példája `f155`, amelyet a 23. fejezetben rögzített bizonyíték alapján már feloldottunk 82S155-re.
 - A keresés nem adott további, a jelenlegi 21 nyitott azonosító egyikét feloldó, verzióspecifikus JEDEC-fejlécet, és nem adott új, a csomagolt CUPL 3.2 `0.LST`/ARC listájából hiányzó fizikai PLD-tokent sem.
 - A 3.2a `v750` találat nem módosítja a 310-es fő eszközlistát vagy a 21 nyitott tételt; külön verzióágként kezelendő.
+
+
+
+## 30. A G20V8S Atmel-jelölt visszavonása gyártói módnév-ellenőrzés alapján – 2026-12-14
+
+### Újraellenőrzött jelölt
+- A külső jelöltek TSV korábbi sora a CUPL32 `g20v8s` azonosítót az Atmel `ATF20V8B` típusához rendelte jelöltként. A sor két, egymástól független, de verziószempontból nem megfelelő forrásra támaszkodott: a *Praktyczny Elektronik* 1999. júniusi GAL20V8-tervében szerepel a `Device g20v8s`, de a gyártó és a CUPL fordítóverzió nincs megadva; az Atmel WinCUPL 5.0 kézikönyv pedig későbbi szoftververzió.
+- Az Atmel saját ATF20V8B adatlapjának „Compiler Mode Selection” táblázata a CUPL-módneveket pontosan így adja meg: `G20V8MS` (Registered), `G20V8MA` (Complex), `G20V8` (Simple), `G20V8A` (Auto Select). `G20V8S` nem szerepel benne.
+- Következésképpen a `g20v8s` → Atmel `ATF20V8B` jelöltet visszavontam. Nem helyettesítettem más Atmel-típussal, és a `g20v8s` belső azonosító továbbra is nyitott maradt.
+- A Lattice GAL20V8 1991-es táblázata szintén `G20V8AS` alakot ad Simple módra, nem `G20V8S`-t. A 1999-es EPE-példa önmagában csak azt igazolja, hogy a token egy GAL20V8-as tervben előfordult; nem azonosítja a gyártót vagy a CUPL-verziót.
+- Források:
+  - Atmel, *ATF20V8B(Q)(L) High-performance EE PLD*, „Compiler Mode Selection”, 6. oldal: https://pf.unikeyic.com/datasheet/0c/17/88d6/0c/13066a92fb843411314386065d2dc1bb.pdf#page=7
+  - *Praktyczny Elektronik* 6/99, OSCYLO4 projekt: https://www.zanotowane.pl/1013/9334/
+  - Lattice, *1991 GAL Data Book*, GAL20V8 compiler support: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=27
+
+### Hatás a katalógusra
+- A `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlból eltávolítottam a nem kellően alátámasztott Atmel-sort.
+- Az állomány most 26 jelöltsort és 23 különböző belső azonosítót tartalmaz.
+- A README jelöltszámait és a `g20v8s` értékelését ehhez igazítottam.
+- A bizonyított megfeleltetések száma, a fő 310 soros eszközlista és a 21-es nyitott azonosítóhalmaz nem változott.
+
+### A többi nyitott token
+- A jelen kutatási kör exact-token keresései a nyitott F16V8/F20V8/F22V8Z családokra, a VLSI P-családra, az `f405` és `pa7024` tokenekre nem adtak új, verzióspecifikus CUPL 3.2/3.2a/3.2b belső Device-token ↔ fizikai gyártói típus megfeleltetést.
+- A keresésekben felbukkanó CUPL 4.0a/4.2/4.4+/WinCUPL 5.0 dokumentumokat nem használtam fel a CUPL32 bizonyítékainak bővítésére. A PA7024-hez szükséges külön fitter CUPL 4.4+ verziókorlátja változatlanul kizárja a CUPL 3.2 JED-támogatás bizonyítását.
+- A 21 nyitott azonosító változatlan; a negatív eredmény nem indokolja a fő eszközlista módosítását.
