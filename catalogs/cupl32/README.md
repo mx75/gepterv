@@ -117,3 +117,15 @@ A `CUPLC.EXE` közvetlen belsőazonosító–típusnév tábláját összekapcso
 - A 182 soros aliasjegyzék nem osztja szét a gyártói neveket a `lcc`/ `mlcc` csomagváltozatok között. A megfeleltetés a CUPL belső családazonosítójának szintjén érvényes; a konkrét tokváltozat és rendelési kód későbbi munkafázis.
 
 A fő `tamogatott_eszközök.tsv` továbbra is 310 soros és háromoszlopos. A `CUPLC.EXE` közvetlen táblája alapján három típusmegnevezés javult benne: `p1020p8 → PAL10H20P8`, `p1020g8 → PAL10H20G8`, `p14r21 → PMS14R21`. A gyártói aliasok külön fájlban maradnak.
+
+
+### Külön kezelt családszintű jelöltek
+
+A közvetlen CUPLC-kereszttáblával nem rendelkező belső azonosítókra külön, nem végleges jelöltjegyzék készült: `catalogs/cupl32/gyartoi_tipusnevek_jeloltek.tsv`.
+
+- 124 jelölt gyártó/típusnév sor, 71 további alap (nem `lcc`/`mlcc`) belső azonosítóhoz.
+- A jelöltek a gyártói típusnév ismert előtagjának normalizálásával és a fő TSV típuscsalád-megnevezésével való egyezéssel készültek. Minden sor egyértelműen jelöltként van megjelölve, és tartalmazza az MCUPL forrásbeli eltolását.
+- Ezek nem kerültek át a `gyartoi_tipusnevek.tsv` ellenőrzött jegyzékbe. Külön ellenőrzés szükséges hozzájuk, mert a `CUPLC.EXE` nem ad hozzájuk közvetlen belsőazonosító–típusnév párt.
+- A 206 különböző, csomagjelölés nélküli alapazonosítóból 45-öt fed le a közvetlen CUPLC-tábla és az ellenőrzött aliasjegyzék, további 71 szerepel a jelöltjegyzékben; 90 alapazonosítóhoz még nincs felvett gyártói megfeleltetés. A 104 `lcc`/`mlcc` csomagváltozatot nem osztottam szét külön gyártói típusnevekre.
+
+A két jegyzéket szándékosan külön tartom: a megerősített családszintű kapcsolat nem keveredik a további vizsgálatot igénylő jelöltekkel.
