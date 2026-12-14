@@ -281,3 +281,12 @@ A külső elsődleges dokumentumok célzott újraellenőrzése sem adott új, k�
 - A Data I/O 1991-es táblázat a VLSI P-család több hasonló eszközét és device-file kódját dokumentálja, de nem fejti meg a CUPL32 `...v`/`...h` tokenvégződéseket. A P-család jelöltkapcsolatai változatlanul nyitottak.
 
 A fenti ellenőrzések egyike sem indokolta a bizonyított vagy jelölt TSV-k módosítását; a 20 elemű nyitott azonosítóhalmaz változatlan.
+
+
+### Új forráskritikai ellenőrzés: Signetics PLC16V8/PLC20V8 és a Data I/O 1991-es Wall Chart
+
+A Signetics 1989-es PLD Data Manual PLC16V8 és PLC20V8 adatlapjait külön ellenőriztem. Mindkét gyártói leírás dokumentálja a konkrét eszközcsaládot, de a tervezéshez, szimulációhoz és programozáshoz a Signetics saját **AMAZE** szoftverét nevezi meg (PLC16V8: 3-6. oldal; PLC20V8: 3-46. oldal). A kézikönyv nem kapcsolja ezeket a termékeket a CUPL32 `f16v8` vagy `f20v8` belső azonosítójához, és CUPL32-támogatást sem állít. Ezért a `f16v8`/ `f20v8` → PLC16V8/PLC20V8 családszintű megfeleltetés továbbra is csak jelölt; a gyártói termékadatlap nem tekinthető CUPL32-kompatibilitási bizonyítéknak.
+
+A Data I/O 1991-es Wall Chart táblázatának oszlopfejlécei külön felsorolják az ABEL-FPGA, ABEL, ABEL-PLD, PLDlink és PLDtest Plus szoftvereket, de **CUPL oszlop nincs benne**. A VLSI P10P8, P14P4, P16P2, P16P8 és P16RP-családoknál a táblázatban látható `3.2` verzió az ABEL-PLD oszlophoz tartozik, nem CUPL-hez. A táblázat így a VLSI eszközök és device-file kódok létezését alátámasztja, de a CUPL32 belső `p...v` azonosítókhoz nem ad CUPL-kapcsolatot. A P-család összes ilyen egyezése jelölt marad; a másik fejlesztőkörnyezet támogatási adatait nem emelem át CUPL32-bizonyítékként.
+
+Források: [Signetics PLD Data Manual (1989), PLC16V8/PLC20V8](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf); [Data I/O 1991 Wall Chart, CMOS PLDs](https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf).
