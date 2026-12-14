@@ -35,7 +35,7 @@
 - `BUILDSMT.BAT` és `SMT.BLD` – külön bővítési útvonal a `PLD28SMT.DL` és `PLD44SMT.DL` könyvtárakkal.
 - `BUILD.BAT` – a könyvtárépítő parancs.
 - `CQRG.TXT` – parancssori fordítási alak, `.JED` kimenet leírása.
-- `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`, `PROMS.DL` – a belső azonosítók bináris forráskönyvtárai; a 0DEV.LST összes sora ezekből egyeztethető.
+- `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`, `PROMS.DL` – a belső azonosítók bináris forráskönyvtárai; mindegyik offset 199-től 24 bájtos rekordindexet tartalmaz, amelynek azonosítói sorrendben egyeznek a `0DEV.LST` megfelelő részhalmazával.
 - `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
 - `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
 - `EXAMPLES/*.PLD` – 35 saját példafájl Device fejlécének feldolgozása; eredménye `pelda_celazonositok.tsv`.
@@ -149,3 +149,8 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 ## Jelenlegi adatállományok
 
 A főlista csak fejlécet tartalmaz, mert egyetlen cél JED-kimeneti képességét sem ellenőriztük még eszközönként. A 327 fizikai device-library azonosító külön jelöltállományban van.
+
+
+## Bináris indexstruktúra – ellenőrzött
+
+A hét forráskönyvtár mindegyikében offset 199-től 24 bájtos fix rekordindex található: 16 bájt nullával kitöltött belső azonosító és 8 bájt nem értelmezett bináris metaadat. A rekorddarabszám és sorrend minden könyvtárban pontosan egyezik a 0DEV.LST megfelelő részhalmazával (69 + 115 + 18 + 12 + 109 + 5 + 14 = 342). A végső CUPL.DL ugyanilyen indexe 342/342 egyezést ad a 0DEV.LST-vel. Ez a könyvtári tagság és a forrás→végső könyvtár átvezetés erős statikus bizonyítéka, de nem célonkénti JED-kimeneti bizonyíték.
