@@ -775,3 +775,14 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A könyv 1988-as AMD/MMI szoftvertámogatási táblázata külön felsorolja a PALASM 2, PLPL és CUPL tervezőeszközöket, de az AMD/MMI saját PAL-családjainál a támogatási táblázat PALASM 2/PLPL támogatást ad meg; ez a gyártói szoftvertámogatási táblázat nem bizonyítja és nem is cáfolja a harmadik féltől származó CUPL 3.2 későbbi támogatását.
 - Forrás: AMD/MMI, *1988 PAL Device Data Book*, „Design Software for Programmable Logic” és „CUPL”, 3-1–3-56. oldal: https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=20
 - Következtetés: történeti és családszintű támpont, de **nem** közvetlen CUPL32 belső azonosító–gyártói típus megfeleltetés. A 21 nyitott ID és a fő katalógus változatlan.
+
+
+
+## 35. National Semiconductor 1986 CUPL-termékleírás – általános támogatási állítás, nem token-crosswalk – 2026-12-14
+
+- A National Semiconductor 1986-os *Programmable Logic Design Guide* 6.3 „Other Software” fejezete külön bemutatja az „CUPL by Assisted Technology” terméket.
+- A leírás univerzális, többgyártós PLD-eszközként hirdeti a CUPL-t: a szöveg szerint minden programozhatólogika-gyártó termékeit támogatja, nem csak PAL-okat, hanem más PLD-eszközöket is. A fejezet JEDEC letöltőfájlt, PALASM→CUPL fordítót és bővíthető device library-t is említ.
+- A forrás nem ad belső CUPL Device-tokeneket, konkrét gyártói eszközlistát vagy 3.2-es verziószámot. A dokumentum 1986-os, a repo környezet pedig a későbbi Logical Devices CUPL 3.2 csomag. Ezért a „minden gyártó” állítás nem használható a nyitott 21 azonosító feloldására, és nem bizonyítja, hogy minden felsorolt architektúra a CUPL32 adott könyvtárverziójában JED-kimenettel elérhető.
+- A CUPL 4.x kézikönyvekben található későbbi `p16rp4` Device-példát sem vetítettem vissza a CUPL32 `p16rp4v` tokenjére: a név és a dokumentált verzió eltér.
+- Forrás: National Semiconductor, *Programmable Logic Design Guide*, 1986, 6.3 „Other Software”, 112–115. oldal: https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=135
+- Következtetés: a dokumentum a korai CUPL univerzális termékpozicionálását és JEDEC-kimenetét igazolja, de a jelen katalógusban nincs új bizonyított vagy jelölt belső ID–gyártói típus kapcsolat. A 21 nyitott azonosító változatlan.
