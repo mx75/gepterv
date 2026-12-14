@@ -263,3 +263,21 @@ A `g16z8ma/ms/s` változatokhoz a Lattice 1991-es GAL Data Book további, de nem
 
 
 A `g16z8ma/ms/s` módváltozatok fizikai SGS GAL16Z8 megfeleltetését felvettem a bizonyított fájlba: a gyártói kézikönyv a GAL16Z8-at 24 lábú eszközként írja le, CUPL V2.15 támogatással, a CUPL32 célazonosítók pedig ugyancsak 24 lábúak. A különböző MA/MS/S belső módok ugyanahhoz a fizikai típushoz tartoznak. A Lattice `ispGAL16Z8` külön jelölt maradt.
+
+
+## A CUPL 3.2 belső súgóanyagának kiegészítő ellenőrzése
+
+A `apps_extracted/CUPL/DOK/` könyvtár nyolc `.CDT` dokumentum-/súgóállományát (DEMO, LEV1–LEV5, MAIN, SDS) külön is átvizsgáltam a korábban nyitva maradt belső azonosítók és a gyártói célnevek szempontjából.
+
+- A LEV3 a 82S105 logikai szekvenszert általános példaként említi, a LEV4 pedig PAL20X4/PAL20X8/PAL20X10 példákat mutat. Ezek nem adnak új, a kezdeti 46-os nyitott csoportba tartozó belső ID–gyártói típusnév kereszttáblát.
+- Az SDS súgóanyag indexében szerepel a 82S155, de ez önmagában nem kapcsolja a típust a CUPL32 `f155` belső azonosítójához. A `WAITGEN.PLD` példában a Device mező `P16R4`, ezért a 82S155–`f155` kapcsolat továbbra is csak jelölt.
+- A többi vizsgált súgóanyagban nem találtam új, közvetlen kapcsolatot a fennmaradó 20 nyitott azonosítóhoz.
+
+A külső elsődleges dokumentumok célzott újraellenőrzése sem adott új, közvetlen CUPL32-megfeleltetést:
+
+- A Signetics 1989-es PLD Data Manual külön dokumentálja a PLC16V8 és PLC20V8 eszközöket, és PAL-eszközökhöz kimenet-/lábkonfigurációs kereszttáblákat közöl. Ez a gyártói termékek létezését és PAL-emulációs viselkedését igazolja, de nem kapcsolja a CUPL32 `f16v8` vagy `f20v8` belső azonosítóját ezekhez a modellekhez. Ezért a hat F16V8/F20V8 cél nyitott marad.
+- A Lattice GAL20V8 adatlapja a CUPL-módneveket pontosan `G20V8MS` (registered), `G20V8MA` (complex), `G20V8AS` (simple) és `G20V8` (auto-select) alakban sorolja fel. A CUPL32 `g20v8s` azonosítója nem egyezik a dokumentált `G20V8AS` névvel; a különbséget nem normalizáltam, ezért ez a kapcsolat továbbra is nyitott.
+- A Signetics adatkönyv tartalmazza a PLS405 terméket, de nem ad CUPL32 `f405` belső azonosítóhoz tartozó kereszthivatkozást. A PLS405/PLUS405 jelöltek ezért továbbra sem bizonyítottak.
+- A Data I/O 1991-es táblázat a VLSI P-család több hasonló eszközét és device-file kódját dokumentálja, de nem fejti meg a CUPL32 `...v`/`...h` tokenvégződéseket. A P-család jelöltkapcsolatai változatlanul nyitottak.
+
+A fenti ellenőrzések egyike sem indokolta a bizonyított vagy jelölt TSV-k módosítását; a 20 elemű nyitott azonosítóhalmaz változatlan.
