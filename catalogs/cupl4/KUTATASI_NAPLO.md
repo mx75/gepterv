@@ -164,3 +164,16 @@
 - A hét eredeti `.DL` fájl és a végső `CUPL.DL` ASCII karakterláncait külön átvizsgáltam. A találatok belső CUPL-azonosítók (például `p16l8`, `f48n22`, `g20v8a`) és könyvtári jelölések; nem találtam bennük külön gyártói típusnév-alias táblát.
 - Ez negatív eredmény: a `.DL` fájlok a belső azonosítók és eszközdefiníciók forrásai, de a gyártói aliasok feloldásához a README, CUPLC.EXE és MCUPL.EXE maradnak a használható CUPL4-források.
 - A 142 típusnév nélküli PLD-sor közül 13-hoz van legalább egy MCUPL-alapú gyártói névjelölt; a többi 129-hez a jelenlegi belső és külső forrásokban nincs aliasjelölt.
+
+
+## 2026-12-14 – Az eredeti EXAMPLES könyvtár és a hiányzó segédprogramok ellenőrzése
+
+- A teljes `apps_extracted/CUPL4/EXAMPLES/` könyvtárban 35 `.PLD` példafájlt találtam; mindegyik Device fejlécét ellenőriztem.
+- 31 példa olyan `Device` azonosítót használ, amely a `0DEV.LST`-ben is szerepel, és a 327 fizikai PLD-jelölt közé tartozik. Ez CUPL4 saját példafájl-alapú célazonosító-bizonyíték, de nem bizonyítja önmagában, hogy a példát ténylegesen lefuttatták, vagy hogy a JED-kimenet sikeres volt.
+- Három példa (`ADDER_TT.PLD`, `HEXDISP.PLD`, `LOOKUP.PLD`) `ra...` célra hivatkozik. Mindhárom azonosító a `PROMS.DL`-hez és a PROM-kizárási csoporthoz tartozik; ezért a PLD-főlistán kívül marad.
+- A `TMPL.PLD` fájlban nincs `Device` fejléc, ezért nem használható konkrét eszköztámogatási bizonyítékként.
+- A `TTL.PLD` TTL-makrókat mutat be, de a fizikai célja `p16l8`; ez PLD-példa, nem TTL-IC cél.
+- A részletes, géppel feldolgozható példa–cél egyeztetés a `pelda_celazonositok.tsv` fájlba került.
+- A korábban nem külön dokumentált `CBLD.EXE` karakterláncai megerősítik a Device Library Management Program szerepet, és a `-l` (hosszú könyvtárlista), `-t` (könyvtárlista) kapcsolókat. A `0DEV.LST` a `CBLD 4.0a` kimenetével egyezik.
+- A `CUPLA.EXE` és `CUPLM.EXE` binárisokat is ellenőriztem; további általános compiler/library hibaszövegeket tartalmaznak, de új, egyértelműen értelmezhető eszközlistát vagy gyártói alias-táblát nem találtam bennük. A pontos modul-szerepük további futtatási vagy bináris elemzést igényel.
+- A jelenlegi elemző futtatókörnyezetben nincs DOSBox, DOSBox-X, DOSEMU, QEMU i386 vagy Wine; a 16 bites DOS-programok közvetlen futtatása itt nem lehetséges. Ezért eszközönkénti JED-futtatási tesztet nem állítok befejezettnek.
