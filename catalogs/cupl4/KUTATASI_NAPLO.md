@@ -90,3 +90,10 @@
 - A 327 eszközjelöltből jelenleg 65 sorhoz van kitöltött belső típusnév/mnemonic; 262 sor típusneve még feloldatlan. A kitöltések CUPLC.EXE közvetlen PAL/PMS névpárokból vagy a CUPL4 README explicit mnemonic soraiból származnak.
 - A megerősített gyártói típusnév-tábla 29 sort tartalmaz, mindegyik közvetlen CUPL4 README megfeleltetés. A külön típusnév-jelölt tábla 17 sort tartalmaz; ezek nem kerültek át a megerősített táblába.
 - A főlista fejléc-only állapotát ellenőriztem: nincs benne olyan eszköz, amelynek eszközönkénti JED-kimenete még nincs igazolva.
+
+
+## 2026-12-14 – CUPL.DL és INFO.TXT további ellenőrzése
+
+- A végső `CUPL.DL` binárisban a `0DEV.LST` 342 azonosítójából 341 különálló karakterláncként, az `ep300` pedig `Eep300` karakterlánc részeként található meg; így mind a 342 azonosító visszakereshető a végső könyvtárban.
+- A `INFO.TXT` külön termékként írja le a CUPL-386-ot, és azt állítja, hogy a nagy PLD-k és FPGA-k csak abban lesznek támogatva. Ezt nem alkalmaztam automatikus kizárásként a `0DEV.LST`-ben és a CUPL4 könyvtárban ténylegesen szereplő eszközökre; a pontos eszközkapcsolat nincs megadva. A PA7024-re viszont a README kifejezetten CUPL-386 jövőbeli támogatást ír, és a `f7024` hiányzik a device library-ből, ezért kizárt.
+- A `CUPL0.TXT` parancssori súgó `-j` opciója kifejezetten JEDEC download formatként szerepel. Ez a 4.0a csomag saját, verzióazonos súgója.
