@@ -27,6 +27,8 @@
 - `PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`, `PROMS.DL` – a belső azonosítók bináris forráskönyvtárai; a 0DEV.LST összes sora ezekből egyeztethető.
 - `MCUPL.CFG` – CUPL4 menü-konfiguráció; a `d:\apps\cupl4\examples\` munkakönyvtárat mutatja.
 - `INFO.TXT` – a külön CUPL-386 termék és a nagyobb FPGA/CPLD-családok elkülönítésére figyelmeztető termékleírás.
+- `CUPL0.TXT` – a parancssori súgó, a `-j` opció kifejezetten JEDEC download formatként szerepel.
+- `SMALL.BLD`, `TRANSFER.BAT`, `PALASM.OPR` – a csökkentett könyvtárépítés és a PALASM→CUPL segédfolyamat ellenőrzése.
 
 ## Jelenlegi leltár
 
@@ -75,7 +77,7 @@
 - MCUPL.EXE belső Device List menüelemek: 180.
 - 0DEV.LST-vel egyező belső mnemonicok: 177.
 - Nem egyező elemek: két MISC kategória és P23SV8 (utóbbi nincs a CUPL4 device library-ben).
-- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic. A MCUPL gyártói útmutatóból 531 egyedi gyártó–típusnév pár származik; 473 lehetséges belső azonosító-kapcsolat került külön jelöltként rögzítésre.
+- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic. A MCUPL gyártói útmutatóból 531 egyedi gyártó–típusnév pár származik; 473 lehetséges belső azonosító-kapcsolat került külön jelöltként rögzítésre. A 177 menü-mnemonic közül a 0DEV.LST-vel egyezőket külön `mcupl_belso_menulista.tsv` tárolja.
 
 ## Végső könyvtár-egyeztetés
 
@@ -98,8 +100,8 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 
 1. A `0015cb device not yet fully supported` feltétel pontos működésének feltárása a CUPLB.EXE és a CUPL.DL adatstruktúrái alapján; ha a bináris statikus elemzése nem oldja fel, egy reprodukálható CUPL4 4.0a futtatási tesztmátrix előkészítése.
 2. A 327 PLD-jelölt közül azok azonosítása, amelyekhez a CUPL4 4.0a DLIB-h könyvtárral tényleges `.JED` állomány keletkezik; csak ezek kerülhetnek át a főlistába.
-3. A fennmaradó 259 típusnév feloldása kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból; a PTOC és külső források csak jelöltek maradnak.
-4. A 33 típusnév-jelölt közül a közvetlen CUPL4-kapcsolatok új bizonyíték alapján történő lezárása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
+3. A 259 olyan fizikai PLD-azonosító típusnév-mezőjének feloldása, amelyhez jelenleg nincs kitöltött `tipusnev`; kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak jelöltek maradnak.
+4. A 486 típusnév-jelöltből a közvetlen CUPL4-kapcsolatok és a családszintű MCUPL-megfeleltetések további feloldása; a Cypress két-név/két-mnemonic sorai különösen nyitottak.
 5. A 12 külső gyártói bizonyíték erősségének és hiányainak további bővítése; különösen a TI, AMD/MMI, SGS-Thomson, Exel és Intel típusnevek.
 6. Az explicit LCC/PGA jelölések és egyéb tokozásinformációk ellenőrzése a CUPL4 saját forrásaiban; a lábszámból továbbra sem következtetünk tokozásra.
 
