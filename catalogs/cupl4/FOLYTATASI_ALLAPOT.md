@@ -28,11 +28,11 @@
 
 ## Jelenlegi leltár
 
-- `0DEV.LST` összes eszközsora: 341.
-- Fizikai PLD-ként kezelt device-library célazonosító: 326.
+- `0DEV.LST` összes eszközsora: 342.
+- Fizikai PLD-ként kezelt device-library célazonosító: 327.
 - `PROMS.DL` memória/PROM célazonosító: 14 (`ra...`), kizárva.
 - Virtuális cél: 1 (`virtual`), kizárva.
-- A főlista 326 sort tartalmaz; a közvetlen CUPLC.EXE névpárok kitöltöttek, a többi név feloldásra vár.
+- A főlista 327 sort tartalmaz; a közvetlen CUPLC.EXE névpárok kitöltöttek, a többi név feloldásra vár.
 
 ## Következő konkrét lépések
 
