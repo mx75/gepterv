@@ -337,3 +337,33 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - Új, CUPL 3.2-höz kötött JED/JEDEC-bizonyíték valamelyik nyitott ID-hez: nincs.
 - A nyitott halmaz továbbra is 21 ID.
 - A katalógus TSV-k és README nem módosultak; ez a kör csak a keresési naplóba került.
+
+
+
+## 13. Kiegészítő kutatási kör – 2026-12-14 (AMD FusionPLD-katalógus és régi PAL-kézikönyv)
+
+### Új források
+
+1. **AMD FusionPLD Catalog, Spring 1991**, CUPL-fejezet, 12. oldal.
+   - Stabil archív URL: `https://bitsavers.org/components/amd/programmable_logic/1991_AMD_FusionPLD_Catalog.pdf#page=20`
+   - A katalógus a Logical Devices CUPL aktuális verzióját kifejezetten **4.0**-ként adja meg.
+   - A CUPL-rész JEDEC és több más kimeneti formátumot sorol fel, és „well over 2,000 devices” adatbázist említ.
+   - Ez nem a jelenlegi DOS CUPL 3.2 környezet eszközlistája. A 2000+ eszközszámot nem szabad a CUPL 3.2-re visszavetíteni, és a katalógus nem közöl belső Device-token crosswalkot.
+   - Értéke: verzióhatár és kontextus. 1991 tavaszán a katalógusban bemutatott CUPL már 4.0; a nagy, bővített eszközadatbázis állítása ezért nem használható a 3.2-es 21 nyitott ID feloldására.
+
+2. **AMD/MMI PAL Device Data Book, 1988**, CUPL-fejezet, 3-43–3-47.
+   - Stabil archív URL: `https://www.bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=20`
+   - A könyv a CUPL-t a Personal CAD Systems termékeként sorolja fel, és egy CUPL LDF-példában „Allowable Target Device Types: PAL16L8, 82S153, EP300” értékeket mutat.
+   - A fejezet a J opciót JEDEC letölthető fájl előállításaként írja le.
+   - A forrás nem adja meg a CUPL pontos verzióját, és a három bemutatott eszköz egyike sem szerepel a jelenlegi 21 nyitott azonosító között. A Device-tokenek sem a CUPL32 belső azonosítóinak alakjában szerepelnek.
+   - Értéke: korabeli CUPL/JED háttér és egy régi target-példa; új CUPL 3.2 crosswalkot nem ad.
+
+### Kiegészítő keresések és kizárások
+- A Logical News hírlevélre, Logical Devices 1990–1991 támogatási közleményekre, valamint a PLC16V8/PLC20V8 CUPL-előfordulásokra irányuló új keresések nem adtak verzióspecifikus belső ID-kapcsolatot.
+- A 1995-ös comp.arch.fpga bejegyzés a CUPL Professional Edition / Total Designer 4.6 verzióról szól; túl késői és más verzió, kizárva.
+- Az 1991-es FusionPLD-katalógusban szereplő 4.0 verziót nem szabad összekeverni a vizsgált CUPL 3.2-vel.
+
+### Eredmény
+- Új közvetlen CUPL 3.2 belső Device-token + fizikai típus crosswalk: nincs.
+- A 21 nyitott azonosító változatlan.
+- A katalógus TSV-k és README nem módosultak; ez a kör kizárólag a kutatási naplót egészíti ki.
