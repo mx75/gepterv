@@ -105,3 +105,10 @@
 - Ugyanez a National 1990 adatkönyv nem adott pontos találatot a PAL1020RP4 vagy 10020RP4 nevekre. Ez nem cáfolat; a CUPL4 README-ben szereplő belső megfeleltetés marad, külső megerősítés nélkül.
 - A CUPL Programmer's Reference Guide mintafuttatása `cupl -jaxfl p16r4 sample` parancsot, SAMPLE.JED JEDEC kimenetet és CUPL 4.XX / DLIB-d-26-11 adatot mutat 1990-08-20 dátummal. A dokumentum maga WinCUPL 5.0 súgóból készült, a bemutatott 4.XX minta régebbi DLIB revíziójú, mint a CUPL4 4.0a DLIB-h. Ezért a p16r4 erős külső JED-jelölt, de nem végleges 4.0a bizonyíték.
 - A referencia mintafájl-listájából további 4 típusnév-jelöltet rögzítettem (CY7C330, EP600, GAL16V8, PAL23S8), de csak ott, ahol a megfelelő belső azonosító a CUPL4 saját 0DEV.LST listájában is szerepel. A dokumentumban szereplő, CUPL4-ből hiányzó 82S..., PALR19L8 és PALT19R6 célokat nem vettem fel.
+
+
+## 2026-12-14 – A Cypress többes megfeleltetésének korrekciója
+
+- A CUPL4 README 82–83. sorában a Cypressnél két gyártói név (`CY10E301/100E301`, illetve `CY10E302/100E302`) és két belső mnemonic (`P16P8C, P16P8CLCC`, illetve `P16P4C, P16P4CLCC`) szerepel egy-egy sorban. A szöveg nem ad explicit 1:1 párosítást.
+- Emiatt a korábban feltételezett sorrendi párosításokat kivettem a megerősített gyártói típusnév-táblából, és minden lehetséges belső azonosító–típusnév kombinációt külön jelöltként rögzítettem.
+- A Cypress 1989 adatkönyv megerősíti a CY10E301/CY100E301 és CY10E302/CY100E302 teljes neveket és a 16P8/16P4 PLD-családot, de nem oldja fel a CUPL4 mnemonicok közötti 1:1 kapcsolatot.
