@@ -205,3 +205,12 @@ A korábban nyitva hagyott `p64r32pga` esetében most már a gyártói csomagada
 
 
 A `g16v8s` korábban nyitva hagyott kapcsolatát a fenti történeti CUPL-bizonyíték alapján most feloldottam. Ez az azonosító így már nem szerepel a 26 elemű nyitott listában.
+
+
+### Külső P-család device-file jelöltek – még nem feloldott kapcsolatok
+
+A Data I/O 1991-es Wall Chart CMOS PLD táblázata több olyan gyártói eszközt sorol fel, amelynek device-file kódja azonos a CUPL32 belső token alapszavával:
+- VLSI: `P10P8`, `P14P4`, `P16P2`, `P16P8`, `P16RP4`, `P16RP6`, `P16RP8`.
+- Harris: `16LC8L` és `16RC8L`, mindkettőhöz `P16P8` device-file kóddal.
+
+Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fájlban rögzítettem. A CUPL32 azonosítók `...v` és `...h` végződésének jelentését azonban a Data I/O táblázat nem fejti meg, és a táblázat nem CUPL32-forrás. Ezért a jelölteket nem vettem át a bizonyított megfeleltetések közé, és a 26-os nyitott darabszámot sem csökkentettem. A `p12p6v`-hez nem találtam egyező P12P6 device-file sort; a táblázatban P12P8 szerepel, ezért nem vettem fel jelöltként.
