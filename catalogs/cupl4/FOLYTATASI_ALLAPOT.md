@@ -154,3 +154,8 @@ A főlista csak fejlécet tartalmaz, mert egyetlen cél JED-kimeneti képesség�
 ## Bináris indexstruktúra – ellenőrzött
 
 A hét forráskönyvtár mindegyikében offset 199-től 24 bájtos fix rekordindex található: 16 bájt nullával kitöltött belső azonosító és 8 bájt nem értelmezett bináris metaadat. A rekorddarabszám és sorrend minden könyvtárban pontosan egyezik a 0DEV.LST megfelelő részhalmazával (69 + 115 + 18 + 12 + 109 + 5 + 14 = 342). A végső CUPL.DL ugyanilyen indexe 342/342 egyezést ad a 0DEV.LST-vel. Ez a könyvtári tagság és a forrás→végső könyvtár átvezetés erős statikus bizonyítéka, de nem célonkénti JED-kimeneti bizonyíték.
+
+
+## Explicit tokozásjelölések a belső azonosítókban
+
+A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `PGA` jelöléssel. A jelöltek TSV-jében a 19 MLCC-sor külön javítva lett: `MLCC` végződésként szerepel, nem lett LCC-re normalizálva. Ezek a nyers CUPL4 belső azonosítókban explicit jelölések; a jelentésüket nem bővítjük találgatással. A lábszám és a jelölés külön információ.
