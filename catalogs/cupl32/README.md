@@ -323,3 +323,12 @@ A Signetics 1990-es PLD Data Handbook 16. sorozatú **PLUS16XX** eszközök (PLU
 A táblázat azonban nem a különálló **PLC16V8** vagy **PLC20V8** eszközökről szól, és nem említi a CUPL32 belső `f16v8`/`f20v8` azonosítókat. A hasonló 16V8/20V8 számvégződés és a közös gyártó nem elegendő a PLUS16XX/PLUS20XX termékek és a PLC16V8/PLC20V8 eszközök, illetve a CUPL32 F-tokenek összekapcsolásához. Ezért a hat F16V8/F20V8 módváltozat továbbra is nyitott; a forrás nem változtatja meg a bizonyított vagy jelölt megfeleltetések számát.
 
 Forrás: [Signetics PLD Data Handbook 1990](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf), PLUS16XX programozási táblázat, 59. oldal (a PDF-ben); PLUS20XX programozási táblázat, 114. oldal.
+
+
+### Lattice GAL Data Book 1991 – CUPL-támogatás és a pontos GAL20V8 módnevek
+
+A Lattice 1991-es GAL Data Book két, egymástól elkülönítendő adatot tartalmaz. A 7-1. oldali „Logic Compiler Support” mátrixban a Logical Devices / CUPL sor a GAL20V8A/B oszlop alatt is támogatást jelöl. A GAL20V8A/B adatlap „Compiler Support for OLMC” táblázata ugyanakkor a CUPL módneveket pontosan így adja meg: registered `G20V8MS`, complex `G20V8MA`, simple `G20V8AS`, auto-select `G20V8`.
+
+Ez igazolja a Lattice GAL20V8A/B család korabeli CUPL-támogatását, de nem igazolja a CUPL32 `g20v8s` token és a Lattice simple mód közötti azonosságot: a gyártói táblázatban a simple mód `G20V8AS`, nem `G20V8S`. A 1999-es GAL20V8 + `Device g20v8s` példa sem nevezi meg a gyártót vagy a CUPL fordító pontos verzióját. Ezért a Lattice GAL20V8 továbbra is csak vizsgálati irány a `g20v8s` számára, nem bizonyított belsőazonosító-megfeleltetés.
+
+Forrás: [Lattice GAL Data Book 1991](https://www.scribd.com/document/410716525/GAL-Databook-1991-pdf), GAL20V8A/B „Compiler Support for OLMC” táblázat, 2-27. oldal; „Logic Compiler Support”, 7-1. oldal.
