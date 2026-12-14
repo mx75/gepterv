@@ -127,7 +127,7 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 
 - `JEDPROBE.BAT`: 327 parancssori fordítási kísérlet, a pin-számhoz választott CUPL4 saját példafájllal.
 - `JEDPROBE.md`: futtatás és eredményértelmezés.
-- A script még nem futott le; az elemző környezetben nincs DOS futtató. A `JED_FOUND` pozitív eredmény, a `NO_JED_FILE + 0015cb` negatív, más hiba feloldatlan.
+- A script még nem futott le; az elemző környezetben nincs DOS futtató. A teljes 106 fájlos eredeti CUPL4 könyvtárban sem található kész `.JED` vagy `.ABS` kimenet, így az eszközönkénti futtatási bizonyítékot a DOS-os próba fogja szolgáltatni. A `JED_FOUND` pozitív eredmény, a `NO_JED_FILE + 0015cb` negatív, más hiba feloldatlan.
 
 ## Következő konkrét lépések
 
