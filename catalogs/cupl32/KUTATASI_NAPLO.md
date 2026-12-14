@@ -762,3 +762,16 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A dokumentum más részeiben szereplő `G16V8`, `P16L8`, `P16P8`, `EP300` és `82S153` típusok általános példák; nem kapcsolhatók át a CUPL32 nyitott belső ID-kre.
 - Ez a keresés nem ad új megfeleltetést, és nem módosítja a 21-es nyitott halmazt.
 - Forrás: Lesley Bissland, *Hardware and Software Aspects of Parallel Computing*, University of Glasgow PhD thesis, 1996, CUPL programming language fejezet: https://citeseerx.ist.psu.edu/document?doi=e1a8e138e049033fdc898f3de1ecbd03e3358385&repid=rep1&type=pdf
+
+
+
+## 34. Korai CUPL-támogatási forrás – AMD/MMI 1988 PAL Device Data Book – 2026-12-14
+
+- Az AMD/MMI 1988-as *PAL Device Data Book* 3. fejezetében külön CUPL-fejezet szerepel (3-43-tól). A fejezetben közölt Assisted Technology/CUPL példaprogramok „Allowable Target Device Types” megjegyzései több konkrét PLD-típust neveznek meg:
+  - MEMDEC: `PAL16L8`, `82S153`, `PAL16P8`.
+  - RFSHCNT: `PAL16R6`, `82S157`.
+- Ez elsődleges, korabeli bizonyíték arra, hogy a CUPL-t már az 1980-as évek közepén PLD-tervezésre használták, és az említett célmegnevezések szerepeltek CUPL-tervpéldákban. A könyv nem ad CUPL 3.2 verziószámot, a bemutatott forrásrészletekben nincs olyan belső `Device` token, amely a jelen katalógus nyitott azonosítóival közvetlenül összekapcsolható lenne.
+- Emiatt a `PAL16P8` nem lett automatikusan a CUPL32 `p16p8v` aliasává téve; a név hasonlósága nem bizonyít belső ID-egyezést. A `82S157` külön, a CUPL32 saját `DECADE.PLD` példájából már bizonyítottan a `f157` aliasa, tehát ez a kézikönyv nem új feloldás.
+- A könyv 1988-as AMD/MMI szoftvertámogatási táblázata külön felsorolja a PALASM 2, PLPL és CUPL tervezőeszközöket, de az AMD/MMI saját PAL-családjainál a támogatási táblázat PALASM 2/PLPL támogatást ad meg; ez a gyártói szoftvertámogatási táblázat nem bizonyítja és nem is cáfolja a harmadik féltől származó CUPL 3.2 későbbi támogatását.
+- Forrás: AMD/MMI, *1988 PAL Device Data Book*, „Design Software for Programmable Logic” és „CUPL”, 3-1–3-56. oldal: https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=20
+- Következtetés: történeti és családszintű támpont, de **nem** közvetlen CUPL32 belső azonosító–gyártói típus megfeleltetés. A 21 nyitott ID és a fő katalógus változatlan.
