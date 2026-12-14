@@ -87,3 +87,19 @@ A `MCUPL.EXE` teljes gyártó/típusnév-adatterületének bájtszintű vizsgál
 - Egy egyértelmű családpélda a `p20x8`: a táblában `PAL20X8`, `DMPAL20X8`, `SPL20XC8` és `TIBPAL20X8` gyártói típusnevek szerepelnek. A `p22v10` környezetében `AMPAL22V10`, `AT22V10`, `PALC22V10`, `GA22V10`, `PEEL22CV10`, `CPL22V10` és `TIBPAL22V10` olvasható. Ezek erős családszintű jelöltek, de a bináris állomány önmagában nem ad teljes, géppel ellenőrizhető belsőazonosító-kulcsot.
 
 Következmény: a gyártómező és a típusnév szétválasztása most már reprodukálható, de ez még nem oldja meg a belső CUPL-tokenhez rendelést. A családszintű, kézzel ellenőrzött megfeleltetés és a tok-/változat-azonosítókra való kiterjesztés külön bizonyítást igényel. Ezért továbbra sem készült automatikusan generált aliasjegyzék, és a 310 soros alapjegyzék változatlan.
+
+
+## Közvetlen belsőazonosító–típusnév megfeleltetés a CUPLC.EXE fájlban
+
+A további binárisvizsgálat során a korábban ellenőrzött `CUPL.EXE` mellett a csomag többi végrehajtható állományát is átnéztem. A döntő új forrás az `apps_extracted/CUPL/CUPLC.EXE`:
+
+- A fájlban egy nullával lezárt karakterlánc-párokból álló táblázat található: először a CUPL belső eszközazonosítója, közvetlenül utána a hozzá tartozó típusmegnevezés. Példák: `p20x8\0PAL20X8\0`, `p22v10\0PAL22V10\0`, `p16l8\0PAL16L8\0`, `p14r21\0PMS14R21\0`.
+- A táblában 46 párbejegyzés van, 45 különböző belső azonosítóval; a `p32vx10` pár ismétlődik. Mind a 45 különböző azonosító szerepel a `0.LST`-ben és a 310 soros fizikai PLD-jegyzékben. Ez tehát közvetlen, CUPL32-belső bizonyíték, nem tokenből képzett név.
+- A táblázat 45 azonosítója közül 42-nél a korábbi TSV-típusnév egyezett a közvetlen párral (a kis-/nagybetű eltérés nem jelent típuseltérést). Három korábbi megnevezést javítottam a közvetlen forrás alapján:
+  - `p1020p8`: `PAL1020P8` helyett `PAL10H20P8`;
+  - `p1020g8`: `PAL1020G8` helyett `PAL10H20G8`;
+  - `p14r21`: `PAL14R21` helyett `PMS14R21`.
+- A fő TSV háromoszlopos formátuma nem változott, a sorok száma továbbra is 310. A javítás a `CUPLC.EXE` közvetlen megfeleltetéseit emeli át.
+- A táblázat nem fedi le mind a 310 belső azonosítót, ezért a fennmaradó soroknál továbbra is a korábbi, forrással alátámasztott családnév-képzési szabályok érvényesek. A `CUPLC.EXE` táblája belső token → kanonikus típusnév kapcsolatot ad, nem teljes gyártói aliaslistát.
+
+Ez a közvetlen megfeleltetés most már használható horgonyként a `MCUPL.EXE` gyártó/típus táblájának családszintű összekapcsolásához. A gyártói sorokat továbbra is csak ott lehet egy belső azonosítóhoz rendelni, ahol a családhatár és a kapcsolat egyértelmű; a csomagváltozatok automatikus szétosztása nem következik ebből a táblából.
