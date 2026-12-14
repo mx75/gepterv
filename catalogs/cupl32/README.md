@@ -280,7 +280,11 @@ A külső elsődleges dokumentumok célzott újraellenőrzése sem adott új, k�
 - A Signetics 1989-es adatkönyve a PLS405-öt, a Philips Semiconductors 1993-as PLUS405-55 adatlapja pedig a 16×64×8 architektúrát dokumentálja, és kifejezetten kimondja, hogy a CUPL támogatja a PLUS405-55-öt. A CUPL32 `f405` sorának 28 láb/64 pterm adata ehhez illeszkedik. Mivel azonban a gyártói adatlap nem adja meg a CUPL32 belső `f405` tokent, a PLUS405-55 továbbra is erős, de nem közvetlenül bizonyított jelölt; a PLS405 kapcsolat is jelölt marad.
 - A Data I/O 1991-es táblázat a VLSI P-család több hasonló eszközét és device-file kódját dokumentálja, de nem fejti meg a CUPL32 `...v`/`...h` tokenvégződéseket. A P-család jelöltkapcsolatai változatlanul nyitottak.
 
-A fenti ellenőrzések egyike sem indokolta a bizonyított vagy jelölt TSV-k módosítását; a 20 elemű nyitott azonosítóhalmaz változatlan.
+A `f405` jelöltet illetően egy további, későbbi Philips adatlapot is ellenőriztem: a PLUS405-37/-45 1996. november 12-i termékspecifikációja kifejezetten kijelenti, hogy az architektúrát az ABEL és a CUPL fejlesztőszoftverek is támogatják. Ez megerősíti, hogy a CUPL-támogatás nem csak a korábban vizsgált PLUS405-55 változatnál szerepel. A dokumentum azonban továbbra sem nevezi meg a CUPL32 `f405` belső azonosítót, ezért a PLUS405 család és az F405 közötti kapcsolat nem lép át a bizonyított kategóriába.
+
+Forrás: [Philips Semiconductors PLUS405-37/-45, Product specification, 1996-11-12](https://dtsheet.com/doc/208786/philips-plus405-45n).
+
+A fenti ellenőrzések egyike sem indokolta a bizonyított megfeleltetések vagy a nyitott ID-k számának módosítását; a 20 elemű nyitott azonosítóhalmaz változatlan. A PLUS405-37/-45 forrása csak a már meglévő `f405` jelölt bizonyítékjegyzékének forrásmezőjét egészíti ki.
 
 
 ### Új forráskritikai ellenőrzés: Signetics PLC16V8/PLC20V8 és a Data I/O 1991-es Wall Chart
