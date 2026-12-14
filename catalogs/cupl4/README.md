@@ -16,6 +16,7 @@
 - `pelda_celazonositok.tsv` – mind a 35 eredeti CUPL4 `.PLD` példa Device fejlécének és a belső könyvtárnak az egyeztetése; az `Allowable Target Device Types` kommentek külön mezőben, aliasnak nem tekintve.
 - A `SMALL.BLD`, `TRANSFER.BAT` és `PALASM.OPR` segédfájlokat is ellenőriztem; ezek nem bővítik a CUPL4 fizikai PLD-célkészletét.
 - `KUTATASI_NAPLO.md` – lezárt vizsgálatok, negatív eredmények és döntések.
+- `JEDPROBE.BAT` és `JEDPROBE.md` – opcionális, előkészített futtatási segédeszköz; nem kötelező része a katalóguskutatásnak.
 - `FOLYTATASI_ALLAPOT.md` – a következő konkrét teendők és a kutatás pillanatnyi állapota.
 
 ## Ellenőrzött főprogramok
@@ -54,4 +55,4 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 
 ## Fontos határ
 
-A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva.
+A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
