@@ -578,6 +578,7 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
   - `-t`: list contents of library
   - `-u`: use specified library for listings
 - A `0.LST` fejlécében ugyanaz a CBLD 3.2a programnév, verzió és szerzői jogi megjelölés szerepel. Ez a fájl a könyvtár tartalomjegyzékének kimenete.
+- A `CUPLM.EXE` nem a CBLD átnevezett változata: az LDI 1998-as CUPL Users Guide a CUPL modulok között külön sorolja a CUPLM-et, és kifejezetten „CUPL Logic Minimizer”-ként definiálja; a CUPLC a „CUPL Design Fitter”. A helyi csomagban a `CBLD.EXE` és `CUPLM.EXE` két külön állomány, eltérő szereppel. Forrás: [LDI CUPL Users Guide, 1998, System Overview, 12–13. oldal](https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf#page=14).
 - A `BUILD.BAT` több helyen közvetlenül `CBLD -B CUPL.BLD` parancsot futtat. A `CUPL.BLD` a `TEMP1.DL` és `TEMP2.DL` forráskönyvtárak összes bejegyzését a `TEMP3.DL` célkönyvtárba másolja; a `BUILDSMT.BAT` a két SMT-archívumot illeszti hozzá.
 - Ez közvetlenül bizonyítja, hogy az eredeti CBLD 3.2a program a vizsgált CUPL32-csomag része; nem kell külső CBLD-lemezképet keresni a program azonosításához.
 
