@@ -82,3 +82,11 @@
 - Külön névjelöltként felvettem az `ATV2500` ↔ `v2500` és az `ATV2500 LCC` ↔ `v2500lcc` kapcsolatot: a CUPL4 README mind az ATV2500 nevet, mind a v2500/v2500lcc mnemonic revíziókat említi, de a megfeleltetés nincs kifejezetten kimondva, ezért csak jelölt.
 
 - A CUPL4 README közvetlen mnemonic megnevezéseit (például P16P8C/P16P8CLCC, PC224/PC224LCC, P1020EV8, G20V8A LCC, G16Z8 LCC) a jelölt eszközsorok `tipusnev` mezőjébe is átvezettem; a gyártói típusszámok külön maradtak a `gyartoi_tipusnevek.tsv` fájlban.
+
+
+## 2026-12-14 – Dokumentációs és TSV-ellenőrzés
+
+- A `CUPL0.TXT` saját parancssori súgója rögzíti a `cupl [-flags] [library] [device] source` alakot, és a `-j` opciót kifejezetten `jedec download format` néven nevezi meg. Ez megerősíti a `CQRG.TXT` és `CUPL.EXE` JED-útvonalra vonatkozó saját bizonyítékát.
+- A 327 eszközjelöltből jelenleg 65 sorhoz van kitöltött belső típusnév/mnemonic; 262 sor típusneve még feloldatlan. A kitöltések CUPLC.EXE közvetlen PAL/PMS névpárokból vagy a CUPL4 README explicit mnemonic soraiból származnak.
+- A megerősített gyártói típusnév-tábla 29 sort tartalmaz, mindegyik közvetlen CUPL4 README megfeleltetés. A külön típusnév-jelölt tábla 17 sort tartalmaz; ezek nem kerültek át a megerősített táblába.
+- A főlista fejléc-only állapotát ellenőriztem: nincs benne olyan eszköz, amelynek eszközönkénti JED-kimenete még nincs igazolva.
