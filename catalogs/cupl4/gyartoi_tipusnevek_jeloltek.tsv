@@ -1,1 +1,16 @@
 cupl4_belso_azonosito	gyarto_jelolt	tipusnev_jelolt	kapcsolat_alapja	megoldatlan_kerdes
+p16h8	nem megadott a CUPL4 forrásban	PAL16H8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p16hd8	nem megadott a CUPL4 forrásban	PAL16HD8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p16ld8	nem megadott a CUPL4 forrásban	PAL16LD8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p10p8	nem megadott a CUPL4 forrásban	PAL10P8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p12p10	nem megadott a CUPL4 forrásban	PAL12P10	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p12p6	nem megadott a CUPL4 forrásban	PAL12P6	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p14p4	nem megadott a CUPL4 forrásban	PAL14P4	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p14p8	nem megadott a CUPL4 forrásban	PAL14P8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p16p2	nem megadott a CUPL4 forrásban	PAL16P2	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p16p6	nem megadott a CUPL4 forrásban	PAL16P6	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p18p4	nem megadott a CUPL4 forrásban	PAL18P4	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p20p2	nem megadott a CUPL4 forrásban	PAL20P2	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p20p8	nem megadott a CUPL4 forrásban	PAL20P8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p20s10	nem megadott a CUPL4 forrásban	PAL20S10	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
+p20rs8	nem megadott a CUPL4 forrásban	PAL20RS8	PTOC.EXE 3.2a típusnév-lista + 0DEV.LST belső azonosító; explicit párosítás nincs	csak jelölt; a PTOC egy PALASM→CUPL fordító, nem a CUPL4 fitter eszközlistája
