@@ -314,3 +314,12 @@ Az *Elektronika Praktyczna* 1994/4. számának „Dekoder 12-znakowej klawiatury
 A cikk hasznos történeti adat a GAL20V8/PLC20V8 fizikai eszközök és a későbbi CUPL-verzió használata szempontjából, de nem bizonyítja, hogy a CUPL32 `f20v8`, `f20v8d` vagy `f20v8s` belső azonosító melyik gyártó termékére mutat. Nem emeltem át a CUPL32 bizonyított megfeleltetései közé, és a nyitott azonosítók száma nem változik.
 
 Forrás: [Elektronika Praktyczna 4/94 – Dekoder 12-znakowej klawiatury](https://ep.com.pl/files/7306.pdf), különösen a 65. oldal (a szimulációs kimenet CUPL40 útvonala), valamint a 64–65. oldal (GAL20V8/PLC20V8 leírása).
+
+
+### Signetics 1990: a CUPL-támogatás termékcsaládhoz kötött, nem általános
+
+A Signetics 1990-es PLD Data Handbook 16. sorozatú **PLUS16XX** eszközök (PLUS16L8D/PLUS16R4D/PLUS16R6D/PLUS16R8D) programozási táblázatában a Logical Devices **CUPL Software Rev. 1.01 and later** szerepel. A 20. sorozatú **PLUS20XX** táblázat ugyanezt a CUPL-verziót nevezi meg. Ez gyártói bizonyíték arra, hogy ezekhez a PLUS-termékcsaládokhoz volt CUPL-támogatás.
+
+A táblázat azonban nem a különálló **PLC16V8** vagy **PLC20V8** eszközökről szól, és nem említi a CUPL32 belső `f16v8`/`f20v8` azonosítókat. A hasonló 16V8/20V8 számvégződés és a közös gyártó nem elegendő a PLUS16XX/PLUS20XX termékek és a PLC16V8/PLC20V8 eszközök, illetve a CUPL32 F-tokenek összekapcsolásához. Ezért a hat F16V8/F20V8 módváltozat továbbra is nyitott; a forrás nem változtatja meg a bizonyított vagy jelölt megfeleltetések számát.
+
+Forrás: [Signetics PLD Data Handbook 1990](https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf), PLUS16XX programozási táblázat, 59. oldal (a PDF-ben); PLUS20XX programozási táblázat, 114. oldal.
