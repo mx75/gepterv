@@ -174,5 +174,5 @@ A `F159 → Signetics PLS159` kapcsolatot ezen felül a CUPL Users Guide is szó
 A 46 nyitott azonosítóból ezzel **11-hez** került legalább egy dokumentált gyártói típusnév: `f100`, `f103`, `f151`, `f155`, `f157`, `f159`, `f161`, `f162`, `f163`, `f179`, `f473`. A korábbi GAL-kutatással együtt a mostani kutatási körben 15 nyitott azonosítóhoz került külső forrású bizonyíték. A fennmaradó nyitott halmaz jelenlegi mérete **35**; ezt a következő auditban külön, az alapazonosítók alapján kell újraszámolni. A teljes, forrásmegjelöléses lista a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` fájlban található.
 
 
-A mostani, 31 elemes nyitott halmaz (a 310-es alap eszközlistából, a 15 külső bizonyítékkal azonosított belső ID kivonása után):
+A korábban rögzített 46 nyitott azonosítóból 15 dokumentált megfeleltetés kivonása után fennmaradó, 31 elemes nyitott halmaz:
 `ep312`, `ep324`, `f16v8`, `f16v8d`, `f16v8s`, `f18v8z`, `f18v8zd`, `f18v8zs`, `f20v8`, `f20v8d`, `f20v8s`, `f22v8z`, `f22v8zd`, `f22v8zs`, `f405`, `g16v8s`, `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8s`, `p10p8v`, `p12p6v`, `p14p4v`, `p16p2v`, `p16p8h`, `p16p8v`, `p16rp4v`, `p16rp6v`, `p16rp8v`, `p64r32pga`, `pa7024`.
