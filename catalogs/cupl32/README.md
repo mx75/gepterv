@@ -22,7 +22,7 @@ A végeredmény 310 egyedi fizikai PLD-célazonosítót tartalmaz.
 
 ## Típusmegnevezés
 
-A `p` kezdetű azonosítóknál PAL, a `g` kezdetűeknél GAL előtag szerepel. Ezt a CUPL útmutató példái közvetlenül alátámasztják (például PAL16L8, PAL20X4, PAL20X8, PAL20X10, PAL22V10, PAL20S10, PAL20RS8, GAL16V8 és GAL20V8). A többi családnál a CUPL token nagybetűs alakját tartottam meg, nem rendeltem hozzá külső gyártói megnevezést.
+A számmal folytatódó `p` azonosítóknál PAL, a számmal folytatódó `g` azonosítóknál GAL előtag szerepel. A `pa...`, `pc...`, `plx...` és `pld...` azonosítók nem PAL-eszközök pusztán a kezdőbetűjük miatt; ezeknél a CUPL token nagybetűs alakját tartottam meg. Ezt a CUPL útmutató példái közvetlenül alátámasztják (például PAL16L8, PAL20X4, PAL20X8, PAL20X10, PAL22V10, PAL20S10, PAL20RS8, GAL16V8 és GAL20V8). A többi családnál a CUPL token nagybetűs alakját tartottam meg, nem rendeltem hozzá külső gyártói megnevezést.
 
 A 19-es családnál a CUPL útmutató PALR19 és PALT19 családneveket említ. Ezért a `p19...r` tokenek PALR19, a `p19...t` tokenek PALT19 családnéven szerepelnek; az egyedi teljes rendelési megnevezés nincs kibontva.
 
