@@ -490,3 +490,25 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A nyitott azonosítók száma változatlanul 21.
 - A fő katalógus és a proof/candidate TSV-k nem változtak.
 - A következő elsődleges cél továbbra is az eredeti CUPL 3.2-höz tartozó CBLD és annak saját device-library állománya; a 4.x/WinCUPL library nem helyettesítő forrás.
+
+## 19. CBLD/CUPL.DL célzott keresés – régi P-CAD és nyilvános forráskód-tárak – 2026-12-14
+
+### Keresési irány
+- A korábbi általános CBLD-keresések után külön célzott keresés történt a régi P-CAD/PC-CUPL csomagokra, a DOS-os `CBLD` programnévre, a `CUPLM.EXE` és `CUPL.DL` fájlnevekre, valamint a `DLIB-h-25` könyvtárrevízióra.
+- A GitHub fájlkeresésben külön vizsgálva volt: `CBLD`, `CUPL DLIB`, `CUPL 3.2`, `Logical Devices CUPL`, `g20v8s`, `CUPLM.EXE`, `CUPL.DL`, `DLIB-h-25`, `PC-CUPL`.
+- A nyilvános archívumkeresés a régi P-CAD/PC-CUPL lemezképek és a Logical Devices DOS csomagok irányára is kiterjedt.
+
+### Találatok és kizárásuk
+- A Computer History Museum Dataquest-archívumában található PC-CUPL ismertető a P-CAD korai PLD-tervező csomagját írja le: CUPL, PC-CAPS netlist interfész és PLD-szimbólumkönyvtár. A kapcsolódó PAL Starter Kit négy TI PLD-re korlátozott szoftvercsomagként szerepel. Ez történeti P-CAD-termék, de nem bizonyítja, hogy azonos a vizsgált Logical Devices CUPL 3.2 binárisával, és nem ad Device-token listát.
+- Forrás: Computer History Museum, Dataquest CAD/CAM Industry Service Newsletters, 1983–1986 archívum, PC-CUPL bejegyzés.
+- URL: `https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=34`
+- A GitHub-keresés egy nyilvános, CUPL 5.0a-hoz tartozó eszközkönyvtár-listát talált. A banner kifejezetten `CBLD(PM): CUPL Device Library Management Program, Version 5.0a`, a könyvtár pedig `CUPL.DL rev: DLIB-h`. Ez későbbi verzió, nem CUPL 3.2; a fájl tartalmát és eszközlistáját nem vetítjük vissza a jelenlegi katalógusra.
+- Találat: `peterzieba/5Vpld`, `device-library/README.md`. A GitHub-találat a CBLD 5.0a fejlécét és a DLIB-h revíziót mutatta.
+- A további GitHub-találatokban szintén WinCUPL 4.x/5.x `CUPL.DL` hivatkozások, illetve 5.0a JEDEC-fájlok szerepeltek; CUPL 3.2 bináris, könyvtár vagy közvetlen Device-token ↔ gyártói típus kapcsolat nem került elő.
+- A `CUPLM.EXE` és a `DLIB-h-25` kifejezésekre nem került elő releváns nyilvános fájltalálat. Emiatt a helyi CUPL32 csomag `CUPLM.EXE` programját nem azonosítjuk automatikusan a korai cikkben említett `CBLD`-vel; ehhez saját bináris-/dokumentációs bizonyíték kell.
+
+### Eredmény
+- Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
+- A nyitott azonosítók száma változatlanul 21.
+- A fő katalógus, a bizonyított külső megfeleltetések és a jelölt TSV-k nem változtak.
+- Az eredeti CUPL 3.2 CBLD/device-library megszerzése továbbra is nyitott kutatási irány; a 5.0a DLIB-h könyvtár nem helyettesítő forrás.
