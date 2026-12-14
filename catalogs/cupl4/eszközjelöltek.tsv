@@ -15,7 +15,7 @@ f9800		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-
 f18v8z		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 f18v8zd		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 f18v8zs		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
-g16v8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
+g16v8	GAL16V8	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt.
 g16v8ma		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 g16v8ms		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 g16v8s		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
@@ -67,7 +67,7 @@ p18n8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-
 p18p8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p18u8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p18v8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
-p23s8		20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
+p23s8	PAL23S8	20 pin	PLD20.DL	0DEV.LST + PLD20.DL	NINCS_ESZKOZONKENT_IGAZOLVA	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt.
 ep312		24 pin	PLD24.DL	0DEV.LST + PLD24.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 ep600	EP600	24 pin	PLD24.DL	0DEV.LST + PLD24.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 f161		24 pin	PLD24.DL	0DEV.LST + PLD24.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
@@ -197,7 +197,7 @@ p1020rp4	P1020RP4	28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLV
 p24r10		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p24l10		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p26v12		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
-p7c330		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
+p7c330	CY7C330	28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt.
 p7c331		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 p7c332		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
 pc508		28 pin	PLD28.DL	0DEV.LST + PLD28.DL	NINCS_ESZKOZONKENT_IGAZOLVA	A device-library jelenlét önmagában nem elég; a CUPLB 0015cb végzetes hibája miatt egyedi támogatásvizsgálat szükséges
