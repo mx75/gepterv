@@ -7,6 +7,7 @@
 - `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg üres, amíg a JED-kimenet nincs egyedileg igazolva.
 - `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; még nem végleges támogatási lista.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
+- `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
 - `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
 - `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal.
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
@@ -22,7 +23,7 @@
 - `CUPL.EXE` – parancssori meghajtóprogram; a `-j` opciót a `CUPL0.TXT` JEDEC-kimenetként dokumentálja.
 - `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` rövid könyvtárlista, `-b` könyvtárépítés.
 - `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; binárisuk ellenőrizve, de új célazonosító-listát nem adtak.
-- `CUPLC.EXE` – fordító; közvetlen belső azonosító–PAL/PMS névpárok és JEDEC-map készítésre utaló üzenet.
+- `CUPLC.EXE` – fordító; JEDEC-map készítésre utaló üzenet, valamint külön `PDS2XNF`-export névtábla (45 pár), amely nem általános JED-alias bizonyíték.
 - `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
 - `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
