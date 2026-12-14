@@ -153,3 +153,5 @@
 - Az `apps/CUPL4.zip` központi ZIP-könyvtárát ellenőriztem: 108 bejegyzés, ebből 106 fájl és 2 könyvtár.
 - Az `apps_extracted/CUPL4/` Git-fa 106 fájlt tartalmaz. A ZIP-ben lévő 106 fájlútvonal és a kibontott Git-fa 106 útvonala pontosan egyezik; nincs hiányzó vagy többletfájl.
 - Ezzel igazolt, hogy az `apps_extracted/CUPL4/` az `apps/CUPL4.zip` teljes és pontos kibontása; a vizsgált CUPL4 forráskörnyezet nem keveredik más alkalmazással.
+
+- A MCUPL.EXE Device List 177 belső mnemonicja közül 117 olyan fizikai PLD-sorban töltötte ki a `tipusnev` mezőt, ahol korábban nem volt típusnév. A 60 már kitöltött sor eredeti CUPLC/README típusnevét megtartottam. A menü-mnemonic külön oszlopban is megmaradt, ezért az eredet visszakövethető.
