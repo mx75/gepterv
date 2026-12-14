@@ -237,7 +237,7 @@ Ezeket a lehetséges kapcsolatokat a `gyartoi_tipusnevek_kulso_jeloltek.tsv` fá
 ### Külső kutatási fájlok állapota
 
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv`: 42 gyártói típusnév-sor, 29 különböző CUPL32 belső azonosító; ezek közül 25 szerepel az eredeti 46-os nyitott csoportban, további 4 alapazonosító (G16V8, G20V8, G16Z8, F105) a megfeleltetések kontextusához került be.
-- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 26 jelöltsor, 23 belső azonosító. A `g20v8s` → Atmel `ATF20V8B` jelöltet visszavontam: az Atmel gyártói adatlapjának CUPL-módlistája nem tartalmaz `G20V8S` nevet. A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f159` alternatív 82S-változata, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8). A jelölt sorok megfeleltetése ettől még nem válik bizonyítottá.
+- `gyartoi_tipusnevek_kulso_jeloltek.tsv`: 27 jelöltsor, 24 belső azonosító. A `g20v8s` → Atmel `ATF20V8B` jelöltet visszavontam, mert az Atmel módlistája nem tartalmaz `G20V8S` nevet; ugyanakkor külön Lattice-jelölt került be a GAL20V8A/B családra, mert a Lattice 1991-es adatkönyve a CUPL simple módot `G20V8AS` néven dokumentálja. A `g20v8s` és `G20V8AS` közötti A betű eltérés miatt ez csak jelölt, nem bizonyított megfeleltetés. A jelöltfájlban szereplő belső azonosító részben átfedhet a bizonyított fájllal, ha egy másik gyártó vagy másik fizikai modell kapcsolata még csak jelölt (például `f159` alternatív 82S-változata, illetve a SGS GAL16Z8 mellett vizsgált Lattice ispGAL16Z8).
 
 
 ### CUPL 3.2b közvetlen F155 → 82S155 bizonyíték
