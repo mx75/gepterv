@@ -646,6 +646,7 @@ A 21 nyitott ID közül a közvetlenül kereshető csoportokra új, eltérő for
 - A többi exact-token keresés nem adott használható, verzióspecifikus CUPL32 Device-token ↔ fizikai gyártói típus kapcsolatot.
 - Kiegészítő GitHub-kódkeresés történt mind a 15 nyitott Device-tokenre. A találatok kizárólag egy modern, már korábban hatókörön kívülre tett implementáció saját eszközleíró fájljai voltak; független, korabeli CUPL32-forráskód, 3.2-es JED-példa vagy régi gyártói crosswalk nem került elő. A modern projekt adatait nem használtam fel és nem emeltem át a CUPL32-katalógusba.
 - A korábbi naplóban már szereplő 1999-es GAL20V8-példa és PA7024 fitter-korlát ismételt előkerülése nem új megfeleltetés; a korábbi következtetéseket nem változtatja meg.
+- Külön, szűkített keresés történt a CUPL 3.2b verziójelölés és a 15 nyitott Device-token együttes előfordulására, valamint a Logical Devices 1989 körüli DOS-könyvtárának korabeli leírásaira. Nem került elő új CUPL 3.2b JEDEC-példa vagy token-crosswalk. A kereső által felhozott CUPL Programmer's Reference Guide Rev. 10/23/12 példái Version 4.XX/1990-es fejlécűek, a későbbi általános termékismertető pedig nem adja meg a 21 nyitott token egyikének fizikai típusát; mindkettő alkalmatlan új CUPL32-megfeleltetésre.
 
 ### Eredmény
 - Új, közvetlen CUPL 3.2 Device-token ↔ fizikai gyártói típus megfeleltetés: nincs.
