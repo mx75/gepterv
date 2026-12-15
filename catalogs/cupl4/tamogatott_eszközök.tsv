@@ -1,5 +1,5 @@
 cupl4_belso_azonosito	cupl4_mnemonic_vagy_tipusnev	labszam	tokozas_explicit_cupl4_jeloles	gyartoi_tipusnev_cupl4_readme_alapjan	forraskonyvtar	mcupl_menu_mnemonic	konyvtari_bizonyitek	megjegyzes
-ep300		20	NINCS_KÖZÖLVE		PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	
+ep300	EP300	20	NINCS_KÖZÖLVE		PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL + MCUPL Device Selection Guide	Altera EP300 szerepel a CUPL4 MCUPL Device Selection Guide-ban; a név karakterre egyezik a 0DEV.LST ep300 belső célazonosítóval. Altera külső EPLD-termékforrás is megerősíti a fizikai EP300 típust.
 ep320	EP320	20	NINCS_KÖZÖLVE	Altera:EP330;Texas Instruments:EP330;Intel:85C220	PLD20.DL	EP320	0DEV.LST + PLD20.DL	
 f151	F151	20	NINCS_KÖZÖLVE		PLD20.DL	F151	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	
 f153	F153	20	NINCS_KÖZÖLVE		PLD20.DL	F153	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	
@@ -183,7 +183,7 @@ v750	V750	24	NINCS_KÖZÖLVE		PLD24.DL	V750	0DEV.LST + PLD24.DL + MCUPL.EXE Devi
 pc224	PC224	24	NINCS_KÖZÖLVE	Intel:85C224	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	
 xl78c800	XL78C800	24	NINCS_KÖZÖLVE	Exel:XL78C800	PLD24.DL	XL78C800	0DEV.LST + PLD24.DL	
 p14r21	PMS14R21	24	NINCS_KÖZÖLVE		PLD24.DL	P14R21	0DEV.LST + PLD24.DL	
-f100		28	NINCS_KÖZÖLVE		PLD28.DL	NINCS_MENU	0DEV.LST + PLD28.DL	
+f100	F100	28	NINCS_KÖZÖLVE		PLD28.DL	NINCS_MENU	0DEV.LST + PLD28.DL + MCUPL Device Selection Guide	A CUPL4 MCUPL Guide a Signetics 82S100-at az F100/101 családkörnyezetben sorolja; az Advanced PLD3 kézikönyv kifejezetten megadja, hogy a 82S100 device mnemonicja F100. Ez külső, későbbi verziójú mnemonic-megerősítés, nem CUPL4 4.0a JED-bizonyíték.
 f103	F103	28	NINCS_KÖZÖLVE		PLD28.DL	F103	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	
 f105	F105	28	NINCS_KÖZÖLVE		PLD28.DL	F105	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	
 f405	F405	28	NINCS_KÖZÖLVE		PLD28.DL	F405	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	
@@ -206,8 +206,8 @@ f501	F501	52	NINCS_KÖZÖLVE		PLD40.DL	F501	0DEV.LST + PLD40.DL + MCUPL.EXE Devi
 f502	F502	64	NINCS_KÖZÖLVE		PLD40.DL	F502	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	
 ep324	EP324	40	NINCS_KÖZÖLVE		PLD40.DL	EP324	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	
 ep900	EP900	40	NINCS_KÖZÖLVE	Intel:85C090	PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	
-ep1200		40	NINCS_KÖZÖLVE		PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	
-ep1800		68	NINCS_KÖZÖLVE		PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	
+ep1200	EP1200	40	NINCS_KÖZÖLVE		PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL + MCUPL Device Selection Guide	Altera EP1200 szerepel a CUPL4 MCUPL Device Selection Guide-ban; a név karakterre egyezik a 0DEV.LST ep1200 belső célazonosítóval. Külső Altera adatkönyv megerősíti az EPLD terméket.
+ep1800	EP1800	68	NINCS_KÖZÖLVE		PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL + MCUPL Device Selection Guide	Altera EP1800 szerepel a CUPL4 MCUPL Device Selection Guide-ban; a név karakterre egyezik a 0DEV.LST ep1800 belső célazonosítóval. Külső Altera adatkönyv megerősíti a 48-macrocellás EPLD terméket.
 p32r16	PAL32R16	40	NINCS_KÖZÖLVE		PLD40.DL	P32R16	0DEV.LST + PLD40.DL	
 p64r32	PAL64R32	84	NINCS_KÖZÖLVE		PLD40.DL	P64R32	0DEV.LST + PLD40.DL	
 v2500	V2500	40	NINCS_KÖZÖLVE		PLD40.DL	V2500	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	
