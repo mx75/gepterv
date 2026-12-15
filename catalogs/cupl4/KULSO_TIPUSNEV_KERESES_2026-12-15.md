@@ -149,3 +149,24 @@ Ezek gyártói típusnév- és termékadat-megerősítések. Nem bizonyítják a
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **135 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Hetedik keresési kör – Cypress PLD termékcsaládok
+
+A Cypress 1988 és 1994 Programmable Logic Data Book terméktáblázatai további tíz jelöltsorhoz adtak gyártói megerősítést:
+
+- A 16L8/16R4/16R6/16R8 architektúrákhoz PALC16L8/PALC16R4/PALC16R6/PALC16R8 termékcsaládot rendelnek.
+- A 20G10 és 20RA10 szervezésekhez PLDC20G10 és PLDC20RA10 eszközöket sorolnak fel.
+- A PALC22V10, CY7C330, CY7C331 és CY7C332 típusok is közvetlenül szerepelnek a terméktáblákban.
+
+Források:
+- https://www.bitsavers.org/components/cypress/_dataBooks/1988_Cypress_CMOS_Data_Book.pdf#page=21
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=16
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=33
+
+A források a gyártói termékcsaládot és a fizikai PLD-létezést igazolják. Az architektúranév nem minden esetben azonos az order code-dal; CUPL4 belső alias-kulcsot és 4.0a JED-kimenetet ezek sem bizonyítanak.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **145 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
