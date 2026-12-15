@@ -2183,3 +2183,23 @@ Források:
 - Signetics 1989 PLD Data Book: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf
 - Harris 1984 Bipolar Data Book, HPL-77153/82S153: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=173
 - Signetics/Mullard 1991 catalogue, renumbered 82S153/82S173: https://tvsat.com.pl/PDF/K/kat_mullard.pdf#page=83
+
+## Százötödik keresési kör – f253/f273/f473 fizikai FPLA/CPLD típusok és f529 bizonytalanság
+
+**f253 (20 pin)** – a CUPL4 MCUPL Guide Gould PEEL253 (357) és ICT PEEL253 (358) neveket sorol fel. Az AMI/GOULD 1993 gyártói adatlap a PEEL253-at CMOS EEPROM FPLA-ként dokumentálja; a Data I/O programozólista PEEL253-30/-35 eszközöket 20-pin DIP-ként sorol fel. A gyártói adatlap a Signetics PLS153 superset replacementjeként írja le, de ez önmagában nem bizonyít közvetlen JEDEC-kompatibilitást.
+
+**f273 (24 pin)** – a CUPL4 Guide Gould PEEL273 (359) és ICT PEEL273 (360) neveket sorol fel. Az AMI/GOULD 1993 gyártói adatlap fizikai CMOS EEPROM FPLA-ként dokumentálja; a Data I/O programozólista PEEL273-30/-35/-40 változatokat 24-pin DIP-ként sorol fel.
+
+**f473 (24 pin)** – a CUPL4 Guide Signetics PLC473 (361) és PLHS473 (362) neveket sorolja fel. A Signetics 1989 adatkönyv a PLC473-60 suffixes, 20×24×11 erasable/OTP PLA-t dokumentálja. A Signetics 1990 adatkönyv a PLHS473-at 20×24×11 FPLA-ként sorolja fel, 24-pin DIP és 28-pin PLCC csomaggal. A suffix nélküli PLC473 Guide-alakot családjelölésként tartom meg; a fizikai típusnév PLC473-60.
+
+**f529 / TIBFPGA529** – a Guide 332. sora tartalmazza ezt a TI nevet, de nem ad explicit belső ID-kulcsot. A Protel 98 harmadik féltől származó TI PLD-listája felsorolja, viszont TI gyártói adatlapot vagy korabeli programozói eszközlistát nem találtam. A fizikai architektúra, a lábszám és a CUPL4 f529 kapcsolat nyitott; nem sorolom a megerősített fizikai aliasok közé.
+
+A f253/f273/f473 célok gyártói jelöltlistája frissült; f529 továbbra is ellenőrizetlen jelölt. Közvetlen CUPL4 4.0a JED-kimeneti próba egyik eszköznél sincs dokumentálva.
+
+Források:
+- AMI/GOULD PEEL253 datasheet index: https://www.datasheetarchive.com/?q=PEEL253
+- AMI/GOULD PEEL273 datasheet index: https://www.datasheetarchive.com/?q=PEEL273
+- Data I/O device database, PEEL253/PEEL273 package entries: https://device-search.up.railway.app/ms?mfr=AMI%28GOULD%29
+- Signetics 1989 PLD Data Book, PLC473-60: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=194
+- Signetics 1990 PLD Data Handbook, PLHS473: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=178
+- Protel 98 TI PLD list (secondary TIBFPGA529 hit): https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
