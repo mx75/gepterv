@@ -690,3 +690,32 @@ Források:
 - Még nyitott sor: **208**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincadik keresési kör – AMD 1990 PAL Device Data Book
+
+Az AMD 1990 PAL Device Data Book termékáttekintője és alfanumerikus indexe alapján **12 további jelöltsor** kapott gyártói megerősítést:
+
+- `f30s16` – PLS30S16
+- `p18p8` – AMPAL18P8
+- `p20c1` – PAL20C1
+- `p20r4` – PALC20R4Z
+- `p20r6` – PALC20R6Z
+- `p20r8` – PALC20R8Z
+- `p22p10a` – AMPAL22P10
+- `p22v10` – AMPAL22V10 és PALCE22V10
+- `p26v12` – PALCE26V12
+- `g16v8` – PALCE16V8
+- `g20v8` – PALCE20V8
+
+Az AMD könyv a CMOS EE, TTL PAL, ECL PAL és sequencer termékcsaládokat külön választja, a típusokhoz adatlapoldalakat és lábszámokat is ad. A hasonló, de eltérő előtagú AMPAL/PALCE változatokat nem vontam össze automatikusan; csak a pontosan szereplő típusnév került megjelölésre.
+
+Források:
+- https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=3
+- https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=14
+- https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=40
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **320 / 516**.
+- Még nyitott sor: **196**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
