@@ -13,19 +13,19 @@
 ## 2026-12-15 – A tokozásjelölés nélküli hiányzó nevek célzott felülvizsgálata
 
 - A tamogatott_eszközök.tsv aktuális állapota: 326 célból 208-nak van kitöltött mnemonicja/típusneve, 118 mező üres.
-- A 212, explicit LCC/MLCC/PGA jelölés nélküli sorból 193-nak van megnevezése, 19 maradt üres. A 212-es alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
-- A 19 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 9 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 19. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
-- A 9 névjelölt sem jelent 9 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
+- A 212, explicit LCC/MLCC/PGA jelölés nélküli sorból 202-nek van megnevezése, 10 maradt üres. A 212-es alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
+- A 10 üres sor mindegyike belső családváltozat: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Mind a tíz szerepel a változatkapcsolati táblában, de egyikhez sincs közvetlen, változatsaját gyártói típusnév-megfeleltetés. Az alapcsalád neve nem örökíthető át automatikusan.
+- A 506 fennmaradó gyártói típusnév-jelölt a már megnevezett architektúrák alternatív aliasait tartalmazza; ezek nem oldják fel automatikusan a tíz üres családváltozatot. A külső adatlapok a PLC16V8, PLC20V8, GAL16Z8 és HPL16P8 alapcsaládneveket igazolják, de nem a belső d/s/ma/ms/h variánsok pontos megfeleltetését.
 - PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
 - A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
-- Az aktuális főlista: 326 fizikai PLD-cél, 199 kitöltött megnevezés, 127 üres megnevezés. A 212-es tokozásjelölés nélküli csoportból 19 maradt név nélkül.
+- Az aktuális főlista: 326 fizikai PLD-cél, 208 kitöltött megnevezés, 118 üres megnevezés. A 212-es tokozásjelölés nélküli csoportból 10 maradt név nélkül.
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 326 fizikai célazonosító a saját DLIB-h device library alapján; a PLD9000 pszeudo/virtuális cél kizárva. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
 ## 2026-12-15 – Nyolc CUPL mnemonic mező kiegészítve
 
 - A Lattice 1991 GAL Data Book compiler-support táblái közvetlenül megadják a GAL16V8A/B CUPL módneveit (G16V8MS, G16V8MA, G16V8AS), valamint a GAL20V8A/B módneveit (G20V8MS, G20V8MA, G20V8AS). A megfelelő CUPL4 belső azonosítók a 0DEV.LST-ben szerepelnek; a főlista mnemonic mezője kitöltve.
 - A SGS 1988 CUPL 2.11b JEDEC-példa a g16v8s Device mnemonicot, a Praktyczny Elektronik 6/99 példaprogramja a g20v8s Device mnemonicot támasztja alá. Ezek külső, verziójukban eltérő példák; nem CUPL4 4.0a JED-futtatási igazolások.
-- A nyolc új érték: G16V8MA, G16V8MS, G16V8AS, G20V8MA, G20V8MS, G20V8AS, G16V8S, G20V8S. A főlista korábbi állapota 194/327 kitöltött megnevezés volt; ezt a későbbi PLD9000-kizárás és négy névfeloldás felülírta. Aktuális: 199/326 megnevezett, 127/326 üres. A 212 tokozásjelölés nélküli célból 193 megnevezett és 19 név nélküli.
+- A nyolc új érték: G16V8MA, G16V8MS, G16V8AS, G20V8MA, G20V8MS, G20V8AS, G16V8S, G20V8S. A főlista korábbi állapota 194/327 kitöltött megnevezés volt; ezt a későbbi PLD9000-kizárás és további névfeloldások felülírták. Aktuális: 208/326 megnevezett, 118/326 üres. A 212 tokozásjelölés nélküli célból 202 megnevezett és 10 név nélküli.
 - A gyártói GAL16V8A/B és GAL20V8A/B típusnév-kapcsolatok továbbra is külön jelöltként szerepelnek; a módnevek nem rendelési kódok.
 
 ## Az egyetlen eszközlista mezőinek aktuális állapota
