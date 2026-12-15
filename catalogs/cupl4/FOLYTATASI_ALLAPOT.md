@@ -589,3 +589,8 @@ A TI 1989-es proLogic kézikönyv B függelékének kereszthivatkozása további
 ## 2026-12-15 – AMD AmPAL22V10 / P22V10 keresztellenőrzés
 
 Az AMD 1988-as PLPL V2.1 kézikönyve szerint az AmPAL22V10 adatbázisfájl neve P22V10; a CUPL4 MCUPL Guide az AmPAL22V10-et a p22v10 célcsoportban sorolja fel. Ez a jelöltet erősítő külső keresztellenőrzés, nem CUPL4 4.0a alias- vagy JED-bizonyíték. A jelölttábla 508 rekordos, a külső bizonyítéktábla 57 tételes maradt.
+
+
+## 2026-12-15 – AMD PLPL V2.1: 13 további AmPAL-család
+
+Az AMD 1988-as PLPL V2.1 leírása 13 további, a CUPL4 MCUPL Guide-ban szereplő AMD/MMI jelöltet támogat a P + numerikus típusjelölésű adatbázisnév-szabállyal (18P8, 23S8, 20L10, 20RP, 22XP10, 20XRP, 29M16/29MA16 családok). Ez külső compiler-korroboráció, nem CUPL4 4.0a alias- vagy JED-bizonyíték; a jelöltek státusza változatlan. A külső bizonyítéktábla 70 tételes, a jelölttábla 508 rekordos maradt.
