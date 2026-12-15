@@ -1931,3 +1931,23 @@ Források:
 - National Semiconductor 1986 Programmable Logic Design Guide, PAL16L6 selection/logic diagram: https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=88
 - Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
 - TI 1985 TTL Data Book, TIBPAL16L6: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=75
+
+## Kilencvenegyedik keresési kör – p18l4 fizikai gyártói típusnevek feloldása
+
+A CUPL4 MCUPL.EXE Device Selection Guide öt bejegyzése a p18l4 csoportnál: AMD/MMI PAL18L4 (664), Cypress C18L4 (665), Lattice RAL18L4 (666), National PAL18L4 (667), SGS-Thompson RAL18L4 (668).
+
+**Fizikai alkatrészként igazolt és a CUPL4 Guide által közvetlenül hozzárendelt típusok:**
+- **AMD/MMI PAL18L4** – az 1981 MMI PAL Handbook 2nd edition külön PAL18L4 logikadiagramot közöl; az 1981 MMI Bipolar LSI Data Book 4. kiadása a PAL Series 24 Part Number Selection táblában is felsorolja. A CUPL4 Guide 664. sora közvetlenül a p18l4 célhoz rendeli.
+- **National PAL18L4** – a National 1990 Programmable Logic Devices Data Book and Design Guide a 24-Pin Small PAL családban sorolja fel, és a PAL18L4A változatot is indexeli. A típus 18 dedikált bemenetű és négy kombinációs kimenetű. A CUPL4 Guide 667. sora közvetlen hozzárendelés.
+
+**Elvetett fizikai alias-jelöltek:**
+- **Cypress C18L4** – a CUPL4 Guide 665. sora tartalmazza, de a Cypress adatlap a 18L4-et a PLDC20G10/PLDC20G10B 24 lábú generic PLD egyik megvalósítható PAL-architektúrájaként mutatja be. A C18L4 nem külön Cypress alkatrésznév; a PLDC20G10 külön fizikai eszköz.
+- **Lattice RAL18L4** és **SGS-Thompson RAL18L4** – a RAL PAL-emulációs architektúra-/pinout-kód GAL16V8/GAL20V8 fizikai eszközökhöz, nem önálló alkatrész.
+
+A `tamogatott_eszközök.tsv` p18l4 sora így csak az AMD/MMI PAL18L4 és a National PAL18L4 neveket tartalmazza fizikai gyártói típusnévként. A belső cél 24 lábas. A teljes rendelési suffixek és a közvetlen CUPL4 4.0a JED-kimeneti próba nem része ennek a körnek.
+
+Források:
+- MMI 1981 PAL Programmable Array Logic Handbook, 2nd ed.: https://bms.isjtr.ro/other/sos/MMI_PAL-Handbook_1981.pdf#page=39
+- MMI 1981 Bipolar LSI Data Book, 4th ed.: https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
+- National Semiconductor 1990 Programmable Logic Devices Data Book and Design Guide: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=20
+- Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
