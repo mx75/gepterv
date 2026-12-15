@@ -717,3 +717,19 @@ Kapcsolódó külső források:
 - A felhasználó TIBPAL22V10-es korábbi tesztje `g22v10` célként sikeres volt. Ez gyakorlati kompatibilitási tapasztalat, nem bizonyíték arra, hogy a `p22v10` kizárólag TI-típus lenne.
 - A `p22v10` többgyártós jelöltkapcsolatait nem szűkítettük le: a TI TIBPAL22V10 mellett AMD/Atmel/Cypress és más PAL22V10-változatok is külön forrásadatok.
 
+
+
+## 2026-12-15 – A 506 gyártói típusnév-jelölt összerendelése a főlistával
+
+A `gyartoi_tipusnevek_jeloltek.tsv` és a `tamogatott_eszközök.tsv` teljes, belső azonosító szerinti összekapcsolását elvégeztem.
+
+- Jelöltrekordok: 506.
+- Külön érintett CUPL4 belső azonosítók: 185.
+- A 185 azonosító mindegyike szerepel a 326 soros főlistában; nem keletkezett új célazonosító és nem veszett el jelölt.
+- A főlista 14 oszlopra bővült. Az új oszlopok: `kulso_gyartoi_tipusnev_jeloltek_osszesitve` és `jeloltek_forras_es_korlatozas`.
+- 185 főlistasorban összesített jelöltnevek és jelöltenkénti forrás-/bizonytalansági adatok szerepelnek; 141 sorban üresen maradtak az új mezők.
+- Forrásmegoszlás: 448 MCUPL családcsoport-/prefix-illesztésen alapuló rekord; 15 PTOC 3.2a PALASM→CUPL listaelem; 43 egyéb CUPL4 README-, példafájl-, kézikönyv- vagy külső adatkönyvi kapcsolat.
+
+**Fontos korlátozás:** az összerendelés adatmegjelenítési és nyomkövetési művelet. Nem teszi a jelölteket megerősített gyártói aliasokká. A 448 MCUPL-jelölt között a gyártói név és a belső mnemonic gyakran csak családcsoportból/prefixből következtethető; a PTOC 15 sora pedig nem CUPL4 fitter-támogatási bizonyíték. Minden rekord eredeti `kapcsolat_alapja` és `megoldatlan_kerdes` mezője változatlanul bekerült a főlista összesített bizonyítéki mezőjébe. A közvetlen README-megfeleltetések, a CUPL4 belső mnemonicok és a 326 fizikai célazonosító változatlanok maradtak.
+
+Nem történt DOS-os próbafordítás, JEDPROBE-futtatás, rendelési kód-kutatás vagy pterm/fusemap/OLMC-feldolgozás.
