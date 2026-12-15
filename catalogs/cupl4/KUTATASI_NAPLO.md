@@ -485,3 +485,10 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - pc508 → 85C508: a CUPL4 MCUPL Guide Intel 85C508 bejegyzése a pc508 belső célhoz tartozik; az Intel 1989 Microcomputer Programmable Logic Handbook a 85C508-at fizikai CHMOS EPLD-ként azonosítja.
 - A kilenc érték bekerült a főlistába és a részletes munkatáblába. A főlista aktuális állapota 326 fizikai célból 208 megnevezett és 118 üres. A fennmaradó 118 üres sor 108 csomagváltozatból és 10 belső családváltozatból áll; ezeknél a base név automatikus örökítése továbbra sem történt meg.
 - Ezek az adatok architektúra-mnemonic vagy gyártói típusnév-azonosítások; nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyítékok.
+
+## 2026-12-15 – Családváltozatok külső bizonyítékai, aliasátvitel nélkül
+
+- A Signetics 1989 PLD Data Manual igazolja a PLC16V8 és PLC20V8 fizikai PAL-típusokat; a CUPL4 MCUPL Guide ezeket a base f16v8 és f20v8 belső családokhoz rendeli. A f16v8d/s és f20v8d/s változatok pontos aliasa/módja nem tisztázott.
+- Az SGS-Thomson 1988 GAL Products Manual igazolja a fizikai 24-pin GAL16Z8-at; a CUPL4 MCUPL Guide a GAL16Z8-at a base g16z8 célhoz kapcsolja. A g16z8s/ma/ms variánsok pontos leképezése nem ismert.
+- A Protel PLD katalógus és a CUPL4 MCUPL Guide igazolja a Harris HPL16P8 létezését és a p16p8 alapcsalád-környezetet; a p16p8h belső variánshoz való pontos hozzárendelés nem bizonyított.
+- Az f18v8zd/f18v8zs célokhoz nem került elő közvetlen gyártói névforrás. A tíz családváltozat közül egyik sem kapott automatikusan örökölt típusnevet.
