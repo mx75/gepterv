@@ -1246,3 +1246,21 @@ A megjegyzések a táblában szerepelnek, de nem számoltam őket gyártói fizi
 - Még nyitott sor: **85**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenötödik keresési kör – TIBFPLS506 elírás javítása
+
+**1 jelöltsor** kapott megerősítést, és a jelölt típusszámot javítottam:
+
+- `f506` – TIBFPLS506 → **TIBPLS506**
+
+A TI 1987 gyártói adatlap címe TIBPLS506M/C, 13×97×8 field-programmable logic sequencer. A TI 1989 proLogic Device Cross Reference ugyancsak TIBPLS506 alakot használ. A TIBFPLS506 alak egy másodlagos programozólistán szereplő torzult írásmód volt, ezért a TSV-ben a gyártói név szerepel.
+
+Források:
+- https://device.report/m/58f94626777034986ddfb15e213ec154fcaef06b6657a2ceea9b949709dbe61e
+- https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=91
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **432 / 516**.
+- Még nyitott sor: **84**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
