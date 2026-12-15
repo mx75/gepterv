@@ -143,7 +143,7 @@ A következő kiegészítő munka kizárólag a hiányzó típusmegnevezések é
 - Eszközsorok kitöltött mnemonic/típusnévvel: 199; feloldatlan megnevezés: 127. A 118 üres sorból egyikhez sincs külön típusnév-jelölt; a gyártói aliasjelöltek a már megnevezett architektúrákhoz tartoznak.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 493 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
-- A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 326 sorral. A `g16v8s`-hez külső JED-példák is ismertek; a lista többi eleménél nem követelmény külön külső JED-példa.
+- A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 326 sorral. Pontos CUPL4 4.0a / DLIB-h-26-9 JED-példa a `g16v8s`-hez van (két független forrás); a `p16r4`-hez egy CUPL 4.XX / DLIB-d-26-11 külső JED-példa is ismert, de ez nem azonos a repo pontos 4.0a buildjével. A lista többi eleménél nem követelmény külön külső JED-példa.
 
 ## MCUPL menüegyeztetés
 
@@ -194,7 +194,7 @@ A 326 fizikai PLD-azonosító könyvtári jelenléte igazolt, és mind a 326 sze
 2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
 3. A 118 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 10 családváltozatra. Nyolc családváltozathoz Lattice mód/família, National PAL16P8V, illetve általános GAL20V8 típusjelölt került; ezek nem rendelési kódok és nem JED-támogatási bizonyítékok.
 4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
-5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt célazonosító van: `g16v8s`; ehhez egy explicit fuse-map JEDEC-példa és egy CSIM-tesztvektoros JED-példa áll rendelkezésre, mindkettő CUPL 4.0a / DLIB-h-26-9.
+5. JED-bizonyíték szintenként: a `g16v8s`-hez két független, pontos CUPL 4.0a / DLIB-h-26-9 példa áll rendelkezésre; a `p16r4`-hez egy CUPL 4.XX / DLIB-d-26-11 külső JED-minta ismert, de ez nem azonos a repo 4.0a/DLIB-h buildjével. A `p16rp4` COUNT10 példája forráskód, nem JED. Ezek a példák kiegészítő bizonyítékok, nem módosítják a 326 soros eszközlista tagságát.
 
 ## Korlátok és tiltások
 
