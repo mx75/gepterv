@@ -707,3 +707,13 @@ Kapcsolódó külső források:
 - A `g22v10lcc` példa jól mutatja a három külön szintet: CUPL4 belső azonosító/csomagváltozat (`g22v10lcc`), gyártói típus (`GAL22V10`), fizikai tokozás (PLCC). A felhasználó saját, feliratozott alkatrészzacskója ezt a GAL22V10 PLCC-változatot közvetlenül alátámasztja; ez felhasználói tárgyi bizonyíték, nem a CUPL4 csomag saját dokumentációja.
 - A TSV-k automatikus átírását nem végeztük el: az alapnév vagy gyártói alias nem öröklődik át pusztán névhasonlóság alapján. A következő adatjavításnál a CUPL4 mnemonic, gyártói típus és tokozás külön mezőben kezelendő.
 
+
+
+## 2026-12-15 – A változatkapcsolatok megjelenítése a főlistában
+
+- A `tamogatott_eszközök.tsv` 326 sora változatlanul egyetlen fizikai célkészletet alkot; három új oszloppal bővült: alap belső azonosító, külső változat-típusnévjelölt és bizonyítéki/bizonyossági megjegyzés.
+- A 118 üres CUPL4 mnemonic/típusnév mező ettől nem változott, mert ezek a cellák a CUPL4 belső mnemonic/típusnév mezői, nem a gyártói aliasok. A külső típusnév-jelöltek most külön oszlopban láthatók.
+- `g22v10lcc`: alap `g22v10`; külső típusjelölt `Lattice:GAL22V10`; a PLCC csomagkapcsolat külső adatkönyvi forrásokkal és a felhasználó saját feliratozott GAL22V10 PLCC alkatrészeivel is összhangban van.
+- A felhasználó TIBPAL22V10-es korábbi tesztje `g22v10` célként sikeres volt. Ez gyakorlati kompatibilitási tapasztalat, nem bizonyíték arra, hogy a `p22v10` kizárólag TI-típus lenne.
+- A `p22v10` többgyártós jelöltkapcsolatait nem szűkítettük le: a TI TIBPAL22V10 mellett AMD/Atmel/Cypress és más PAL22V10-változatok is külön forrásadatok.
+
