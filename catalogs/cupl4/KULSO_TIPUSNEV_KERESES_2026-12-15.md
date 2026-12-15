@@ -1305,3 +1305,26 @@ Források:
 - Még nyitott sor: **81**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvennyolcadik keresési kör – TI RSP PAL család másodlagos katalógusbizonyítéka
+
+**7 jelöltsor** kapott másodlagos forrásból típusnév-megerősítést:
+
+- `p20rsp4` – TIBPAL20RSP4
+- `p20rsp6` – TIBPAL20RSP6
+- `p20rsp8` – TIBPAL20RSP8
+- `p16rsp4` – TICPAL16RSP4
+- `p16rsp6` – TICPAL16RSP6
+- `p16rsp8` – TICPAL16RSP8
+- `p16sp8` – TICPAL16SP8
+
+A Protel 98 TI PLD eszközkatalógus mind a hét típust pontos névvel felsorolja a TI PLD családban. Ez a kereskedelmi CAD könyvtárban szereplő eszköznevek és fizikai PLD-jelöltek létezését alátámasztja, de TI elsődleges adatlapot és részletes elektromos/tokadatot még nem találtam. A TSV-ben ezért a bizonyító erő másodlagosként van megjelölve.
+
+Forrás:
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **442 / 516**.
+- Még nyitott sor: **74**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
