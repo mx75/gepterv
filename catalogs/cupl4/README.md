@@ -70,3 +70,8 @@ A 118 üres főlista-mezőből 108 csomagváltozat. Ezekhez külön külső csom
 ## Második csomagváltozat-ellenőrzési kör
 
 A Signetics PLS167/PLS173/PLC473, valamint az AMD/MMI PAL20RP és PAL20XRP családok több LCC-változatához külön csomagolási bizonyíték került a `valtozat_kapcsolatok.tsv` fájlba. A második körben 10 új belső változat kapott külső bizonyítékot; a két kör együtt 26 csomagváltozatot fed le a 108 üres sorból. A PADS CAD-könyvtári adatok másodlagos források, nem gyártói adatlapok.
+
+
+## Harmadik csomagváltozat-ellenőrzési kör
+
+Újabb 7 belső változathoz került csomagolási bizonyíték: Signetics PLS168/PLS179 (másodlagos forrás), National PAL20X4/X8/X10, AMD/MMI PAL10H20P8 és Philips PAL10H20EV8/PAL10020EV8. A három kör együtt 33 üres csomagváltozatot fed le; 75 marad külső csomagbizonyíték nélkül. A `p20l10lcc` csak feltételes, sales-office egyeztetést igénylő PLCC-opció, ezért nem számít megerősítettnek.
