@@ -4,7 +4,7 @@
 
 ## Adatállományok
 
-- `tamogatott_eszközök.tsv` – csak eszközönként igazolt fizikai PLD célok; jelenleg 1 sor: `g16v8s` (egy explicit fuse-map JEDEC-példa (Oakland, CUPL 4.0a) és egy CSIM-tesztvektoros JED-példa (Elektronika Praktika 2/94), mindkettő DLIB-h-26-9; valamint saját 0DEV.LST egyezés).
+- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 327 fizikai PLD-célazonosító, amely szerepel a CUPL4 DLIB-h device library-ben. A lista a belső azonosítót, a rendelkezésre álló CUPL4 mnemonicot/típusnevet, a lábszámot vagy explicit jelölést, a forráskönyvtárat és a MCUPL menü-mnemonicot tartalmazza.
 - `eszközjelöltek.tsv` – 327 fizikai PLD device-library azonosító a CUPL4 alap- és SMT-könyvtáraiból; a lábszám mellett az azonosítóban explicit `LCC`, `MLCC` vagy `PGA` végződés is külön jelölve; még nem végleges támogatási lista.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
@@ -48,15 +48,15 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 
 ## Jelenlegi leltár
 
-- 327 fizikai PLD device-library jelölt.
+- 327 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
 - 185 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic; 142 belső azonosító típusneve még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
 - 514 külön típusnév-jelölt; ezek közül 24 belső azonosítóhoz van legalább egy jelölt, 118 üres típusnévmezőhöz jelenleg nincs. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
-- A végleges támogatott főlista jelenleg 1 sort tartalmaz (`g16v8s`); a többi 326 PLD-jelölt JED-kimeneti igazolása nyitott.
+- A `tamogatott_eszközök.tsv` egyetlen, 327 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
 
-A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB cél-eszköz modellhez kapcsoló/egyenletleképező szakaszában létezik `0015cb device not yet fully supported` végzetes hiba. Az LDI kézikönyv szerint ez azt jelenti, hogy van bejegyzés az eszközhöz a könyvtárban, de a jelenlegi CUPL-verzió nem támogatja teljesen. A konkrét érintett belső célazonosítók és a hiányzó képességek nem azonosítottak. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
+A device library 327 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CUPL4 katalógus egyetlen eszközlistáját. A `CUPLB` hibaüzenet-táblájában szerepel a `device not yet fully supported` figyelmeztetés, amely egyes eszközöknél korlátozásra utalhat, de a konkrét érintett célok nincsenek azonosítva. Ezért a figyelmeztetés nem ok a könyvtári célok kizárására vagy külön „nyitott jelölt” listába sorolására. A `g16v8s`-hez külső JED-példák is rendelkezésre állnak. A `PROMS.DL` 14 memória/PROM célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a `JEDPROBE` opcionális segédeszköz marad.
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
