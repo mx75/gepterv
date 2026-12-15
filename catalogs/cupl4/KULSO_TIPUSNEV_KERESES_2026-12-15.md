@@ -2037,3 +2037,15 @@ Források:
 - National Semiconductor 1990 Programmable Logic Devices Data Book, PAL20P8B: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=135
 - National Semiconductor 1986 Programmable Logic Design Guide, PAL20P8B selection table: https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=6
 - Lattice RAL PAL-emulation application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
+
+## Kilencvenhetedik keresési kör – p20s10/p20rs8 shared-product-terms család
+
+**p20s10** – a CUPL4 MCUPL Guide 717. sora AMD/MMI PAL20S10 nevet rendel a belső célhoz. Az 1985 MMI LSI Data Book 6. kiadása a PAL20S10-et 20 bemenetű, 10 kimenetű shared-product-terms PAL-ként dokumentálja 24/28 lábú csomagopciókkal. Az AMD 1988 PAL Device Data Book Programmer Reference Guide a PAL20S10-et külön Shared Product Terms családként sorolja fel, Data I/O programozói kóddal.
+
+**p20rs8** – a CUPL4 MCUPL Guide 785. sora AMD/MMI PAL20RS8 nevet rendel a belső célhoz. Az 1985 MMI adatkönyv a PAL20RS8-at 20 bemenetű, 8 regiszteres kimenetű shared-product-terms PAL-ként dokumentálja 24/28 lábú csomagopciókkal. Az AMD 1988 programmer reference ezt a típust is felsorolja programozható termékként.
+
+Mindkét típus fizikai MMI/AMD PAL-eszköz, és a CUPL4 MCUPL Guide belső célhoz rendelése közvetlen. A teljes rendelési suffixek és a CUPL4 4.0a közvetlen JED-kimeneti próba továbbra sincs dokumentálva.
+
+Források:
+- MMI 1985 LSI Data Book, 6th ed., PAL/HAL chart: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+- AMD 1988 PAL Device Data Book, Programmer Reference Guide (Data I/O): https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=105
