@@ -1119,3 +1119,26 @@ Források:
 - Még nyitott sor: **101**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenkilencedik keresési kör – Signetics N82S sequencer/FPLA család
+
+**5 további jelöltsor** kapott megerősítést, és két gyártó-hozzárendelést pontosítottam:
+
+- `f161` – 82S161: N82S161, 12×48×8 FPLA, 24 láb.
+- `f162` – 82S162: N82S162, 16×5 FPLA, 24 láb.
+- `f163` – 82S163: N82S163, 12×9 FPLA, 24 láb.
+- `f105` – N82S105: 16×48×8 FPLS, 28 lábú műanyag DIP/PLCC.
+- `f167` – N82S167: 14×48×6 FPLS, 24 lábú műanyag DIP.
+
+A két N-prefixes jelöltsor korábbi „Texas Instr.” gyártójelöltjét **Signetics** értékre javítottam. A TI TIB82S105B/TIB82S167B külön, TI-prefixes másodforrású termékek; az N82S jelölés a Signetics/Philips családhoz tartozik.
+
+Forrás:
+- https://www.retronik.fr/DOCUMENTS/Composants/RTC/1986_RTC_Guide_Ingenieur.pdf#page=168
+
+A N82S168 és N82S179 ugyanebben a táblázatban csillaggal, „in preparation” státusszal szerepel; ezért ezeket nem jelöltem gyártott fizikai eszközként megerősítettnek.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **420 / 516**.
+- Még nyitott sor: **96**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
