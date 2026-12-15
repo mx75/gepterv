@@ -134,3 +134,19 @@ A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt h
 ## Gyártói típusnév-jelöltek összekapcsolása a főlistával (2026-12-15)
 
 A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 506 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 448 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 506 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
+
+
+## A gyártói típusnév-jelöltek kapcsolatának bizonyossági szintje (2026-12-15)
+
+A `gyartoi_tipusnevek_jeloltek.tsv` első mezője most `cupl4_belso_azonosito_jelolt`: ez kifejezetten jelzi, hogy a gyártói név és a belső célazonosító kapcsolata nem minden esetben bizonyított. Új `kapcsolat_szintje` oszlop került a táblába, és a főlista `jeloltek_forras_es_korlatozas` mezője is tartalmazza ezt a besorolást.
+
+A 506 rekord besorolása:
+
+- 448 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
+- 15 `PTOC_KULSO_SEGEDPROGRAM_LISTA`: a PALASM→CUPL segédprogram típusnév-listájából származik; ez önmagában nem CUPL4 alias- vagy JED-támogatási bizonyíték.
+- 12 `README_TOBBES_NEV_NEM_EGYERTELMU`: a README több nevet/mnemonicot közöl, de az egyedi párosítás nem egyértelmű.
+- 11 `MCUPL_CELCSOPORT_VAGY_MENU_KONTEXTUS`: MCUPL-célcsoport vagy menükörnyezet adja a kapcsolatot; az egyedi alias-kulcs nincs igazolva.
+- 9 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
+- 11 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
+
+Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 448-as csoport különösen családszintű kutatási irány, nem 448 egyedi igazolt megfeleltetés.
