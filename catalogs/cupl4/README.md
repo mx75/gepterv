@@ -85,3 +85,8 @@ Atmel ATV750 PLCC (`v750lcc`), Signetics PLHS502 PLCC (`f502lcc`), AMD/MMI PAL32
 ## Ötödik csomagváltozat-ellenőrzési kör
 
 Újabb 12 csomagváltozat kapott külső adatot: TI TIBFPLS506/TIBPSG507 (másodlagos), MMI PAL20S10/RS10/RS8/RS4, TI TIBPAL20SP8, Cypress PLDC20G10, AMD/TI/Atmel 22V10, TI 22VP10, AMD 22P10A és 22XP10. A teljesen és részlegesen bizonyított tételek külön megjegyzéssel szerepelnek a változatkapcsolati táblában. Az öt kör együtt 50 üres csomagváltozatot érint; 58 marad külső csomagbizonyíték nélkül.
+
+
+## Hatodik csomagváltozat-ellenőrzési kör
+
+Újabb 14 változat kapott külső csomagolási adatot: Lattice RAL14P8/RAL16P6/RAL18P4/RAL20P2/RAL20P8 (másodlagos programmer-lista), TI TIBPAL20L10, valamint a TI TIBPALR19/TIBPALT19 család nyolc variánsa. A hat kör együtt 64 üres csomagváltozatot érint; 44 marad bizonyíték nélkül.
