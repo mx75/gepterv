@@ -175,7 +175,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 - A 327 fizikai PLD-jelöltből 185 sorban van típusnév és 142 sor maradt üres.
 - A 142 üres sorból 16 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 126-hoz jelenleg nincs.
 - A 16 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`.
-- Ez a 15-ös szám felülírja a korábbi 13-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
+- Ez a 16-os szám felülírja a korábbi 13-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
 
 **3. MCUPL Guide és belső Device List**
 - A Device Selection Guide javított nyers listája 533 gyártó–típusnév bejegyzést tartalmaz.
@@ -185,14 +185,14 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 ### Módosított kutatási állomány
 
-- `mcupl_gyartoi_lista.tsv`: 481 PLD-aliasjelölt (178 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 4 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 8 új, családcsoport-alapú jelöltkapcsolattal bővült.
+- `mcupl_gyartoi_lista.tsv`: 483 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 4 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 10 új Guide-kapcsolattal bővült (8 családcsoport-alapú, 2 közvetlen név/ID-egyezés).
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
 ### Következő munka – ugyanebben a CUPL4-körben
 
 1. A 4 közvetlenül nem egyeztetett MCUPL Guide-bejegyzés további CUPL4-belső ellenőrzése: EP512, 93Z458, 93Z459 és PLX464.
-2. A 127 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
+2. A 126 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
 3. A CUPLB `0015cb` hibájának statikus vezérlési útvonal-vizsgálata csak akkor folytatható, ha a bináris szerkezete további konkrét támpontot ad; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
 
@@ -204,7 +204,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 - A 142 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 33 belső azonosítón nincs ilyen végződés.
 - Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 327 soros listájában.
 - A 109 alapazonosítóból 98-nak már van típusneve; 11 alapazonosító maga is név nélküli: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
-- A 15 jelöltes üres sorból 1 csomagváltozat (`v2500lcc)) és 14 alapazonosító; a 127 jelölt nélküli sorból 108 csomagváltozat és 19 további alapazonosító.
+- A 16 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 15 alapazonosító; a 126 jelölt nélküli sorból 108 csomagváltozat és 18 további alapazonosító.
 - Az alapazonosító-kapcsolat nem bizonyít gyártói alias-egyezést; a névátörökítés nem történt meg.
 
 A CUPLB.EXE DOS MZ fejlécének statikus leltára: 86 412 bájt, 1192 relokáció, 5120 bájtos fejléc, CS:IP = 0000:0000. Ez nem oldotta fel a `0015cb` hiba feltételét; a következő mélyebb bináris lépés 16 bites DOS disassembly lenne, de nem kötelező runtime/JEDPROBE-feladat.
