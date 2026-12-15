@@ -60,3 +60,8 @@ A device library 326 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CU
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
+
+
+## Csomagváltozatok külső ellenőrzése
+
+A 118 üres főlista-mezőből 108 csomagváltozat. Ezekhez külön külső csomagolási bizonyítékeket rögzítünk a `valtozat_kapcsolatok.tsv` utolsó oszlopában. Az első adatkönyvi kör konkrét PLCC/LCC opciót igazol Altera EP600/EP900, Lattice GAL20V8/GAL22V10/GAL6001, több National PAL-család, valamint AMD és TI PAL20L8/R4/R6/R8 esetén. Ezek külső csomagolási jelöltek, nem automatikusan végleges CUPL4-aliasok; a főlista 118 üres mezője változatlan.
