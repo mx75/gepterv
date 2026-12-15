@@ -956,3 +956,29 @@ Források:
 - Még nyitott sor: **133**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenegyedik keresési kör – AMD ECL PAL és MMI PROSE
+
+További **9 jelöltsor** kapott gyártói megerősítést:
+
+- `p1016et6` – AMPAL10H20EG8 és AMPAL10020EG8
+- `p1016et6` – AMPAL10H20EV8 és AMPAL10020EV8
+- `p14r21` – PMS14R21
+- `p20rp4` – AMPAL20RP4
+- `p20rp6` – AMPAL20RP6
+- `p20rp8` – AMPAL20RP8
+- `p20rp10a` – AMPAL20RP10
+
+Az AMD ECL PAL adatlapcsalád az EG8 és EV8 eszközöket 8 macrocellás ECL PAL-ként, 24/28 lábú kivitelekkel dokumentálja. Az AMD 1988 PAL Device Data Book Programmer Reference Guide az AmPAL20RP4/6/8/10 családokat konkrét AUA/B suffixű rendelési változatokkal sorolja fel. A PMS14R21 az MMI PALASM 2 kézikönyvben PROSE sequencerként szerepel: 14 bemenet, 8 kimenet, 128 állapot, 24-pin DIP és 28-pin PLCC/LCC.
+
+Források:
+- https://www.datasheetarchive.com/?q=0020ev8
+- https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=111
+- https://www.bitsavers.org/components/mmi/palasm_pleasm/PALASM_2_Software_Jul87.pdf#page=30
+- https://device.report/m/1ca2d08993138223d7928ad2110741a14d0f89f2414f6871ef2ec5b4af9f04bc
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **392 / 516**.
+- Még nyitott sor: **124**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
