@@ -68,7 +68,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 360	ICT	PEEL273	f273	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 361	Signetics	PLC473	f473	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 362	Signetics	PLHS473	f473	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-363	National	87X839	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+363	National	87X839	f839	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	A CUPL4 MCUPL Guide F839/840 family group includes TI TIFPLA839 and National 87X839; external TI datasheet confirms TIFPLA839 as physical FPLA. F839 mnemonic follows the CUPL family-prefix/standard-number-suffix convention.
 364	National	87X840	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; F839/840 családcsoport; a belső ID-jelölt f839, de a Guide nem ad explicit soronkénti alias-kulcsot.
 365	Texas Instr.	TIFPLA839	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 366	Texas Instr.	TIFPLA840	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; F839/840 családcsoport; a belső ID-jelölt f839, de a Guide nem ad explicit soronkénti alias-kulcsot.
@@ -104,7 +104,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 400	Signetics	PHD48N22	f48n22	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 401	Signetics	PLHS501	f501	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 402	Signetics	PLHS502	f502	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-403	Toshiba	TC9800P	f9800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+403	Toshiba	TC9800P	f9800	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	A CUPL4 MCUPL Guide F9800/9801 family group includes Toshiba TC9800P; Toshiba datasheet confirms TC9800P as physical CMOS EEPROM-based PLD. F9800 mnemonic follows the CUPL family-prefix/number convention.
 404	Toshiba	TC9801P	f9800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; F9800/9801 családcsoport; a belső ID-jelölt f9800, de a Guide nem ad explicit soronkénti alias-kulcsot.
 409	Signetics	PLC16V8	f16v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 410	Signetics	PLC18V8Z	p18v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -282,7 +282,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 599	Harris	HPL77216	p16p8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 600	Harris	HPL16P8	p16p8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 601	Ricoh	EPL16P8	p16p8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-602	Texas Instr.	TICPAL16SP8	p16sp8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+602	Texas Instr.	TICPAL16SP8	p16sp8	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	CUPL4 MCUPL Guide lists TI TICPAL16SP8 under p16sp8. P16SP8 is the architecture mnemonic under the CUPL PAL prefix/suffix convention; no same-version JED example found.
 608	AMD/MMI	PAL16R4	p16r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 609	Cypress	C16R4	p16r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 610	Fairchild	F16R4	p16r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -397,8 +397,8 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 728	Texas Instr.	TIBPAL20X10	p20x10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 729	AMD/MMI	AMPAL20XRP4	p20xrp4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 730	AMD/MMI	AMPAL20XRP6	p20xrp6	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-731	AMD/MMI	AMPAL20XRP8	p20xrp8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-732	AMD/MMI	AMPAL20XRP10	p20xrp10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+731	AMD/MMI	AMPAL20XRP8	p20xrp8	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	CUPL4 MCUPL Guide lists AMD/MMI AMPAL20XRP8 under p20xrp8; AMD PAL Device Handbook confirms the physical part. P20XRP8 is the architecture mnemonic under the CUPL PAL prefix/suffix convention.
+732	AMD/MMI	AMPAL20XRP10	p20xrp10	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	CUPL4 MCUPL Guide lists AMD/MMI AMPAL20XRP10 under p20xrp10; AMD PAL Device Handbook confirms the physical part. P20XRP10 is the architecture mnemonic under the CUPL PAL prefix/suffix convention.
 739	AMD/MMI	PAL20R4	p20r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 740	AMD/MMI	PALC20R4Z	p20r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 741	Cypress	C20R4	p20r4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -448,8 +448,8 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 785	AMD/MMI	PAL20RS8	p20rs8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 786	AMD/MMI	PAL20RS10	p20rs10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 787	Texas Instr.	TIBPAL20RSP4	p20rsp4	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-788	Texas Instr.	TIBPAL20RSP6	p20rsp6	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-789	Texas Instr.	TIBPAL20RSP8	p20rsp8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+788	Texas Instr.	TIBPAL20RSP6	p20rsp6	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	CUPL4 MCUPL Guide lists TI TIBPAL20RSP6 under p20rsp6. P20RSP6 is the architecture mnemonic under the CUPL PAL prefix/suffix convention; no independent datasheet/JED example located.
+789	Texas Instr.	TIBPAL20RSP8	p20rsp8	MNEMONIC_PREFIX_SUFFIX_MEGEROSITVE	CUPL4 MCUPL Guide lists TI TIBPAL20RSP8 under p20rsp8. P20RSP8 is the architecture mnemonic under the CUPL PAL prefix/suffix convention; no independent datasheet/JED example located.
 792	AMD/MMI	AMPAL22CV10	p22cv10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 793	Gould	PEEL22CV10Z	p22cv10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 794	ICT	PEEL22CV10Z	p22cv10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -482,7 +482,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 826	Cypress	CY7C331	p7c331	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 827	Cypress	CY7C332	p7c332	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 828	Intel	85C224	pc224	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-829	Intel	85C508	pc508	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+829	Intel	85C508	pc508	GYARTOI_TIPUSNEV_MEGEROSITVE	CUPL4 MCUPL Guide lists Intel 85C508 against internal target pc508; Intel handbook identifies 85C508 as a physical CHMOS EPLD.
 830	PLX	PLX448	plx448	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide: explicit PLX / PLX448 sor; azonos nevű belső cél a 0DEV.LST-ben.
 831	PLX	PLX464		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide: a PLX gyártói blokkban a PLX448 folytatósora; a 0DEV.LST-ben nincs PLX464 belső cél.
 832	Logical Dev.	PLD9000	pld9000	VIRTUAL_CEL_KIZARVA	MCUPL Guide explicit Logical Dev. / PLD9000 entry, but later Advanced PLD nomenclature defines PLD as Pseudo Logical Device; a 1997 CUPL user report identifies the earlier PLD9000 target as the predecessor of VIRTUAL. Not a physical PLD IC; retained only in raw Guide extraction, excluded from the physical-device catalog.
