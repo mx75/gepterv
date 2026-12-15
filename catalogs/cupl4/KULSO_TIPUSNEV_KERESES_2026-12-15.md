@@ -1528,4 +1528,17 @@ Források:
 - https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=135
 - https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=25
 
+## Hetvenegyedik keresési kör – a fennmaradó 60 jelölt besorolása
+
+A célzott keresések után a még nem gyártói típusszámmal megerősített **60 sor** már mind kapott külső kutatási megjegyzést; nincs teljesen érintetlen jelöltsor. A fennmaradó csoportok:
+
+- **40 RAL sor:** GAL16V8/GAL20V8 PAL-emulációs architektúra-/pin-kódok, nem önálló fizikai alkatrészek.
+- **10 Cypress sor:** a PLDC20G10 által emulált PAL-architektúra-kódok; nem külön Cypress order code-ok.
+- **4 általános PAL/GAL architektúra-jelölés:** PAL14P8, PAL16P6, GAL16V8, GAL20V8; nem egyedi gyártói OPN.
+- **3 Harris HPL20R4/R6/R8:** a Harris gyártói adatkönyvekben nem találtam ilyen fizikai típust; a dokumentált 16R4/16R6/16R8 eszközök mások.
+- **2 Signetics N82S168/N82S179:** 1986-ban még „in preparation”; a későbbi PLS168/PLS179 létezik, de a régi N82S rendelési alak forgalomba kerülése nem bizonyított.
+- **1 AMD/MMI AMPAL22CV10:** pontos gyártói adatlap vagy más megbízható típusforrás nem került elő; lehetséges PAL22V10/PALC22V10 névkeveredés, de nem javítottam találomra.
+
+A Protel/EDA- és programozói listákból származó másodlagos megerősítéseket külön jelöltem; ezek nem azonos súlyúak a gyártói adatlapokkal. A fő fizikai eszközlista továbbra is 326 soros és változatlan.
+
 
