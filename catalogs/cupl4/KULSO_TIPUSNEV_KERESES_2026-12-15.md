@@ -1651,3 +1651,31 @@ Forrás:
 - Az AMD/MMI AMPAL22CV10: továbbra is nyitott névütközés; az AmPAL22V10 és Cypress PALC22V10 létezése nem bizonyítja ezt az alakot.
 
 A fizikai CUPL4 főlista változatlanul **326 soros**. A külső típusnév-jelöltek táblájában továbbra is megkülönböztetem a fizikai rendelési nevet, a rövidített családnevet és az emulációs architektúrakódot.
+
+## Hetvennyolcadik keresési kör – nyitott tételek újraszámlálása és lezárási határ
+
+A 60-as csoportot a mostani külső bizonyítékok alapján újra besoroltam. A 60 nem 60 hiányzó kutatási sor volt; a tételek nagy része architektúra/emulációs kód, nem fizikai alkatrész.
+
+**Újonnan egyértelműen besorolt:**
+- **38 különböző RAL típusjelölés** (76 gyártó-/forrásjelölt sorban): a Lattice 2002 gyártói jegyzet szerint a RAL egy GAL-ba konfigurált PAL-emulációs mód, nem külön alkatrész.
+- **10 Cypress architektúra-jelölés:** a Cypress PLDC20G10/20G10B gyártói adatlapja kifejezetten felsorolja ezeket a PAL-funkciókat. A fizikai eszköz a PLDC20G10/20G10B, nem tíz külön Cypress alkatrész.
+- **4 általános PAL/GAL architektúra-jelölés:** továbbra sem egyedi gyártói OPN-ek; a PAL14P8/PAL16P6 GAL20V8 emulációs konfigurációként is megjelenik.
+- **2 Signetics típusnév:** a 82S168/82S179 alakot a katalógus a PLS168/PLS179 névhez rendeli; a 24 lábú FPLS termékcsalád létezése igazolt. A korai N82S előtagú változat forgalomba kerülése továbbra sem bizonyított.
+
+**Továbbra is nyitott pontos fizikai típusnév:**
+- Harris HPL20R4
+- Harris HPL20R6
+- Harris HPL20R8
+- AMD/MMI AMPAL22CV10
+
+A Harris gyártói terméklistában a HPL-77210/16R4, HPL-77211/16R6 és HPL-77212/16R8 szerepel, a 20R4/20R6/20R8 nem. Az AMPAL22CV10 pontos alakra továbbra sincs megbízható forrás; nem helyettesítem be az AmPAL22V10 vagy PALC22V10 típussal.
+
+**Újraszámlálás a friss TSV alapján:**
+- Összes jelöltsor: **516**
+- Külső ellenőrzési megjegyzéssel ellátott sor: **508**
+- Külső kutatási/negatív megjegyzéssel ellátott sor: **108** (átfedés lehetséges)
+- Külső megjegyzés nélküli sor: **0**
+- Pontos fizikai gyártói típusnévként továbbra is nyitott jelölt: **4**
+- Fizikai CUPL4 céllista: **326 sor**, változatlan.
+
+A 508-as külső ellenőrzési szám nem 508 fizikai, teljes rendelési kódot jelent: az emulációs architektúra- és családneveket is tartalmazza. A fizikai típus, a családnév, a RAL/emulációs kód és a CUPL4 JED-támogatás külön státusz.
