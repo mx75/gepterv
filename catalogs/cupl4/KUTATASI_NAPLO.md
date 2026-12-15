@@ -773,3 +773,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A két adatlap megerősíti, hogy a két gyártói eszköz azonos makrocellaszámú, product-term-allokációs architekturális környezetbe tartozik. Ez családszintű korroboráció, nem egyedi CUPL4 alias-bizonyíték; a `5AC312` és `EP512` nevek jelöltek maradnak.
 - Az 1995-ös Altera EP312/EP324 adatlap későbbi CUPL-támogatást említ, és 12/24 makrocellás változatként azonosítja őket. A későbbi verziójú forrás nem igazolja önmagában a CUPL4 4.0a támogatást.
 - A külső bizonyítéktáblába új `EXT-INTEL-5AC312-ALTERA-EP512` sor került. A 506 jelölt rekord, a 448 családcsoport/prefix rekord, a 171 érintett belső ID és a 326 fizikai cél változatlan.
+
+
+## 2026-12-15 – EP600 család további ellenőrzése
+
+- Az 1990-es Altera Data Book EP600-Series EPLD adatlapja kifejezetten felsorolja az EP610A, EP630 és EP610 eszközöket az EP600 sorozat tagjaiként.
+- A CUPL4 README az EP630-at közvetlenül az EP600 belső mnemonichoz rendeli. Ezért az EP610 ugyanazon gyártói sorozathoz tartozó, erős családszintű jelölt az `ep600` célhoz.
+- A gyártói adatlap nem ad explicit CUPL4 `ep600`↔EP610 alias-kulcsot, így az EP610 jelölt marad; nem emeltük igazolt aliasra.
+- A külső bizonyítéktáblába bekerült az `EXT-ALTERA-EP600-SERIES-EP610` rekord. A 506/448/171 jelöltstatisztika és a 326 fizikai célazonosító változatlan.
