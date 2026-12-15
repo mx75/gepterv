@@ -781,3 +781,12 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 README az EP630-at közvetlenül az EP600 belső mnemonichoz rendeli. Ezért az EP610 ugyanazon gyártói sorozathoz tartozó, erős családszintű jelölt az `ep600` célhoz.
 - A gyártói adatlap nem ad explicit CUPL4 `ep600`↔EP610 alias-kulcsot, így az EP610 jelölt marad; nem emeltük igazolt aliasra.
 - A külső bizonyítéktáblába bekerült az `EXT-ALTERA-EP600-SERIES-EP610` rekord. A 506/448/171 jelöltstatisztika és a 326 fizikai célazonosító változatlan.
+
+
+## 2026-12-15 – EP900 és EP1800 családok további ellenőrzése
+
+- Az 1990-es Altera Data Book az EP910-et az EP900 sorozat tagjaként sorolja fel; a CUPL4 MCUPL Guide az EP900/EP910 neveket az `ep900` célcsoport környezetében hozza.
+- Az Altera adatkönyv az EP1810-et az EP1800 sorozat tagjaként sorolja fel; a MCUPL Guide az EP1810-et az `ep1800` célcsoporthoz társítja.
+- Az Intel 1988-as adatlapja a 5C180-at 1800-gate, 48-makrocellás EPLD-ként írja le; az Altera EP1810 adatlapja 48 makrocellát közöl. Ez architekturális családszintű korroboráció, nem pontos CUPL4 aliasbizonyíték.
+- Új külső bizonyítéksorok: `EXT-ALTERA-EP900-SERIES-EP910` és `EXT-ALTERA-EP1800-SERIES-EP1810-INTEL-5C180`. Az EP910, EP1810 és 5C180 jelölt marad; nem emeltük őket igazolt aliasra.
+- A CUPL4 326 fizikai célazonosítója és a 506 jelölt 448/171 családcsoportos bontása változatlan.
