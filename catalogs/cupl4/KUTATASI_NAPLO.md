@@ -249,13 +249,13 @@
 ### MCUPL.EXE – Device Selection Guide és belső Device List szétválasztása
 
 - Az eredeti `MCUPL.EXE` Git blob SHA-ja: `aa882e45081ca3c90257e9960ea5a0292a3f7828`.
-- A Device Selection Guide nyers listája 531 gyártó–típusnév bejegyzést tartalmaz. Ebből 473 bejegyzéshez készült belső PLD-azonosító-jelölt, összesen 178 különböző CUPL4-azonosító alatt.
-- A fennmaradó 58 guide-bejegyzés közül 46 a Guide külön `Bipolar PROM` szakaszához tartozik; ezeket a fizikai PLD-katalóguson kívülre soroltam a `mcupl_gyartoi_lista.tsv` fájlban (`kizart_bipolar_PROM`).
-- 12 bejegyzés továbbra sem kapott közvetlen `0DEV.LST` PLD-azonosítót: EP310, EP512, Fairchild 93Z458/459, Signetics 82S101/PLS101, National 87X840, TI TIFPLA840, Toshiba TC9801P, AMD/MMI PALCE16V8/PALCE20V8 és Intel PLX464. Nyolc név mellett rögzítettem a Guide hierarchikus családcsoportjára utaló megjegyzést (EP300/310, F100/101, F839/840, F9800/9801, GAL/G16V8 és GAL/G20V8 környezet), de ezek nem explicit belső ID-kapcsolatok, ezért nem kerültek a jelöltazonosítós oszlopba.
+- A Device Selection Guide nyers listája 531 gyártó–típusnév bejegyzést tartalmaz. Ebből 473 közvetlenebb család-/azonosító-illesztésből származó jelölt volt; további 8 bejegyzésnél a Guide hierarchikus családcsoportja adott belső ID-jelöltet. Így összesen 481 PLD-aliasjelölt tartozik 178 különböző CUPL4-azonosítóhoz.
+- A korábban közvetlenül nem egyeztetett 58 guide-bejegyzésből 46 a külön `Bipolar PROM` szakaszhoz tartozik, ezért kizártam; 8 családcsoport-alapú jelöltként belső ID-t kapott; 4 bejegyzés maradt közvetlen és családszintű kapcsolat nélkül.
+- 4 bejegyzés maradt egyeztetés nélkül: EP512, Fairchild 93Z458/459 és Intel PLX464. A további 8 név családcsoport-alapú jelöltként szerepel: EP310→ep300; Signetics 82S101/PLS101→f100; National 87X840 és TI TIFPLA840→f839; Toshiba TC9801P→f9800; AMD/MMI PALCE16V8→g16v8; AMD/MMI PALCE20V8→g20v8. Ezek a kapcsolatok továbbra is csak jelöltek, mert a Guide családcsoportja nem explicit, soronkénti alias-kulcs.
 - A belső Device List külön adat: 180 menüeleméből 177 egyezik a `0DEV.LST` belső azonosítóival; a két MISC kategória és a P23SV8 nem ilyen egyezés. A 177 egyezésből 117 korábban üres típusnévmezőt töltött ki.
 - A két MCUPL-adatforrást nem mosom össze: a gyártói Guide családneveket/típusneveket sorol, a belső Device List a CUPL4 saját menü-mnemonicjait; a köztük lévő családszintű kapcsolat nem lesz automatikusan gyártói alias.
 
 ### Következmény
 
-- A `mcupl_gyartoi_lista.tsv` most külön jelöli a 46 kizárt Bipolar PROM sort, a 473 PLD-aliasjelöltet és a 12 közvetlenül nem egyeztetett PLD-gyanús Guide-bejegyzést.
+- A `mcupl_gyartoi_lista.tsv` most 481 PLD-aliasjelöltet, 46 kizárt Bipolar PROM-sort és 4 egyeztetés nélkül maradt Guide-bejegyzést tartalmaz.
 - A 327 fizikai PLD-cél, az egyetlen JED-példával igazolt `g16v8s` státusza, valamint a JEDPROBE opcionális jellege változatlan.
