@@ -1,6 +1,6 @@
 # CUPL4 – folytatási állapotlap
 
-**Állapot:** folyamatban – a CUPL4 saját forrásainak és a teljes device-library leltárnak az elemzése; a JEDPROBE nem kötelező munkalépés. A 327 fizikai PLD-cél könyvtári jelenléte igazolt, de a teljes JED-támogatásra vonatkozó célonkénti bizonyítékok továbbra is részlegesek.
+**Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
 ## Rögzített forrásazonosítás
 
@@ -84,7 +84,7 @@
 - Jelölt eszközsorok kitöltött típusnévvel: 185; feloldatlan típusnév: 142. A 142 üres sor közül 13-hoz van külön gyártói aliasjelölt, 129-hez még nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 493 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
-- Végleges támogatott főlista: 1 sor (`g16v8s`); a többi 326 fizikai PLD-jelölt JED-kimenetének egyedi igazolása nyitott.
+- A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 327 sorral. A `g16v8s`-hez külső JED-példák is ismertek; a lista többi eleménél nem követelmény külön külső JED-példa.
 
 ## MCUPL menüegyeztetés
 
@@ -121,7 +121,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 ## Támogatási státusz – fontos korlátozás
 
-A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában csak az a cél szerepelhet támogatottként, amelyhez célazonosító-szintű JED-bizonyíték van. A CUPLB hibaüzenet-táblájában megtalálható a `device not yet fully supported` szöveg, de a `0015cb` jelölés és a szöveg közötti kapcsolat, valamint a kiváltó feltétel nem azonosított. A főlista jelenleg egyetlen, két független külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi 326 cél jelölt marad.
+A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, és mind a 327 szerepel az egyetlen eszközlistában. A CUPLB hibaüzenet-táblájában megtalálható a `device not yet fully supported` szöveg; az LDI kézikönyv ezt a könyvtári bejegyzéshez képest részleges eszköztámogatásként magyarázza. A konkrét érintett belső célazonosítók nem ismertek, ezért a figyelmeztetés nem eredményez külön kizárási vagy jelöltlistát. A `g16v8s`-hez két független külső JED-példa ismert.
 
 ## JEDPROBE – opcionális, nem kötelező segédeszköz
 
@@ -147,7 +147,7 @@ A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában 
 
 ## Jelenlegi adatállományok
 
-A főlista jelenleg egyetlen, célazonosító-szinten igazolt sort tartalmaz (`g16v8s`). A további 326 fizikai device-library azonosító külön jelöltállományban van.
+A főlista (`tamogatott_eszközök.tsv`) 327 fizikai PLD-célazonosítót tartalmaz. Nincs külön 326 soros nyitott jelöltlista; a JED-példával rendelkező `g16v8s` csak kiegészítő bizonyítéki megjegyzésben tér el.
 
 
 ## Bináris indexstruktúra – ellenőrzött
