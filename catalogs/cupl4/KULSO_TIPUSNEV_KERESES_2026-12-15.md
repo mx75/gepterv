@@ -1350,3 +1350,19 @@ Forrás:
 - Még nyitott sor: **75**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Hatvanadik keresési kör – National PAL16RA8 névkorrekció
+
+- `p16ra8` – a National Semiconductor 1990 Programmable Logic Devices Data Book külön adatlapot közöl a **PAL16RA8** eszközről: 20 lábú TTL PAL, DIP és PCC tokozási lehetőséggel.
+- A korábbi `DMPAL16RA8` jelölt előtagját a gyártói adatkönyv nem támasztja alá; a jelölttáblában **PAL16RA8** alakra javítottam.
+- A típusnév és fizikai PLD-létezés gyártói forrással igazolt. A CUPL4 belső alias és a 4.0a JED-kimenet nincs ezzel bizonyítva.
+
+Forrás:
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=148
+
+A `p12p10` PAL12P10 jelöltet külön architektúra-mnemonika megjegyzéssel láttam el; nem számít egyedi gyártói típusszámnak.
+
+## Frissített állapot
+
+- Külső gyártói adatkönyvvel igazolt jelöltsor: **442 / 516**.
+- A `g16z8` Lattice/GAL16Z8 és `p22cv10` AMD/AMPAL22CV10 jelöltek pontos gyártói alakja továbbra sem igazolt.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
