@@ -259,3 +259,18 @@
 
 - A `mcupl_gyartoi_lista.tsv` most 481 PLD-aliasjelöltet, 46 kizárt Bipolar PROM-sort és 4 egyeztetés nélkül maradt Guide-bejegyzést tartalmaz.
 - A 327 fizikai PLD-cél, az egyetlen JED-példával igazolt `g16v8s` státusza, valamint a JEDPROBE opcionális jellege változatlan.
+
+
+## 2026-12-15 – A 142 üres típusnévmező szerkezeti bontása
+
+- A 142 üres típusnévmezőből 89 belső azonosító `LCC`, 19 `MLCC`, 1 pedig `PGA` végződésű; 33 azonosítón nincs ilyen csomagváltozat-végződés.
+- Mind a 109 LCC/MLCC/PGA végződésű sorhoz megtalálható a végződés eltávolításával kapott alapazonosító a 327 soros CUPL4-eszközlistában.
+- A 109 alapazonosító közül 98 típusnévmezője már kitöltött (78 LCC-alap, 19 MLCC-alap, 1 PGA-alap); 11 alapazonosító típusneve is üres.
+- A 11 üres alapazonosító: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
+- A 15 jelölttel rendelkező üres azonosító közül 1 csomagváltozat (`v2500lcc)) és 14 nem csomagvégződésű alapazonosító. A 127 jelölt nélküli üres sorból 108 csomagváltozat és 19 nem csomagvégződésű azonosító.
+- **Fontos:** az alapazonosító-kapcsolat a belső azonosító végződéséből származó szerkezeti jelölt, nem bizonyított gyártói alias vagy rendelési kód. A típusneveket nem másoltam át automatikusan a csomagváltozatokra.
+
+### CUPLB.EXE – DOS binárisfejléc
+
+- A CUPLB.EXE MZ formátumú DOS végrehajtható állomány, 86 412 bájt; 1192 relokációs bejegyzés, 320×16 bájtos fejléc, belépési pont CS:IP = 0000:0000.
+- A fejléc és a nyomtatható karakterláncok vizsgálata megerősíti a bináris statikus elemzésének kereteit, de nem adja meg a `0015cb` hiba feltételét. Teljes vezérlési útvonalhoz 16 bites DOS disassembly kellene; ez a jelenlegi bizonyítékokból nem készült el.
