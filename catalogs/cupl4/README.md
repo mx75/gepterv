@@ -210,7 +210,7 @@ Az AMD 1988-as PAL Device Data Bookjának PLPL V2.1 leírása explicit módon ki
 
 Az AMD 1988-as PAL Device Data Bookja a PLPL V2.1 által támogatott AmPAL-eszközök között felsorolja a 18P8, 23S8, 20L10, 20RP10/8/6/4, 22XP10, 20XRP10/8/6/4, 29M16 és 29MA16 családokat. Ugyanez a leírás kimondja, hogy minden támogatott eszköz adatbázisfájl-neve a P betűből és a numerikus típusjelölésből áll. A CUPL4 MCUPL Guide-ban szereplő megfelelő AMD/MMI jelöltek ezért külső P-mnemonic keresztellenőrzést kaptak. A dokumentum az AMD PLPL compileréhez tartozik, nem CUPL4-hez; a jelöltek státusza változatlan. 13 meglévő rekord forrásleírása és főlista-összesítése frissült.
 
-A külső gyártói bizonyítéktábla 75 tételes lett; a jelölttábla továbbra is 508 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 77 tételes lett; a jelölttábla továbbra is 508 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## Atmel 16V8/20V8 és V750/V2500 – 4.0a verziószintű keresztellenőrzés (2026-12-15)
@@ -225,3 +225,8 @@ A jelölttábla frissített állapota 510 rekord: 448 családcsoport/prefix, 15 
 Az Intel 1989-es Microcomputer Programmable Logic Handbook adatlapjai nem csupán hasonló architektúrát írnak le: kifejezetten kimondják, hogy az 5C060 100%-ban kompatibilis az Altera EP600-zal, az 5C090 az EP900-zal, az 5C180 pedig az EP1800-zal. A CUPL4 MCUPL Guide mindhárom Intel-típust a megfelelő `ep600` / `ep900` / `ep1800` célcsoportban sorolja fel. Ez erős, explicit hardver-kompatibilitási bizonyíték a jelöltekre, de továbbra sem CUPL4 4.0a alias- vagy JED-futtatási bizonyíték. A 5C180 külső bizonyítéksora frissült; az 5C060 és 5C090 két új sort kapott.
 
 A külső gyártói bizonyítéktábla 75 tételes lett; a jelölttábla 510 rekordos, a 185 érintett belső azonosító és a 326 fizikai cél változatlan.
+
+
+## Intel 85C060/85C090 – JEDEC-kompatibilitási keresztellenőrzés (2026-12-15)
+
+Az Intel PLD610/85C060 adatlapja kifejezetten function/pin/JEDEC kompatibilitást állít az EP600, EP610, EP610A, EP630, PALCE610, 85C060 és 5C060 eszközökkel. Az Intel PLD910/85C090 adatlapja ugyanezt az EP900, EP910, EP910A, 85C090 és 5C090 típusokra mondja ki. Ez külső, eszközszintű JEDEC-kompatibilitási bizonyíték, és összhangban van a CUPL4 README 85C060→EP600, illetve 85C090→EP900 megfeleltetéseivel. Nem bizonyítja önmagában, hogy a CUPL4 4.0a binárisai külön futtatás nélkül vagy minden eszközmódra helyes JED-et generálnak.
