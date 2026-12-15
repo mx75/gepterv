@@ -101,7 +101,7 @@ Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, kon
 
 ## Külső dokumentumokból származó részleges megerősítés
 
-- A `g16v8s` belső azonosítóhoz két független CUPL 4.0a / DLIB-h-26-9 JED-példa került elő: az Oakland-anyag explicit fuse-map JEDEC-fájlt, az Elektronika Praktika cikke pedig CSIM által készített, tesztvektorokat is tartalmazó JED-fájlt közöl. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
+- A `g16v8s` belső azonosítóhoz két független CUPL 4.0a / DLIB-h-26-9 JED-példa került elő: az Oakland-anyag explicit fuse-map JEDEC-fájlt, az Elektronika Praktyczna cikke CUPL 4.0a / DLIB-h-26-9 fejlécű, fuse-adatokat és CSIM-tesztvektorokat is tartalmazó JED-fájlt közöl; a CUPL hozza létre a letölthető JED-et, a CSIM pedig a sikeresen ellenőrzött tesztvektorokat hozzáfűzheti. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
 
 A gyártói típusnév-külső bizonyíték táblában jelenleg 17 tétel van: National, Cypress, Signetics, Altera, Intel, Exel, SGS, Lattice és Praktyczny Elektronik források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú; a Lattice 1991-es GAL-adatkönyve közvetlenül megfelelteti a G16V8MS/MA/AS és G20V8MS/MA/AS CUPL módneveket a GAL16V8A/B és GAL20V8A/B családoknak.
 
