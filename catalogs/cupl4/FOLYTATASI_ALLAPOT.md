@@ -208,3 +208,14 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 - Az alapazonosító-kapcsolat nem bizonyít gyártói alias-egyezést; a névátörökítés nem történt meg.
 
 A CUPLB.EXE DOS MZ fejlécének statikus leltára: 86 412 bájt, 1192 relokáció, 5120 bájtos fejléc, CS:IP = 0000:0000. Ez nem oldotta fel a `0015cb` hiba feltételét; a következő mélyebb bináris lépés 16 bites DOS disassembly lenne, de nem kötelező runtime/JEDPROBE-feladat.
+
+
+### A megmaradt 126 név nélküli sor pontosabb bontása
+
+- 108 sor csomagváltozat (LCC/MLCC/PGA); mindegyikhez létezik alapazonosító, de a típusnév öröklése nem bizonyított.
+- 18 sor nem csomagvégződésű belső változat: `f16v8s`, `f16v8d`, `f18v8zd`, `f18v8zs`, `g16v8ma`, `g16v8ms`, `g16v8as`, `p16p8h`, `p16p8v`, `f20v8s`, `f20v8d`, `g16z8s`, `g16z8ma`, `g16z8ms`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`.
+- Mind a 18-hoz van névvel rendelkező alapazonosító a CUPL4 listában, de nincs közvetlen gyártói alias-bizonyíték; a típusneveket nem másoltam át.
+
+### CUPLB hibaüzenet-tábla
+
+A CUPLB.EXE-ben 27 far-pointeres hibaüzenet-tábla található. A `device not yet fully supported:` szöveg a 0-alapú 15. (16.) bejegyzés, a `132B:043E` mutatóval. Ez az üzenet helyét azonosítja, de a `0015cb` jelölés és a kiváltó feltétel közötti kapcsolatot nem.
