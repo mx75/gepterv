@@ -51,7 +51,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
 - 208 eszközsorban van kitöltve a `cupl4_mnemonic_vagy_tipusnev` mező; 118 sorban üres. Ez nem 118 ismeretlen gyártói típust jelent: a 118 üres cella 108 csomagváltozatra és 10 belső családváltozatra esik. A változatok alapkapcsolatait és külső névjelöltjeit a `valtozat_kapcsolatok.tsv` külön kezeli.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 511 külön gyártói típusnév-jelölt 185 belső CUPL4-azonosítóhoz rendelve; a 326 soros főlistában 185 sorhoz kapcsoltuk őket, 141 sorhoz nincs ilyen jelölt. A jelöltek nem elfogadott aliasok: a 447 MCUPL-sor családcsoport-/prefix-illesztésen alapul, 15 a PTOC PALASM→CUPL segédprogramból származik, a fennmaradó 49 különféle README-, példa-, kézikönyv- vagy külső bizonyítékot használ. A forrás és a feloldatlan kérdés a főlista új mezőiben és a `gyartoi_tipusnevek_jeloltek.tsv` fájlban is látható. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat.
+- 513 külön gyártói típusnév-jelölt 185 belső CUPL4-azonosítóhoz rendelve; a 326 soros főlistában 185 sorhoz kapcsoltuk őket, 141 sorhoz nincs ilyen jelölt. A jelöltek nem elfogadott aliasok: a 447 MCUPL-sor családcsoport-/prefix-illesztésen alapul, 15 a PTOC PALASM→CUPL segédprogramból származik, a fennmaradó 49 különféle README-, példa-, kézikönyv- vagy külső bizonyítékot használ. A forrás és a feloldatlan kérdés a főlista új mezőiben és a `gyartoi_tipusnevek_jeloltek.tsv` fájlban is látható. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
@@ -142,7 +142,7 @@ A `gyartoi_tipusnevek_jeloltek.tsv` első mezője most `cupl4_belso_azonosito_je
 
 A 511 rekord besorolása:
 
-- 447 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
+- 445 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
 - 15 `PTOC_KULSO_SEGEDPROGRAM_LISTA`: a PALASM→CUPL segédprogram típusnév-listájából származik; ez önmagában nem CUPL4 alias- vagy JED-támogatási bizonyíték.
 - 12 `README_TOBBES_NEV_NEM_EGYERTELMU`: a README több nevet/mnemonicot közöl, de az egyedi párosítás nem egyértelmű.
 - 11 `MCUPL_CELCSOPORT_VAGY_MENU_KONTEXTUS`: MCUPL-célcsoport vagy menükörnyezet adja a kapcsolatot; az egyedi alias-kulcs nincs igazolva.
@@ -152,7 +152,7 @@ A 511 rekord besorolása:
 Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 447-es csoport különösen családszintű kutatási irány, nem 447 egyedi igazolt megfeleltetés.
 
 
-A 447 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 64 rekord 46 belső azonosítót érint; ezek közül 32 azonosító átfed a 171 családcsoportos azonosítóval, 14 pedig csak a többi kategóriában szerepel. A 64 rekord 15 PTOC-listaelemből és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
+A 445 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 64 rekord 46 belső azonosítót érint; ezek közül 32 azonosító átfed a 171 családcsoportos azonosítóval, 14 pedig csak a többi kategóriában szerepel. A 64 rekord 15 PTOC-listaelemből és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
 
 
 ## Külső gyártói kézikönyv: GAL16V8/GAL20V8 CUPL-módok (2026-12-15)
@@ -179,7 +179,7 @@ Az 1990-es Altera Data Book az EP900 család tagjaként sorolja fel az EP910-et;
 
 Az 1989-es Intel Microcomputer Programmable Logic Handbook a 5C121 adatlapján kifejezetten azt állítja, hogy az Intel 5C121 teljesen kompatibilis az Altera EP1210-zel. A CUPL4 MCUPL Device Selection Guide az EP1210-et az `ep1200` célcsoporthoz társítja. Ezért a `Intel:5C121` külső kompatibilitási jelöltként bekerült a jelölttáblába és az `ep1200` főlistasor összesítésébe. A forrás nem mondja ki, hogy a CUPL4 4.0a `ep1200` belső célazonosító explicit aliasa a 5C121; ezért a kapcsolat jelölt marad, és nem bizonyít JED-kimenetet.
 
-A frissítés után a jelölttábla 511 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
+A frissítés után a jelölttábla 513 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 15 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
 
 
 ## P22V10 – Atmel és TI külső keresztmegfeleltetések (2026-12-15)
@@ -191,14 +191,14 @@ A 1996-os WinCUPL 4.7b gyártói kereszthivatkozása az Atmel AT22V10/L DIP-vál
 
 Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel `ATF22V10B/L` típust DIP esetén `G22V10`, PLCC esetén `G22V10lcc` mnemonicra rendeli (ajánlott verziószint: 2.11a). Ez a gyártói név új, külső forrásalapú jelöltként bekerült a `g22v10` főlistasorhoz. A megfeleltetés későbbi WinCUPL-verzióból származik, ezért nem bizonyít CUPL4 4.0a alias-támogatást vagy JED-kimenetet; a jelölt státusza változatlan.
 
-A jelölttábla frissített állapota 511 rekord: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 87 tételes.
+A jelölttábla frissített állapota 513 rekord: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 87 tételes.
 
 
 ## TI proLogic 1.97 – 15 további PAL-család keresztmegfeleltetése (2026-12-15)
 
 A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában már szereplő TI-típust rendel a megfelelő P-mnemonicokhoz: P16N8, P18N8, P16L8, P16R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10 és P22VP10. A CUPL4 MCUPL Guide ezeket a TI-típusokat a megfelelő belső célcsoportok környezetében sorolja fel. A két, egymástól független fejlesztőkörnyezetből származó egyezés erős külső keresztellenőrzés, de a TI proLogic nem CUPL4: a jelöltek státusza változatlan, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 meglévő jelöltrekord forrásleírását és a főlista aggregált sorait pontosítottam; új jelöltet nem vettem fel.
 
-A külső gyártói bizonyítéktábla 78 tételes lett. A jelölttábla 511 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 89 tételes lett. A jelölttábla 511 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## P22V10 – AMD AmPAL22V10 külső keresztmegfeleltetés (2026-12-15)
@@ -236,7 +236,7 @@ Az Intel PLD610/85C060 adatlapja kifejezetten function/pin/JEDEC kompatibilitás
 
 A Tektronix 070-8693-00 szervizkézikönyv 1990/1991-es `.PLD` forrásai között szerepel egy explicit `Device p22v10` fejlécű terv, amelynek megjegyzése az engedélyezett eszköztípusok között felsorolja a `GAL22V10` és `PALCE22V10` típusokat. Egy második P22V10 példa a GAL22V10-et ismét megnevezi. Ez közvetlen, valós CUPL-tervhez kapcsolódó bizonyíték arra, hogy mindkét fizikai típus a P22V10 célterv környezetében alternatívaként szerepelt. A compiler pontos verziója és a CUPL4 4.0a által generált JED-fájl azonban nem látható, ezért mindkettő jelölt marad.
 
-A jelölttábla 511 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 78 tételes.
+A jelölttábla 513 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 78 tételes.
 
 
 ## Cypress PALC22V10 és PAL22V10C – névazonosság helyett külön termékcsalád (2026-12-15)
@@ -267,3 +267,12 @@ A külső gyártói bizonyítéktábla 83 tételes lett; a jelölttábla 511 rek
 Az 1991-es Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezést kifejezetten rögzíti. A Signetics termékadatok a PLS105 családot 16×48×8 FPLS-ként, a PLS173 családot 22×42×10, 24 tűs FPLA-ként írják le; a PLUS105-45, illetve PLUS173B/D külön sebességváltozatok. Az ICT PEEL173 adatlap a PEEL173-at a PLS173 drop-in helyettesítőjeként, pin- és JEDEC-fájl-kompatibilis eszközként nevezi meg. A TI proLogic kézikönyv ezzel szemben a TIB82S105B-t A105B mnemonicra rendeli, nem F105-re; ez másik compiler eltérő belső neve, ezért nem használható CUPL4 F105 alias bizonyítására.
 
 A külső gyártói bizonyítéktábla 87 tételes lett; a jelölttábla 511 rekordos maradt.
+
+
+## P16R4 és P16RP4 – CUPL 4.XX JED-/tervpéldák (2026-12-15)
+
+A CUPL Programmer's Reference Guide SAMPLE.PLD/SAMPLE.JED példája `Device p16r4` fejlécet, `Allowable Target Device Types: PAL16R4, 82S155` megjegyzést, valamint tényleges `CUPL 4.XX` JED-fejlécet, `DLIB-d-26-11` könyvtárat és fuse-map sorokat mutat. Ez új, külső JED-példa a p16r4 célazonosítóhoz; nem azonos a repo CUPL4 4.0a/DLIB-h binárisainak futtatásával. A Signetics katalógus a 82S155 típust PLS155 névre átnevezett eszközként azonosítja, ezért mindkettő jelöltként bekerült a p16r4 célhoz.
+
+Ugyanez a CUPL útmutató a COUNT10.PLD példában `Device p16rp4` fejlécet és `PAL16RP4` megengedett céltípust ad meg; JED-fájlt ehhez a példához nem mutat. A repo saját WAITGEN.PLD és WGTTL.PLD példái `Device f155` fejléc mellett PAL16R4/82S155 alternatívákat neveznek meg, ezért az f155/82S155 jelölt közvetlen CUPL4-példa kategóriába került. A p16rp4/PAL16RP4 jelöltje szintén CUPL-példa kategóriát kapott.
+
+A jelölttábla 513 rekordos: 445 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 15 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 89 tételes.
