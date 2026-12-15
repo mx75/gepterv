@@ -369,3 +369,15 @@ Források:
 - Oakland University WinCUPL-anyag, JEDEC File rész: https://slideum.com/doc/3372762/wincupl---computer-science-and-engineering-at-oakland
 - Elektronika Praktyczna 2/94, „Układy PLD, część 4 – Symulator CSIM”: https://ep.com.pl/files/7251.pdf
 - Eltérő verzióként kizárt kontrollpéldák: Atmel WinCUPL 4.7a kézikönyv (DLIB-h-36-11), valamint CUPL 4.9a / 5.0a minták.
+
+## 2026-12-15 – SGS 1992 CUPL 4.0a adatkönyvi példák ellenőrzése
+
+- A SGS-Thomson 1992 GAL adatkönyvében további CUPL 4.0a / ST-CUPL példák találhatók: `g16v8s`, Library `DLIB-h-200-9`, többek között a „Gates” és „Hexdisp” dokumentációs kimenetek.
+- A megnyitott példák „Documentation File” / „Expanded Product Terms” jellegű fordítói dokumentációk, nem JEDEC-fájlok: nem tartalmaznak teljes fuse-adatblokkokat és JEDEC checksumot. Ezért nem adnak új, JED-kimenetre alkalmas célazonosítót.
+- A DLIB-h-200-9 eltér a CUPL4 csomag saját DLIB-h revíziójától, a konkrét példák pedig továbbra is csak `g16v8s`-t neveznek meg. A főlista ezért nem változik.
+- A SGS adatkönyv 1988-as GAL programozási példájában CUPL 2.11b szerepel; ezt verzióeltérés miatt kizártam.
+
+Források:
+- SGS-Thomson, 1992 GAL Programmable Logic Devices Databook, „Gates” documentation file: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=151
+- SGS-Thomson, 1992 GAL Programmable Logic Devices Databook, „Hexdisp” documentation file: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=178
+- SGS-Thomson, 1988 Programmable Logic Manual, GAL Products: CUPL 2.11b példa, nem CUPL4.0a.
