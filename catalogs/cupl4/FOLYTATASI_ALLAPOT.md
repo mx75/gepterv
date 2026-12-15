@@ -674,3 +674,8 @@ A Lattice 1991 GAL Data Book 7-1. oldali, 1991. májusi Logic Compiler Support t
 ## 2026-12-15 – Lattice GAL16V8/GAL20V8 CUPL-mód-mnemonic megfeleltetés
 
 A Lattice 1991 GAL Data Book explicit CUPL neveket ad meg: GAL16V8A/B → G16V8 (Auto), G16V8MS (Registered), G16V8MA (Complex), G16V8AS (Simple); GAL20V8A/B → G20V8/G20V8MS/G20V8MA/G20V8AS. A CUPL4 0DEV.LST tartalmazza ezeket a célazonosítókat. A két alap Lattice jelölt külső forrásalapú státuszt kapott; a módváltozatok már ilyenek voltak. Ez explicit gyártói compiler-mnemonic kapcsolat, nem CUPL4 4.0a JED-futtatási bizonyíték.
+
+
+## 2026-12-15 – Jelöltstatisztika a Lattice GAL16V8/GAL20V8 pontos mnemonicok után
+
+A két alap Lattice jelölt külső forrásalapú státuszba került, ezért a 514 rekordos táblában 442 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 17 külső forrásalapú rekord van. A családcsoportos 442 rekord 171 ID-t érint; a többi 72 rekord 49 ID-t, ebből 35 ID átfedés, 14 csak a többi kategóriában. A teljes unió 185 ID.
