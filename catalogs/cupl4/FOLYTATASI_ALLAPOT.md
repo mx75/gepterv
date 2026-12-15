@@ -293,3 +293,11 @@ A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` 
 - JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden.
 
 Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221–222. oldal; modulfolyamat, 13–14. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
+
+## 2026-12-15 – A tíz belső családváltozat külső ellenőrzése
+
+- A 10 családváltozatból négy alapcsaládhoz találtam külső gyártói dokumentumot: f16v8 → Signetics PLC16V8; f20v8 → Signetics PLC20V8; g16z8 → SGS/Lattice GAL16Z8; p16p8 → Harris HPL16P8.
+- A Signetics 1989 PLD Data Manual a PLC16V8 és PLC20V8 típusokat fizikai, erasable/OTP PAL-eszközként dokumentálja. Az SGS-Thomson 1988 GAL Products Manual a GAL16Z8-at fizikai 24 lábú, nyolc OLMC-s GAL-ként írja le. A Protel eszközlistája a Harris HPL16P8 létezését igazolja.
+- Ezek a külső források az alapcsalád fizikai gyártói típusát igazolják, nem a CUPL4 belső változatok pontos megfeleltetését. A Guide a PLC16V8, PLC20V8, GAL16Z8 és HPL16P8 neveket csak az alap f16v8/f20v8/g16z8/p16p8 azonosítókhoz kapcsolja. Ezért a f16v8d/s, f20v8d/s, g16z8s/ma/ms és p16p8h sorokban nem örökítettem át automatikusan a neveket.
+- Az f18v8zd és f18v8zs családváltozatokhoz ebben a körben sem gyártói típusnevet, sem közvetlen aliasforrást nem találtam.
+- A főlista változatlanul 326 fizikai célt, 208 megnevezett és 118 üres sort tartalmaz. A 10 családváltozatból egyikhez sem áll rendelkezésre közvetlen, belső variánsra szóló névmegfeleltetés; 108 további üres sor csomagváltozat.
