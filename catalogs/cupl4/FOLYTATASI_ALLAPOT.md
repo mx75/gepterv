@@ -541,3 +541,6 @@ Kapcsolódó külső források:
 - Példa: az `ep600` családcsoporthoz társított EP600/EP610/EP630 és más gyártói nevek nem tekinthetők automatikusan az `ep600` pontos CUPL4-aliasainak. A forrás csak csoport-/prefix-környezetet ad.
 - A 326 főlistasor, a 185 érintett azonosító és a 141 jelölt nélküli sor változatlan. A jelöltek státuszát nem emeltük igazolt aliasra.
 - JEDPROBE, DOS-futtatás, rendelési kód-kutatás és pterm/fusemap/OLMC-feldolgozás nem történt.
+
+
+A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 35 rekord 14 további belső azonosítóhoz kapcsolódik, de más típusú bizonyítéki alapokon (PTOC, README többes név, MCUPL célcsoport/menükörnyezet, példa/kézikönyv vagy külső forrás).
