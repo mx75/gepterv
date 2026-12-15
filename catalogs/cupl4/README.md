@@ -347,3 +347,8 @@ A TI 1988-as Programmable Logic Data Book TIBPAL20SP8-20C/-30M adatlapja termék
 ## TI PAL20L10/20X4/20X8/20X10 – 1988 XOR-IMPACt adatlapcsalád (2026-12-15)
 
 A TI 1988-as Programmable Logic Data Book külön adatlapcsaládban sorolja fel a TIBPAL20L10, TIBPAL20X4, TIBPAL20X8 és TIBPAL20X10 eszközöket, High-Performance Exclusive-OR IMPACT PAL-ként. A dokumentum 24 lábú JT és 28 lábú FK/FN tokozási rajzokat ad. A CUPL4 MCUPL Guide a megfelelő TI alapneveket a p20l10/p20x4/p20x8/p20x10 belső csoportokban sorolja fel. A négy jelölt külső forrásalapú státuszt kapott; a gyártói adatkönyv fizikai típus-/tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
+
+
+## TI PAL20L8/20R4/20R6/20R8 – 1988 gyártói adatlapcsalád (2026-12-15)
+
+A TI 1988-as Programmable Logic Data Book a TIBPAL20L8, TIBPAL20R4, TIBPAL20R6 és TIBPAL20R8 típusokat High-Performance IMPACT PAL családként dokumentálja, 24 lábú JT és 28 lábú FK/FN tokozási rajzokkal. Az 1989-es TI proLogic kézikönyv ezeket a típusokat P20L8/P20R4/P20R6/P20R8 mnemonicokhoz rendeli, a CUPL4 MCUPL Guide pedig a megfelelő belső csoportokban sorolja fel őket. A négy jelölt külső forrásalapú státuszt kapott; ez fizikai típus-/tokozás- és keresztfordító-megerősítés, nem közvetlen CUPL4 alias/JED bizonyíték.
