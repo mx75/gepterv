@@ -643,3 +643,23 @@ Források:
 - Dataman 2017 device list (National PAL1016 PLCC, secondary): https://datasheet.datasheetarchive.com/originals/crawler/dataman.com/dc7ac059faae9a053931d9b63b7081fa.pdf#page=23
 - PADS 9.4 AMD library (PAL10H20EG8 LCC): https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=45
 - AMD 1988 PAL Device Data Book (AmPAL20RP10 family, PAL22RX8A, PALC29M16/MA16, PALC22V10H): https://manuals.plus/m/4aac0fca854549d518272dbd99f87a89dc713fed947bc0ee563448a9c5fda7e6
+
+
+## 2026-12-15 – A 108 csomagváltozat célzott vizsgálatának lezárása
+
+Az utolsó két, korábban bizonyíték nélküli változathoz is előkerült gyártói csomagadat:
+
+- `p1020g8lcc` → AMD/MMI PAL10H20G8: az 1988 AMD PAL Device Data Book 24-pin SKINNYDIP és 28-pin PLCC csomagot, FN = PLCC jelölést ad.
+- `p12p10lcc` → TI TIBPAL12P10: az 1985 TI TTL Data Book a TIBPAL12H10/L10/P10 csoporthoz műanyag és kerámia chip-carrier opciót is megad, és a P10 28-pin chip-carrier pinoutját is közli.
+
+**A 108-as üres csomagváltozat-csoport végső állapota:**
+
+- 101 sorhoz konkrét gyártói típusnév- és csomagjelölt került a változatkapcsolati táblába.
+- 4 sorhoz csak családszintű csomagbizonyíték van; a CUPL belső változat pontos gyártói aliasa nincs igazolva: `g16z8malcc`, `g16z8mslcc`, `g16z8slcc`, `g20v8mslcc`.
+- 3 sorhoz nem találtam hiteles külső csomagolási bizonyítékot: `p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`. A CUPL4 MCUPL jelöltlistában a TIBPAL20RSP4/RSP6/RSP8 nevek szerepelnek, de TI gyártói adatlapot vagy package-ordering táblát nem találtam; ezeket nem vezettem le a PAL20RS vagy PAL20SP családból.
+
+A teljes 108-as célzott vizsgálat ezzel lezárható: 105 sorhoz van legalább külső csomagolási adat, ezen belül 101 konkrét típus-/csomagjelölt és 4 családszintű megjegyzés; 3 sor dokumentáltan bizonyíték nélkül maradt. A főlista változatlanul 326 fizikai PLD-célt, 208 megnevezett és 118 üres gyártói típusnév-mezőt tartalmaz. A 108-as vizsgálat nem töltötte fel automatikusan a főlistát, nem kutatott rendelési kódokat, és nem állított JED-kimeneti támogatást.
+
+Források:
+- AMD PAL10H20G8 Data Book: https://manuals.plus/m/4aac0fca854549d518272dbd99f87a89dc713fed947bc0ee563448a9c5fda7e6
+- TI TIBPAL12P10 Data Book: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=71
