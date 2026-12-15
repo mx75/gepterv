@@ -2273,3 +2273,28 @@ Mindkét eszköz PML, nem szokásos FPLA; a katalógusban külön architektúrak
 Források:
 - Signetics PLHS501 original manufacturer datasheet index: https://www.datasheetarchive.com/?q=PLHS501
 - Signetics PLHS502 Document 853-1405, Product Specification: https://www.datasheetarchive.com/?q=PLHS502
+
+## Száztizenegyedik keresési kör – f30s16/f42va12/f16v8/f20v8/p18v8, valamint f30k12 nyitott státusza
+
+**f30s16 (28 pin)** – az AMD 1991 FusionPLD katalógus a PLS30S16-40 típust fizikai PLS sequencerként dokumentálja 28P/J csomagokkal, 12–17 bemenettel, 8–12 makrokimenettel, 4–12 belső regiszterrel és 64 termmel. A CUPL4 belső f30s16 cél 28 lábú; a Guide családkontextust ad.
+
+**f30k12 (28 pin)** – a PLS30K12 alakot csak Protel 98 másodlagos AMD/MMI PLD-katalógusban találtam. Az AMD 1991 FusionPLD katalógus a PLS30S16-40 típust dokumentálja, de PLS30K12-t nem. Gyártói adatlap, architektúra és package nincs igazolva; fizikai aliasnak nem tekintem.
+
+**f42va12 (24 pin)** – a Philips/Signetics 1993 gyártói adatlap a PLC42VA12-t 42×105×12 CMOS multi-function PLD-ként, 10 regiszterrel dokumentálja. Csomagok: 24-pin kerámia DIP ablakos (újraprogramozható), 24-pin műanyag DIP OTP és 28-pin PLCC OTP.
+
+**f16v8 (20 pin)** – a Signetics 1989 adatlap a PLC16V8-at 20-pin erasable/OTP PAL-type eszközként dokumentálja, 20-pin DIP OTP és PLCC csomagokkal.
+
+**f20v8 (24 pin)** – a Signetics 1989 adatlap a PLC20V8-at 24-pin CMOS PLD-ként dokumentálja, 14 bemenettel, 72 AND kapuval és 8 OMC-vel; a gyártó 100%-os funkcionális Series 24 PAL-helyettesítést állít.
+
+**p18v8 (20 pin)** – a Signetics PLC18V8Z35/ZI 18 bemenetű, 8 I/O makrocellás, közel nulla standby fogyasztású 20-pin universal PAL. A TI TICPAL18V8-25C/-30M 20-pin Advanced EPIC CMOS Generic PAL, 8 output macrocellel. Mindkét fizikai gyártói család igazolt.
+
+A f30k12 nyitott maradt; a többi felsorolt cél fizikai gyártói típusnév-jelöltekkel frissült. A közvetlen CUPL4 4.0a JED-kimeneti próba egyik eszköznél sincs dokumentálva.
+
+Források:
+- AMD 1991 FusionPLD Catalog, PLS30S16-40: https://bitsavers.org/components/amd/programmable_logic/1991_AMD_FusionPLD_Catalog.pdf#page=96
+- Philips/Signetics PLC42VA12 1993 datasheet: https://dtsheet.com/doc/208211/philips-plc42va12a
+- Signetics 1989 PLC16V8 datasheet: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=61
+- Signetics 1989 PLC20V8 datasheet: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=99
+- Signetics 1991 PLC18V8Z datasheet: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf#page=100
+- TI 1987 TICPAL18V8 datasheet: https://www.datasheetarchive.com/?q=TICPAL18V8
+- Protel 98 PLS30K12 secondary listing: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
