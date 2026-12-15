@@ -538,3 +538,24 @@ Források:
 - Még nyitott sor: **246**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonnegyedik keresési kör – Signetics 1987 PLD Data Book
+
+A Signetics 1987 Application Specific Products PLD Data Book további **4 jelöltsort** erősített meg közvetlenül:
+
+- `f100` – PLS100
+- `f173` – PLUS173
+- `f473` – PLC473
+- `f179` – PLS179
+
+A gyártói termékcsalád-táblázat a típusokat architektúraosztállyal és konfigurációval közli. A hasonló 82S/PLS jelöléseket nem kezeltem automatikusan egyezőnek: csak a táblázatban pontosan szereplő név került megjelölésre.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=22
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=16
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **274 / 516**.
+- Még nyitott sor: **242**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
