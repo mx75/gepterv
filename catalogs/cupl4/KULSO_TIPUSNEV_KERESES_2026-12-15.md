@@ -131,3 +131,21 @@ A fizikai eszköz és a gyártói típusnév igazolt; a CUPL4 `f100` belső azon
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **114 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Hatodik keresési kör – TI PAL és ICT PEEL típusok
+
+- A Texas Instruments PAL Programming Reference Guide további TIBPAL20L8, TIBPAL20R4/R6/R8, TIBPAL22V10 és TIBPAL22VP10 típusokat sorol fel; sebességváltozatokat, tokcsaládokat és pinout-családokat is megad. Hat jelöltsor kapott megjegyzést.
+- Az ICT 1989 PEEL Software and Applications Handbook programozói támogatási táblázata PEEL153, PEEL173, PEEL253, PEEL273, PEEL18CV8, PEEL20CG10 és PEEL22CV10 típusokat sorol fel, család/pinout adatokkal. További 15 jelöltsor kapott megjegyzést.
+
+Források:
+- https://www.ti.com/lit/ug/szza050/szza050.pdf#page=2
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/ict/apeel/1989_ICT_PEEL_Software_and_Applications_Handbook.pdf#page=139
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=8
+
+Ezek gyártói típusnév- és termékadat-megerősítések. Nem bizonyítják a CUPL4 belső alias-kulcsát vagy a repo 4.0a binárisainak JED-kimenetét; a jelöltek kapcsolatstátusza változatlan maradt.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **135 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
