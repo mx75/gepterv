@@ -330,3 +330,10 @@
 - Az üres típusnévmezők száma változatlanul 142; a jelöltet kapott üres sorok száma 16-ról 22-re nőtt, a jelölt nélkül maradt soroké 126-ról 120-ra csökkent. A 120 sor 108 csomagváltozatból és 12 családváltozatból áll.
 - A 18 nem csomagvégződésű családváltozat közül 6 kapott külső Lattice családjelöltet; 12 továbbra is feloldatlan. A `valtozat_kapcsolatok.tsv` külön változatsaját aliasjelölt-oszloppal bővült.
 - A gyártói típusnév-külső bizonyíték táblában 15 sor van. A JED-főlista változatlanul egyetlen célazonosítót tartalmaz (`g16v8s`), immár két független CUPL 4.0a / DLIB-h-26-9 JED-példával.
+
+## 2026-12-15 – National PAL16P8V: további családváltozat-jelölt
+
+- A National Semiconductor PAL16P8V adatlapja igazolja, hogy a PAL16P8V önálló gyártói típusnév a PAL Series 24 családban. A CUPL4 0DEV.LST tartalmazza a `p16p8v` belső azonosítót, és külön a `p16p8` alapazonosítót, amelynek típusneve PAL16P8.
+- A `p16p8v`→National `PAL16P8V` kapcsolat bekerült a jelölttáblába és a változatkapcsolati tábla változatsaját jelölt oszlopába. Ez csak család-/suffix-alapú jelölt: a gyártói adatlap nem nevezi meg a CUPL4 belső mnemonicját, ezért nem került át a végleges típusnév-táblába.
+- Az üres típusnévmezők száma továbbra is 142; a jelöltet kapott sorok száma 22-ről 23-ra nőtt, a jelölt nélkül maradtaké 120-ról 119-re csökkent. A 119 sor 108 csomagváltozatból és 11 családváltozatból áll.
+- A 18 családváltozatból 7-hez van külső típusnév-jelölt (6 Lattice mód/família, 1 National PAL16P8V), 11 továbbra is jelölt nélkül maradt. A külső gyártói bizonyítéktábla 16-ról 17 sorra bővült.
