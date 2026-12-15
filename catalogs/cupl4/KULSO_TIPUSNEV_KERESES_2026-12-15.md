@@ -1102,3 +1102,20 @@ Források:
 - Még nyitott sor: **103**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvennyolcadik keresési kör – SGS-Thomson GAL16Z8 és GAL6001
+
+**2 további jelöltsor** kapott közvetlen gyártói megerősítést:
+
+- `g16z8` – GAL16Z8: az SGS-Thomson 1988 GAL Products Manual külön adatlapot közöl; 24 lábú, 8 macrocellás, in-system reprogrammable E²CMOS GAL.
+- `g6001` – GAL6001: az SGS-Thomson 1992 GAL Data Book a GAL6001S családot dokumentálja, 24 lábú PDIP és 28 lábú PLCC tokozással, 30/35 ns és half-power változatokkal. A GAL6001 a család rövid neve; teljes order code például GAL6001S-30HB1.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
+- https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=28
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **415 / 516**.
+- Még nyitott sor: **101**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
