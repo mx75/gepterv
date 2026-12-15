@@ -954,3 +954,11 @@ A 514 rekordos jelölttábla pontos számai: 444 családcsoport/prefix rekord 17
 - Az ICT 1989-es PEEL Software and Applications Handbook kifejezetten kimondja, hogy a PAL22V10 JEDEC-fájlja kompatibilis a PEEL22CV10 eszközzel, ezért nincs szükség fordításra.
 - A CUPL4 MCUPL Guide az ICT PEEL22CV10 típust a p22cv10 célcsaládban sorolja fel. A jelöltrekord és a főlistasor bizonyítékleírása frissült.
 - Ez fizikai JEDEC-kompatibilitás, nem CUPL4 4.0a fitter/JED-futtatási bizonyíték. A külső bizonyítéktábla 89 tételes lett.
+
+
+## 2026-12-15 – Lattice 1991 GAL Data Book CUPL support matrix
+
+- A Lattice 1991 GAL Data Book 7-1. oldalának Logic Compiler Support táblázata (1991. májusi állapot) a Logical Devices CUPL fordítót hét GAL-család támogatójának jelöli: GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001.
+- A CUPL4 MCUPL Guide a megfelelő Lattice típusokat a g16v8, g20v8, g18v10, g22v10, g26cv12, g20ra10 és g6001 családkörnyezetében sorolja fel. A hét jelölt rekord és főlistasor bizonyítékleírása frissült.
+- A májusi 1991-es táblázat nem ad pontos CUPL-verziót vagy belső mnemonicot; ez compiler-support korroboráció, nem CUPL4 4.0a alias- vagy JED-bizonyíték. A jelöltek státusza változatlan.
+- A külső bizonyítéktábla 90 tételes lett.
