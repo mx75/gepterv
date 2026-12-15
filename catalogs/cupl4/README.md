@@ -133,7 +133,7 @@ A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt h
 
 ## Gyártói típusnév-jelöltek összekapcsolása a főlistával (2026-12-15)
 
-A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 514 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 444 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 514 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
+A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 514 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 437 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 514 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
 
 
 ## A gyártói típusnév-jelöltek kapcsolatának bizonyossági szintje (2026-12-15)
@@ -149,7 +149,7 @@ A 514 rekord besorolása:
 - 17 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
 - 22 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
-Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 437-es csoport különösen családszintű kutatási irány, nem 444 egyedi igazolt megfeleltetés.
+Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 437-es csoport különösen családszintű kutatási irány, nem 437 egyedi igazolt megfeleltetés.
 
 
 A 437 családcsoport/prefix-alapú rekord 169 külön belső azonosító-jelöltet érint. Ezért a 437-es szám rekordokat, a 169-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 77 rekord 52 belső azonosítót érint; ezek közül 36 azonosító átfed a 169 családcsoportos azonosítóval, 16 pedig csak a többi kategóriában szerepel. A 77 rekord 15 PTOC-listaelemből és 62 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
