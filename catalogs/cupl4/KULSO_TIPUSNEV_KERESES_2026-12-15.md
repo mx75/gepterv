@@ -404,3 +404,37 @@ Források:
 - Még nyitott sor: **288**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Tizenkilencedik keresési kör – AMD 1988 PAL Device Handbook
+
+Az AMD gyártói kézikönyvének termékáttekintő táblázata alapján **15 további jelöltsor** kapott megerősítést:
+
+- `p12l10` – PAL12L10
+- `p14l8` – PAL14L8
+- `p20l8` – PAL20L8
+- `p20xrp4` – AMPAL20XRP4
+- `p20xrp6` – AMPAL20XRP6
+- `p20xrp8` – AMPAL20XRP8
+- `p20xrp10` – AMPAL20XRP10
+- `p20ra10` – PAL20RA10
+- `p20rs4` – PAL20RS4
+- `p20rs8` – PAL20RS8
+- `p20rs10` – PAL20RS10
+- `p22xp10` – AMPAL22XP10
+- `p6l16` – PAL6L16
+- `p8l14` – PAL8L14
+- `p23s8` – AMPAL23S8
+
+Az 1988-as AMD PAL Device Handbook áttekintője a felsorolt típusokat név szerint, a 24 lábú PAL-eszközök között közli, több esetben technológiával, sebességgel és adatlapoldallal. Ez közvetlen gyártói kézikönyv-bizonyíték a típusnevekre és a PLD-családra.
+
+Források:
+- https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf#page=2
+- https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf#page=34
+
+A típusnév és a gyártói PLD-család megerősítése nem igazolja automatikusan a CUPL4 belső alias-kulcsát vagy a 4.0a JED-kimenetet.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **243 / 516**.
+- Még nyitott sor: **273**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
