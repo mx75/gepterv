@@ -1383,3 +1383,21 @@ Források:
 - Még nyitott sor: **74**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Hatvanegyedik keresési kör – AMPAL22CV10 nyitott névütközés
+
+Ez a kör **nem növelte** a gyártói típusnévvel megerősített sorok számát. Az egyetlen teljesen nyitott, eddig forrásjegyzet nélküli jelölt:
+
+- `p22cv10` – AMPAL22CV10
+
+Az AMD 1988/1990 PAL adatkönyvek az AmPAL22V10/PAL22V10, illetve PALCE22V10 típusokat sorolják fel, de AMPAL22CV10 alakot nem találtam. A „C” betű a Cypress PALC22V10 jelöléssel is összetéveszthető, de ez nem bizonyítja az AMD-jelöltet. A típust nem javítottam találomra; nyitva marad.
+
+Források:
+- https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=14
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Aktuális állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **442 / 516**.
+- A fennmaradó **74 sor** nem mind egyszerűen kutatatlan: több közöttük negatív vagy nem fizikai architektúrakód-megjegyzést kapott (például RAL és Cypress generic architektúrák).
+- A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
+
