@@ -185,13 +185,13 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 ### Módosított kutatási állomány
 
-- `mcupl_gyartoi_lista.tsv`: a 46 Bipolar PROM-bejegyzés külön kizárt státuszt kapott; 8 családcsoport-alapú jelöltkapcsolatot rögzítettem, és 4 Guide-bejegyzés maradt egyeztetés nélkül.
+- `mcupl_gyartoi_lista.tsv`: 481 PLD-aliasjelölt (178 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 4 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 8 új, családcsoport-alapú jelöltkapcsolattal bővült.
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
 ### Következő munka – ugyanebben a CUPL4-körben
 
-1. A 12 közvetlenül nem egyeztetett MCUPL Guide-bejegyzés további CUPL4-belső ellenőrzése; különösen az EP512, 93Z458/459 és PLX464 nyitott kapcsolata.
+1. A 4 közvetlenül nem egyeztetett MCUPL Guide-bejegyzés további CUPL4-belső ellenőrzése: EP512, 93Z458, 93Z459 és PLX464.
 2. A 127 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
 3. A CUPLB `0015cb` hibájának statikus vezérlési útvonal-vizsgálata csak akkor folytatható, ha a bináris szerkezete további konkrét támpontot ad; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
