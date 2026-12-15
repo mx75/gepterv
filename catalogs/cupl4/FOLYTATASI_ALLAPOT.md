@@ -4,12 +4,19 @@
 
 - A tamogatott_eszközök.tsv aktuális állapota: 327 célból 194-nek van kitöltött mnemonicja/típusneve, 133 mező üres.
 - A 213, explicit LCC/MLCC/PGA jelölés nélküli sorból 189-nek van megnevezése, 24 maradt üres. A 213-as alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
-- A 32 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 14 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 24. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
+- A 24 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 14 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 24. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
 - A 14 névjelölt sem jelent 14 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
 - PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
 - A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
 - Az aktuális főlista: 327 fizikai PLD-cél, 194 kitöltött megnevezés, 133 üres megnevezés. A 213-as tokozásjelölés nélküli csoportból 24 maradt név nélkül.
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
+
+## 2026-12-15 – Nyolc CUPL mnemonic mező kiegészítve
+
+- A Lattice 1991 GAL Data Book compiler-support táblái közvetlenül megadják a GAL16V8A/B CUPL módneveit (G16V8MS, G16V8MA, G16V8AS), valamint a GAL20V8A/B módneveit (G20V8MS, G20V8MA, G20V8AS). A megfelelő CUPL4 belső azonosítók a 0DEV.LST-ben szerepelnek; a főlista mnemonic mezője kitöltve.
+- A SGS 1988 CUPL 2.11b JEDEC-példa a g16v8s Device mnemonicot, a Praktyczny Elektronik 6/99 példaprogramja a g20v8s Device mnemonicot támasztja alá. Ezek külső, verziójukban eltérő példák; nem CUPL4 4.0a JED-futtatási igazolások.
+- A nyolc új érték: G16V8MA, G16V8MS, G16V8AS, G20V8MA, G20V8MS, G20V8AS, G16V8S, G20V8S. A főlista aktuális állapota 194/327 kitöltött megnevezés, 133/327 üres mező. A 213 tokozásjelölés nélküli célból 189 megnevezett és 24 név nélküli.
+- A gyártói GAL16V8A/B és GAL20V8A/B típusnév-kapcsolatok továbbra is külön jelöltként szerepelnek; a módnevek nem rendelési kódok.
 
 ## Az egyetlen eszközlista mezőinek aktuális állapota
 
@@ -103,7 +110,7 @@ A következő kiegészítő munka kizárólag a hiányzó típusmegnevezések é
 - Saját CUPL4 `.PLD` példák: 35; 31 fizikai PLD-cél, 3 PROM-cél, 1 cél nélkül.
 
 - Fizikai PLD-jelöltek: 327.
-- Eszközsorok kitöltött mnemonic/típusnévvel: 186; feloldatlan megnevezés: 141. A 141 üres sorból 23-hoz van külön típusnév-jelölt, 118-hoz nincs.
+- Eszközsorok kitöltött mnemonic/típusnévvel: 194; feloldatlan megnevezés: 133. A 133 üres sorból 15-höz van külön típusnév-jelölt, 118-hoz nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 493 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
 - A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 327 sorral. A `g16v8s`-hez külső JED-példák is ismertek; a lista többi eleménél nem követelmény külön külső JED-példa.
@@ -153,7 +160,7 @@ A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, és mind a 327 sze
 
 ## Következő konkrét lépések
 
-1. A CUPL4 saját 106 fájlos forráskészletének szöveges és könyvtári leltára lezárult; a 327 fizikai PLD-cél, az 533 soros MCUPL Guide-kivonat, a 141 üres típusnévmező és a 132 változatkapcsolat külön állományokban rögzített.
+1. A CUPL4 saját 106 fájlos forráskészletének szöveges és könyvtári leltára lezárult; a 327 fizikai PLD-cél, az 533 soros MCUPL Guide-kivonat, a 133 üres típusnévmező és a 132 változatkapcsolat külön állományokban rögzített.
 2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
 3. A 118 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 10 családváltozatra. Nyolc családváltozathoz Lattice mód/família, National PAL16P8V, illetve általános GAL20V8 típusjelölt került; ezek nem rendelési kódok és nem JED-támogatási bizonyítékok.
 4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
@@ -258,7 +265,7 @@ A CUPLB.EXE-ben 27 far-pointeres hibaüzenet-tábla található. A `device not y
 - A `tamogatott_eszközök.tsv` egyetlen, 327 fizikai PLD-célt tartalmazó lista; a `g16v8s` külső JED-példája kiegészítő bizonyíték, nem külön státuszkategória.
 - A 327 fizikai PLD-cél egyetlen listában szerepel a CUPL4 device-library tagsága alapján; a célonkénti JED-futtatási vizsgálat nem a lista tagsági feltétele.
 - JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden. Pterm/fuse/fusemap/OLMC és rendelési kód kutatása továbbra is későbbi fázis.
-- A típusnév-jelölt állomány aktuális összesítése: 512 jelöltsor, 17 külső bizonyítéksor; a 141 üres típusnévmezőből 23-hoz van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
+- A típusnév-jelölt állomány aktuális összesítése: 512 jelöltsor, 17 külső bizonyítéksor; a 133 üres típusnévmezőből 15-höz van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
 
 A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` legutolsó, 2026-12-15-i bejegyzésében szerepelnek.
 
