@@ -207,7 +207,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 - A 24 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 23 család-/alapazonosító; a 118 jelölt nélküli sorból 108 csomagváltozat és 10 további családváltozat.
 - Az alapazonosító-kapcsolat nem bizonyít gyártói alias-egyezést; a névátörökítés nem történt meg.
 
-A CUPLB.EXE DOS MZ fejlécének statikus leltára: 86 412 bájt, 1192 relokáció, 5120 bájtos fejléc, CS:IP = 0000:0000. Ez nem oldotta fel a `0015cb` hiba feltételét; a következő mélyebb bináris lépés 16 bites DOS disassembly lenne, de nem kötelező runtime/JEDPROBE-feladat.
+A CUPLB.EXE MZ fejléc szerinti DOS-kép 86 412 bájt, a GitHubon tárolt teljes fájl 87 852 bájt; a különbség 1 440 bájt, amely teljes egészében nullákból áll. A fejléc 1192 relokációt és 5120 bájtos fejlécet jelez, CS:IP = 0000:0000. Ez nem oldotta fel a `0015cb` hiba feltételét.
 
 
 ### A megmaradt 118 név nélküli sor pontosabb bontása
@@ -219,3 +219,23 @@ A CUPLB.EXE DOS MZ fejlécének statikus leltára: 86 412 bájt, 1192 relokáci�
 ### CUPLB hibaüzenet-tábla
 
 A CUPLB.EXE-ben 27 far-pointeres hibaüzenet-tábla található. A `device not yet fully supported:` szöveg a 0-alapú 15. (16.) bejegyzés, a `132B:043E` mutatóval. Ez az üzenet helyét azonosítja, de a `0015cb` jelölés és a kiváltó feltétel közötti kapcsolatot nem.
+
+## 2026-12-15 – legutóbbi folytatási állapot
+
+### CUPLB.EXE
+- A teljes, GitHubról lekért CUPLB.EXE bájtszintű vizsgálata pontosította a fájlméretet: 87 852 tárolt bájt; az MZ fejléc 86 412 bájtos DOS-képet deklarál, utána 1 440 nulla bájt áll.
+- A `device not yet fully supported:` üzenet a fájl 0x14AEE offsetjén, egy általános, nullával lezárt hibaüzenet-sorozatban található. A 27 far-pointeres táblában a 16. bejegyzés mutatója 132B:043E.
+- A `0015cb` literális továbbra sincs a binárisban. A mutató és a szöveg helye ismert, de a kiváltó kódág, a hibakód jelentése és az érintett célok köre nem. Teljes 16 bites disassembly nem készült; ebből a vizsgálatból nem következik kizárás vagy támogatás.
+
+### JED-kimenet
+- Új, célzott keresési körben a `p16r4`, `p20l8`, `g20v8s`, `p16l8` és `p22v10` belső célokra nem találtam CUPL 4.0a / DLIB-h-26-9 verzióazonos JED-példát.
+- A keresés újra megtalálta az Elektronika Praktyczna 2/94 JED-fájlját, de az is `g16v8s`; az Oakland University explicit fuse-map JEDEC-példája szintén `g16v8s`. Ezek két független forrás, de csak egyetlen belső célazonosítót igazolnak.
+- A CUPL 4.7a / DLIB-h-36-11, 4.9a / DLIB-h-39-8 és 5.0a / DLIB-h-40-2 példák verzióeltérés miatt nem használhatók CUPL4 4.0a bizonyítékként.
+
+### Aktuális döntés
+- A `tamogatott_eszközök.tsv` változatlanul 1 igazolt célt (`g16v8s`) tartalmaz.
+- A 327 fizikai PLD device-library célból 326 továbbra is jelölt, egyedi JED-bizonyíték nélkül.
+- JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden. Pterm/fuse/fusemap/OLMC és rendelési kód kutatása továbbra is későbbi fázis.
+- A típusnév-jelölt állomány aktuális összesítése: 514 jelöltsor, 17 külső bizonyítéksor; a 142 üres típusnévmezőből 24-hez van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
+
+A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` legutolsó, 2026-12-15-i bejegyzésében szerepelnek.
