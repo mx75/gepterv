@@ -1474,4 +1474,17 @@ Az Elnec National Semiconductor programozólistája ezeket a konfigurációkat �
 Forrás:
 - https://www.elnec.com/en/search/device-list/smartprog2/national%20semicond./
 
+## Hatvanhetedik keresési kör – PAL16RA8 név és gyártóforrások
+
+A külső ellenőrzési számláló nem változott. A National PAL16RA8 sor névkorrekcióját véglegesítettem:
+
+- `p16ra8` – **PAL16RA8** (nem DMPAL16RA8)
+- Gyártójelölt: National Semiconductor; az AMD 1990 adatkönyv szintén PAL16RA8 néven dokumentálja.
+
+A National 1990 adatkönyv a PAL16RA8-at 20 lábú TTL PAL-ként, DIP/PCC tokozással, aszinkron set/reset és programozható clock/bypass funkciókkal írja le. Az AMD 1990 termékáttekintő ugyanezt a PAL16RA8 típust közli. A DMPAL előtag nem szerepel a gyártói típusszámban.
+
+Források:
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=148
+- https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=32
+
 
