@@ -719,3 +719,25 @@ Források:
 - Még nyitott sor: **196**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincegyedik keresési kör – Sprague PAL keresztazonosítás
+
+A Lattice Semiconductor 1991 GAL Data Book saját GAL Product Line Cross Reference táblázata **6 Sprague típust** sorol fel név szerint:
+
+- `p16l8` – SPL16LC8
+- `p16r4` – SPL16RC4
+- `p16r6` – SPL16RC6
+- `p16r8` – SPL16RC8
+- `p20l8` – SPL20LC8
+- `p20x8` – SPL20XC8
+
+Ez a Lattice saját gyártói dokumentumában szereplő keresztazonosítás, tehát a Sprague típusszámok létezését alátámasztja, de nem helyettesíti a Sprague saját adatlapját. A pontos elektromos jellemzők, tokozások és rendelési változatok ezért nyitottak maradnak.
+
+Forrás:
+- https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=151
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **326 / 516**.
+- Még nyitott sor: **190**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
