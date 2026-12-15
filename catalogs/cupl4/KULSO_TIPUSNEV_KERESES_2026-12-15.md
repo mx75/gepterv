@@ -764,3 +764,24 @@ Forrás:
 - Még nyitott sor: **179**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincharmadik keresési kör – National DMPAL és PAL16P8V
+
+További **3 jelöltsor** kapott megerősítést:
+
+- `p12l10` – DMPAL12L10
+- `p14l8` – DMPAL14L8
+- `p16p8v` – PAL16P8V
+
+A DMPAL12L10 és DMPAL14L8 a National Semiconductor PAL Series 24 saját adatlapjaiban szerepel. A PAL16P8V-t a National 20AP high-speed PAL sorozat adatlap-/termékindexe azonosítja; az eredeti gyártói adatlap teljes példányát még keresni kell, ezért ez a megjegyzés gyengébb bizonyító erejű.
+
+Források:
+- https://www.alldatasheet.com/view_datasheet.jsp?Searchword=PAL1
+- https://www.alldatasheet.com/view_datasheet.jsp?Searchword=L14&list=106&sField=1
+- https://www.alldatasheet.jp/view.jsp?Searchword=PAL16P8
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **340 / 516**.
+- Még nyitott sor: **176**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
