@@ -808,3 +808,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - Ezek a megfeleltetések a WinCUPL 4.7b, illetve a TI proLogic 1.97 fejlesztőkörnyezetből származnak. A CUPL4 MCUPL Guide az Atmel AT22V10 és TI TIBPAL22V10 neveket már korábban a `p22v10` családcsoport környezetében sorolta fel; az új külső források megerősítik a jelölteket, de nem bizonyítanak CUPL4 4.0a alias-támogatást vagy JED-kimenetet.
 - A két meglévő jelölt sor kapcsolat-alapja és korlátozása pontosítva lett; a főlista `p22v10` sorának aggregált jelöltleírása frissült. A jelöltek státusza változatlan.
 - A külső gyártói bizonyítéktábla 40 tételes lett. A jelölttábla továbbra is 507 rekordos, a 185 érintett belső ID, a 326 fizikai cél és a korábbi kategóriaszámok változatlanok.
+
+
+## 2026-12-15 – Atmel ATF22V10B/L jelölt a G22V10 célhoz
+
+- Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel ATF22V10B/L DIP-változatát `G22V10`, PLCC-változatát `G22V10lcc` mnemonichoz rendeli (ajánlott verziószint: 2.11a).
+- A CUPL4 MCUPL Device Selection Guide a Lattice/National GAL22V10 jelölteket a `g22v10` családcsoportban tartalmazza; az Atmel keresztmegfeleltetés ezért külső forrásalapú jelöltként került be a `g22v10` célhoz.
+- Ez későbbi WinCUPL 4.7b dokumentáció, nem CUPL4 4.0a alias-bizonyíték és nem JED-futtatási bizonyíték. A státusz jelölt maradt.
+- A jelölttábla 508 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 13 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 41 tételes.
