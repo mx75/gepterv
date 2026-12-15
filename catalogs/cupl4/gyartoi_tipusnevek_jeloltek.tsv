@@ -492,3 +492,11 @@ p19l8r	nem megadott a CUPL4 forrásban	PAL19L8R	EXAMPLES/PRIORITY.PLD: Device=p1
 f507	Texas Instruments	PSG507	EXAMPLES/REFRESH.PLD: Company=Texas Instruments; Device=F507; Allowable Target Device Types: TI PSG507	jelölt; a példa explicit gyártót és célnevet mutat, de a Partno mező nem eszközrendelési kód
 g20ra10	nem megadott a CUPL4 forrásban	PAL20RA10	EXAMPLES/RIPPLE8.PLD: Device=G20RA10; Allowable Target Device Types: PAL20RA10 (egyedüli típusnév a kommentben)	jelölt; a példa kompatibilis célnevet ad, a gyártó nincs megadva
 p19r6t	nem megadott a CUPL4 forrásban	PALT19R6	EXAMPLES/STEPPER.PLD: Device=p19r6t; Allowable Target Device Types: PALT19R6 (egyedüli típusnév a kommentben)	jelölt; CUPL4 példa alapján, gyártói adatkönyvi megerősítés nélkül
+ep300	Altera	EP310	MCUPL.EXE Device Selection Guide hierarchikus EP300/310 családcsoportja + 0DEV.LST ep300 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit EP310↔ep300 kulcsot
+f100	Signetics	82S101	MCUPL.EXE Device Selection Guide hierarchikus F100/101 családcsoportja + 0DEV.LST f100 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit 82S101↔f100 kulcsot
+f100	Signetics	PLS101	MCUPL.EXE Device Selection Guide hierarchikus F100/101 családcsoportja + 0DEV.LST f100 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit PLS101↔f100 kulcsot
+f839	National	87X840	MCUPL.EXE Device Selection Guide hierarchikus F839/840 családcsoportja + 0DEV.LST f839 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit 87X840↔f839 kulcsot
+f839	Texas Instr.	TIFPLA840	MCUPL.EXE Device Selection Guide hierarchikus F839/840 családcsoportja + 0DEV.LST f839 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit TIFPLA840↔f839 kulcsot
+f9800	Toshiba	TC9801P	MCUPL.EXE Device Selection Guide hierarchikus F9800/9801 családcsoportja + 0DEV.LST f9800 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit TC9801P↔f9800 kulcsot
+g16v8	AMD/MMI	PALCE16V8	MCUPL.EXE Device Selection Guide GAL/G16V8 családkörnyezete + 0DEV.LST g16v8 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit PALCE16V8↔g16v8 kulcsot
+g20v8	AMD/MMI	PALCE20V8	MCUPL.EXE Device Selection Guide GAL/G20V8 családkörnyezete + 0DEV.LST g20v8 belső cél	családcsoport-alapú jelölt; a Guide nem ad explicit PALCE20V8↔g20v8 kulcsot
