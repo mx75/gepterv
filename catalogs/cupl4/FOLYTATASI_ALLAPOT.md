@@ -306,6 +306,6 @@ Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221�
 ## 2026-12-15 – A 108 üres csomagváltozat első adatkönyvi köre
 
 - A GitHub-visszaolvasás alapján a `valtozat_kapcsolatok.tsv` 114 csomagváltozatot tartalmaz; közülük 108-nak üres a főlista típusnév-mezője, 6 már megnevezett.
-- Külső adatkönyvek alapján konkrét PLCC/LCC opciót dokumentáltam 17 külön belső változathoz: Altera EP600/EP900 (2), Lattice GAL20V8/GAL22V10/GAL6001 (3), National PAL12L10/PAL14L8/PAL16L6/PAL18L4/PAL20L2/PAL20C1/PAL20L8/PAL20R4/PAL20R6/PAL20R8/PAL20RA10 (11), valamint AMD/TI PAL20L8/R4/R6/R8 (ugyanaz a 4 belső cél, két gyártói családjelölttel).
+- Külső adatkönyvek alapján konkrét PLCC/LCC opciót dokumentáltam 16 külön belső változathoz: Altera EP600/EP900 (2), Lattice GAL20V8/GAL22V10/GAL6001 (3), National PAL12L10/PAL14L8/PAL16L6/PAL18L4/PAL20L2/PAL20C1/PAL20L8/PAL20R4/PAL20R6/PAL20R8/PAL20RA10 (11), valamint AMD/TI PAL20L8/R4/R6/R8 (ugyanaz a 4 belső cél, két gyártói családjelölttel).
 - A gyártói típusnevek csomagváltozat-specifikus jelöltként kerültek a `valtozat_kapcsolatok.tsv` utolsó oszlopába. A főlista nem változott; nincs automatikus alapnév-örökítés, rendelésikód-kutatás vagy JED-támogatási állítás.
-- A további 91 üres csomagváltozat és a 10 családváltozat kutatása nyitott.
+- A további 92 üres csomagváltozat és a 10 családváltozat kutatása nyitott.
