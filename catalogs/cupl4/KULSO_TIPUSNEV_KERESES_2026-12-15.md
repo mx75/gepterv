@@ -2049,3 +2049,18 @@ Mindkét típus fizikai MMI/AMD PAL-eszköz, és a CUPL4 MCUPL Guide belső cél
 Források:
 - MMI 1985 LSI Data Book, 6th ed., PAL/HAL chart: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
 - AMD 1988 PAL Device Data Book, Programmer Reference Guide (Data I/O): https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=105
+
+## Kilencvennyolcadik keresési kör – p23s8 és Atmel V750/V2500 kereszthivatkozások
+
+**p23s8** – a CUPL4 MCUPL Guide 813. sora AMD/MMI AMPAL23S8 nevet rendel a belső célhoz. Az AMD 1988 PAL Device Data Book az AmPAL23S8-20 és AmPAL23S8-25 típusokat a TTUCMOS AmPAL családban dokumentálja. A típus 20 lábú PAL-alapú sequencer: 14 regiszter, 4 kimeneti makrocella és 6 belső állapotregiszter. Az AMD programmer reference is felsorolja programozható eszközként.
+
+**v2500** – az Atmel AN0458 Table 1 közvetlenül megfelelteti az ATV2500 DIP tokot a CUPL Device Name V2500 névvel, a PLCC tokot pedig V2500LCC-vel. A CUPL4 MCUPL Guide 320. sora is Atmel ATV2500-at rendel a v2500 belső célhoz.
+
+**v750** – az Atmel AN0459 Table 1 közvetlenül megfelelteti az ATV750 DIP tokot a CUPL Device Name V750 névvel, a PLCC tokot pedig V750LCC-vel. A CUPL4 MCUPL Guide 319. sora Atmel ATV750-at rendel a v750 célhoz.
+
+Mindhárom gyártói típusnév és a CUPL4 cél-hozzárendelés alátámasztott. Az Atmel kereszthivatkozás gyártói CUPL-név-megfeleltetés, de nem bizonyít repo-specifikus CUPL4 4.0a JED-futtatást. Az AmPAL23S8 speed suffixek és az Atmel package-specific ordering suffixek a későbbi order-code körre maradnak.
+
+Források:
+- AMD 1988 PAL Device Data Book, AmPAL23S8: https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=169
+- Atmel AN0458, ATV2500 ↔ V2500/V2500LCC: https://ww1.microchip.com/downloads/en/Appnotes/doc0458.pdf
+- Atmel AN0459, ATV750 ↔ V750/V750LCC: https://ww1.microchip.com/downloads/en/Appnotes/doc0459.pdf
