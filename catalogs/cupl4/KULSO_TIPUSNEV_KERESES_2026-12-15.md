@@ -1,0 +1,70 @@
+# CUPL4 – külső típusnév-keresés, 2026-12-15
+
+## Cél és besorolási szabály
+
+A belső CUPL4 azonosítókból képzett gyártói típusnév-jelöltekre célzott külső keresés történt. A keresés a fizikai típusnév létezését, gyártói családját, architektúráját, lábszámát és – ha a forrás kifejezetten közli – a CUPL device name megfeleltetést ellenőrzi.
+
+**Fontos:** a gyártói típusnév létezése vagy egy külső CUPL-név-megfeleltetés nem bizonyítja automatikusan a repo CUPL4 4.0a binárisainak JED-kimenetét. Ezért a jelöltek státusza nem lett automatikusan átminősítve, és a 326 soros fizikai főlista nem változott.
+
+## Eddig megjelölt jelöltsorok
+
+A `gyartoi_tipusnevek_jeloltek.tsv` 515 rekordjából 47 kapott `KÜLSŐ ELLENŐRZÉS (2026-12-15)` megjegyzést.
+
+### Atmel – közvetlen gyártói CUPL Device Name megfeleltetés
+
+- `v750` ↔ `ATV750`: Atmel AN0459, Table 1-1: ATV750 DIP → CUPL Device Name V750; ATV750 PLCC → V750LCC.
+- `v2500` ↔ `ATV2500`: Atmel AN0458, Table 1: ATV2500 DIP → V2500; ATV2500 PLCC → V2500LCC.
+
+Források:
+- https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf
+- https://dtsheet.com/doc/1838468/view-detail-for-using-the-atv2500-and-atv2500b
+
+Ezek közvetlen, gyártói CUPL Device Name kapcsolatok, de nem a repo saját CUPL4 4.0a binárisain végzett JED-próbák.
+
+### Signetics – fizikai típusnév és architektúra megerősítése
+
+A Signetics 1987 és 1989 PLD adatkönyvek megerősítik többek között a PLS103, PLS151, PLS155, PLS157, PLS159, PLS162 és PLS163 típusok létezését, architektúráját és lábszámát.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=16
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=14
+
+Ez a gyártói típusok létezését igazolja. A CUPL4 belső azonosítóhoz való kapcsolat továbbra is családcsoport/prefix alapú jelölt, kivéve ahol külön CUPL-példa vagy átnevezési forrás van.
+
+### MMI/AMD – PAL családnevek megerősítése
+
+Az 1981 MMI PAL Handbook és MMI Bipolar LSI Data Book közvetlenül felsorol többek között PAL10H8, PAL10L8, PAL12H6, PAL12L6, PAL14H4, PAL14L4, PAL16C1, PAL16H2, PAL16L2, PAL16L6, PAL16L8, PAL16R4/R6/R8, PAL18L4, PAL20L2 és PAL20L10 típusokat.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_PAL_Handbook_2ed.pdf#page=5
+- https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=5
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=97
+
+Az 1990 AMD PAL Device Data Book megerősíti többek között a PAL20R4/R6/R8, PAL20X4/X8/X10 és PAL24L10/R10 típusokat.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=42
+- https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=40
+
+A PAL16P8/RP4/RP6/RP8, PAL20S10, PAL32R16 és PAL64R32 esetében a rendelkezésre álló 1985-ös MMI adatkönyv OCR-másolata gyengébb forrásminőségű; ezt a jelöltsorokban külön jeleztem.
+
+Forrás:
+- https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+
+### Cypress – a típusjelölések létezése, de nem egyértelmű belső hozzárendelés
+
+A CY10E301, CY10E302, CY100E301 és CY100E302 típusjelölések külső listában szerepelnek. A CUPL4 README többes név/mnemonic sora miatt a p16p8c/p16p4c hozzárendelés nem egyértelmű; ezt nem oldottam fel automatikusan.
+
+Források:
+- https://eur-lex.europa.eu/legal-content/EN-SL/TXT/?from=EN&uri=CELEX%3A31992R1626
+- https://device-search.up.railway.app/ms?mfr=Cypress
+
+## Jelenlegi számláló
+
+- Külső kereséssel megjelölt jelöltsor: **47 / 515**.
+- A 47 sorban külön maradt a gyártói típusnév létezése, a CUPL4 belső azonosítóhoz való kapcsolat és a tényleges CUPL4 4.0a JED-kimenet bizonyítottsága.
+- A fizikai főlista továbbra is **326** soros; ebben a körben nem történt módosítás.
+
+## Folytatás
+
+A következő körben a még nem ellenőrzött jelölt típusnevekre kell célzottan keresni. A találat nélküli jelöltek nyitottak maradnak; gyártói név nem öröklődik át puszta prefixhasonlóságból.
