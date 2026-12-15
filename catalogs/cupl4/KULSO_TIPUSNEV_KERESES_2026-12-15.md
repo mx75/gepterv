@@ -83,3 +83,21 @@ Források:
 - https://ftpmirror.your.org/pub/misc/bitsavers/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=171
 
 Az új körrel a megjelölt jelöltsorok száma **59 / 515**. A külső típusnév létezését továbbra is elkülönítjük a CUPL4 belső azonosítóhoz való pontos kapcsolattól és a CUPL4 4.0a JED-kimenet bizonyítékától.
+
+
+## Harmadik keresési kör – Signetics gyártói adatkönyv
+
+A 1989-es Signetics Application Specific Products / Programmable Logic adatkönyv további **17 jelöltsorhoz** adott közvetlen gyártói típusnév-megerősítést (14 különböző típusnév, több belső jelölt- és gyártói névvariáns sorában): PLS100, PLS101, PLS105, PLS153, PLHS153, PLS155, PLS161, PLS167, PLS168, PLS173, PLHS473, PLUS405, PLHS501 és PLHS502. A könyv terméktáblázata több típusnál architektúrát, lábszámot és termékcsaládot is közöl.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=14
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=23
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=112
+
+A gyártói adatkönyvi típusnév-létezés nem azonos a CUPL4 belső azonosító explicit alias-kulcsával, és nem bizonyít repo-specifikus CUPL4 4.0a JED-kimenetet. A jelöltek `kapcsolat_szintje` mezőjét ezért nem minősítettem át.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **76 / 515** (korábban 59 / 515).
+- A megjelölés összesen **73 különböző belsőazonosító/típusnév párt** érint.
+- A fizikai főlista továbbra is **326** soros; ebben a körben nem változott.
