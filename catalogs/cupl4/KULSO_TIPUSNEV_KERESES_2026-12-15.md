@@ -1222,3 +1222,27 @@ A PAL22V10 általános AMD/MMI családnévként került megjelölésre; a többi
 - Még nyitott sor: **85**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvennegyedik keresési kör – általános PAL/GAL architektúra-mnemonikák
+
+Ez a kör **nem növelte** a gyártói típusnévvel megerősített sorok számát; öt gyártó nélküli jelölt értelmezését pontosította:
+
+- `PAL12P10`
+- `PAL14P8`
+- `PAL16P6`
+- `GAL16V8`
+- `GAL20V8`
+
+Az Advanced PLD3/Protel dokumentáció kifejezetten kimondja, hogy a device mnemonic az architektúrát nevezi meg, nem magát az alkatrészt; egy mnemonic több gyártó fizikai eszközére is hivatkozhat. A PAL12P10/PAL14P8/PAL16P6 ezért általános PAL-architektúra-jelölésként, a GAL16V8/GAL20V8 pedig több gyártónál használt GAL-családnévként kezelendő. Egyik sem egyedi gyártói order code.
+
+Forrás:
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+- https://www.paperzz.com/doc/6711309/advanced-pld3-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E8%A8%80%E8%AA%9E%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9
+
+A megjegyzések a táblában szerepelnek, de nem számoltam őket gyártói fizikai típusnévként megerősített soroknak.
+
+## Aktuális állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **431 / 516**.
+- Még nyitott sor: **85**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
