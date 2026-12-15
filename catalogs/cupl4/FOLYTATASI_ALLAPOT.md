@@ -599,3 +599,8 @@ Az AMD 1988-as PLPL V2.1 leírása 13 további, a CUPL4 MCUPL Guide-ban szerepl�
 ## 2026-12-15 – Atmel 4.0a verziószintű keresztellenőrzés
 
 Az 1996-os WinCUPL 4.7b kereszthivatkozás az ATF16V8B/L→G16V8 és ATF20V8B/L→G20V8 kapcsolatokat, továbbá az ATV750→V750 és ATV2500→V2500 kapcsolatokat 4.0a ajánlott verziószinttel sorolja fel. Az ATF16V8B/L és ATF20V8B/L új külső jelölt lett; az ATV750/ATV2500 meglévő jelöltek bizonyítékleírása frissült. Ez erős verziószintű külső korroboráció, nem a repo CUPL4 4.0a binárisainak futtatási/JED-példája. A jelölttábla 510 rekordos, a 185 érintett ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 73 tételes.
+
+
+## 2026-12-15 – Intel 5C060/5C090/5C180 explicit Altera-kompatibilitás
+
+Az Intel 1989-es adatkönyve explicit módon 100%-os hardverkompatibilitást állít: 5C060↔EP600, 5C090↔EP900, 5C180↔EP1800. A CUPL4 MCUPL Guide mindhárom Intel-típust a megfelelő célcsoportban sorolja fel. Ez erős hardver-kompatibilitási bizonyíték, de nem CUPL4 alias- vagy JED-futtatási bizonyíték; a jelöltek státusza változatlan. A külső bizonyítéktábla 75 tételes, a jelölttábla 510 rekordos maradt.
