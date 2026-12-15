@@ -185,7 +185,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 ### Módosított kutatási állomány
 
 - `mcupl_gyartoi_lista.tsv`: 486 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 1 egyeztetés nélkül maradt Guide-bejegyzés (PLX464).
-- `valtozat_kapcsolatok.tsv`: 132 szerkezeti változatkapcsolat (114 csomagváltozat, 18 családváltozat), automatikus típusnév-örökítés nélkül. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új MCUPL Guide-kapcsolattal (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés), valamint 6 Lattice GAL mód/família és 1 National PAL16P8V jelölttel bővült.
+- `valtozat_kapcsolatok.tsv`: 132 szerkezeti változatkapcsolat (114 csomagváltozat, 18 családváltozat), automatikus típusnév-örökítés nélkül. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új MCUPL Guide-kapcsolattal (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés), valamint 6 Lattice GAL mód/família, 1 National PAL16P8V és 1 generic GAL20V8 jelölttel bővült.
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
