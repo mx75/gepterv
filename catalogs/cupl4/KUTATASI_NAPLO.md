@@ -1020,3 +1020,8 @@ Az f163 két Signetics jelöltje külső forrásalapú státuszt kapott. Az aktu
 ## 2026-12-15 – Signetics 82S/PLS névkapcsolatok f105/f153/f173/f179
 
 A Signetics/Mullard 1991-es katalógus és a Signetics terméktáblák közvetlenül párosítják: 82S105→PLS105, 82S153→PLS153, 82S173→PLS173, 82S179→PLS179. A PLS153/173/179 terméktáblás sorok az architektúrát is megadják. A nyolc 82S/PLS jelölt külső forrásalapú státuszt kapott; a CUPL4 f105/f153/f173/f179 ID-kapcsolat továbbra is MCUPL családkörnyezetből ered.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a f105/f153/f173/f179 82S/PLS kapcsolatok után
+
+Az aktuális 515 rekordos jelölttábla: 411 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 49 külső forrásalapú jelölt. A családcsoportos 411 rekord 161 ID-t érint; a másik 104 rekord 65 ID-t, 41 ID átfedéssel és 24 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID. A külső bizonyítéktábla 92 tételes.
