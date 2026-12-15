@@ -424,3 +424,12 @@ Források:
 - A JED főlista változatlan: 1 igazolt belső cél (`g16v8s`), 326 nyitott PLD-jelölt.
 
 Forrás: LDI CUPL Users Guide (©1983, 1998), CUPL Data Flow, 5. oldal (a CUPL által létrehozott letöltési fájlhoz a CSIM hozzáfűzheti a tesztvektorokat), valamint Output Files, 156. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
+
+## 2026-12-15 – A 33 hiányzó névmező célzott áttekintése és PLX448 feloldása
+
+- A főlista 213 soros, explicit tokozásjelölés nélküli alcsoportjában eredetileg 33 üres cupl4_mnemonic_vagy_tipusnev mezőt azonosítottam. A 33 belső azonosító: ep300, f16v8s, f16v8d, f9800, f18v8zd, f18v8zs, g16v8ma, g16v8ms, g16v8s, g16v8as, p16p8h, p16p8v, p16sp8, f839, f20v8s, f20v8d, g16z8s, g16z8ma, g16z8ms, g20v8ma, g20v8ms, g20v8s, g20v8as, p20rsp6, p20rsp8, p20xrp8, p20xrp10, plx448, f100, pc508, ep1200, ep1800, pld9000.
+- A gyartoi_tipusnevek_jeloltek.tsv és valtozat_kapcsolatok.tsv egyeztetése azt mutatta, hogy mind a 33-hoz van legalább valamilyen jelölt vagy szerkezeti változatkapcsolat. Ez nem jelenti azt, hogy minden névjelölt igazolt gyártói alias: a családszintű és külső megfeleltetések jelöltként maradnak.
+- A CUPL4 saját EXAMPLES/VMESLAVE.PLD példája közvetlenül összekapcsolja a plx448 belső azonosítót a PLX448 névvel: Device plx448, Company PLX Technology, Allowable Target Device Types: PLX448. A főlista és az eszközjelöltek.tsv sorát ennek megfelelően frissítettem; a plx448 kikerült a nyitott névjelöltek táblájából.
+- Az eredmény: a 213-as alcsoportban 181 kitöltött és 32 üres megnevezés maradt. A teljes 327-es főlistában 186 kitöltött és 141 üres megnevezés van.
+- A fennmaradó 32 üres sor közül 22-nek van gyártói/típusnév-jelöltje, 18-nak családváltozat-kapcsolata; a két halmaz uniója 32. Tíz sor kizárólag családváltozat-kapcsolattal rendelkezik: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h.
+- A PLX448 névazonosítás nem bizonyít eszközönkénti JEDEC-kimenetet; JEDPROBE és DOS-futtatás nem történt.
