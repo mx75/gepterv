@@ -531,3 +531,20 @@ Források:
 - Signetics 1989 PLD Data Book, PLS173: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=177
 - Signetics 1989 PLD Data Book, PLC473: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=195
 - PADS Libraries Reference Guide, AMD library, PAL20RP/PAL20XRP: https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=47
+
+
+## 2026-12-15 – Csomagváltozatok harmadik ellenőrzési köre
+
+Újabb 7 korábban üres belső csomagváltozathoz került külső bizonyíték:
+
+- Signetics: `f168lcc` → PLS168 és `f179lcc` → PLS179 PLCC(28) változatára másodlagos programozó-/kompatibilitási listák adnak adatot. Ezek nem gyártói adatlapok, ezért gyengébb bizonyítéki fokozatban maradnak.
+- National: `p20x4lcc`, `p20x8lcc`, `p20x10lcc` → PAL20X4/X8/X10. A National 1990 PLD Data Book az Exclusive-OR PAL családhoz 28-lead PLCC JEDEC és non-JEDEC pin-konverziót, valamint V/XV csomagkódot ad.
+- AMD/MMI: `p1020p8lcc` → PAL10H20P8 (24-pin SKINNYDIP/28-pin PLCC); `p1020ev8lcc` → PAL10H20EV8/PAL10020EV8 (24-pin DIP/28-pin PLCC). Az utóbbihoz Philips gyártói adatlap áll rendelkezésre.
+
+A három kör összesen 33 külön, eredetileg név nélküli CUPL4 csomagváltozathoz ad külső csomagolási bizonyítékot. A 108 üres csomagváltozatból 75 marad külső csomagbizonyíték nélkül. A `p20l10lcc` esetén a National adatlap csak sales-office egyeztetéssel elérhető PLCC-opciót említ; ezt nem számoltam megerősített csomagváltozatnak. A főlista változatlan, és a bizonyítékok nem jelentenek JED-kimeneti igazolást.
+
+Források:
+- National PAL20X4/X8 adatlapok és 1990 PLD Data Book: https://datasheets.pl/elementy_czynne/IC/PAL/PAL20X4.pdf#page=9 ; https://datasheets.pl/elementy_czynne/IC/PAL/PAL20X8.pdf#page=9 ; https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=112
+- AMD/MMI PAL10H20P8 adatlap: https://device.report/m/1ca2d08993138223d7928ad2110741a14d0f89f2414f6871ef2ec5b4af9f04bc
+- Philips 10H20EV8/10020EV8 adatlap: https://www.alldatasheet.com/html-pdf/15020/PHILIPS/10H20EV8-4F/250/1/10H20EV8-4F.html
+- Signetics PLS168/PLS179 másodlagos csomaglisták: https://manuals.plus/m/396fee0b0c545d6e7f4064292987ff76f51e58c1356ec967c43bcc8280f6fecc.pdf#page=15 ; https://device-search.up.railway.app/sa?adapter=ASM28P
