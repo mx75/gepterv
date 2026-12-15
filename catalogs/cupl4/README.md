@@ -204,3 +204,10 @@ A külső gyártói bizonyítéktábla 56 tételes lett. A jelölttábla 508 rek
 ## P22V10 – AMD AmPAL22V10 külső keresztmegfeleltetés (2026-12-15)
 
 Az AMD 1988-as PAL Device Data Bookjának PLPL V2.1 leírása explicit módon kimondja, hogy az `AmPAL22V10` adatbázisfájl neve `P22V10`. A CUPL4 MCUPL Guide az AmPAL22V10 típust a `p22v10` célcsoportban sorolja fel. Ez erős gyártói/fejlesztőkörnyezeti keresztellenőrzés, de a névkapcsolat az AMD PLPL-re vonatkozik, nem a CUPL4 4.0a-ra; a jelölt státusza változatlan.
+
+
+## AMD PLPL V2.1 – további 13 AmPAL-család keresztellenőrzése (2026-12-15)
+
+Az AMD 1988-as PAL Device Data Bookja a PLPL V2.1 által támogatott AmPAL-eszközök között felsorolja a 18P8, 23S8, 20L10, 20RP10/8/6/4, 22XP10, 20XRP10/8/6/4, 29M16 és 29MA16 családokat. Ugyanez a leírás kimondja, hogy minden támogatott eszköz adatbázisfájl-neve a P betűből és a numerikus típusjelölésből áll. A CUPL4 MCUPL Guide-ban szereplő megfelelő AMD/MMI jelöltek ezért külső P-mnemonic keresztellenőrzést kaptak. A dokumentum az AMD PLPL compileréhez tartozik, nem CUPL4-hez; a jelöltek státusza változatlan. 13 meglévő rekord forrásleírása és főlista-összesítése frissült.
+
+A külső gyártói bizonyítéktábla 70 tételes lett; a jelölttábla továbbra is 508 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
