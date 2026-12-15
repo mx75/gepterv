@@ -2261,3 +2261,15 @@ Források:
 - Signetics 1990 PLD Data Handbook, PLUS405-37/-45/-55: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=329
 - Signetics 1990 PLD Data Handbook, PLC415-16: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=275
 - Signetics 1991 Military Products Volume 2, PLC415/BXA/BXAOT: https://archive.decromancer.ca/bitsavers.org/components/signetics/_dataBooks/1990_Signetics_Military_Products_Volume_2.pdf#page=14
+
+## Száztizedik keresési kör – f501/f502 Signetics PML eszközök
+
+**f501** – a Philips Components/Signetics eredeti PLHS501 adatlapja Programmable Macro Logic (PML) eszközként azonosítja a fizikai típust. A CUPL4 `0DEV.LST` az f501 belső célt 52 lábúként adja meg, PLD40.DL definícióval. A gyártói típusnév fizikai létezése igazolt; a pontos package drawing/order suffix ebben a körben nem került elő.
+
+**f502** – a Philips Components/Signetics 1990. január 9-i 853-1405 termékspecifikáció a PLHS502-t Programmable Macro Logic (PML) eszközként dokumentálja. A CUPL4 `0DEV.LST` az f502 belső célt 64 lábúként adja meg, szintén PLD40.DL definícióval. A fizikai típusnév igazolt; a pontos gyártói csomagrajz/suffix nem került elő.
+
+Mindkét eszköz PML, nem szokásos FPLA; a katalógusban külön architektúraként kell megtartani. A CUPL4 Guide/0DEV.LST soronkénti alias-kulcs és a repo CUPL4 4.0a közvetlen JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- Signetics PLHS501 original manufacturer datasheet index: https://www.datasheetarchive.com/?q=PLHS501
+- Signetics PLHS502 Document 853-1405, Product Specification: https://www.datasheetarchive.com/?q=PLHS502
