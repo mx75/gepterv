@@ -1001,3 +1001,26 @@ Forrás:
 - Még nyitott sor: **121**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenharmadik keresési kör – VLSI VP EPLD típusok
+
+**6 további jelöltsor** kapott keresztforrásos megerősítést:
+
+- `p10p8` – VP10P8
+- `p12p6` – VP12P6
+- `p14p4` – VP14P4
+- `p16p2` – VP16P2
+- `p16rp4` – VP16RP4
+- `p16rp6` – VP16RP6
+
+Az 1989 IC Master VLSI Technology termékindexe mindegyik típust külön sorban felsorolja, a VLSI termékismertető oldalszámával. A Data I/O Model 60A programmer device list ugyanezeket VTI EPLD-ként, DIP tokozással és programozói algoritmus-azonosítóval közli. Két független másodlagos forrás támasztja alá a fizikai eszközök létezését; az eredeti VLSI adatlapokat még meg kell találni.
+
+Források:
+- https://manuals.plus/m/704d2034a34dd74d5be447def70a35de433b9583d1d6c9cc8e59732a0b06d406.pdf#page=176
+- https://bitsavers.org/test_equipment/dataIO/unisite/Device_lists/MOD60A.pdf#page=24
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **401 / 516**.
+- Még nyitott sor: **115**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
