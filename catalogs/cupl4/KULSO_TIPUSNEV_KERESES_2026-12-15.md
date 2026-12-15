@@ -2308,3 +2308,16 @@ A fizikai Toshiba TC9800P típus és a 20-pin DIP csomag igazolt. A pontos fuse-
 Források:
 - Toshiba TC9800P/TC9800FW manufacturer datasheet index: https://www.datasheetarchive.com/?q=tc9800
 - BPM programmer device database, TC9800P DIP20: https://device-search.up.railway.app/ds?device=Toshiba+TC9800P+DIP%2820%29
+
+## Száztizenharmadik keresési kör – g16z8 és g20ra10 gyártói eszközök
+
+**g16z8 (24 pin)** – az SGS-Thomson 1988 GAL kézikönyv a GAL16Z8-at 24-pin 300-mil DIP, in-system re-programmable GAL-ként dokumentálja, nyolc output logic macrocellel és 20-pin PAL eszközök teljes function/fuse-map/parametric emulációs kompatibilitásával; a datasheet PRODUCT PREVIEW státuszú. A Lattice 1991 adatkönyv a fizikai `ispGAL16Z8` alakot dokumentálja 24 lábbal. A CUPL4 Guide Lattice jelölése `GAL16Z8`, a prefixet nem törlöm automatikusan.
+
+**g20ra10 (24 pin)** – a National 1993 gyártói adatkönyv a GAL20RA10-et 24-pin E2CMOS aszinkron PLD-ként dokumentálja, 10 dedikált bemenettel, 10 programozható I/O makrocellával és aszinkron reset/preset funkcióval. Csomagjai 24-pin DIP és 28-lead PLCC.
+
+A két cél fizikai gyártói nevei és package-családjai igazoltak; a g16z8 SGS adatlap PRODUCT PREVIEW státuszát külön megtartottam. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- SGS-Thomson 1988 GAL Product Manual, GAL16Z8: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
+- Lattice 1991 GAL Data Book, ispGAL16Z8: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=121
+- National 1993 PLD Data Book, GAL20RA10: https://bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=127
