@@ -226,3 +226,36 @@
 - A jelöltek táblájában a lábszám mellett csak a belső azonosítóban szó szerint szereplő végződést rögzítem; nem bontom ki és nem normalizálom más tokozásnévvé.
 - A korábbi táblában a 19 `MLCC` végződés tévesen `LCC`-ként szerepelt. Javítottam: most `MLCC végződéssel` olvasható, a nyers belső azonosító változatlan.
 - A `PGA` jelölés egyetlen jelenlegi előfordulása: `p64r32pga` (88 pin). Az `LCC` és `MLCC` jelölések külön maradnak; az `MLCC` jelentését nem találgatom.
+
+
+## 2026-12-15 – CUPLB fitter, névfeloldás és MCUPL Guide együttes vizsgálata
+
+### CUPLB.EXE – a 0015cb hiba vizsgálata
+
+- Az eredeti `apps_extracted/CUPL4/CUPLB.EXE` binárist közvetlenül a repóból kértem le; Git blob SHA: `e8fa1534bbd4a79e8542156ac547756b583c7f16`.
+- A binárisból 136 nyomtatható karakterlánc került elő. A `device not yet fully supported:` hibaüzenet a fájl 84718. bájtpozícióján található.
+- A szó szerinti `0015cb` kód nem szerepel a CUPLB.EXE nyomtatható karakterláncai között. A kód és a hibaüzenet közötti belső vezérlési kapcsolatot a jelenlegi statikus karakterlánc-vizsgálat nem oldotta fel.
+- A CUPLB.EXE külön karakterláncként tartalmazza a `p7c330` és `p7c331` azonosítókat (84051 és 84058 bájtpozíció), valamint több `virtual` előfordulást. Ez külön fitter-specifikus kódelágazásra utalhat, de önmagában nem bizonyít teljes JED-támogatást.
+- A CUPLA.EXE, CUPLC.EXE, CUPLM.EXE, CUPLX.EXE, CUPL.EXE és CBLD.EXE karakterláncainak összevetése nem adott további, a `0015cb` feltételét megnevező CUPL4-szöveget. A GitHub-repón belüli szöveges keresés sem adott ilyen találatot.
+- **Következtetés:** a hiba pontos előfeltétele statikus stringvizsgálattal továbbra sem állapítható meg. Nem kötöm automatikusan sem az összes PLD-hez, sem egyetlen architektúrához. A 327 jelölt státusza ezért változatlan; JEDPROBE-futtatás nem következik ebből.
+
+### A 142 feloldatlan típusnév újraszámolása
+
+- Az aktuális `eszközjelöltek.tsv` 327 sorából 185-ben van kitöltött típusnév és 142-ben üres.
+- A 142 üres sor közül 15 belső azonosítóhoz található legalább egy külön típusnév-jelölt a `gyartoi_tipusnevek_jeloltek.tsv` fájlban; 127-hez jelenleg nincs ilyen jelölt.
+- A 15 jelölttel rendelkező belső azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`.
+- A korábbi állapotlap 13-as száma elavult volt; a jelenlegi jelölttábla gépi újraszámolása 15-öt ad. A jelöltek nem kerültek automatikusan a végleges gyártói típusnév-táblába.
+
+### MCUPL.EXE – Device Selection Guide és belső Device List szétválasztása
+
+- Az eredeti `MCUPL.EXE` Git blob SHA-ja: `aa882e45081ca3c90257e9960ea5a0292a3f7828`.
+- A Device Selection Guide nyers listája 531 gyártó–típusnév bejegyzést tartalmaz. Ebből 473 bejegyzéshez készült belső PLD-azonosító-jelölt, összesen 178 különböző CUPL4-azonosító alatt.
+- A fennmaradó 58 guide-bejegyzés közül 46 a Guide külön `Bipolar PROM` szakaszához tartozik; ezeket a fizikai PLD-katalóguson kívülre soroltam a `mcupl_gyartoi_lista.tsv` fájlban (`kizart_bipolar_PROM`).
+- 12 bejegyzés továbbra sem kapott közvetlen `0DEV.LST` PLD-azonosítót: EP310, EP512, Fairchild 93Z458/459, Signetics 82S101/PLS101, National 87X840, TI TIFPLA840, Toshiba TC9801P, AMD/MMI PALCE16V8/PALCE20V8 és Intel PLX464. Nyolc név mellett rögzítettem a Guide hierarchikus családcsoportjára utaló megjegyzést (EP300/310, F100/101, F839/840, F9800/9801, GAL/G16V8 és GAL/G20V8 környezet), de ezek nem explicit belső ID-kapcsolatok, ezért nem kerültek a jelöltazonosítós oszlopba.
+- A belső Device List külön adat: 180 menüeleméből 177 egyezik a `0DEV.LST` belső azonosítóival; a két MISC kategória és a P23SV8 nem ilyen egyezés. A 177 egyezésből 117 korábban üres típusnévmezőt töltött ki.
+- A két MCUPL-adatforrást nem mosom össze: a gyártói Guide családneveket/típusneveket sorol, a belső Device List a CUPL4 saját menü-mnemonicjait; a köztük lévő családszintű kapcsolat nem lesz automatikusan gyártói alias.
+
+### Következmény
+
+- A `mcupl_gyartoi_lista.tsv` most külön jelöli a 46 kizárt Bipolar PROM sort, a 473 PLD-aliasjelöltet és a 12 közvetlenül nem egyeztetett PLD-gyanús Guide-bejegyzést.
+- A 327 fizikai PLD-cél, az egyetlen JED-példával igazolt `g16v8s` státusza, valamint a JEDPROBE opcionális jellege változatlan.
