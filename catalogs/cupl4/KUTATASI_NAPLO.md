@@ -995,3 +995,8 @@ A Lattice 1991-es GAL Data Book CUPL-support mátrixa alapján öt további Latt
 ## 2026-12-15 – Jelöltstatisztika az ispGAL16Z8 felvétele után
 
 A Lattice ispGAL16Z8 új g16v8s jelöltként bekerült. Az aktuális jelölttábla 515 rekordos: 437 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 23 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 78 rekord 52 ID-t, 36 ID átfedéssel és 16 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID.
+
+
+## 2026-12-15 – Signetics 82S→PLS átnevezések nyolc F-családban
+
+Az 1991-es Signetics/Mullard katalógus explicit átnevezési adatokat ad: 82S103→PLS103, 82S151→PLS151, 82S157→PLS157, 82S159→PLS159, 82S161→PLS161, 82S162→PLS162, 82S167/82S167A→PLS167/PLS167A, 82S168/82S168A→PLS168/PLS168A. A CUPL4 MCUPL Guide a megfelelő Signetics neveket a f103/f151/f157/f159/f161/f162/f167/f168 csoportokban sorolja fel. A 16 jelölt külső forrásalapú státuszt kapott; az internal ID kapcsolat továbbra is MCUPL családkörnyezetből származik, nem közvetlen alias-táblából.
