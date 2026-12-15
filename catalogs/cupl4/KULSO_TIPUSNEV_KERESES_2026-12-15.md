@@ -170,3 +170,24 @@ A források a gyártói termékcsaládot és a fizikai PLD-létezést igazolják
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **145 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Nyolcadik keresési kör – Atmel / WinCUPL gyártói kereszttábla pontosítása
+
+A WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference (1996) közvetlen gyártói táblázata név, tok, lábszám és ajánlott verziószint szerint adja meg az alábbi kapcsolatokat:
+
+- ATF20V8B/L DIP → G20V8, PLCC → G20V8LCC; mindkettőnél 4.0a ajánlott verziószint, 24/28 láb és 64 pterm.
+- ATF22V10B/L DIP → G22V10, PLCC → G22V10LCC; 2.11a ajánlott verziószint, 24/28 láb és 132 pterm.
+- AT22V10/L DIP → P22V10, PLCC → P22V10LCC; 2.11a ajánlott verziószint.
+- Az ATV2500 ↔ V2500/V2500LCC kapcsolatot az Atmel AN0458 és a kereszttábla is megerősíti; az ajánlott szint 4.0a.
+
+Források:
+- https://vthoroe.dk/Elektronik/GAL/wincupl%20devices.pdf#page=1
+- https://dtsheet.com/doc/1838468/view-detail-for-using-the-atv2500-and-atv2500b
+
+**Fontos különbség:** a táblázat a G22V10LCC és ATF22V10B/L kapcsolatot explicit módon igazolja, de 2.11a verziószintet rendel hozzá; ebből nem következik CUPL4 4.0a támogatás. Ezzel szemben a G20V8/G20V8LCC és ATF20V8B/L kapcsolatnál a gyártói kereszttábla 4.0a szintet jelöl. Egyik eset sem helyettesíti a repo saját 4.0a binárisaival végzett JED-próbát.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **149 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
