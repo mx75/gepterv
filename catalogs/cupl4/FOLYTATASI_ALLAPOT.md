@@ -342,3 +342,22 @@ Források:
 - AMD/MMI PAL10H20P8 adatlap: https://device.report/m/1ca2d08993138223d7928ad2110741a14d0f89f2414f6871ef2ec5b4af9f04bc
 - Philips 10H20EV8/10020EV8 adatlap: https://www.alldatasheet.com/html-pdf/15020/PHILIPS/10H20EV8-4F/250/1/10H20EV8-4F.html
 - Signetics PLS168/PLS179 másodlagos csomaglisták: https://manuals.plus/m/396fee0b0c545d6e7f4064292987ff76f51e58c1356ec967c43bcc8280f6fecc.pdf#page=15 ; https://device-search.up.railway.app/sa?adapter=ASM28P
+
+
+## 2026-12-15 – Csomagváltozatok negyedik ellenőrzési köre
+
+Újabb 5 belső változathoz találtam csomagolási bizonyítékot:
+
+- Atmel `v750lcc` → ATV750 PLCC: az Atmel 0459 alkalmazási jegyzet közvetlenül a CUPL `V750LCC` nevet rendeli az ATV750 PLCC változathoz. Ez az eddigi legerősebb, közvetlen CUPL-azonosítót és gyártói változatot összekapcsoló csomagbizonyíték.
+- Signetics `f502lcc` → PLHS502: az 1987 Philips/Signetics PLD Data Book 52-pin PLCC változatot dokumentál.
+- AMD/MMI `p32r16lcc` → PAL32R16: az 1986 MMI Data Book 40/44-pin LCC/PLCC opciót sorol fel.
+- AMD/MMI `p64r32pga` → PAL64R32: ugyanaz a Data Book 84/88-pin változatnál PGA opciót is megad.
+- AMD/MMI `p32vx10lcc` → PAL32VX10: az AMD Data Book PLCC csomagot és külön PLCC package jelölést mutat.
+
+A négy kutatási kör összesen 38 külön, korábban üres CUPL4 csomagváltozathoz ad külső csomagolási bizonyítékot. A 108 üres csomagváltozatból 70 marad bizonyíték nélkül. A főlista változatlan; ezek továbbra is külső csomagváltozat-jelöltek, nem automatikusan végleges CUPL4 aliasok, és nem JEDEC-kimeneti igazolások.
+
+Források:
+- Atmel 0459 Application Note: https://ww1.microchip.com/downloads/en/Appnotes/Atmel-0459-PLD-Using-ATV750-750B-ATF750C-ApplicationNote.pdf#page=1
+- Signetics PLHS502 Data Book: https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1987_IC13_Philips_Semi-Custom_PLD_Logic_Devices.pdf#page=94
+- MMI 1986 LSI Data Book: https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf#page=4
+- AMD PAL32VX10 Data Book: https://device.report/m/1ca2d08993138223d7928ad2110741a14d0f89f2414f6871ef2ec5b4af9f04bc
