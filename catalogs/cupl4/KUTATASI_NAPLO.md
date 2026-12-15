@@ -663,3 +663,35 @@ A teljes 108-as célzott vizsgálat ezzel lezárható: 105 sorhoz van legalább 
 Források:
 - AMD PAL10H20G8 Data Book: https://manuals.plus/m/4aac0fca854549d518272dbd99f87a89dc713fed947bc0ee563448a9c5fda7e6
 - TI TIBPAL12P10 Data Book: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=71
+
+
+## 2026-12-15 – A 10 belső családváltozat vizsgálatának lezárása
+
+A 118 üres főlista-mezőből a 108 csomagváltozat vizsgálatát követően a fennmaradó 10 belső családváltozatot is külön ellenőriztem:
+
+| CUPL4 belső ID | Alapcsalád | Külsőleg igazolt alapcsalád-típus | Változatsaját megfeleltetés |
+|---|---|---|---|
+| `f16v8d` | `f16v8` | Signetics PLC16V8 | nincs igazolva |
+| `f16v8s` | `f16v8` | Signetics PLC16V8 | nincs igazolva |
+| `f18v8zd` | `f18v8z` | nincs közvetlen típusforrás | nincs igazolva |
+| `f18v8zs` | `f18v8z` | nincs közvetlen típusforrás | nincs igazolva |
+| `f20v8d` | `f20v8` | Signetics PLC20V8 | nincs igazolva |
+| `f20v8s` | `f20v8` | Signetics PLC20V8 | nincs igazolva |
+| `g16z8ma` | `g16z8` | SGS/Lattice GAL16Z8 | nincs igazolva |
+| `g16z8ms` | `g16z8` | SGS/Lattice GAL16Z8 | nincs igazolva |
+| `g16z8s` | `g16z8` | SGS/Lattice GAL16Z8 | nincs igazolva |
+| `p16p8h` | `p16p8` | Harris HPL16P8 | nincs igazolva |
+
+A CUPL4 MCUPL Guide a PLC16V8, PLC20V8, GAL16Z8 és HPL16P8 neveket az alapazonosítókhoz kapcsolja. A Signetics 1989, SGS-Thomson 1988, illetve a Protel 98 külső dokumentumok az alapcsaládok fizikai típusainak létezését alátámasztják. Ezekből azonban nem következik a CUPL4 belső `d`, `s`, `z`, `ma`, `ms` vagy `h` változatok pontos gyártói típusa, üzemmódja vagy programozási megfeleltetése. Az `f18v8z` családhoz közvetlen gyártói típusforrás sem került elő.
+
+**Lezárási döntés:** egyik alapcsalád-típusnevet sem örökítjük át a változatokra. A 10 sor üres marad a főlista gyártói típusnév-mezőjében, amíg változatsaját bizonyíték nem kerül elő. Ez nem jelenti azt, hogy az eszközök fizikailag nem léteznek vagy a CUPL4 nem tartalmazza őket; kizárólag a pontos gyártói névkapcsolat nincs bizonyítva.
+
+Ezzel a korábbi 108 csomagváltozatos kutatással együtt a 118 üres főlista-mező mindegyike célzott vizsgálaton esett át. A főlista változatlan: 326 fizikai PLD-cél, 208 kitöltött és 118 üres gyártói típusnév-mező. A 118 üres mezőből 101 csomagváltozathoz konkrét külső típus-/csomagjelölt, 4-hez csak családszintű csomagadat, 3-hoz nincs csomagbizonyíték; a 10 családváltozatnál nincs változatsaját gyártói alias.
+
+Ez a lezárás nem JED-futtatási igazolás, nem rendelési kód-kutatás, és nem pterm/fusemap/OLMC-feldolgozás.
+
+Kapcsolódó külső források:
+- Signetics 1989 PLD Data Manual, PLC16V8: https://bitsavers.computerhistory.org/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=63
+- Signetics 1989 PLD Data Manual, PLC20V8: https://bitsavers.org/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=99
+- SGS-Thomson 1988 GAL Products Manual, GAL16Z8: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
+- Protel 98 PLD device catalog, HPL16P8: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
