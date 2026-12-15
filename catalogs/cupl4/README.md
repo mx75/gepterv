@@ -199,3 +199,8 @@ A jelölttábla frissített állapota 508 rekord: 448 családcsoport/prefix, 15 
 A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában már szereplő TI-típust rendel a megfelelő P-mnemonicokhoz: P16N8, P18N8, P16L8, P16R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10 és P22VP10. A CUPL4 MCUPL Guide ezeket a TI-típusokat a megfelelő belső célcsoportok környezetében sorolja fel. A két, egymástól független fejlesztőkörnyezetből származó egyezés erős külső keresztellenőrzés, de a TI proLogic nem CUPL4: a jelöltek státusza változatlan, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 meglévő jelöltrekord forrásleírását és a főlista aggregált sorait pontosítottam; új jelöltet nem vettem fel.
 
 A külső gyártói bizonyítéktábla 56 tételes lett. A jelölttábla 508 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+
+
+## P22V10 – AMD AmPAL22V10 külső keresztmegfeleltetés (2026-12-15)
+
+Az AMD 1988-as PAL Device Data Bookjának PLPL V2.1 leírása explicit módon kimondja, hogy az `AmPAL22V10` adatbázisfájl neve `P22V10`. A CUPL4 MCUPL Guide az AmPAL22V10 típust a `p22v10` célcsoportban sorolja fel. Ez erős gyártói/fejlesztőkörnyezeti keresztellenőrzés, de a névkapcsolat az AMD PLPL-re vonatkozik, nem a CUPL4 4.0a-ra; a jelölt státusza változatlan.
