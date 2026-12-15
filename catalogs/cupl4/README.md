@@ -150,3 +150,6 @@ A 506 rekord besorolása:
 - 11 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
 Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 448-as csoport különösen családszintű kutatási irány, nem 448 egyedi igazolt megfeleltetés.
+
+
+A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 35 rekord 14 további belső azonosítóhoz kapcsolódik, de más típusú bizonyítéki alapokon (PTOC, README többes név, MCUPL célcsoport/menükörnyezet, példa/kézikönyv vagy külső forrás).
