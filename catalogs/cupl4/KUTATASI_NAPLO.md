@@ -867,3 +867,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 README közvetlenül a 85C060→EP600 és 85C090→EP900 kapcsolatot adja meg. A két Intel adatlap ezt külső, eszközszintű JEDEC-kompatibilitási bizonyítékkal erősíti.
 - Új bizonyítéksorok: `EXT-INTEL-85C060-EP600-JEDEC` és `EXT-INTEL-85C090-EP900-JEDEC`. Ez nem CUPL4-futtatási/JED-példa; a célazonosítók és jelöltstatisztikák változatlanok.
 - A külső bizonyítéktábla 77 tételes lett.
+
+
+## 2026-12-15 – Tektronix CUPL-tervpélda: P22V10 / GAL22V10 / PALCE22V10
+
+- A Tektronix 070-8693-00 szervizkézikönyv 1990/1991-es `.PLD` forrásai között szerepel explicit `Device p22v10` fejlécű terv; az `Allowable Device Types` megjegyzés GAL22V10 és PALCE22V10 típusokat sorol fel. Egy második P22V10 példa ismét megadja a GAL22V10 típust.
+- A PALCE22V10 meglévő p22v10 jelöltjének bizonyítéki besorolása `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT` szintre változott; a Lattice GAL22V10 új jelöltként bekerült a p22v10 célhoz. A GAL22V10 továbbra is szerepel a g22v10 cél jelöltjei között is.
+- A szervizkézikönyv nem nevezi meg a compiler verzióját, és nem tartalmaz CUPL4 4.0a JED-kimenetet; a megjegyzés a terv alternatív eszközeit dokumentálja, nem futtatási tesztet.
+- A jelölttábla 511 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 78 tételes.
