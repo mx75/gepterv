@@ -769,3 +769,8 @@ A jelölttábla 516 rekordos: 402 családcsoport/prefix, 15 PTOC, 12 README-töb
 ## 2026-12-15 – TI PAL20L8/20R4/20R6/20R8
 
 A TI 1988-as adatkönyve igazolja a TIBPAL20L8, TIBPAL20R4, TIBPAL20R6 és TIBPAL20R8 típusokat, 24 lábú JT és 28 lábú FK/FN tokozási rajzokkal. Az 1989-es proLogic kézikönyv a megfelelő P20L8/P20R4/P20R6/P20R8 mnemonicokat adja; a CUPL4 MCUPL Guide a típusokat az azonos nevű belső csoportokban sorolja fel. A négy jelölt külső forrásalapú státuszt kapott; ez nem közvetlen CUPL4 alias/JED bizonyíték.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a TI PAL20L8/R4/R6/R8 után
+
+A jelölttábla 516 rekordos: 398 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 63 külső forrásalapú jelölt. A családcsoportos 398 rekord 159 ID-t érint; a másik 118 rekord 74 ID-t, ebből 48 átfedés és 26 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID; a külső bizonyítéktábla 96 tételes.
