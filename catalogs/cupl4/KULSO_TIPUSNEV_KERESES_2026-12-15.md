@@ -785,3 +785,32 @@ Források:
 - Még nyitott sor: **176**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincnegyedik keresési kör – Signetics PLUS/PLHS/PLC termékcsaládok
+
+A Philips Components/Signetics 1990 Programmable Logic Devices Data Handbook alapján **10 további jelöltsor** kapott megerősítést:
+
+- `p16l8` – PLHS16L8 (gyártói változatok: A/B)
+- `p16r4` – PLUS16R4
+- `p16r6` – PLUS16R6
+- `p16r8` – PLUS16R8
+- `p18p8` – PLHS18P8 (gyártói változatok: A/B)
+- `p18v8` – PLC18V8Z
+- `p20l8` – PLUS20L8
+- `p20r4` – PLUS20R4
+- `p20r6` – PLUS20R6
+- `p20r8` – PLUS20R8
+
+A gyártói kézikönyv a PLUS16 és PLUS20 sorozatoknál az architektúrát, regiszter-/kombinációs kimeneteket, 20/24 lábú tokokat és a DIP/PLCC rendelési suffixeket is közli. A PLHS16L8 és PLHS18P8 esetén A/B változatokat sorol fel. A PLC18V8Z a termékválasztóban 20 lábú eszközként szerepel.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=13
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=62
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=117
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=118
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **350 / 516**.
+- Még nyitott sor: **166**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
