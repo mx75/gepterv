@@ -51,7 +51,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
 - 208 eszközsorban van kitöltve a `cupl4_mnemonic_vagy_tipusnev` mező; 118 sorban üres. Ez nem 118 ismeretlen gyártói típust jelent: a 118 üres cella 108 csomagváltozatra és 10 belső családváltozatra esik. A változatok alapkapcsolatait és külső névjelöltjeit a `valtozat_kapcsolatok.tsv` külön kezeli.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 506 külön, még fel nem oldott gyártói típusnév-jelölt; ezek alternatív aliasai a már megnevezett architektúráknak. A 118 üres főlista-mezőhöz nincs közvetlen névjelölt. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
+- 506 külön, még fel nem oldott gyártói típusnév-jelölt; ezek alternatív aliasai a már megnevezett architektúráknak. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat. A változatkapcsolatok és az azokhoz tartozó külső jelöltek külön táblában szerepelnek.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
@@ -64,7 +64,7 @@ A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexé
 
 ## Csomagváltozatok külső ellenőrzése
 
-A 118 üres főlista-mezőből 108 csomagváltozat. Ezekhez külön külső csomagolási bizonyítékeket rögzítünk a `valtozat_kapcsolatok.tsv` utolsó oszlopában. Az első adatkönyvi kör konkrét PLCC/LCC opciót igazol Altera EP600/EP900, Lattice GAL20V8/GAL22V10/GAL6001, több National PAL-család, valamint AMD és TI PAL20L8/R4/R6/R8 esetén. Ezek külső csomagolási jelöltek, nem automatikusan végleges CUPL4-aliasok; a főlista 118 üres mezője változatlan.
+A 118 üres mnemonic/típusnév-mezőből 108 csomagváltozat. Ezek alapkapcsolatait és külső csomagolási bizonyítékait a `valtozat_kapcsolatok.tsv` rögzíti. Az első adatkönyvi kör konkrét PLCC/LCC opciót igazol Altera EP600/EP900, Lattice GAL20V8/GAL22V10/GAL6001, több National PAL-család, valamint AMD és TI PAL20L8/R4/R6/R8 esetén. Ezek külső csomagolási jelöltek, nem automatikusan végleges CUPL4-aliasok; a főlista 118 üres mezője változatlan.
 
 
 ## Második csomagváltozat-ellenőrzési kör
