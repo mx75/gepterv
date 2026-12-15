@@ -239,3 +239,8 @@ A CUPLB.EXE-ben 27 far-pointeres hibaüzenet-tábla található. A `device not y
 - A típusnév-jelölt állomány aktuális összesítése: 514 jelöltsor, 17 külső bizonyítéksor; a 142 üres típusnévmezőből 24-hez van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
 
 A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` legutolsó, 2026-12-15-i bejegyzésében szerepelnek.
+
+### SGS 1992 adatkönyvi ellenőrzés
+- A SGS 1992 GAL adatkönyvében talált CUPL 4.0a / ST-CUPL példák (`g16v8s`, DLIB-h-200-9) dokumentációs/Expanded Product Terms fájlok, nem JED-fájlok; új támogatott célazonosítót nem adnak.
+- A DLIB-h-200-9 eltér a csomag saját DLIB-h revíziójától. A CUPL 2.11b példák verzióeltérés miatt kizártak.
+- Ez a negatív ellenőrzés sem változtat a főlistán: egyetlen igazolt JED-cél marad `g16v8s`.
