@@ -404,3 +404,14 @@ Források:
 - AMP 1987 IC Socket Catalog: https://www.bitsavers.org/components/amp/catalogs/1987_87-798_AMP_IC_Sockets.pdf#page=127
 - TI TIBPAL20L10 Data Book: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=148
 - Lattice RAL package listing (secondary): https://www.elnec.com/sw/dev_html/lattice_dev.htm
+
+
+## 2026-12-15 – MLCC csomagváltozatok MMI-adatkönyvi feloldása
+
+A 19 darab `MLCC` végű CUPL4 csomagváltozathoz közös, erős külső forrás került elő: az 1985-ös MMI LSI Data Book 20/24-pin PAL/HAL táblája az alábbi típusoknál felsorolja az opcionális L/NL chip-carrier csomagokat: PAL12L10, PAL14L8, PAL16L6, PAL18L4, PAL20L2, PAL20C1, PAL20L10, PAL20X10, PAL20X8, PAL20X4, PAL20L8, PAL20R8, PAL20R6, PAL20R4, PAL20RA10, PAL20S10, PAL20RS10, PAL20RS4 és PAL20RS8.
+
+A könyv csomagkulcsa szerint L = Leadless Chip Carrier, NL = Plastic Leadless Chip Carrier; a part-number kulcsban M = military temperature grade. Ez erősen alátámasztja, hogy a CUPL4 `MLCC` belső végződése katonai/kerámia LCC csomagváltozatot jelölhet, de a CUPL4 saját fájljaiban nem találtam explicit rövidítésfeloldást. Ezért a változatkapcsolati táblában a 19 sorhoz MMI típusnév-jelölt és forrás került, a rövidítés pontos szemantikája továbbra is dokumentációs megjegyzésként szerepel.
+
+Ez a kör 19 új belső változatot érintett; a hat korábbi körrel együtt 83 külön, korábban üres CUPL4 csomagváltozathoz van külső csomagolási adat. A 108 üres csomagváltozatból 25 marad külső bizonyíték nélkül. A főlista változatlan, és a rendelési kódokat nem bontottam ki.
+
+Forrás: 1985 MMI LSI Data Book, PAL part-number/package key és 20/24-pin PAL/HAL package tables: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
