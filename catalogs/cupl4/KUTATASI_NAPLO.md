@@ -474,3 +474,14 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - A v2500lcc főlista- és munkatáblamezője V2500LCC értéket kapott; a korábbi jelöltsor kikerült. A MCUPL Guide Atmel ATV2500 sora közvetlen névkapcsolatként lett besorolva.
 - Új főlista-állapot: 326 fizikai cél, 199 megnevezett és 127 üres. A fennmaradó 9 névjelöltes belső azonosító mind a tokozásjelölés nélküli csoportban van.
 - Ez közvetlen típusnév-megfeleltetés, nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyíték.
+
+## 2026-12-15 – Kilenc további architektúra-mnemonic / típusnév feloldása
+
+- f839 → F839: a CUPL4 MCUPL Guide a TI TIFPLA839 és National 87X839 eszközöket az F839/840 családkörnyezetben sorolja; a TI adatlap igazolja a fizikai TIFPLA839 FPLA-t. Az F előtag és a 839 típusszám a későbbi CUPL-mnemonic leírás szerint F839 architektúra-mnemonicot ad.
+- f9800 → F9800: a CUPL4 MCUPL Guide a Toshiba TC9800P/TC9801P eszközöket az F9800/9801 családkörnyezetben sorolja; a Toshiba adatlap a TC9800P-t fizikai EEPROM-alapú PLD-ként azonosítja. F9800 architektúra-mnemonicként szerepel, a gyártói típusnév TC9800P külön aliasjelölt.
+- p16p8v → P16P8V: a National adatlap pontos PAL16P8V eszközt azonosít, és a belső p16p8v azonosító suffixe megegyezik. A CUPL PAL mnemonic P előtag + standard típusszám szabálya alapján P16P8V architektúra-mnemonic.
+- p16sp8 → P16SP8; p20rsp6 → P20RSP6; p20rsp8 → P20RSP8: a CUPL4 MCUPL Guide pontos TI TICPAL16SP8, TIBPAL20RSP6 és TIBPAL20RSP8 bejegyzéseket tartalmaz. A P előtag + standard típusszám szabálya adja a mnemonicokat; független gyártói adatlapot ezekhez a konkrét típusokhoz ebben a körben nem találtam.
+- p20xrp8 → P20XRP8; p20xrp10 → P20XRP10: a CUPL4 MCUPL Guide AMD/MMI AMPAL20XRP8 és AMPAL20XRP10 bejegyzéseit az AMD PAL Device Handbook is megerősíti fizikai PAL-eszközként; a CUPL mnemonic P előtag + standard típusszám.
+- pc508 → 85C508: a CUPL4 MCUPL Guide Intel 85C508 bejegyzése a pc508 belső célhoz tartozik; az Intel 1989 Microcomputer Programmable Logic Handbook a 85C508-at fizikai CHMOS EPLD-ként azonosítja.
+- A kilenc érték bekerült a főlistába és a részletes munkatáblába. A főlista aktuális állapota 326 fizikai célból 208 megnevezett és 118 üres. A fennmaradó 118 üres sor 108 csomagváltozatból és 10 belső családváltozatból áll; ezeknél a base név automatikus örökítése továbbra sem történt meg.
+- Ezek az adatok architektúra-mnemonic vagy gyártói típusnév-azonosítások; nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyítékok.
