@@ -1966,3 +1966,21 @@ Források:
 - MMI 1981 Bipolar LSI Data Book, 4th ed., PAL Series 24: https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
 - National Semiconductor 1990 Programmable Logic Devices Data Book and Design Guide: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=20
 - Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
+
+## Kilencvenharmadik keresési kör – p16h8/p16hd8/p16ld8 aktív magas/alacsony PAL-család
+
+**p16h8** – a CUPL4 MCUPL Guide közvetlen hozzárendelései: AMD/MMI AmPAL16H8 (554), Harris HPL16H8 (555), Lattice RAL16H8 (556), SGS-Thompson RAL16H8 (557), TI TIBPAL16H8 (558). Fizikai eszközként az AMD AmPAL16H8, a Harris HPL-77215 /16H8 és a TI TIBPAL16H8 igazolt. A Harris 1984 gyártói cross-reference az AmPAL16H8/MMI PAL16H8 alakot a HPL-77215 /16H8 eszközhöz rendeli. A RAL16H8 nevek PAL-emulációs konfigurációk, nem fizikai alkatrészek.
+
+**p16hd8** – a Guide közvetlenül AMD/MMI AmPAL16HD8 (559) és TI TIBPAL16HD8 (560) neveket rendel hozzá. Az AMD 1983 gyártói PAL Handbook a 20-Pin PAL Family táblában dokumentálja az AmPAL16HD8-at, nyolc aktív magas kimenettel. A TI 1988 termékválasztó TIBPAL16HD8-15/-25 változatokat sorol fel.
+
+**p16ld8** – a Guide közvetlenül AMD/MMI AmPAL16LD8 (578) és TI TIBPAL16LD8 (579) neveket rendel hozzá. Az AMD 1983 gyártói PAL Handbook az AmPAL16LD8-at nyolc aktív alacsony kimenetű 20-Pin PAL-ként dokumentálja. A TI 1988 termékválasztó TIBPAL16LD8-15/-25 változatokat sorol fel.
+
+A TI 1988 kiválasztó útmutató a HD8/LD8 típusoknál TBA irodalmi számot mutat; a termékcsaládok és a 20 lábú funkcionális besorolás a gyártói táblázatban szerepel, de részletes végleges adatlapot ebben a körben nem találtam. A külön PTOC.EXE-listában szereplő PAL16H8/PAL16HD8/PAL16LD8 neveket nem kevertem a CUPL4 MCUPL Guide közvetlen gyártói bejegyzéseivel.
+
+A `tamogatott_eszközök.tsv` mindhárom cél sorában a fizikai gyártói aliasok maradtak. Mindhárom cél 20 lábú. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- AMD 1983 Programmable Array Logic Handbook, AMD PAL Family table: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1983_AMD_Programmable_Array_Logic_Handbook.pdf#page=46
+- AMD 1983 AmPAL16H8 logic diagram: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1983_AMD_Programmable_Array_Logic_Handbook.pdf#page=54
+- Harris 1984 Bipolar Digital Data Book, AMD/MMI cross-reference: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=17
+- TI 1988 Semiconductor Products Circuit Design Tools and Support Master Selection Guide: https://www.bitsavers.org/components/ti/_dataBooks/1988_SSYC005A_TI_Semiconductor_Products_Circuit_Design_Tools_and_Support_Master_Selection_Guide.pdf#page=211
