@@ -1366,3 +1366,20 @@ A `p12p10` PAL12P10 jelöltet külön architektúra-mnemonika megjegyzéssel lá
 - Külső gyártói adatkönyvvel igazolt jelöltsor: **442 / 516**.
 - A `g16z8` Lattice/GAL16Z8 és `p22cv10` AMD/AMPAL22CV10 jelöltek pontos gyártói alakja továbbra sem igazolt.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+## Hatvanadik keresési kör – Lattice GAL16Z8 keresztforrás
+
+**1 további jelöltsor** kapott másodlagos megerősítést:
+
+- Lattice `GAL16Z8`: a Protel 98 Lattice PLD-katalógusa a típust Lattice gyártói csoportban is felsorolja. Az SGS-Thomson 1988 gyártói adatkönyv közvetlenül igazolja a GAL16Z8 fizikai eszközt, de a Lattice másodforrás/gyártó-hozzárendeléshez elsődleges Lattice adatlap még nem került elő.
+
+Források:
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+- https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **442 / 516**.
+- Még nyitott sor: **74**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
