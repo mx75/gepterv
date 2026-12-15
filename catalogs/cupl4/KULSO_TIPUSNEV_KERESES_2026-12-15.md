@@ -1572,4 +1572,18 @@ A Ricoh 1988 Electronic Devices Data Book EPL 20B Series táblázata mind a nyol
 Forrás:
 - https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=32
 
+## Hetvenharmadik keresési kör – National PAL16RPxA pontos suffix
+
+A külső ellenőrzési számláló nem változott. Három National típusjelöltet a teljes gyártói alakra javítottam:
+
+- PAL16RP4 → **PAL16RP4A**
+- PAL16RP6 → **PAL16RP6A**
+- PAL16RP8 → **PAL16RP8A**
+
+A National Semiconductor 1986 High Speed PAL Series 20AP gyártói adatlapcsaládja a PAL16RP4A/PAL16RP6A/PAL16RP8A típusokat dokumentálja; ezek 20 lábú, regiszteres, programozható polaritású PAL-eszközök. A suffix nélküli alak nem a National teljes rendelési neve.
+
+Források:
+- https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf#page=1
+- https://www.datasheetarchive.com/?q=pal16rp
+
 
