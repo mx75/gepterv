@@ -984,3 +984,9 @@ A Lattice 1991 GAL Data Book 7-1. oldali Logic Compiler Support táblázata a Lo
 ## 2026-12-15 – Jelöltstatisztika a Lattice GAL-családok külső támogatási bizonyítéke után
 
 A Lattice 1991-es GAL Data Book CUPL-support mátrixa alapján öt további Lattice jelölt (GAL18V10, GAL22V10, GAL26CV12, GAL20RA10, GAL6001) külső forrásalapú státuszt kapott. Az aktuális 514 rekordos jelölttábla: 437 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 22 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 77 rekord 52 ID-t, 36 ID átfedéssel és 16 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID.
+
+
+## 2026-12-15 – Lattice ispGAL16Z8 / G16V8S kapcsolat
+
+- A Lattice 1991 GAL Data Book az ispGAL16Z8 Simple módjához CUPL G16V8S device type-ot rendel; külön kimondja, hogy ispGAL16Z8 GAL16V8-ként kezelhető és GAL16V8 JEDEC-fájlokkal programozható.
+- A CUPL4 0DEV.LST tartalmazza a g16v8s célt, ezért a Lattice ispGAL16Z8 új külső forrásalapú jelöltként bekerült. A forrás későbbi a repo CUPL4 4.0a csomagjánál, így runtime-bizonyíték nincs.
