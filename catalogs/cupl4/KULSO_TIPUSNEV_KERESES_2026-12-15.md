@@ -2064,3 +2064,26 @@ Források:
 - AMD 1988 PAL Device Data Book, AmPAL23S8: https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=169
 - Atmel AN0458, ATV2500 ↔ V2500/V2500LCC: https://ww1.microchip.com/downloads/en/Appnotes/doc0458.pdf
 - Atmel AN0459, ATV750 ↔ V750/V750LCC: https://ww1.microchip.com/downloads/en/Appnotes/doc0459.pdf
+
+## Kilencvenkilencedik keresési kör – ep600 Altera/Intel/TI/AMD kompatibilitási csoport
+
+A CUPL4 MCUPL Guide az ep600 belső célcsoporthoz a következő sorokat rendeli: Altera EP600 (300), EP610 (301), EP630 (302), AMD/MMI PALCE630 (303), Intel 5C060 (304), Intel 85C060 (305), TI EP610 (306), TI EP630 (307).
+
+**Gyártói forrással igazolt fizikai eszközök:**
+- **Altera EP600/EP610/EP630** – az Altera 1990 adatkönyve az EP600 sorozatot 16-makrocellás EPLD-családként dokumentálja; EP610/EP610A/EP630 JEDEC-fájl-kompatibilis családtagok. A termékindex az EP600, EP610 és EP630 neveket külön is felsorolja.
+- **Intel 5C060** – az Intel 1989 kézikönyv 600 kapus, 16 makrocellás, 24-pin DIP/28-pin carrier H-EPLD-ként dokumentálja, és kifejezetten 100%-os EP600-kompatibilitást állít.
+- **Intel 85C060** – az Intel PLD610/85C060 adatlap funkció-, pin- és JEDEC-kompatibilitást állít EP600, EP610, EP610A, EP630, PALCE610 és 5C060 eszközökkel.
+- **Texas Instruments EP610/EP630** – a TI 1989/1990 gyártói adatkönyve mindkettőt fizikai, 16-makrocellás EPLD-ként dokumentálja 24-pin DIP/28-pin carrier csomagokkal. Az EP630 részletes adatlapja PRODUCT PREVIEW státuszú.
+
+**AMD PALCE610** – a gyártói adatlap szerint funkcionálisan és fusemap szinten egyenértékű az Altera EP610-zel. Ez alternatív, kompatibilitásalapú jelölt, mert a CUPL4 MCUPL Guide nem sorolja fel külön PALCE610 néven.
+
+**AMD PALCE630** – a CUPL4 Guide 303. sora ezt a pontos alakot tartalmazza, de az AMD 1993 PAL Device Handbook és a PALCE család gyártói adatlapjai PALCE610 típust dokumentálnak, PALCE630-at nem találtam. A PALCE610-et nem nevezem át PALCE630-ra; a Guide PALCE630 jelölése elvetett/ellenőrizetlen alias marad.
+
+A `tamogatott_eszközök.tsv` ep600 sora a gyártói bizonyítékokkal alátámasztott fizikai neveket tartalmazza. A CUPL4 4.0a közvetlen JED-kimeneti próba egyik gyártói típusnál sincs dokumentálva.
+
+Források:
+- Altera 1990 Data Book, EP600 Series EPLDs: https://bitsavers.org/components/altera/_dataBooks/1990_Altera_Data_Book.pdf#page=65
+- Intel 1989 Microcomputer Programmable Logic Handbook, 5C060: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=49
+- Intel PLD610/85C060 compatibility datasheet: https://www.datasheetarchive.com/?q=85c060
+- TI 1990 Programmable Logic Data Book, EP610/EP630: https://www.bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=54
+- AMD PALCE610 family datasheet: https://datasheet.octopart.com/PALCE610H-25JC-AMD-datasheet-182223508.pdf#page=1
