@@ -1,2 +1,328 @@
-cupl4_belso_azonosito	tipusnev	tok_vagy_labszam	bizonyitek	bizonyossag
-g16v8s		20 pin	apps_extracted/CUPL4/0DEV.LST (rev 09, 20 pin) + external CUPL 4.0a evidence: Oakland University 1991 transcript has explicit JEDEC fuse map; Elektronika Praktyczna 2/94 has CSIM-generated JED test file with vectors; both DLIB-h-26-9	KÜLSŐ JED-PÉLDÁVAL IGAZOLT: azonos belső ID és 20 pin; a saját CUPL4 könyvtárban g16v8s szerepel.
+cupl4_belso_azonosito	cupl4_tipusnev_vagy_mnemonic	labszam_vagy_explicit_jeloles	forraskonyvtar	mcupl_menu_mnemonic	konyvtari_bizonyitek	megjegyzes
+ep300		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep320	EP320	20 pin	PLD20.DL	EP320	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f151	F151	20 pin	PLD20.DL	F151	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f153	F153	20 pin	PLD20.DL	F153	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f155	F155	20 pin	PLD20.DL	F155	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f157	F157	20 pin	PLD20.DL	F157	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f159	F159	20 pin	PLD20.DL	F159	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f253	F253	20 pin	PLD20.DL	F253	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f529	F529	20 pin	PLD20.DL	F529	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f16v8	F16V8	20 pin	PLD20.DL	F16V8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f16v8s		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f16v8d		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f9800		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f18v8z	F18V8Z	20 pin	PLD20.DL	F18V8Z	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f18v8zd		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f18v8zs		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8	GAL16V8	20 pin	PLD20.DL	G16V8	0DEV.LST + PLD20.DL	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8ma		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8ms		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8s		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	Azonos belső ID-hez külső CUPL 4.0a / DLIB-h-26-9 JED állomány található; a 0DEV.LST 20 pin értéket ad meg. A repó-lista csak DLIB-h jelölést mutat, a pontos alverziót nem. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g18v10	G18V10	20 pin	PLD20.DL	G18V10	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8a	G16V8A	20 pin	PLD20.DL	G16V8A	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16v8as		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p10h8	PAL10H8	20 pin	PLD20.DL	P10H8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p10l8	PAL10L8	20 pin	PLD20.DL	P10L8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p10p8	P10P8	20 pin	PLD20.DL	P10P8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p10p8v	P10P8V	20 pin	PLD20.DL	P10P8V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12h6	PAL12H6	20 pin	PLD20.DL	P12H6	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12l6	PAL12L6	20 pin	PLD20.DL	P12L6	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12p6	P12P6	20 pin	PLD20.DL	P12P6	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12p6v	P12P6V	20 pin	PLD20.DL	P12P6V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14h4	PAL14H4	20 pin	PLD20.DL	P14H4	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14l4	PAL14L4	20 pin	PLD20.DL	P14L4	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14p4	P14P4	20 pin	PLD20.DL	P14P4	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14p4v	P14P4V	20 pin	PLD20.DL	P14P4V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16c1	PAL16C1	20 pin	PLD20.DL	P16C1	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16h2	PAL16H2	20 pin	PLD20.DL	P16H2	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16h8	P16H8	20 pin	PLD20.DL	P16H8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16hd8	P16HD8	20 pin	PLD20.DL	P16HD8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16l2	PAL16L2	20 pin	PLD20.DL	P16L2	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16l8	PAL16L8	20 pin	PLD20.DL	P16L8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16ld8	P16LD8	20 pin	PLD20.DL	P16LD8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16n8	P16N8	20 pin	PLD20.DL	P16N8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p2	P16P2	20 pin	PLD20.DL	P16P2	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p2v	P16P2V	20 pin	PLD20.DL	P16P2V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p8	PAL16P8	20 pin	PLD20.DL	P16P8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p8h		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p8v		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16r4	PAL16R4	20 pin	PLD20.DL	P16R4	0DEV.LST + PLD20.DL	A külső referencia 1990-08-20-i, DLIB-d-26-11 könyvtárat mutat; a CUPL4 4.0a saját listájában p16r4 szerepel, de verzióazonos futtatási teszt nincs. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16r6	PAL16R6	20 pin	PLD20.DL	P16R6	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16r8	PAL16R8	20 pin	PLD20.DL	P16R8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp4	PAL16RP4	20 pin	PLD20.DL	P16RP4	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp4v	P16RP4V	20 pin	PLD20.DL	P16RP4V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp6	PAL16RP6	20 pin	PLD20.DL	P16RP6	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp6v	P16RP6V	20 pin	PLD20.DL	P16RP6V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp8	PAL16RP8	20 pin	PLD20.DL	P16RP8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rp8v	P16RP8V	20 pin	PLD20.DL	P16RP8V	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16ra8	PAL16RA8	20 pin	PLD20.DL	P16RA8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rsp4	P16RSP4	20 pin	PLD20.DL	P16RSP4	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rsp6	P16RSP6	20 pin	PLD20.DL	P16RSP6	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16rsp8	P16RSP8	20 pin	PLD20.DL	P16RSP8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16sp8		20 pin	PLD20.DL	NINCS_MENU	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18cv8	P18CV8	20 pin	PLD20.DL	P18CV8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18g8	P18G8	20 pin	PLD20.DL	P18G8	0DEV.LST + PLD20.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18n8	P18N8	20 pin	PLD20.DL	P18N8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18p8	P18P8	20 pin	PLD20.DL	P18P8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18u8	P18U8	20 pin	PLD20.DL	P18U8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18v8	P18V8	20 pin	PLD20.DL	P18V8	0DEV.LST + PLD20.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p23s8	PAL23S8	20 pin	PLD20.DL	P23S8	0DEV.LST + PLD20.DL	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep312	EP312	24 pin	PLD24.DL	EP312	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep600	EP600	24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f161	F161	24 pin	PLD24.DL	F161	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f162	F162	24 pin	PLD24.DL	F162	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f163	F163	24 pin	PLD24.DL	F163	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f167	F167	24 pin	PLD24.DL	F167	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f168	F168	24 pin	PLD24.DL	F168	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f173	F173	24 pin	PLD24.DL	F173	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f179	F179	24 pin	PLD24.DL	F179	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f273	F273	24 pin	PLD24.DL	F273	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f473	F473	24 pin	PLD24.DL	F473	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f506	F506	24 pin	PLD24.DL	F506	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f507	F507	24 pin	PLD24.DL	F507	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f839		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f20v8	F20V8	24 pin	PLD24.DL	F20V8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f20v8s		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f20v8d		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f42va12	F42VA12	24 pin	PLD24.DL	F42VA12	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8	G16Z8	24 pin	PLD24.DL	G16Z8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8s		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8ma		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8ms		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8	G20V8	24 pin	PLD24.DL	G20V8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8ma		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8ms		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8s		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8a	G20V8A	24 pin	PLD24.DL	G20V8A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8as		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g22v10	G22V10	24 pin	PLD24.DL	G22V10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g6001	GAL6001	24 pin	PLD24.DL	G6001	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20ra10	G20RA10	24 pin	PLD24.DL	G20RA10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1012c4	P1012C4	24 pin	PLD24.DL	P1012C4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016et6	P1016ET6	24 pin	PLD24.DL	P1016ET6	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016ld4	P1016LD4	24 pin	PLD24.DL	P1016LD4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016ld8	P1016LD8	24 pin	PLD24.DL	P1016LD8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016lm4	P1016LM4	24 pin	PLD24.DL	P1016LM4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016p4	P1016P4	24 pin	PLD24.DL	P1016P4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016p8	P1016P8	24 pin	PLD24.DL	P1016P8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016rm4	P1016RM4	24 pin	PLD24.DL	P1016RM4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016rd4	P1016RD4	24 pin	PLD24.DL	P1016RD4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016rd8	P1016RD8	24 pin	PLD24.DL	P1016RD8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020eg8	P1020EG8	24 pin	PLD24.DL	P1020EG8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020ev8	P1020EV8	24 pin	PLD24.DL	P1020EV8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020g8	PAL10H20G8	24 pin	PLD24.DL	P1020G8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020p8	PAL10H20P8	24 pin	PLD24.DL	P1020P8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p6l16	PAL6L16	24 pin	PLD24.DL	P6L16	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p8l14	P8L14	24 pin	PLD24.DL	P8L14	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12l10	PAL12L10	24 pin	PLD24.DL	P12L10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12p10	P12P10	24 pin	PLD24.DL	P12P10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14l8	PAL14L8	24 pin	PLD24.DL	P14L8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14p8	P14P8	24 pin	PLD24.DL	P14P8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16l6	PAL16L6	24 pin	PLD24.DL	P16L6	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p6	P16P6	24 pin	PLD24.DL	P16P6	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p4c	P16P4C	24 pin	PLD24.DL	P16P4C	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p8c	P16P8C	24 pin	PLD24.DL	P16P8C	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18l4	PAL18L4	24 pin	PLD24.DL	P18L4	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18p4	P18P4	24 pin	PLD24.DL	P18P4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19l8r	P19L8R	24 pin	PLD24.DL	P19L8R	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r4r	P19R4R	24 pin	PLD24.DL	P19R4R	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r6r	P19R6R	24 pin	PLD24.DL	P19R6R	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r8r	P19R8R	24 pin	PLD24.DL	P19R8R	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19l8t	P19L8T	24 pin	PLD24.DL	P19L8T	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r4t	P19R4T	24 pin	PLD24.DL	P19R4T	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r6t	P19R6T	24 pin	PLD24.DL	P19R6T	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r8t	P19R8T	24 pin	PLD24.DL	P19R8T	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20c1	PAL20C1	24 pin	PLD24.DL	P20C1	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20cg10	P20CG10	24 pin	PLD24.DL	P20CG10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20g10	P20G10	24 pin	PLD24.DL	P20G10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l2	PAL20L2	24 pin	PLD24.DL	P20L2	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20p2	P20P2	24 pin	PLD24.DL	P20P2	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l8	PAL20L8	24 pin	PLD24.DL	P20L8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l10	PAL20L10	24 pin	PLD24.DL	P20L10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20p8	P20P8	24 pin	PLD24.DL	P20P8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r4	PAL20R4	24 pin	PLD24.DL	P20R4	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r6	PAL20R6	24 pin	PLD24.DL	P20R6	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r8	PAL20R8	24 pin	PLD24.DL	P20R8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20ra10	PAL20RA10	24 pin	PLD24.DL	P20RA10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp4	P20RP4	24 pin	PLD24.DL	P20RP4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp6	P20RP6	24 pin	PLD24.DL	P20RP6	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp8	P20RP8	24 pin	PLD24.DL	P20RP8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp4a	P20RP4A	24 pin	PLD24.DL	P20RP4A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp6a	P20RP6A	24 pin	PLD24.DL	P20RP6A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp8a	P20RP8A	24 pin	PLD24.DL	P20RP8A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp10a	P20RP10A	24 pin	PLD24.DL	P20RP10A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs4	PAL20RS4	24 pin	PLD24.DL	P20RS4	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs8	P20RS8	24 pin	PLD24.DL	P20RS8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs10	PAL20RS10	24 pin	PLD24.DL	P20RS10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp4	P20RSP4	24 pin	PLD24.DL	P20RSP4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp6		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp8		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20s10	PAL20s10	24 pin	PLD24.DL	P20S10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20sp8	P20SP8	24 pin	PLD24.DL	P20SP8	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x4	PAL20X4	24 pin	PLD24.DL	P20X4	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x8	PAL20X8	24 pin	PLD24.DL	P20X8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x10	PAL20X10	24 pin	PLD24.DL	P20X10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp4	P20XRP4	24 pin	PLD24.DL	P20XRP4	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp6	P20XRP6	24 pin	PLD24.DL	P20XRP6	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp8		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp10		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22cv10	P22CV10	24 pin	PLD24.DL	P22CV10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22cv10z	P22CV10Z	24 pin	PLD24.DL	P22CV10Z	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22p10a	P22P10A	24 pin	PLD24.DL	P22P10A	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22rx8	PAL22RX8	24 pin	PLD24.DL	P22RX8	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22v10	PAL22V10	24 pin	PLD24.DL	P22V10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22vp10	P22VP10	24 pin	PLD24.DL	P22VP10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22xp10	P22XP10	24 pin	PLD24.DL	P22XP10	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p29m16	P29M16	24 pin	PLD24.DL	P29M16	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p29ma16	P29MA16	24 pin	PLD24.DL	P29MA16	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p32vx10	PAL32VX10	24 pin	PLD24.DL	P32VX10	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+plx448		24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22ip6	P22IP6	24 pin	PLD24.DL	P22IP6	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+v750	V750	24 pin	PLD24.DL	V750	0DEV.LST + PLD24.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+pc224	PC224	24 pin	PLD24.DL	NINCS_MENU	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+xl78c800	XL78C800	24 pin	PLD24.DL	XL78C800	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14r21	PMS14R21	24 pin	PLD24.DL	P14R21	0DEV.LST + PLD24.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f100		28 pin	PLD28.DL	NINCS_MENU	0DEV.LST + PLD28.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f103	F103	28 pin	PLD28.DL	F103	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f105	F105	28 pin	PLD28.DL	F105	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f405	F405	28 pin	PLD28.DL	F405	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f415	F415	28 pin	PLD28.DL	F415	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f30k12	F30K12	28 pin	PLD28.DL	F30K12	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f30s16	F30S16	28 pin	PLD28.DL	F30S16	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g26cv12	G26CV12	28 pin	PLD28.DL	G26CV12	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016c4	P1016C4	28 pin	PLD28.DL	P1016C4	0DEV.LST + PLD28.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016pe8	P1016PE8	28 pin	PLD28.DL	P1016PE8	0DEV.LST + PLD28.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020rp4	P1020RP4	28 pin	PLD28.DL	P1020RP4	0DEV.LST + PLD28.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p24r10	P24R10	28 pin	PLD28.DL	P24R10	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p24l10	P24L10	28 pin	PLD28.DL	P24L10	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p26v12	P26V12	28 pin	PLD28.DL	P26V12	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p7c330	CY7C330	28 pin	PLD28.DL	P7C330	0DEV.LST + PLD28.DL	Külső WinCUPL 5.0 mintafájlban szereplő név; CUPL4 4.0a megfeleltetés még csak jelölt. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p7c331	P7C331	28 pin	PLD28.DL	P7C331	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p7c332	P7C332	28 pin	PLD28.DL	P7C332	0DEV.LST + PLD28.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+pc508		28 pin	PLD28.DL	NINCS_MENU	0DEV.LST + PLD28.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f48n22	F48N22	68 pin	PLD40.DL	F48N22	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f501	F501	52 pin	PLD40.DL	F501	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f502	F502	64 pin	PLD40.DL	F502	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep324	EP324	40 pin	PLD40.DL	EP324	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep900	EP900	40 pin	PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep1200		40 pin	PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep1800		68 pin	PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p32r16	PAL32R16	40 pin	PLD40.DL	P32R16	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p64r32	PAL64R32	84 pin	PLD40.DL	P64R32	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+v2500	V2500	40 pin	PLD40.DL	V2500	0DEV.LST + PLD40.DL + MCUPL.EXE Device List	A típusnév a MCUPL menü belső mnemonicja, nem gyártói rendelési kód. A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+pld9000		100 pin	PLD40.DL	NINCS_MENU	0DEV.LST + PLD40.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep600lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f167lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f168lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f173lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f179lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f473lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f506lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f507lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8lcc	G16Z8 LCC	28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8malcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8mslcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g16z8slcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8malcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8mslcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8slcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8alcc	G20V8A LCC	28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g20v8aslcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g22v10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+g6001lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016ld4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016ld8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016rd4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1016rd8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020eg8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020ev8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020g8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p1020p8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12l10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12p10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14l8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14p8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16l6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p4clcc	P16P4CLCC	28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16p8clcc	P16P8CLCC	28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18l4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18p4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19l8rlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19l8tlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r4rlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r4tlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r6rlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r6tlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r8rlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p19r8tlcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20c1lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20g10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l2lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20p2lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20p8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20ra10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp10alcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp4alcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp6alcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rp8alcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rsp8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20s10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20sp8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp4lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp6lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20xrp8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22cv10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22p10alcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22rx8lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22v10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22vp10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p22xp10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p29m16lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p29ma16lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p32vx10lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p14l8mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p16l6mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p18l4mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l2mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20c1mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x8mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20x4mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20l8mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r8mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r6mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20r4mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20ra10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20s10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs4mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p20rs8mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p12l10mlcc		28 pin; belső azonosító MLCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+pc224lcc	PC224LCC	28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+v750lcc		28 pin; belső azonosító LCC végződéssel	PLD28SMT.DL	NINCS_MENU	0DEV.LST + PLD28SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+ep900lcc		44 pin; belső azonosító LCC végződéssel	PLD44SMT.DL	NINCS_MENU	0DEV.LST + PLD44SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p32r16lcc		44 pin; belső azonosító LCC végződéssel	PLD44SMT.DL	NINCS_MENU	0DEV.LST + PLD44SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+p64r32pga		88 pin; belső azonosító PGA végződéssel	PLD44SMT.DL	NINCS_MENU	0DEV.LST + PLD44SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+v2500lcc		44 pin; belső azonosító LCC végződéssel	PLD44SMT.DL	NINCS_MENU	0DEV.LST + PLD44SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
+f502lcc		68 pin; belső azonosító LCC végződéssel	PLD44SMT.DL	NINCS_MENU	0DEV.LST + PLD44SMT.DL	A célazonosító szerepel a CUPL4 DLIB-h könyvtárában.
