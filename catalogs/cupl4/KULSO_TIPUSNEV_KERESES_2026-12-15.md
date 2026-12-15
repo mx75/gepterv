@@ -1909,3 +1909,25 @@ Források:
 - Signetics 1990 PLD Data Handbook: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=13
 - Harris 1984 CMOS HPL Data Book: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_CMOS.pdf#page=143
 - TI 1988 Programmable Logic Data Book: https://device.report/m/58f94626777034986ddfb15e213ec154fcaef06b6657a2ceea9b949709dbe61e
+
+## Kilencvenedik keresési kör – p16l6 fizikai gyártói típusnevek feloldása
+
+A CUPL4 MCUPL.EXE Device Selection Guide öt bejegyzése a p16l6 csoportnál: AMD/MMI PAL16L6 (565), Cypress C16L6 (566), Lattice RAL16L6 (567), National PAL16L6 (568), SGS-Thompson RAL16L6 (569).
+
+**Fizikai alkatrészként igazolt és a CUPL4 Guide által közvetlenül hozzárendelt típusok:**
+- **AMD/MMI PAL16L6** – az 1981 MMI Bipolar LSI Data Book 4. kiadása a PAL Series 24 Part Number Selection táblában sorolja fel, és 24 lábú PAL16L6 logikadiagramot is közöl. A CUPL4 Guide 565. sora közvetlenül a p16l6 célhoz rendeli.
+- **National PAL16L6** – a National 1986 Programmable Logic Design Guide a 24-Pin Small PAL (Standard Speed) csoportban sorolja fel, hat kombinációs kimenettel; külön PAL16L6 logikadiagramot is közöl. A CUPL4 Guide 568. sora közvetlen hozzárendelés.
+
+**Elvetett fizikai alias-jelöltek:**
+- **Cypress C16L6** – a CUPL4 Guide 566. sora tartalmazza, de a Cypress adatlap a 16L6-ot a PLDC20G10/PLDC20G10B 24 lábú generic PLD egyik megvalósítható PAL-architektúrájaként mutatja be. A C16L6 nem külön Cypress alkatrésznév; a PLDC20G10 külön fizikai eszköz.
+- **Lattice RAL16L6** és **SGS-Thompson RAL16L6** – a RAL PAL-emulációs architektúra-/pinout-kód GAL16V8/GAL20V8 fizikai eszközökhöz, nem önálló alkatrész.
+
+A **TI TIBPAL16L6** szintén létező, 24 lábú fizikai IMPACT PAL; a TI 1985 adatkönyve külön adatlapot közöl róla. A kinyert CUPL4 MCUPL Guide p16l6 bejegyzései között azonban nincs TI-sor, ezért ezt nem vettem fel CUPL4 gyártói aliasnak.
+
+A `tamogatott_eszközök.tsv` p16l6 sorában így csak az AMD/MMI PAL16L6 és a National PAL16L6 maradt fizikai gyártói típusnévként. A belső cél 24 lábas. A teljes rendelési suffixek és a közvetlen CUPL4 4.0a JED-kimeneti próba nem része ennek a körnek.
+
+Források:
+- MMI 1981 Bipolar LSI Data Book, 4th ed., PAL Series 24: https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
+- National Semiconductor 1986 Programmable Logic Design Guide, PAL16L6 selection/logic diagram: https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=88
+- Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
+- TI 1985 TTL Data Book, TIBPAL16L6: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=75
