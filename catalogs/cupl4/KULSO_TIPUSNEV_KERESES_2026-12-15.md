@@ -2321,3 +2321,17 @@ Források:
 - SGS-Thomson 1988 GAL Product Manual, GAL16Z8: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
 - Lattice 1991 GAL Data Book, ispGAL16Z8: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=121
 - National 1993 PLD Data Book, GAL20RA10: https://bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=127
+
+## Száztizennegyedik keresési kör – p10h8/p10l8 PAL és RAL szétválasztás
+
+**p10h8 (20 pin)** – az AMD 1988 PAL Device Data Book a PAL10H8/-2 típust fizikai, 20-pin kombinációs PAL-ként dokumentálja. A National 1985 Programmable Logic Design Guide szintén dokumentálja a 20-pin PAL10H8-at; a National DMPAL10H8/A/A2 order-name alakot a korabeli Super-EX programozói lista és disztribútori adatbázis támasztja alá.
+
+**p10l8 (20 pin)** – az AMD 1988 adatkönyv a PAL10L8/-2 típust fizikai 20-pin kombinációs PAL-ként sorolja fel. A National 1985 útmutató dokumentálja a PAL10L8-at; a DMPAL10L8/A/A2 alakot a korabeli programozói lista és disztribútori adatbázis támasztja alá.
+
+A Lattice és SGS **RAL10H8/RAL10L8** jelöléseket elvetettem fizikai alkatrészként: a Lattice 2002-es alkalmazási jegyzete szerint a RAL jelölések mítikus PAL-emulációs eszközök, amelyeket GAL16V8 konfigurációval valósítanak meg. Ezeket csak történeti compiler/emulációs jelölésként őrzöm meg, nem fizikai alias-ként.
+
+Források:
+- AMD 1988 PAL Device Data Book: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=114
+- National 1985 Programmable Logic Design Guide: https://archive.decromancer.ca/bitsavers.org/components/national/_dataBooks/1985_National_Programmable_Logic_Design_Guide.pdf#page=68
+- Super-EX 1990 programmer device list, National DMPAL10H8/L8: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=34
+- Lattice 2002 RAL mythical-device application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
