@@ -1821,3 +1821,21 @@ Ellenőrzött állapot:
 - A korábban nyitott, pontos fizikai gyártói típusnév-jelöltek közül jelenleg nincs olyan, amelyet továbbra is nyitottként tartok fenn.
 
 Fontos határ: a jelölttáblában maradó 391 CSALADCSOPORT_PREFIX_ALAPU_JELOT sor nem 391 igazolt fizikai alkatrész és nem 391 új, nyitott rendelési kód. Ezek család-/architektúra-prefix alapján képzett gyártói névjelöltek; a konkrét gyártói eszközazonosság és a CUPL4 JED-kimeneti támogatás ettől külön kérdés. A jelenlegi kör a három Harris HPL20R téves gyártói hozzárendelését zárta le, nem minősítette át a teljes 516 soros jelölttáblát.
+
+## Nyolcvanhatodik keresési kör – Cypress CY10/CY100 ECL-eszközök belső célhoz rendelése
+
+A korábbi jelölttábla a p16p8c és p16p4c belső célok Cypress típusneveit a README többes név/mnemonic sora miatt bizonytalannak minősítette. A CUPL4 saját MCUPL.EXE Device Selection Guide nyers listájának célmezője azonban közvetlen, külön hozzárendelést ad:
+
+- **p16p8c**: Cypress **CY10E301** (Guide 597-es bejegyzés) és **CY100E301** (598-as bejegyzés).
+- **p16p4c**: Cypress **CY10E302** (Guide 587-es bejegyzés) és **CY100E302** (588-as bejegyzés).
+
+A CUPL4 `0DEV.LST`/`PLD24.DL` eszközlistája a két 24 lábú belső célt külön sorban tartalmazza. Így a 301-es típusok a P16P8C, a 302-es típusok a P16P4C célhoz tartoznak; a négy teljes gyártói típusnév CUPL4 Guide szerinti cél-hozzárendelése egyértelmű. A korábbi README-alapú bizonytalan párosítási megjegyzést ezért felülbíráltam.
+
+A rövid **10E301** és **10E302** alak nem önálló gyártói típusnév: a Guide teljes Cypress CY10/CY100 neveket használ. A rövid alakok a jelölttáblában auditnyomként maradnak, de `ELVETETT_NEM_TELJES_GYARTOI_TIPUSNEV` státuszt kaptak.
+
+Fontos határ: a `p16p8clcc` és `p16p4clcc` 28 lábú belső változatok külön, `NINCS_MENU` státuszú célok. A 24 lábú alapcélokhoz rendelt CY10/CY100 neveket nem örökítettem át automatikusan ezekre a LCC célokra. A közvetlen CUPL4 4.0a JED-kimeneti próba továbbra sincs dokumentálva.
+
+Források a repóban:
+- `catalogs/cupl4/mcupl_gyartoi_lista.tsv`: Guide 587–588 és 597–598 bejegyzések.
+- `catalogs/cupl4/tamogatott_eszközök.tsv`: `p16p4c` és `p16p8c` belső célok, 24 láb, `PLD24.DL`.
+- `catalogs/cupl4/gyartoi_tipusnevek_jeloltek.tsv`: a négy teljes típusnév kifejezett cél-hozzárendelése; a két rövid alak elvetése.
