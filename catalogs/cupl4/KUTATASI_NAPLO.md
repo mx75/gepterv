@@ -921,3 +921,12 @@ A README korábbi „44 további ID” megfogalmazása hibás volt, mert nem vet
 - Az ICT PEEL173 adatlap a PEEL173-at a PLS173 drop-in helyettesítőjeként, pin- és JEDEC-fájl-kompatibilis eszközként nevezi meg.
 - A TI proLogic 1.97 a TIB82S105B típust A105B mnemonicra rendeli, nem F105-re. Ez másik compiler eltérő belső neve; nem CUPL4 ellenbizonyíték, de nem is igazolja a TIB82S105→F105 kapcsolatot.
 - A f105/f173 jelöltek és főlistasorok forrásleírása frissült; a jelölt státuszok változatlanok. A külső bizonyítéktábla 87 tételes lett.
+
+
+## 2026-12-15 – P16R4/P16RP4 CUPL-példák és JED-bizonyíték
+
+- A CUPL Programmer's Reference Guide SAMPLE.PLD/SAMPLE.JED példája `Device p16r4` fejlécet, `Allowable Target Device Types: PAL16R4, 82S155` megjegyzést, tényleges CUPL 4.XX JED-fejlécet, DLIB-d-26-11 könyvtárat és fuse-map sorokat tartalmaz. Ez külső CUPL 4.XX JED-példa a p16r4 célhoz; nem a repo pontos 4.0a/DLIB-h futtatása.
+- Az 1991-es Signetics/Mullard katalógus 82S155→PLS155 átnevezést rögzít; ezért mindkét név új jelöltként bekerült a p16r4 célhoz, a 82S155/PLS155 kapcsolat csak allowable-target/átnevezési bizonyíték.
+- A CUPL COUNT10.PLD példa `Device p16rp4` és PAL16RP4 megengedett eszköztípust mutat; JED-fájl ehhez a példához nincs. A p16rp4/PAL16RP4 jelölt CUPL-példa kategóriába került.
+- A repo saját WAITGEN.PLD és WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alternatívákat neveznek meg; az f155/82S155 jelölt CUPL4-példa kategóriába került.
+- A jelölttábla 513 rekordos: 445 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 15 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 89 tételes.
