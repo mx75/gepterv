@@ -9,7 +9,7 @@
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
 - `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
-- `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal.
+- `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (486 PLD-aliasjelölt, 46 kizárt Bipolar PROM, 1 egyeztetés nélkül maradt bejegyzés).
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (14 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
@@ -25,7 +25,7 @@
 - `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` rövid könyvtárlista, `-b` könyvtárépítés.
 - `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; binárisuk ellenőrizve, de új célazonosító-listát nem adtak.
 - `CUPLC.EXE` – fordító; JEDEC-map készítésre utaló üzenet, valamint külön `PDS2XNF`-export névtábla (45 pár), amely nem általános JED-alias bizonyíték.
-- `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
+- `CUPLB.EXE` – fitter; 27 bejegyzéses hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg. A `0015cb` literális kód nincs benne a nyomtatható karakterláncok között; a hiba pontos kiváltó feltétele statikusan még nem ismert.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
 - `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
 - `PTOC.EXE` – 3.2a PALASM→CUPL fordító; típusnevei csak jelöltek, nem JED-támogatási bizonyíték.
@@ -50,12 +50,12 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 327 fizikai PLD device-library jelölt.
 - 185 jelölt eszközsorban van kitöltött CUPL4 típusnév/mnemonic; 142 belső azonosító típusneve még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 493 külön típusnév-jelölt.
+- 506 külön típusnév-jelölt; ezek közül 16 belső azonosítóhoz van legalább egy jelölt, 126 üres típusnévmezőhöz jelenleg nincs.
 - A végleges támogatott főlista jelenleg 1 sort tartalmaz (`g16v8s`); a többi 326 PLD-jelölt JED-kimeneti igazolása nyitott.
 
 ## Fontos határ
 
-A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modulban van `device not yet fully supported` végzetes hibakód. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
+A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modul hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg, de a `0015cb` jelölés és a kiváltó feltétel közötti kapcsolat nem bizonyított. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű külső JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
