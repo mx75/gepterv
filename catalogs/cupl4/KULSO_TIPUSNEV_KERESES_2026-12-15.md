@@ -1888,3 +1888,24 @@ Források:
 - National 1990 Programmable Logic Devices Data Book, PAL16L8: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=64
 - Signetics 1989 PLD Data Book, PLHS16L8A/B: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=76
 - TI TIBPAL16L8-15M official product page: https://www.ti.com/product/TIBPAL16L8-15M
+
+## Nyolcvankilencedik keresési kör – p16r4/p16r6/p16r8 regiszteres család
+
+A CUPL4 MCUPL Guide külön gyártói sorokat rendel a három 20 lábú célhoz:
+- **p16r4**: AMD/MMI PAL16R4 (608), Cypress C16R4 (609), Fairchild F16R4 (610), National PAL16R4 (612), Signetics PLUS16R4 (613), Sprague SPL16RC4 (614), TI TIBPAL16R4 (615), Harris HPL16RC4 (636).
+- **p16r6**: AMD/MMI PAL16R6 (616), Cypress C16R6 (617), Fairchild F16R6 (618), National PAL16R6 (620), Signetics PLUS16R6 (621), Sprague SPL16RC6 (622), TI TIBPAL16R6 (623), Harris HPL16RC6 (652).
+- **p16r8**: AMD/MMI PAL16R8 (624), Cypress C16R8 (625), Fairchild F16R8 (626), National PAL16R8 (628), Signetics PLUS16R8 (629), Sprague SPL16RC8 (630), TI TIBPAL16R8 (631). A Harris HPL-16RC8 fizikai eszköz létezik, de a kinyert CUPL4 Guide-ban nincs hozzá p16r8-as Harris bejegyzés; alias-kapcsolatot nem következtettem.
+
+A gyártói dokumentumok alátámasztják az AMD/MMI PAL16R4/R6/R8, Cypress PALC16R4/R6/R8, National PAL16R4/R6/R8, Signetics PLUS16R4/R6/R8, Harris HPL-16RC4/6/8 és TI TIBPAL16R4/R6/R8 fizikai családokat. A Cypress C16Rx a Guide rövid neve; a fizikai Cypress adatkönyvi típus PALC16Rx. A Fairchild Guide F16Rx jelöléseit nem normalizáltam automatikusan a külön jelölt 16RxB alakokra.
+
+A Lattice RAL16Rx emulációs konfiguráció, nem külön fizikai alkatrész. A Sprague SPL16RCx típusneveket a gyártói cross-reference nyomvonal támasztja alá; Sprague saját részletes adatlapja ebben a körben nem került elő.
+
+A jelölttábla és a három belső cél főlistája frissült. Közvetlen CUPL4 4.0a JED-kimeneti próba egyik eszköznél sincs dokumentálva.
+
+Források:
+- AMD PAL ordering/valid-combination table: https://docs.rs-online.com/ad8b/0900766b8002653d.pdf#page=6
+- Cypress 1997 Programmable Logic Data Book: https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf#page=78
+- National 1990 PLD Data Book: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=64
+- Signetics 1990 PLD Data Handbook: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=13
+- Harris 1984 CMOS HPL Data Book: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_CMOS.pdf#page=143
+- TI 1988 Programmable Logic Data Book: https://device.report/m/58f94626777034986ddfb15e213ec154fcaef06b6657a2ceea9b949709dbe61e
