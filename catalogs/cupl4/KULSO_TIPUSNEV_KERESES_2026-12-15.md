@@ -1403,3 +1403,23 @@ Források:
 - A **72** nem megerősített sor között vannak negatív, architektúra-mnemonika, gyártói névütközés vagy elégtelen forrású jelöltek is; nem mind egyszerűen kutatatlan.
 - A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
 
+## Hatvankettedik keresési kör – Signetics 82S168/179 átnevezési lánc
+
+Ez a kör nem változtatta a megerősített számlálót. A két jelölt státuszát pontosítottam:
+
+- `f168` – 82S168
+- `f179` – 82S179
+
+A Philips/Signetics 1986 útmutató az N82S168/N82S179 kódokat még „in preparation” státusszal jelölte. Az 1987-es Signetics part-numbering notice szerint az új rendszerben a régi 82 prefixet PL prefix váltja fel; az 1987/1989 PLD adatkönyvek a PLS168 és PLS179 eszközöket már tényleges termékként dokumentálják. Így a későbbi PLS168/PLS179 fizikai eszközök igazoltak, de a régi N82S168/N82S179 rendelési kód piaci megjelenése nem.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1987_IC13_Philips_Semi-Custom_PLD_Logic_Devices.pdf#page=27
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=167
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=23
+
+## Aktuális állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott sor: **442 / 516**.
+- A fennmaradó **74 sor** között vannak olyan jelölések, amelyek csak régi/előzetes order code-ként, architektúra-mnemonikaként vagy nem megerősített gyártó-hozzárendelésként szerepelnek.
+- A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
+
