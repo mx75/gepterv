@@ -1462,4 +1462,16 @@ Ez fontos pontosítás: a PAL12P10 általános architektúra-mnemonikaként is h
 Forrás:
 - https://www.alldatasheet.es/view_datasheet.jsp?Searchword=PAL12P10
 
+## Hatvanhatodik keresési kör – PAL14P8/PAL16P6 emulációs státusz
+
+A megerősített számláló nem változott. Két architektúra-jelölt értelmezését pontosítottam:
+
+- `PAL14P8`
+- `PAL16P6`
+
+Az Elnec National Semiconductor programozólistája ezeket a konfigurációkat „GAL20V8 as PAL14P8” és „GAL20V8 as PAL16P6” alakban sorolja fel. Ez GAL20V8 fizikai eszközzel megvalósított PAL-architektúra-emulációt igazol, nem külön PAL14P8/PAL16P6 fizikai rendelési kódot.
+
+Forrás:
+- https://www.elnec.com/en/search/device-list/smartprog2/national%20semicond./
+
 
