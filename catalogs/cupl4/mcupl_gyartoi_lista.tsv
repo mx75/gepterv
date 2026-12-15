@@ -1,6 +1,6 @@
 mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjegyzes
 289	Altera	EP300	ep300	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-290	Altera	EP310		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+290	Altera	EP310		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide hierarchikus menüjében EP300/310 családcsoport szerepel; ez családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 291	Intel	5C031	ep300	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 292	Altera	EP512		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 293	Intel	5AC312	ep312	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -45,8 +45,8 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 337	Fairchild	93Z459		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 338	Signetics	82S100	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 339	Signetics	PLS100	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-340	Signetics	82S101		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-341	Signetics	PLS101		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+340	Signetics	82S101		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide F100/101 családcsoportjában jelenik meg; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
+341	Signetics	PLS101		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide F100/101 családcsoportjában jelenik meg; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 342	Gould	PEEL153	f153	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 343	Harris	HPL77153	f153	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 344	Harris	HPL82S153	f153	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -69,9 +69,9 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 361	Signetics	PLC473	f473	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 362	Signetics	PLHS473	f473	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 363	National	87X839	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-364	National	87X840		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+364	National	87X840		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide F839/840 családcsoportjában jelenik meg; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 365	Texas Instr.	TIFPLA839	f839	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-366	Texas Instr.	TIFPLA840		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+366	Texas Instr.	TIFPLA840		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide F839/840 családcsoportjában jelenik meg; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 370	AMD/MMI	PLS105	f105	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 371	Signetics	82S105	f105	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 372	Signetics	PLS105	f105	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -105,11 +105,11 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 401	Signetics	PLHS501	f501	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 402	Signetics	PLHS502	f502	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 403	Toshiba	TC9800P	f9800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-404	Toshiba	TC9801P		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+404	Toshiba	TC9801P		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide F9800/9801 családcsoportjában jelenik meg; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 409	Signetics	PLC16V8	f16v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 410	Signetics	PLC18V8Z	p18v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 411	Signetics	PLC20V8	f20v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-412	AMD/MMI	PALCE16V8		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+412	AMD/MMI	PALCE16V8		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide GAL/G16V8 környezetében szerepel; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 413	Lattice	GAL16V8	g16v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 414	National	GAL16V8	g16v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 415	SGS-Thompson	GAL16V8	g16v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -122,7 +122,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 422	Lattice	GAL18V10	g18v10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 423	Lattice	GAL20RA10	g20ra10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 424	National	GAL20RA10	g20ra10	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-425	AMD/MMI	PALCE20V8		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+425	AMD/MMI	PALCE20V8		nincs_egyezo_0DEV_PLD_ID	A Device Selection Guide GAL/G20V8 környezetében szerepel; családszintű jelölt, nem explicit 0DEV-azonosító-kapcsolat.
 426	Lattice	GAL20V8	g20v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 427	National	GAL20V8	g20v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 428	SGS-Thompson	GAL20V8	g20v8	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -484,49 +484,49 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 828	Intel	85C224	pc224	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 829	Intel	85C508	pc508	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 831	Intel	PLX464		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-842	Harris	HM7602/03		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-844	National	74S188/288		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-845	Signetics	82S23/123		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-846	Texas Instr.	TBP18SA030/S030		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-848	Harris	HM7610/11		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-850	National	74S287/387		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-851	Signetics	82S126/129		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-852	Texas Instr.	TBP24SA10/S10		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-854	National	74LS471		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-855	Signetics	82S135		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-856	Texas Instr.	TBP18SA22/S22		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-858	Harris	HM7620/21		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-860	National	74S570/571		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-861	Signetics	82S130/131		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-863	Harris	HM7648/49		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-865	National	74S472/473		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-866	Signetics	82S147		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-867	Texas Instr.	TBP28SA42/S42		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-869	Harris	HM7642/43		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-871	National	74S572/573		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-872	Signetics	82S137		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-873	Texas Instr.	TBP24SA41/S41		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-875	Cypress	CY7C282		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-876	Harris	HM7680/81		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-878	National	87S180/181		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-879	Signetics	82S180/181		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-880	Texas Instr.	TBP28SA86/S86		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-882	Harris	HM7684/85		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-884	National	87S184/185		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-885	Signetics	82S184/185		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-886	Texas Instr.	TBP24SA81/S81		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-888	Cypress	CY7C292		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-889	Harris	HM76160/161		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-891	National	87S190/191		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-892	Signetics	82S191		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-893	Texas Instr.	TBP28SA166/S166		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-895	Harris	HM76164/165		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-897	National	87S195		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-898	Signetics	82S195		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-899	Texas Instr.	TBP24SA166/S166		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-901	Harris	HM76321		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-903	National	87S321		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-904	Signetics	82S321		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-906	Cypress	CY7C264		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-907	Harris	HM76641		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-908	Signetics	82S641		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+842	Harris	HM7602/03		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+844	National	74S188/288		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+845	Signetics	82S23/123		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+846	Texas Instr.	TBP18SA030/S030		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+848	Harris	HM7610/11		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+850	National	74S287/387		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+851	Signetics	82S126/129		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+852	Texas Instr.	TBP24SA10/S10		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+854	National	74LS471		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+855	Signetics	82S135		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+856	Texas Instr.	TBP18SA22/S22		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+858	Harris	HM7620/21		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+860	National	74S570/571		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+861	Signetics	82S130/131		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+863	Harris	HM7648/49		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+865	National	74S472/473		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+866	Signetics	82S147		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+867	Texas Instr.	TBP28SA42/S42		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+869	Harris	HM7642/43		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+871	National	74S572/573		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+872	Signetics	82S137		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+873	Texas Instr.	TBP24SA41/S41		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+875	Cypress	CY7C282		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+876	Harris	HM7680/81		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+878	National	87S180/181		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+879	Signetics	82S180/181		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+880	Texas Instr.	TBP28SA86/S86		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+882	Harris	HM7684/85		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+884	National	87S184/185		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+885	Signetics	82S184/185		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+886	Texas Instr.	TBP24SA81/S81		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+888	Cypress	CY7C292		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+889	Harris	HM76160/161		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+891	National	87S190/191		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+892	Signetics	82S191		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+893	Texas Instr.	TBP28SA166/S166		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+895	Harris	HM76164/165		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+897	National	87S195		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+898	Signetics	82S195		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+899	Texas Instr.	TBP24SA166/S166		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+901	Harris	HM76321		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+903	National	87S321		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+904	Signetics	82S321		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+906	Cypress	CY7C264		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+907	Harris	HM76641		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
+908	Signetics	82S641		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
