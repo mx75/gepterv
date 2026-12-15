@@ -52,11 +52,11 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 208 eszközsorban van kitöltve a `cupl4_mnemonic_vagy_tipusnev` mező; 118 sorban üres. Ez nem 118 ismeretlen gyártói típust jelent: a 118 üres cella 108 csomagváltozatra és 10 belső családváltozatra esik. A változatok alapkapcsolatait és külső névjelöltjeit a `valtozat_kapcsolatok.tsv` külön kezeli.
 - 25 közvetlen README-alapú gyártói típusnév.
 - 513 külön gyártói típusnév-jelölt 185 belső CUPL4-azonosítóhoz rendelve; a 326 soros főlistában 185 sorhoz kapcsoltuk őket, 141 sorhoz nincs ilyen jelölt. A jelöltek nem elfogadott aliasok: a 447 MCUPL-sor családcsoport-/prefix-illesztésen alapul, 15 a PTOC PALASM→CUPL segédprogramból származik, a fennmaradó 53 különféle README-, példa-, kézikönyv- vagy külső bizonyítékot használ. A forrás és a feloldatlan kérdés a főlista új mezőiben és a `gyartoi_tipusnevek_jeloltek.tsv` fájlban is látható. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat.
-- A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
+- A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez két CUPL 4.0a / DLIB-h-26-9 JED-példa, a `p16r4`-hez egy CUPL 4.XX / DLIB-d-26-11 külső JED-példa ismert; utóbbi nem azonos a repo pontos 4.0a buildjével. Ezek bizonyítéki megjegyzések, nem külön listakategóriák.
 
 ## Fontos határ
 
-A device library 326 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CUPL4 katalógus egyetlen eszközlistáját. A `CUPLB` hibaüzenet-táblájában szerepel a `device not yet fully supported` figyelmeztetés, amely egyes eszközöknél korlátozásra utalhat, de a konkrét érintett célok nincsenek azonosítva. Ezért a figyelmeztetés nem ok a könyvtári célok kizárására vagy külön „nyitott jelölt” listába sorolására. A `g16v8s`-hez külső JED-példák is rendelkezésre állnak. A `PROMS.DL` 14 memória/PROM célja, a `virtual` cél és a `pld9000` pszeudo/virtuális cél kizárva. A 326 cél egyedi DOS-fordítása nem kötelező lépés; a `JEDPROBE` opcionális segédeszköz marad.
+A device library 326 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CUPL4 katalógus egyetlen eszközlistáját. A `CUPLB` hibaüzenet-táblájában szerepel a `device not yet fully supported` figyelmeztetés, amely egyes eszközöknél korlátozásra utalhat, de a konkrét érintett célok nincsenek azonosítva. Ezért a figyelmeztetés nem ok a könyvtári célok kizárására vagy külön „nyitott jelölt” listába sorolására. A `g16v8s`-hez két pontos CUPL 4.0a / DLIB-h-26-9 JED-példa, a `p16r4`-hez egy külső CUPL 4.XX / DLIB-d-26-11 JED-példa ismert; a verziókülönbség megmarad. A `PROMS.DL` 14 memória/PROM célja, a `virtual` cél és a `pld9000` pszeudo/virtuális cél kizárva. A 326 cél egyedi DOS-fordítása nem kötelező lépés; a `JEDPROBE` opcionális segédeszköz marad.
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
@@ -133,14 +133,14 @@ A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt h
 
 ## Gyártói típusnév-jelöltek összekapcsolása a főlistával (2026-12-15)
 
-A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 511 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 447 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 511 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
+A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 513 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 445 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 513 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
 
 
 ## A gyártói típusnév-jelöltek kapcsolatának bizonyossági szintje (2026-12-15)
 
 A `gyartoi_tipusnevek_jeloltek.tsv` első mezője most `cupl4_belso_azonosito_jelolt`: ez kifejezetten jelzi, hogy a gyártói név és a belső célazonosító kapcsolata nem minden esetben bizonyított. Új `kapcsolat_szintje` oszlop került a táblába, és a főlista `jeloltek_forras_es_korlatozas` mezője is tartalmazza ezt a besorolást.
 
-A 511 rekord besorolása:
+A 513 rekord besorolása:
 
 - 445 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
 - 15 `PTOC_KULSO_SEGEDPROGRAM_LISTA`: a PALASM→CUPL segédprogram típusnév-listájából származik; ez önmagában nem CUPL4 alias- vagy JED-támogatási bizonyíték.
@@ -149,10 +149,10 @@ A 511 rekord besorolása:
 - 11 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
 - 15 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
-Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 447-es csoport különösen családszintű kutatási irány, nem 447 egyedi igazolt megfeleltetés.
+Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 445-ös csoport különösen családszintű kutatási irány, nem 447 egyedi igazolt megfeleltetés.
 
 
-A 445 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 68 rekord 49 belső azonosítót érint; ezek közül 35 azonosító átfed a 171 családcsoportos azonosítóval, 14 pedig csak a többi kategóriában szerepel. A 68 rekord 15 PTOC-listaelemből és 53 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
+A 445 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 445-ös szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 68 rekord 49 belső azonosítót érint; ezek közül 35 azonosító átfed a 171 családcsoportos azonosítóval, 14 pedig csak a többi kategóriában szerepel. A 68 rekord 15 PTOC-listaelemből és 53 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
 
 
 ## Külső gyártói kézikönyv: GAL16V8/GAL20V8 CUPL-módok (2026-12-15)
