@@ -7,20 +7,20 @@
 - A CUPL4 device-library nyers leltárában korábban 327 fizikai PLD-ként kezelt azonosító szerepelt. A PLD9000 felülvizsgálata alapján ez a szám eggyel csökken: a PLD9000 a korai CUPL virtuális célja, nem fizikai IC.
 - A későbbi Advanced PLD kézikönyv a PLD mnemonic-előtagot Pseudo Logical Device-ként definiálja, és kimondja, hogy a virtuális eszköz nem fizikai eszköz; egy 1997-es CUPL-felhasználói beszámoló a PLD9000-et a VIRTUAL cél korábbi nevének nevezi. Ez későbbi/külső bizonyíték, nem a CUPL4 4.0a saját kézikönyve, ezért a kizárás indoklását bizonyítéki korláttal rögzítettem.
 - A pld9000 sor kikerült a tamogatott_eszközök.tsv, eszközjelöltek.tsv és gyartoi_tipusnevek_jeloltek.tsv fájlokból. A nyers mcupl_gyartoi_lista.tsv kivonatban megmaradt, de VIRTUAL_CEL_KIZARVA besorolást kapott.
-- Aktuális fizikai főlista: 326 cél, 194 kitöltött mnemonic/típusnév, 132 üres mező.
-- Az explicit LCC/MLCC/PGA jelölés nélküli csoport 212 sor: 189 megnevezett, 23 üres. A fennmaradó névjelöltes belső azonosítók száma 14; 118 üres mezőhöz nincs külön típusnév-jelölt.
+- Aktuális fizikai főlista: 326 cél, 198 kitöltött mnemonic/típusnév, 128 üres mező.
+- Az explicit LCC/MLCC/PGA jelölés nélküli csoport 212 sor: 193 megnevezett, 19 üres. A fennmaradó névjelöltes belső azonosítók száma 9 ebben a csoportban; további egy jelölt a csomagváltozat v2500lcc. Összesen 10 üres főlista-mezőhöz van jelölt, 118-hoz nincs.
 - A 0DEV.LST 342 bejegyzéséből 14 PROM/memória, valamint két nem fizikai cél (virtual, pld9000) marad kizárva; így 326 fizikai PLD-cél marad.
-- A 14 névjelölt kutatása folytatandó, de a külső gyártói név létezése önmagában nem bizonyítja a CUPL4 belső azonosítóval való pontos megfeleltetést.
+- A fennmaradó 10 névjelölt kutatása folytatandó, de a külső gyártói név létezése önmagában nem bizonyítja a CUPL4 belső azonosítóval való pontos megfeleltetést.
 
 ## 2026-12-15 – A tokozásjelölés nélküli hiányzó nevek célzott felülvizsgálata
 
-- A tamogatott_eszközök.tsv aktuális állapota: 326 célból 194-nek van kitöltött mnemonicja/típusneve, 132 mező üres.
-- A 212, explicit LCC/MLCC/PGA jelölés nélküli sorból 189-nek van megnevezése, 23 maradt üres. A 212-es alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
-- A 23 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 14 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 23. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
-- A 14 névjelölt sem jelent 14 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
+- A tamogatott_eszközök.tsv aktuális állapota: 326 célból 198-nak van kitöltött mnemonicja/típusneve, 128 mező üres.
+- A 212, explicit LCC/MLCC/PGA jelölés nélküli sorból 193-nak van megnevezése, 19 maradt üres. A 212-es alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
+- A 23 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 9 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 19. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
+- A 9 névjelölt sem jelent 9 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
 - PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
 - A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
-- Az aktuális főlista: 326 fizikai PLD-cél, 194 kitöltött megnevezés, 132 üres megnevezés. A 212-es tokozásjelölés nélküli csoportból 23 maradt név nélkül.
+- Az aktuális főlista: 326 fizikai PLD-cél, 198 kitöltött megnevezés, 128 üres megnevezés. A 212-es tokozásjelölés nélküli csoportból 19 maradt név nélkül.
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
 ## 2026-12-15 – Nyolc CUPL mnemonic mező kiegészítve
@@ -36,7 +36,7 @@ A `catalogs/cupl4/tamogatott_eszközök.tsv` az egyetlen, 326 soros fizikai PLD-
 
 - **Belső CUPL4-azonosító:** 326/326 kitöltve.
 - **Lábszám:** 326/326 kitöltve a `0DEV.LST` Pins mezője alapján.
-- **CUPL/MCUPL mnemonic vagy belső típusnév:** 194/326 sorban van érték; ez nem minden esetben gyártói típusnév.
+- **CUPL/MCUPL mnemonic vagy belső típusnév:** 198/326 sorban van érték; ez nem minden esetben gyártói típusnév.
 - **Közvetlen gyártó–típusnév páros:** a CUPL4 `README` 25 kapcsolatot közöl; ezek külön oszlopban szerepelnek.
 - **Explicit tokozásjelölés a belső azonosítóban:** 94 `LCC`, 19 `MLCC`, 1 `PGA`; összesen 114 sor. A többi 213 sorban a CUPL4-forrás nem közöl explicit tokozásjelölést.
 - A `LCC`, `MLCC`, `PGA` végződéseket változtatás nélkül őrizzük meg; nem következtetünk belőlük automatikusan PLCC/DIP vagy más konkrét tokozásra. A lábszám nem tokozás.
