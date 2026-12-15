@@ -221,3 +221,18 @@ Forrás:
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **181 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Tizenegyedik keresési kör – AMD PAL adatkönyv
+
+Az AMD 1988 PAL Device Data Book programozógyártói eszköz-/szoftvertámogatási táblázata három további, a jelölttáblában AMD/MMI gyártóval szereplő típust erősített meg: **PAL16RA8, PAL22RX8 és PAL32VX10**. A táblázat ezeket a 20 vagy 24 lábú PAL-eszközcsaládok között sorolja fel, és ahol rendelkezésre áll, fejlesztőeszköz-verziót is közöl.
+
+Forrás:
+- https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=118
+
+Ez gyártói típusnév- és PLD-család-megerősítés, nem CUPL4 belső alias-kulcs vagy 4.0a JED-bizonyíték.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **184 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
