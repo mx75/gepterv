@@ -337,3 +337,8 @@ Az Advanced PLD3 User Guide kifejezetten a `F100` CUPL-családmnemonicot rendeli
 ## TI PAL16H8/16HD8/16LD8 – 1988 gyártói adatkönyv (2026-12-15)
 
 A Texas Instruments 1988-as Standard TTL Logic Data Book funkcionális indexe felsorolja a TIBPAL16H8-15/-25, TIBPAL16HD8-15/-25 és TIBPAL16LD8-15/-25 típusokat. Mindhárom család 16 bemenetű, 8 kimenetű, 20 lábú PAL; a táblázat FK/FN/J/N tokozáskódokat ad meg. A CUPL4 MCUPL Guide a megfelelő TI alapneveket a p16h8/p16hd8/p16ld8 belső csoportokban sorolja fel. A három jelölt külső forrásalapú státuszt kapott; a TI adatkönyv fizikai típus- és tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
+
+
+## TI TIBPAL20SP8 – 1988 termékadatlap (2026-12-15)
+
+A TI 1988-as Programmable Logic Data Book TIBPAL20SP8-20C/-30M adatlapja termékterm-megosztásos PAL-ként írja le a típust: 14 dedikált bemenet, 8 kimenet és 6 I/O port; 24 lábú JT, illetve 28 lábú FK/FN tokozási rajzokkal. A CUPL4 MCUPL Guide a TIBPAL20SP8 típust a p20sp8 családcsoportban sorolja fel. A jelölt külső forrásalapú státuszt kapott; a TI adatlap fizikai eszköz-/tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
