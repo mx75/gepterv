@@ -549,3 +549,8 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 ## 2026-12-15 – GAL16V8/GAL20V8 bizonyítékmező pontosítása
 
 A Lattice 1991-es GAL Data Book 16V8/20V8 fejezete az alap G16V8/G20V8 mnemonicot is Auto Mode Select módként sorolja fel a G16V8MA/MS/AS, illetve G20V8MA/MS/AS mellett. A külső bizonyítéktábla belsőazonosító-mezőjét ennek megfelelően javítottam. Ez külső család-/módmegfeleltetés, nem CUPL4 4.0a JED-bizonyíték; a GAL16V8/GAL20V8 jelöltek státusza változatlan. A 448/171 családcsoportos jelöltkészletből ez a korrekció nem emel át rekordot igazolt aliasnak.
+
+
+## 2026-12-15 – EP312 családcsoport keresztellenőrzése
+
+Az Intel 5AC312 és az Altera EP512 egyaránt 12-makrocellás, programozható product-term allokációt használó EPLD a gyártói adatlapok szerint; a CUPL4 README mindkettőt automatikus product-term allokációval rendelkező eszközként említi, a MCUPL Guide pedig az `ep312` célcsoport környezetében sorolja fel őket. Ez megerősíti a családszintű kapcsolatot, de nem ad egyedi alias-kulcsot. A két név jelölt marad. Az 1995-ös Altera EP312/EP324 adatlap CUPL-támogatási megjegyzése későbbi verziójú bizonyíték, nem a CUPL4 4.0a igazolása.
