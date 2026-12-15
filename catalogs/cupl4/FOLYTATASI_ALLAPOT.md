@@ -564,3 +564,8 @@ Az 1990-es Altera Data Book az EP610A, EP630 és EP610 típusokat az EP600 soroz
 ## 2026-12-15 – EP900/EP1800 családtagok keresztellenőrzése
 
 Az 1990-es Altera Data Book az EP910-et az EP900 sorozat, az EP1810-et az EP1800 sorozat tagjaként nevezi meg. A MCUPL Guide ezekhez az `ep900`, illetve `ep1800` célcsoportot társítja. Az Intel 5C180 48-makrocellás EPLD-ként dokumentált, összhangban az Altera EP1810 48 makrocellás architektúrájával. Ezek családszintű kapcsolatok; az EP910, EP1810 és 5C180 nem vált igazolt CUPL4 alias-szá.
+
+
+## 2026-12-15 – Intel 5C121 kompatibilitási jelölt
+
+Az 1989-es Intel Microcomputer Programmable Logic Handbook szerint az Intel 5C121 teljesen kompatibilis az Altera EP1210-zel. A CUPL4 MCUPL Guide az EP1210-et az `ep1200` célcsoportban sorolja fel, ezért a 5C121 külső kompatibilitási jelöltként bekerült az `ep1200` sorhoz. Ez nem explicit CUPL4 alias-kulcs és nem JED-bizonyíték; jelöltként marad. A jelölttábla 507 rekordos, a 185 érintett belső ID és a 326 fizikai cél változatlan; a külső bizonyítéktábla 38 tételes.
