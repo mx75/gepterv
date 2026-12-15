@@ -860,3 +860,31 @@ Források:
 - Még nyitott sor: **157**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harminchetedik keresési kör – Signetics 82S sequencerek és PLUS105
+
+**7 jelöltsor** kapott külső megerősítést:
+
+- `f155` és `p16r4` – 82S155
+- `f157` – 82S157
+- `f159` – 82S159
+- `f167` – 82S167
+- `f173` – 82S173
+- `f105` – PLUS105
+
+A Signetics 1981 Integrated Fuse Logic Data Book közvetlenül dokumentálja a 82S155/157/159 tri-state sequencer családot, 20 lábú slimline tokkal. A 82S167A esetében a TI 1985 adatlap kifejezetten a Signetics 82S167A-val való csereszabatosságot közli. A 82S173 történeti aliasát az ICT PEEL273 gyártói dokumentáció a korábbi 82S173 jelölésként adja meg. A PLUS105 a Signetics 1990 adatkönyvben 16×48×8 sequencer családként szerepel; konkrét rendelési változatai PLUS105-40/-55.
+
+Források:
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=76
+- https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=161
+- https://bitsavers.trailing-edge.com/components/ict/1990_ICT_CMOS_Programmable_Products.pdf#page=170
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=198
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=31
+
+A 82S162/163, 82S161 és 82S168 jelöltek továbbra is nyitottak: a most talált programozóadapter-lista önmagában nem gyártói eszközadatlap, a közvetlen típusazonosító bizonyíték még hiányzik.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **366 / 516**.
+- Még nyitott sor: **150**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
