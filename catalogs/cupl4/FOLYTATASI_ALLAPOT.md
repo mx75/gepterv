@@ -684,3 +684,8 @@ A két alap Lattice jelölt külső forrásalapú státuszba került, ezért a 5
 ## 2026-12-15 – Lattice GAL18V10/22V10/26CV12/20RA10/6001 support
 
 A Lattice 1991 GAL Data Book compiler-support mátrixa a Logical Devices CUPL támogatását jelöli GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001 családokra. A CUPL4 MCUPL Guide a megfelelő Lattice típusokat a g18v10/g22v10/g26cv12/g20ra10/g6001 családkörnyezetben sorolja fel. Az öt jelölt külső forrásalapú státuszt kapott; a pontos CUPL mnemonic és a repo 4.0a JED-kimenete nincs külön igazolva.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a Lattice GAL-bővítés után
+
+Az 514 rekordos jelölttábla jelenlegi kategóriái: 437 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 22 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 77 rekord 52 ID-t, ebből 36 ID átfedés és 16 csak a nem-családcsoportos kategóriákban szerepel. A teljes unió 185 ID; a főlista 326 fizikai célazonosítója változatlan.
