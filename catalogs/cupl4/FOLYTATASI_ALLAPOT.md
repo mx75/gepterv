@@ -159,3 +159,42 @@ A hét forráskönyvtár mindegyikében offset 199-től 24 bájtos fix rekordind
 ## Explicit tokozásjelölések a belső azonosítókban
 
 A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `PGA` jelöléssel. A jelöltek TSV-jében a 19 MLCC-sor külön javítva lett: `MLCC` végződésként szerepel, nem lett LCC-re normalizálva. Ezek a nyers CUPL4 belső azonosítókban explicit jelölések; a jelentésüket nem bővítjük találgatással. A lábszám és a jelölés külön információ.
+
+
+## 2026-12-15 – frissített folytatási állapot
+
+### A három párhuzamos vizsgálati szál eredménye
+
+**1. CUPLB fitter / 0015cb**
+- Az eredeti CUPLB.EXE statikus karakterlánc-vizsgálata megtörtént.
+- A `device not yet fully supported:` üzenet a binárisban megtalálható; a szó szerinti `0015cb` kód nem.
+- A CUPLB.EXE külön `p7c330` és `p7c331` azonosítókat is tartalmaz, de ezekből önmagukban nem következik teljes eszköztámogatás.
+- A hiba pontos előfeltétele statikus stringvizsgálattal nem oldható fel. A 327 cél egyikét sem zárom ki és egyikét sem emelem támogatottá pusztán e hiba alapján.
+
+**2. Feloldatlan típusnevek**
+- A 327 fizikai PLD-jelöltből 185 sorban van típusnév és 142 sor maradt üres.
+- A 142 üres sorból 15 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 127-hez jelenleg nincs.
+- A 15 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`.
+- Ez a 15-ös szám felülírja a korábbi 13-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
+
+**3. MCUPL Guide és belső Device List**
+- A Device Selection Guide 531 gyártó–típusnév bejegyzést tartalmaz.
+- Ebből 473 bejegyzés 178 különböző CUPL4 belső ID-hez kapcsolódik jelöltként.
+- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért a fizikai PLD-katalóguson kívülre került a `mcupl_gyartoi_lista.tsv` fájlban.
+- 12 Guide-bejegyzés továbbra sem kapott közvetlen `0DEV.LST` PLD-azonosítót. Nyolcnál a családhierarchia ad támpontot, de ez nem explicit belső ID-kapcsolat; a név és a belső cél nem lett automatikusan összerendelve.
+- A belső Device List 180 menüeleméből 177 egyezik a `0DEV.LST`-vel; két MISC kategória és a P23SV8 nem. A 177 menü-mnemonicból 117 korábban üres típusnévmezőt töltött ki.
+
+### Módosított kutatási állomány
+
+- `mcupl_gyartoi_lista.tsv`: a 46 Bipolar PROM-bejegyzés külön kizárt státuszt kapott; a 12 megmaradó, közvetlenül nem egyeztetett bejegyzés családszintű megjegyzései pontosítva lettek.
+- `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
+- A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
+
+### Következő munka – ugyanebben a CUPL4-körben
+
+1. A 12 közvetlenül nem egyeztetett MCUPL Guide-bejegyzés további CUPL4-belső ellenőrzése; különösen az EP512, 93Z458/459 és PLX464 nyitott kapcsolata.
+2. A 127 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
+3. A CUPLB `0015cb` hibájának statikus vezérlési útvonal-vizsgálata csak akkor folytatható, ha a bináris szerkezete további konkrét támpontot ad; kötelező DOS-futtatás és JEDPROBE nincs.
+4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
+
+**Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
