@@ -594,3 +594,8 @@ Az AMD 1988-as PLPL V2.1 kézikönyve szerint az AmPAL22V10 adatbázisfájl neve
 ## 2026-12-15 – AMD PLPL V2.1: 13 további AmPAL-család
 
 Az AMD 1988-as PLPL V2.1 leírása 13 további, a CUPL4 MCUPL Guide-ban szereplő AMD/MMI jelöltet támogat a P + numerikus típusjelölésű adatbázisnév-szabállyal (18P8, 23S8, 20L10, 20RP, 22XP10, 20XRP, 29M16/29MA16 családok). Ez külső compiler-korroboráció, nem CUPL4 4.0a alias- vagy JED-bizonyíték; a jelöltek státusza változatlan. A külső bizonyítéktábla 70 tételes, a jelölttábla 508 rekordos maradt.
+
+
+## 2026-12-15 – Atmel 4.0a verziószintű keresztellenőrzés
+
+Az 1996-os WinCUPL 4.7b kereszthivatkozás az ATF16V8B/L→G16V8 és ATF20V8B/L→G20V8 kapcsolatokat, továbbá az ATV750→V750 és ATV2500→V2500 kapcsolatokat 4.0a ajánlott verziószinttel sorolja fel. Az ATF16V8B/L és ATF20V8B/L új külső jelölt lett; az ATV750/ATV2500 meglévő jelöltek bizonyítékleírása frissült. Ez erős verziószintű külső korroboráció, nem a repo CUPL4 4.0a binárisainak futtatási/JED-példája. A jelölttábla 510 rekordos, a 185 érintett ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 73 tételes.
