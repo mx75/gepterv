@@ -1397,10 +1397,10 @@ Források:
 
 ## Aktuális állapot – utóellenőrzött számlálás
 
-- Külső ellenőrzési megjegyzéssel ellátott sor: **444 / 516**.
+- Külső ellenőrzési megjegyzéssel ellátott sor: **446 / 516**.
 - Külső kutatási/negatív megjegyzéssel ellátott sor: **108** (ez átfedhet az előző számmal).
 - Olyan sor, amelyen még semmilyen külső kutatási megjegyzés nincs: **0**.
-- A **72** nem megerősített sor között vannak negatív, architektúra-mnemonika, gyártói névütközés vagy elégtelen forrású jelöltek is; nem mind egyszerűen kutatatlan.
+- A **70** nem megerősített sor között vannak negatív, architektúra-mnemonika, gyártói névütközés vagy elégtelen forrású jelöltek is; nem mind egyszerűen kutatatlan.
 - A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
 
 ## Hatvankettedik keresési kör – Signetics 82S168/179 átnevezési lánc
