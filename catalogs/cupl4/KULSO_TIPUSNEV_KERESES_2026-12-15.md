@@ -206,3 +206,18 @@ Ez a gyártói dokumentum a fizikai GAL22V10/B típus és tokváltozatok létez�
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **151 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Tizedik keresési kör – National Semiconductor PAL/GAL adatkönyv
+
+A National Semiconductor 1990 Programmable Logic Devices Data Book and Design Guide további **30 jelöltsort** erősített meg közvetlen gyártói dokumentációval. A típusok között szerepelnek többek között PAL16C1/H2/L2/L6/L8/R4/R6/R8/RP4/RP6/RP8, PAL18L4, PAL20C1/L2/L8/L10/R4/R6/R8/X4/X8/X10/RA10, valamint GAL16V8, GAL20V8, GAL22V10, GAL20RA10 és GAL6001.
+
+A gyártói adatkönyv termékindexe és család-adatlapjai a fizikai PLD-típusok létezését igazolják. A PAL20RA10 adatlap például 24 lábú DIP és 28 lábú PCC tokot közöl. Ez a bizonyíték nem azonos a CUPL4 belső mnemonic pontos alias-kulcsával vagy a repo 4.0a JED-kimenetével.
+
+Forrás:
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=13
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **181 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
