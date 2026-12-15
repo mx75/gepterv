@@ -312,3 +312,8 @@ A Lattice 1991-es GAL Data Book 7-1. oldali compiler-support mátrixa a Logical 
 ## ispGAL16Z8 – G16V8S és GAL16V8 JEDEC-kompatibilitás (2026-12-15)
 
 A Lattice 1991-es GAL Data Book az ispGAL16Z8 eszköz Simple módjához a CUPL `G16V8S` device type-ot rendeli, és külön kimondja, hogy az ispGAL16Z8 GAL16V8-ként kezelhető, illetve GAL16V8 JEDEC-fájlokkal programozható. Mivel a CUPL4 0DEV.LST-ben szerepel a `g16v8s` cél, a Lattice ispGAL16Z8 új, külső forrásalapú jelöltként bekerült ehhez az ID-hez. A forrás 1991-es, tehát későbbi a repo 4.0a csomagjánál; ez gyártói mnemonic/JED-kompatibilitási kapcsolat, nem a repo binárisainak runtime-próbája.
+
+
+## Signetics 82S→PLS átnevezések – F103/F151/F157/F159/F161/F162/F167/F168 (2026-12-15)
+
+Az 1991-es Signetics/Mullard katalógus névmutatója kifejezetten rögzíti a 82S103→PLS103, 82S151→PLS151, 82S157→PLS157, 82S159→PLS159, 82S161→PLS161, 82S162→PLS162, 82S167/82S167A→PLS167/PLS167A és 82S168/82S168A→PLS168/PLS168A átnevezéseket. A CUPL4 MCUPL Guide ezeket a Signetics neveket a megfelelő f103/f151/f157/f159/f161/f162/f167/f168 belső családcsoportokban sorolja fel. A nyolc ID 16 Signetics jelöltje külső forrásalapú státuszt kapott; ez gyártói átnevezési bizonyíték, nem explicit CUPL4 4.0a alias- vagy JED-futtatási bizonyíték.
