@@ -173,14 +173,14 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 **2. Feloldatlan típusnevek**
 - A 327 fizikai PLD-jelöltből 185 sorban van típusnév és 142 sor maradt üres.
-- A 142 üres sorból 15 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 127-hez jelenleg nincs.
-- A 15 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`.
+- A 142 üres sorból 16 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 126-hoz jelenleg nincs.
+- A 16 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`.
 - Ez a 15-ös szám felülírja a korábbi 13-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
 
 **3. MCUPL Guide és belső Device List**
-- A Device Selection Guide 531 gyártó–típusnév bejegyzést tartalmaz.
-- Ebből 473 korábbi illesztéshez további 8 családcsoport-alapú jelölt társult; összesen 481 jelölt kapcsolat tartozik 178 különböző CUPL4 belső ID-hez.
-- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért kizártam. További 8 bejegyzés családcsoport-alapú ID-jelöltet kapott (EP310→ep300; 82S101/PLS101→f100; 87X840/TIFPLA840→f839; TC9801P→f9800; PALCE16V8→g16v8; PALCE20V8→g20v8), de ezek nem explicit alias-kapcsolatok. Négy Guide-bejegyzés maradt egyeztetés nélkül: EP512, 93Z458, 93Z459 és PLX464.
+- A Device Selection Guide javított nyers listája 533 gyártó–típusnév bejegyzést tartalmaz.
+- A korábbi 473 illesztéshez 8 családcsoport-alapú jelölt, valamint 2 közvetlen Guide-név/0DEV-ID egyezés (PLX448→plx448 és PLD9000→pld9000) társult; összesen 483 jelölt kapcsolat tartozik 180 különböző CUPL4 belső ID-hez.
+- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért kizártam. További 8 bejegyzés családcsoport-alapú ID-jelöltet kapott (EP310→ep300; 82S101/PLS101→f100; 87X840/TIFPLA840→f839; TC9801P→f9800; PALCE16V8→g16v8; PALCE20V8→g20v8), de ezek nem explicit alias-kapcsolatok. Két korábban kihagyott, közvetlen név/ID-egyezést is felvettem: PLX448→plx448 és PLD9000→pld9000. Négy Guide-bejegyzés maradt egyeztetés nélkül: EP512, 93Z458, 93Z459 és PLX464.
 - A belső Device List 180 menüeleméből 177 egyezik a `0DEV.LST`-vel; két MISC kategória és a P23SV8 nem. A 177 menü-mnemonicból 117 korábban üres típusnévmezőt töltött ki.
 
 ### Módosított kutatási állomány
