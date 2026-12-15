@@ -1862,3 +1862,29 @@ Források:
 - Harris 1984 Bipolar Digital Data Book, HPL product table: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=171
 - Ricoh 1988 Electronic Devices Data Book, EPL20B and compatibility table: https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=33
 - Fairchild 1986 Memory Data Book, TTL Programmable Logic index: https://www.bitsavers.org/components/fairchild/_dataBooks/1986_Fairchild_Memory_Data_Book.pdf#page=8
+
+## Nyolcvannyolcadik keresési kör – p16l8 gyártói típusnevek feloldása
+
+A CUPL4 MCUPL Guide a p16l8 belső célhoz közvetlenül rendeli: AMD/MMI PAL16L8 (570), Cypress C16L8 (571), Fairchild 16L8B (572), Lattice RAL16L8 (573), National PAL16L8 (574), Signetics PLHS16L8 (575), Sprague SPL16LC8 (576), Texas Instruments TIBPAL16L8 (577).
+
+Gyártói forrásokkal alátámasztott fizikai eszközök és névkapcsolatok:
+- **AMD/MMI PAL16L8**: az 1985 MMI LSI Data Book a 20-pin PAL/HAL családban sorolja fel; az AMD 1983 kézikönyv az AmPAL16L8 változatot is dokumentálja.
+- **Cypress C16L8**: a CUPL4 Guide ezt a rövid alakot használja; a Cypress adatkönyvben a fizikai termék PALC16L8 néven szerepel a 16L8 architektúrához. A rövid és teljes név kapcsolata családszinten erős, de nem azonos alakú rendelési kód.
+- **National PAL16L8**: a National 1990 gyártói adatkönyv Standard Series 20-pin Medium PAL eszközként, több sebesség-/teljesítményváltozattal dokumentálja.
+- **Signetics PLHS16L8**: a gyártói adatkönyv a PLHS16L8A és PLHS16L8B 20 lábú, 16×64×8 eszközöket sorolja fel; a CUPL4 Guide suffix nélküli családnevet használ.
+- **Sprague SPL16LC8**: a Lattice 1991 gyártói cross-reference táblája Sprague part numberként felsorolja; Sprague saját adatlapot ebben a körben nem találtam.
+- **Texas Instruments TIBPAL16L8**: a TI hivatalos termékoldala és adatlapja igazolja a 20 lábú fizikai PLD-típust.
+
+**Fairchild 16L8B**: a CUPL4 Guide explicit módon ezt a nevet rendeli a p16l8 célhoz. A most megtalált Fairchild 1986 adatlap viszont 16L8A-t dokumentál, nem 16L8B-t. A két suffixet nem mosom össze; a pontos 16L8B gyártói azonosság nyitott marad.
+
+A **Lattice/SGS RAL16L8** korábban igazolt PAL-emulációs konfiguráció, nem önálló fizikai alkatrész; nem szerepel a fizikai cél gyártói eszközlistájában.
+
+A `tamogatott_eszközök.tsv` p16l8 sora a tényleges CUPL4 Guide-sorokkal frissült; a korábbi `Fairchild:F16L8` hibás rövid alak helyett a Guide szerinti `Fairchild:16L8B` szerepel. A közvetlen CUPL4 4.0a JED-kimeneti próba továbbra sincs dokumentálva.
+
+Források:
+- MMI 1985 LSI Data Book, 6th ed.: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+- Cypress 1997 Programmable Logic Data Book, PALC16L8: https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf#page=78
+- Fairchild 1986 16L8A adatlap: https://tvsat.com.pl/PDF/1/16x4-6-8a_fai.pdf#page=1
+- National 1990 Programmable Logic Devices Data Book, PAL16L8: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=64
+- Signetics 1989 PLD Data Book, PLHS16L8A/B: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=76
+- TI TIBPAL16L8-15M official product page: https://www.ti.com/product/TIBPAL16L8-15M
