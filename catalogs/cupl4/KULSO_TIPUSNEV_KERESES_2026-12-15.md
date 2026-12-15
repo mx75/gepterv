@@ -1487,4 +1487,13 @@ Források:
 - https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=148
 - https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=32
 
+## Hatvannyolcadik keresési kör – National GAL22V10 adatlaphivatkozás pontosítása
+
+A külső ellenőrzési számláló nem változott. A National `g22v10` / GAL22V10 sor korábbi, általános PAL20RA10 tokpéldáját pontos, eszközspecifikus gyártói forrásra cseréltem.
+
+A National 1993 Data Book GAL22V10 saját adatlapja közvetlenül közli: 24 lábú EE CMOS GAL, 10 OLMC, 8–16 product term/kimenet, GAL22V10-15/-20/-25/-30 sebességváltozatok, DIP és PLCC rendelési suffixek.
+
+Forrás:
+- https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=113
+
 
