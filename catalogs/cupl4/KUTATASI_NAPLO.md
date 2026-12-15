@@ -244,7 +244,7 @@
 - Az aktuális `eszközjelöltek.tsv` 327 sorából 185-ben van kitöltött típusnév és 142-ben üres.
 - A 142 üres sor közül 16 belső azonosítóhoz található legalább egy külön típusnév-jelölt a `gyartoi_tipusnevek_jeloltek.tsv` fájlban; 126-hoz jelenleg nincs ilyen jelölt.
 - A 16 jelölttel rendelkező belső azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`.
-- A korábbi állapotlap 13-as száma elavult volt; a jelenlegi jelölttábla gépi újraszámolása 15-öt ad. A jelöltek nem kerültek automatikusan a végleges gyártói típusnév-táblába.
+- A korábbi állapotlap 13-as száma elavult volt; a jelenlegi jelölttábla gépi újraszámolása 16-ot ad. A jelöltek nem kerültek automatikusan a végleges gyártói típusnév-táblába.
 
 ### MCUPL.EXE – Device Selection Guide és belső Device List szétválasztása
 
@@ -267,7 +267,7 @@
 - Mind a 109 LCC/MLCC/PGA végződésű sorhoz megtalálható a végződés eltávolításával kapott alapazonosító a 327 soros CUPL4-eszközlistában.
 - A 109 alapazonosító közül 98 típusnévmezője már kitöltött (78 LCC-alap, 19 MLCC-alap, 1 PGA-alap); 11 alapazonosító típusneve is üres.
 - A 11 üres alapazonosító: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
-- A 15 jelölttel rendelkező üres azonosító közül 1 csomagváltozat (`v2500lcc)) és 14 nem csomagvégződésű alapazonosító. A 127 jelölt nélküli üres sorból 108 csomagváltozat és 19 nem csomagvégződésű azonosító.
+- A 16 jelölttel rendelkező üres azonosító közül 1 csomagváltozat (`v2500lcc`) és 15 nem csomagvégződésű alapazonosító. A 126 jelölt nélküli üres sorból 108 csomagváltozat és 18 nem csomagvégződésű azonosító.
 - **Fontos:** az alapazonosító-kapcsolat a belső azonosító végződéséből származó szerkezeti jelölt, nem bizonyított gyártói alias vagy rendelési kód. A típusneveket nem másoltam át automatikusan a csomagváltozatokra.
 
 ### CUPLB.EXE – DOS binárisfejléc
