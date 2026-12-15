@@ -12,7 +12,7 @@
 - `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (473 PLD-aliasjelölt, 12 feloldott mnemonic/típusnév-kapcsolat, 46 kizárt Bipolar PROM, 1 virtuális célként kizárt PLD9000-bejegyzés, 1 egyeztetés nélkül maradt bejegyzés).
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `valtozat_kapcsolatok.tsv` – 132 belső változat szerkezeti alapkapcsolata: 114 LCC/MLCC/PGA csomagváltozat és 18 nem csomagvégződésű családváltozat. Külön oszlopban mutatja a változatsaját aliasjelölteket is; az alapnév/alias nem öröklődik automatikusan.
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (38 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (40 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
 - `pelda_celazonositok.tsv` – mind a 35 eredeti CUPL4 `.PLD` példa Device fejlécének és a belső könyvtárnak az egyeztetése; az `Allowable Target Device Types` kommentek külön mezőben, aliasnak nem tekintve.
 - A `SMALL.BLD`, `TRANSFER.BAT` és `PALASM.OPR` segédfájlokat is ellenőriztem; ezek nem bővítik a CUPL4 fizikai PLD-célkészletét.
@@ -180,3 +180,8 @@ Az 1990-es Altera Data Book az EP900 család tagjaként sorolja fel az EP910-et;
 Az 1989-es Intel Microcomputer Programmable Logic Handbook a 5C121 adatlapján kifejezetten azt állítja, hogy az Intel 5C121 teljesen kompatibilis az Altera EP1210-zel. A CUPL4 MCUPL Device Selection Guide az EP1210-et az `ep1200` célcsoporthoz társítja. Ezért a `Intel:5C121` külső kompatibilitási jelöltként bekerült a jelölttáblába és az `ep1200` főlistasor összesítésébe. A forrás nem mondja ki, hogy a CUPL4 4.0a `ep1200` belső célazonosító explicit aliasa a 5C121; ezért a kapcsolat jelölt marad, és nem bizonyít JED-kimenetet.
 
 A frissítés után a jelölttábla 507 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
+
+
+## P22V10 – Atmel és TI külső keresztmegfeleltetések (2026-12-15)
+
+A 1996-os WinCUPL 4.7b gyártói kereszthivatkozása az Atmel AT22V10/L DIP-változatot `P22V10`, a PLCC-változatot `P22V10lcc` néven sorolja fel (ajánlott verziószint: 2.11a). A TI 1989-es proLogic 1.97 kézikönyvének B függeléke a `TIBPAL22V10` típust explicit módon `P22V10` névhez rendeli. Mindkettő erősíti a `p22v10` családhoz kapcsolt Atmel és TI jelölteket. Ezek azonban másik/későbbi fejlesztőkörnyezetek keresztmegfeleltetései, nem a CUPL4 4.0a saját aliaslistája; a két jelölt státusza ezért változatlan.
