@@ -990,3 +990,8 @@ A Lattice 1991-es GAL Data Book CUPL-support mátrixa alapján öt további Latt
 
 - A Lattice 1991 GAL Data Book az ispGAL16Z8 Simple módjához CUPL G16V8S device type-ot rendel; külön kimondja, hogy ispGAL16Z8 GAL16V8-ként kezelhető és GAL16V8 JEDEC-fájlokkal programozható.
 - A CUPL4 0DEV.LST tartalmazza a g16v8s célt, ezért a Lattice ispGAL16Z8 új külső forrásalapú jelöltként bekerült. A forrás későbbi a repo CUPL4 4.0a csomagjánál, így runtime-bizonyíték nincs.
+
+
+## 2026-12-15 – Jelöltstatisztika az ispGAL16Z8 felvétele után
+
+A Lattice ispGAL16Z8 új g16v8s jelöltként bekerült. Az aktuális jelölttábla 515 rekordos: 437 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 23 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 78 rekord 52 ID-t, 36 ID átfedéssel és 16 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID.
