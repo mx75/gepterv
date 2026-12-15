@@ -179,14 +179,13 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 **3. MCUPL Guide és belső Device List**
 - A Device Selection Guide 531 gyártó–típusnév bejegyzést tartalmaz.
-- Ebből 473 bejegyzés 178 különböző CUPL4 belső ID-hez kapcsolódik jelöltként.
-- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért a fizikai PLD-katalóguson kívülre került a `mcupl_gyartoi_lista.tsv` fájlban.
-- 12 Guide-bejegyzés továbbra sem kapott közvetlen `0DEV.LST` PLD-azonosítót. Nyolcnál a családhierarchia ad támpontot, de ez nem explicit belső ID-kapcsolat; a név és a belső cél nem lett automatikusan összerendelve.
+- Ebből 473 korábbi illesztéshez további 8 családcsoport-alapú jelölt társult; összesen 481 jelölt kapcsolat tartozik 178 különböző CUPL4 belső ID-hez.
+- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért kizártam. További 8 bejegyzés családcsoport-alapú ID-jelöltet kapott (EP310→ep300; 82S101/PLS101→f100; 87X840/TIFPLA840→f839; TC9801P→f9800; PALCE16V8→g16v8; PALCE20V8→g20v8), de ezek nem explicit alias-kapcsolatok. Négy Guide-bejegyzés maradt egyeztetés nélkül: EP512, 93Z458, 93Z459 és PLX464.
 - A belső Device List 180 menüeleméből 177 egyezik a `0DEV.LST`-vel; két MISC kategória és a P23SV8 nem. A 177 menü-mnemonicból 117 korábban üres típusnévmezőt töltött ki.
 
 ### Módosított kutatási állomány
 
-- `mcupl_gyartoi_lista.tsv`: a 46 Bipolar PROM-bejegyzés külön kizárt státuszt kapott; a 12 megmaradó, közvetlenül nem egyeztetett bejegyzés családszintű megjegyzései pontosítva lettek.
+- `mcupl_gyartoi_lista.tsv`: a 46 Bipolar PROM-bejegyzés külön kizárt státuszt kapott; 8 családcsoport-alapú jelöltkapcsolatot rögzítettem, és 4 Guide-bejegyzés maradt egyeztetés nélkül.
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
