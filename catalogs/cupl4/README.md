@@ -4,12 +4,12 @@
 
 ## Adatállományok
 
-- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 327 fizikai PLD-célazonosító. Külön oszlopban szerepel a CUPL/MCUPL mnemonic vagy típusnév, a lábszám, a CUPL4 belső azonosítójában explicit LCC/MLCC/PGA jelölés (ha van), valamint a CUPL4 README által közvetlenül megadott gyártó–típusnév páros (ha van). A `NINCS_KÖZÖLVE` azt jelenti, hogy a CUPL4-forrás nem ad meg tokozásjelölést; a lábszám nem tokozás.
-- `eszközjelöltek.tsv` – részletes kutatási munkatábla ugyanennek a 327 eszköznek a forrás- és megjegyzésadataival; nem külön eszközlista, a katalógus egyetlen listája a `tamogatott_eszközök.tsv`.
+- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 326 fizikai PLD-célazonosító. Külön oszlopban szerepel a CUPL/MCUPL mnemonic vagy típusnév, a lábszám, a CUPL4 belső azonosítójában explicit LCC/MLCC/PGA jelölés (ha van), valamint a CUPL4 README által közvetlenül megadott gyártó–típusnév páros (ha van). A `NINCS_KÖZÖLVE` azt jelenti, hogy a CUPL4-forrás nem ad meg tokozásjelölést; a lábszám nem tokozás.
+- `eszközjelöltek.tsv` – részletes kutatási munkatábla ugyanennek a 326 eszköznek a forrás- és megjegyzésadataival; nem külön eszközlista, a katalógus egyetlen listája a `tamogatott_eszközök.tsv`.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
 - `gyartoi_tipusnevek_jeloltek.tsv` – közvetett vagy explicit pár nélküli típusnév-jelöltek; nem keverendő a megerősített táblával.
-- `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (486 PLD-aliasjelölt, 46 kizárt Bipolar PROM, 1 egyeztetés nélkül maradt bejegyzés).
+- `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (485 PLD-aliasjelölt, 46 kizárt Bipolar PROM, 1 virtuális célként kizárt PLD9000-bejegyzés, 1 egyeztetés nélkül maradt bejegyzés).
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `valtozat_kapcsolatok.tsv` – 132 belső változat szerkezeti alapkapcsolata: 114 LCC/MLCC/PGA csomagváltozat és 18 nem csomagvégződésű családváltozat. Külön oszlopban mutatja a változatsaját aliasjelölteket is; az alapnév/alias nem öröklődik automatikusan.
 - `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (17 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
@@ -48,15 +48,15 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 
 ## Jelenlegi leltár
 
-- 327 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
-- 194 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 133 belső azonosító megnevezése még feloldatlan.
+- 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
+- 194 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 132 belső azonosító megnevezése még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 512 külön, még fel nem oldott típusnév-jelölt; ezek közül 15 üres típusnévmezőjű belső azonosítóhoz van legalább egy névjelölt, 118-hoz nincs. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
-- A `tamogatott_eszközök.tsv` egyetlen, 327 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
+- 511 külön, még fel nem oldott típusnév-jelölt; ezek közül 14 üres típusnévmezőjű belső azonosítóhoz van legalább egy névjelölt, 118-hoz nincs. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
+- A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
 
-A device library 327 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CUPL4 katalógus egyetlen eszközlistáját. A `CUPLB` hibaüzenet-táblájában szerepel a `device not yet fully supported` figyelmeztetés, amely egyes eszközöknél korlátozásra utalhat, de a konkrét érintett célok nincsenek azonosítva. Ezért a figyelmeztetés nem ok a könyvtári célok kizárására vagy külön „nyitott jelölt” listába sorolására. A `g16v8s`-hez külső JED-példák is rendelkezésre állnak. A `PROMS.DL` 14 memória/PROM célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a `JEDPROBE` opcionális segédeszköz marad.
+A device library 326 fizikai PLD-célazonosítót tartalmaz; ezek alkotják a CUPL4 katalógus egyetlen eszközlistáját. A `CUPLB` hibaüzenet-táblájában szerepel a `device not yet fully supported` figyelmeztetés, amely egyes eszközöknél korlátozásra utalhat, de a konkrét érintett célok nincsenek azonosítva. Ezért a figyelmeztetés nem ok a könyvtári célok kizárására vagy külön „nyitott jelölt” listába sorolására. A `g16v8s`-hez külső JED-példák is rendelkezésre állnak. A `PROMS.DL` 14 memória/PROM célja, a `virtual` cél és a `pld9000` pszeudo/virtuális cél kizárva. A 326 cél egyedi DOS-fordítása nem kötelező lépés; a `JEDPROBE` opcionális segédeszköz marad.
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
