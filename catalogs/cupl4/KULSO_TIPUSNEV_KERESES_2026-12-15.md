@@ -1064,3 +1064,23 @@ Források:
 - Még nyitott sor: **112**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenhatodik keresési kör – Lattice/SGS GAL16V8 és GAL20V8
+
+**7 jelöltsor** kapott megerősítést:
+
+- Lattice `GAL16V8`, `GAL16V8A`, `GAL20V8`, `GAL20V8A` – a Lattice 1989/1991 adatkönyvek saját fizikai GAL-eszközadatlapjai.
+- SGS-Thomson `GAL16V8` és `GAL20V8` – a Lattice 1989 GAL Product Line Cross Reference táblázata SGS gyártói part numberként sorolja fel; ez másik PLD-gyártó elsődleges dokumentumában szereplő keresztazonosítás, nem SGS saját adatlap. A GAL16V8 duplikált belső jelöltsora is kapott megjegyzést.
+
+A Lattice 1992 katonai rendelési táblázat a GAL16V8 20 lábú CERDIP/LCC, a GAL20V8 24 lábú CERDIP és 28 lábú LCC rendelési változatait, sebesség- és SMD-kódjait is közli.
+
+Források:
+- https://www.bitsavers.org/components/latticeSemiconductor/_dataBooks/1989_Lattice_GAL_Data_Book.pdf#page=43
+- https://www.bitsavers.org/components/latticeSemiconductor/_dataBooks/1992_Lattice_GAL_Data_Book.pdf#page=181
+- https://www.ampr.poznan.ws/users/sp3uqs/pdf/gal_cros.pdf#page=2
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **411 / 516**.
+- Még nyitott sor: **105**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
