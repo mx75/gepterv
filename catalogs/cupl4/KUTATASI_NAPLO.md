@@ -1035,3 +1035,8 @@ Az Advanced PLD3 User Guide kifejezetten a F100 mnemonicot rendeli a Signetics 8
 ## 2026-12-15 – Aktuális jelöltstatisztika az F100/82S100 bővítés után
 
 Az aktuális 516 rekordos jelölttábla: 410 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 51 külső forrásalapú jelölt. A családcsoportos 410 rekord 160 ID-t érint; a másik 106 rekord 65 ID-t, 40 ID átfedéssel és 25 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID; a külső bizonyítéktábla 92 tételes.
+
+
+## 2026-12-15 – TI PAL16H8/16HD8/16LD8 adatkönyv-bizonyíték
+
+A TI 1988-as Standard TTL Logic Data Book funkcionális indexe felsorolja a TIBPAL16H8, TIBPAL16HD8 és TIBPAL16LD8 -15/-25 változatait; mindhárom 16 bemenetű, 8 kimenetű, 20 lábú, FK/FN/J/N tokozású PAL. A CUPL4 MCUPL Guide ezeket a neveket a p16h8/p16hd8/p16ld8 családkörnyezetekhez köti. A három jelölt külső forrásalapú státuszt kapott, de az adatkönyv nem ad CUPL mnemonicot vagy JED-bizonyítékot.
