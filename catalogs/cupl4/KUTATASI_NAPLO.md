@@ -929,7 +929,7 @@ A README korábbi „44 további ID” megfogalmazása hibás volt, mert nem vet
 - Az 1991-es Signetics/Mullard katalógus 82S155→PLS155 átnevezést rögzít; ezért mindkét név új jelöltként bekerült a p16r4 célhoz, a 82S155/PLS155 kapcsolat csak allowable-target/átnevezési bizonyíték.
 - A CUPL COUNT10.PLD példa `Device p16rp4` és PAL16RP4 megengedett eszköztípust mutat; JED-fájl ehhez a példához nincs. A p16rp4/PAL16RP4 jelölt CUPL-példa kategóriába került.
 - A repo saját WAITGEN.PLD és WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alternatívákat neveznek meg; az f155/82S155 jelölt CUPL4-példa kategóriába került.
-- A jelölttábla 513 rekordos: 445 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 15 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 89 tételes.
+- A jelölttábla 513 rekordos: 445 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 15 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 88 tételes.
 
 
 ## 2026-12-15 – Jelölt-azonosító átfedés újraszámolása a P16R4/P16RP4 bővítés után
