@@ -1264,3 +1264,24 @@ Források:
 - Még nyitott sor: **84**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenhatodik keresési kör – Harris/Fairchild/SGS nyitott jelölések negatív ellenőrzése
+
+Ez a kör **nem növelte** a megerősített sorok számát; 13 nyitott jelöltsor értelmezését pontosította:
+
+- **Harris HPL20R4/R6/R8 (3 sor):** a Harris 1984 Bipolar Data Book a HPL-77210/16R4, HPL-77211/16R6 és HPL-77212/16R8 eszközöket dokumentálja, de HPL20R4/R6/R8 típust nem. Ezek fizikai Harris alkatrésznévként nem igazoltak.
+- **Fairchild F16L8/F16R4/R6/R8 és F20P8/F20RP4/RP6/RP8 (8 sor):** a Fairchild adatkönyvek a 16L8/16R4/16R6/16R8 és 20P8/20RPx családneveket suffixes rendelési kódokkal közlik, de F-prefixes Fairchild OPN nem került elő. Az Advanced PLD mnemonic rendszerben az F prefix FPLA architektúraosztályt is jelöl, ezért a F16/F20 alakok nem tekinthetők automatikusan gyártói order code-nak.
+- **SGS GAL16V8A/GAL20V8A (2 sor):** az SGS 1988 GAL Products Manual GAL16V8 és GAL20V8 alaptípusokat dokumentál, A-suffixes változatot nem; a Lattice 1991 cross-reference is csak az A nélküli SGS jelöléseket sorolja fel.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=20
+- https://www.rsp-italy.it/Electronics/Databooks/Fairchild/_contents/Fairchild%20Memory%20Data%20Book%201986.pdf#page=8
+- https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=15
+- https://www.ampr.poznan.ws/users/sp3uqs/pdf/gal_cros.pdf#page=2
+- https://www.paperzz.com/doc/6711309/advanced-pld3-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%AC%E3%82%A4%E3%83%89%E3%83%BB%E8%A8%80%E8%AA%9E%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9
+
+## Aktuális állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **432 / 516**.
+- Még nyitott sor: **84**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
