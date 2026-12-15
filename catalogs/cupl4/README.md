@@ -4,7 +4,7 @@
 
 ## Adatállományok
 
-- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 327 fizikai PLD-célazonosító, amely szerepel a CUPL4 DLIB-h device library-ben. A lista a belső azonosítót, a rendelkezésre álló CUPL4 mnemonicot/típusnevet, a lábszámot vagy explicit jelölést, a forráskönyvtárat és a MCUPL menü-mnemonicot tartalmazza.
+- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 327 fizikai PLD-célazonosító. Külön oszlopban szerepel a CUPL/MCUPL mnemonic vagy típusnév, a lábszám, a CUPL4 belső azonosítójában explicit LCC/MLCC/PGA jelölés (ha van), valamint a CUPL4 README által közvetlenül megadott gyártó–típusnév páros (ha van). A `NINCS_KÖZÖLVE` azt jelenti, hogy a CUPL4-forrás nem ad meg tokozásjelölést; a lábszám nem tokozás.
 - `eszközjelöltek.tsv` – részletes kutatási munkatábla ugyanennek a 327 eszköznek a forrás- és megjegyzésadataival; nem külön eszközlista, a katalógus egyetlen listája a `tamogatott_eszközök.tsv`.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
