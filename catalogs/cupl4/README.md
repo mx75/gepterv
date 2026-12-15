@@ -198,7 +198,7 @@ A jelölttábla frissített állapota 514 rekord: 444 családcsoport/prefix, 15 
 
 A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában már szereplő TI-típust rendel a megfelelő P-mnemonicokhoz: P16N8, P18N8, P16L8, P16R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10 és P22VP10. A CUPL4 MCUPL Guide ezeket a TI-típusokat a megfelelő belső célcsoportok környezetében sorolja fel. A két, egymástól független fejlesztőkörnyezetből származó egyezés erős külső keresztellenőrzés, de a TI proLogic nem CUPL4: a jelöltek státusza változatlan, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 meglévő jelöltrekord forrásleírását és a főlista aggregált sorait pontosítottam; új jelöltet nem vettem fel.
 
-A külső gyártói bizonyítéktábla 89 tételes lett. A jelölttábla 514 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 90 tételes lett. A jelölttábla 514 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## P22V10 – AMD AmPAL22V10 külső keresztmegfeleltetés (2026-12-15)
@@ -210,7 +210,7 @@ Az AMD 1988-as PAL Device Data Bookjának PLPL V2.1 leírása explicit módon ki
 
 Az AMD 1988-as PAL Device Data Bookja a PLPL V2.1 által támogatott AmPAL-eszközök között felsorolja a 18P8, 23S8, 20L10, 20RP10/8/6/4, 22XP10, 20XRP10/8/6/4, 29M16 és 29MA16 családokat. Ugyanez a leírás kimondja, hogy minden támogatott eszköz adatbázisfájl-neve a P betűből és a numerikus típusjelölésből áll. A CUPL4 MCUPL Guide-ban szereplő megfelelő AMD/MMI jelöltek ezért külső P-mnemonic keresztellenőrzést kaptak. A dokumentum az AMD PLPL compileréhez tartozik, nem CUPL4-hez; a jelöltek státusza változatlan. 13 meglévő rekord forrásleírása és főlista-összesítése frissült.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla továbbra is 514 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla továbbra is 514 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## Atmel 16V8/20V8 és V750/V2500 – 4.0a verziószintű keresztellenőrzés (2026-12-15)
@@ -224,7 +224,7 @@ A jelölttábla frissített állapota 514 rekord: 444 családcsoport/prefix, 15 
 
 Az Intel 1989-es Microcomputer Programmable Logic Handbook adatlapjai nem csupán hasonló architektúrát írnak le: kifejezetten kimondják, hogy az 5C060 100%-ban kompatibilis az Altera EP600-zal, az 5C090 az EP900-zal, az 5C180 pedig az EP1800-zal. A CUPL4 MCUPL Guide mindhárom Intel-típust a megfelelő `ep600` / `ep900` / `ep1800` célcsoportban sorolja fel. Ez erős, explicit hardver-kompatibilitási bizonyíték a jelöltekre, de továbbra sem CUPL4 4.0a alias- vagy JED-futtatási bizonyíték. A 5C180 külső bizonyítéksora frissült; az 5C060 és 5C090 két új sort kapott.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos, a 185 érintett belső azonosító és a 326 fizikai cél változatlan.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos, a 185 érintett belső azonosító és a 326 fizikai cél változatlan.
 
 
 ## Intel 85C060/85C090 – JEDEC-kompatibilitási keresztellenőrzés (2026-12-15)
@@ -243,14 +243,14 @@ A jelölttábla 514 rekordos: 444 családcsoport/prefix, 15 PTOC, 12 többes REA
 
 Az 1994-es Cypress Programmable Logic Data Book termékválasztója külön sorban sorolja fel a PALC22V10, PALC22V10B és PAL22V10C típusokat. A CUPL4 README közvetlenül a PAL22V10C típust rendeli a P22V10 célhoz, míg a MCUPL Guide a PALC22V10-et külön jelöltként sorolja a p22v10 családkörnyezetben. Ezért a PAL22V10C igazolt README-kapcsolata nem örökíthető át automatikusan a PALC22V10-re; a két név külön marad.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos, a 185 érintett belső azonosító és a 326 fizikai cél változatlan.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos, a 185 érintett belső azonosító és a 326 fizikai cél változatlan.
 
 
 ## Cypress PALC22V10 ↔ PALCE22V10 – gyártói helyettesítési kapcsolat (2026-12-15)
 
 A Cypress 2004-es PALCE22V10 adatlapja kifejezetten azt írja, hogy a PALCE22V10 a PALC22V10, PALC22V10B és PALC22V10D helyettesítő eszköze. A CUPL4 MCUPL Guide a PALC22V10-et a p22v10 családcsoportban sorolja fel, a Tektronix 1990/1991-es P22V10-tervpélda pedig a PALCE22V10-et engedélyezett alternatívaként nevezi meg. Ez megerősíti a két típus családkapcsolatát, de a helyettesíthetőség nem azonos a CUPL4 4.0a pontos alias-kulcsával vagy a JED-kimenet bizonyításával.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos maradt.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
 
 
 ## F153 – Signetics/Harris/ICT gyártói keresztellenőrzés (2026-12-15)
@@ -259,14 +259,14 @@ A Signetics 82S153, PLS153 és PLHS153 dokumentációja ugyanazt az 18×42×10, 
 
 Fontos negatívum: a Signetics PLS153A adatlapja külön figyelmeztet, hogy a PLS153A a PLS153 programozói algoritmusával nem programozható az extra tesztoszlopok miatt. Ezért a PLS153A nem került be a CUPL4 f153 jelöltjei közé.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos maradt.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
 
 
 ## F105 és F173 – Signetics/TI/ICT gyártói keresztellenőrzés (2026-12-15)
 
 Az 1991-es Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezést kifejezetten rögzíti. A Signetics termékadatok a PLS105 családot 16×48×8 FPLS-ként, a PLS173 családot 22×42×10, 24 tűs FPLA-ként írják le; a PLUS105-45, illetve PLUS173B/D külön sebességváltozatok. Az ICT PEEL173 adatlap a PEEL173-at a PLS173 drop-in helyettesítőjeként, pin- és JEDEC-fájl-kompatibilis eszközként nevezi meg. A TI proLogic kézikönyv ezzel szemben a TIB82S105B-t A105B mnemonicra rendeli, nem F105-re; ez másik compiler eltérő belső neve, ezért nem használható CUPL4 F105 alias bizonyítására.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos maradt.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
 
 
 ## P16R4 és P16RP4 – CUPL 4.XX JED-/tervpéldák (2026-12-15)
@@ -289,4 +289,11 @@ A jelölttábla 514 rekordos: 444 családcsoport/prefix, 15 PTOC, 12 többes REA
 
 Az ICT 1989-es PEEL Software and Applications Handbook kifejezetten rögzíti, hogy a PAL22V10 JEDEC-fájlja kompatibilis a PEEL22CV10 eszközzel, ezért nincs szükség fájlfordításra. A CUPL4 MCUPL Guide az ICT PEEL22CV10 típust a p22cv10 célcsaládban sorolja fel. Ez erős fizikai JEDEC-kompatibilitási kapcsolat, de nem bizonyítja, hogy a CUPL4 4.0a p22cv10 fitter közvetlenül PAL22V10-hez való JED-et készít, vagy hogy minden PEEL22CV10-változat azonos módon támogatott.
 
-A külső gyártói bizonyítéktábla 89 tételes lett; a jelölttábla 514 rekordos maradt.
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
+
+
+## Lattice 1991 GAL Data Book – CUPL compiler support matrix (2026-12-15)
+
+A Lattice 1991 GAL Data Book 7-1. oldalán lévő „Logic Compiler Support” táblázat (1991. májusi állapot) a Logical Devices CUPL fordítót hét GAL-család támogatójának jelöli: GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001. A CUPL4 MCUPL Guide ezeket a Lattice típusokat a g16v8, g20v8, g18v10, g22v10, g26cv12, g20ra10 és g6001 családkörnyezetében sorolja fel. Ez erős, gyártói compiler-support korroboráció, de a táblázat nem nevezi meg a pontos CUPL-verziót vagy a belső mnemonicot; ezért a jelöltek státusza családcsoport/prefix marad, és ez nem JED-futtatási bizonyíték.
+
+A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
