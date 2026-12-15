@@ -135,7 +135,7 @@ A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában 
 2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
 3. A 126 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 18 családváltozatra. A CUPL4 saját forrásaiban nincs további közvetlen gyártói alias-bizonyíték; névátörökítés nem történt.
 4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
-5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt sor van: `g16v8s`.
+5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt célazonosító van: `g16v8s`; ehhez már két egymástól független CUPL 4.0a / DLIB-h-26-9 JED-példa áll rendelkezésre.
 
 ## Korlátok és tiltások
 
@@ -194,7 +194,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
 2. A 126 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 18 nem csomagvégződésű családváltozat. A CUPL4 saját szöveges fájljai nem adnak közvetlen gyártói típust az utóbbi 18-hoz; névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
 3. A CUPLB `0015cb` hiba pontos kiváltó feltétele a jelenlegi statikus string- és hibaüzenet-tábla-vizsgálatból nem állapítható meg. További mélyebb 16 bites disassembly csak külön eszközös kódelemzéssel lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
-4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
+4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, két független 4.0a JED-példával.
 
 **Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
 
