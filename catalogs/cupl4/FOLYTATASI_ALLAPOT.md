@@ -584,3 +584,8 @@ Az 1996-os WinCUPL 4.7b kereszthivatkozás az Atmel ATF22V10B/L DIP változatát
 ## 2026-12-15 – TI proLogic kereszthivatkozás: 15 további célcsalád
 
 A TI 1989-es proLogic kézikönyv B függelékének kereszthivatkozása további 15, a CUPL4 MCUPL Guide-ban is szereplő TI-típust rendel P-mnemonicokhoz (P16N8/P18N8, P16L8/R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10, P22VP10). A megfeleltetés másik compilerből származik, ezért a jelöltek státusza változatlan; nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 rekord forrásleírása és a főlista aggregált sora frissült. A külső bizonyítéktábla 56 tételes, a jelölttábla 508 rekordos maradt.
+
+
+## 2026-12-15 – AMD AmPAL22V10 / P22V10 keresztellenőrzés
+
+Az AMD 1988-as PLPL V2.1 kézikönyve szerint az AmPAL22V10 adatbázisfájl neve P22V10; a CUPL4 MCUPL Guide az AmPAL22V10-et a p22v10 célcsoportban sorolja fel. Ez a jelöltet erősítő külső keresztellenőrzés, nem CUPL4 4.0a alias- vagy JED-bizonyíték. A jelölttábla 508 rekordos, a külső bizonyítéktábla 57 tételes maradt.
