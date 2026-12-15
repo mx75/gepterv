@@ -116,3 +116,18 @@ Ez a forrás a RAL architektúra és PAL-emulációs funkció gyártói hátter�
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **112 / 515**.
 - A fizikai főlista továbbra is **326** soros; ebben a körben nem változott.
+
+
+## Ötödik keresési kör – Fairchild FPLA
+
+A Fairchild 1986 Memory Data Book közvetlen gyártói adatlapja megerősíti a **93Z458** és **93Z459** típusokat: mindkettő 16 × 48 × 8 szervezésű, 28 lábú bipoláris FPLA; a két változat a kimeneti fokozatban tér el. Két további jelöltsor kapott külső ellenőrzési megjegyzést.
+
+Forrás:
+- https://www.bitsavers.org/components/fairchild/_dataBooks/1986_Fairchild_Memory_Data_Book.pdf#page=194
+
+A fizikai eszköz és a gyártói típusnév igazolt; a CUPL4 `f100` belső azonosítóhoz való pontos alias-kapcsolat továbbra is csak családcsoport-alapú jelölt.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **114 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
