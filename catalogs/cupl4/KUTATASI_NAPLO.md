@@ -895,3 +895,11 @@ A 511 rekordos jelölttábla pontos újraszámolása:
 - teljes unió: 171 + 14 = 185 belső ID.
 
 A README korábbi „44 további ID” megfogalmazása hibás volt, mert nem vette figyelembe az átfedést. A szöveg javítva: a 64 másik rekord 46 ID-t érint, ezek közül 32 átfed a családcsoportos ID-kkel, 14 pedig csak a többi kategóriában szerepel. A rekord- és célazonosító-darabszám nem változott.
+
+
+## 2026-12-15 – Cypress PALCE22V10 helyettesíti a PALC22V10 családot
+
+- A Cypress 2004-es PALCE22V10 adatlapja explicit módon kimondja, hogy a PALCE22V10 a PALC22V10, PALC22V10B és PALC22V10D helyettesítő eszköze.
+- A CUPL4 MCUPL Guide a PALC22V10-et a p22v10 családcsoportban sorolja fel; a Tektronix 1990/1991-es P22V10-tervpélda a PALCE22V10-et engedélyezett alternatívaként nevezi meg.
+- A kapcsolat a PALC22V10 jelöltet erősíti, de kétlépcsős család-/helyettesítési korroboráció, nem explicit CUPL4 4.0a alias. A jelölt státusza változatlan.
+- A külső bizonyítéktábla 80 tételes lett.
