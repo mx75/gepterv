@@ -755,3 +755,11 @@ A főlista 326 sora, a 185 érintett belső azonosító, a 141 jelölt nélküli
 
 
 A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 58 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 43 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
+
+
+## 2026-12-15 – GAL16V8/GAL20V8 külső CUPL-módmegfeleltetés pontosítása
+
+- A 1991-es Lattice GAL Data Book 16V8 és 20V8 fejezete a gyártói GAL16V8A/B és GAL20V8A/B családhoz explicit CUPL mód-mnemonicokat rendel: G16V8MS/G20V8MS (Registered), G16V8MA/G20V8MA (Complex), G16V8AS/G20V8AS (Simple), továbbá az alap G16V8/G20V8 mnemonicot Auto Mode Select módként sorolja fel.
+- A `gyartoi_tipusnevek_kulso_bizonyitek.tsv` két Lattice-sorának belsőazonosító-mezője korábban csak a három módváltozatot tartalmazta, noha a leírás az alap mnemonicot is említette. A mezőket kiegészítettem `g16v8`, illetve `g20v8` azonosítóval.
+- Ez külső gyártói család-/módmegfeleltetés. Nem bizonyítja, hogy a CUPL4 4.0a valamennyi ilyen változathoz JEDEC-kimenetet ad, és nem azonos a CUPL4 README közvetlen gyártói aliaslistájával.
+- A jelölttábla 506 rekordja, 448 családcsoport/prefix rekordja és 171 érintett belső azonosítója változatlan. Nem történt státuszemelés, új alias felvétele vagy célkészlet-módosítás.
