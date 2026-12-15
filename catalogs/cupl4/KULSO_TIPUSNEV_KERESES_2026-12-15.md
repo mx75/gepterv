@@ -814,3 +814,24 @@ Források:
 - Még nyitott sor: **166**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincötödik keresési kör – Harris CMOS PAL és 82S153 variáns
+
+További **3 jelöltsor** kapott Harris gyártói dokumentációs megerősítést:
+
+- `f153` – HPL82S153: a Harris 1984 Bipolar Data Book a típust teljesen `HPL-77153/82S153` alakban dokumentálja; a jelölttábla rövid alakja nem önálló rendelési kód.
+- `p16r4` – HPL16RC4
+- `p16r6` – HPL16RC6
+
+A Harris 1984 CMOS Data Book a HPL16RC4/RC6/RC8 családot 20 lábú CMOS HPL PAL-ként közli, a regiszteres kimenetek számát típusonként megadva. A HPL82S153 esetében a Harris Bipolar Data Book 20 lábú, 18×42×10 PLA-ként ad funkcionális diagramot és programozási leírást.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_CMOS.pdf#page=143
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=126
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=129
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **353 / 516**.
+- Még nyitott sor: **163**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
