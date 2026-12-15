@@ -2122,3 +2122,19 @@ Források:
 - Intel 1989 Microcomputer Programmable Logic Handbook, 5C032: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=36
 - Intel 1993 85C220/85C224 datasheet: https://www.cpu-galaxy.at/CPU/Ram%20Rom%20Eprom/Other_Intel_chips/other_intel-Dateien/D85C224-66.pdf#page=1
 - TI 1990 Programmable Logic Data Book, EP330: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=24
+
+## Százkettedik keresési kör – ep900/ep1200/ep1800 nagyobb Altera EPLD-családok
+
+**ep900** – a CUPL4 MCUPL Guide: Altera EP900 (308), EP910 (309), Intel 5C090 (310), Intel 85C090 (311), TI EP910 (312). Az Altera EP900 pin-compatible az EP910-zel; mindkettő 24-makrocellás, 40-pin DIP/44-pin J-lead EPLD. Az Intel 5C090 100%-ban kompatibilis EP900-zal. Az Intel 85C090 function/pin/JEDEC-compatible EP900/EP910/EP910A/5C090 eszközökkel. A TI EP910 szintén fizikai, 24-makrocellás 40/44-pin EPLD.
+
+**ep1200** – a CUPL4 Guide: Altera EP1200 (313), EP1210 (314), Intel 5C121 (315). Az Altera 1988 adatkönyv a PLE3-12 master programozó közvetlenül támogatott eszközei között sorolja fel EP1200 és EP1210 DIP típusokat; a készülék 40-pin foglalatot és EP1210-hez J-lead adaptert dokumentál. Az Intel 5C121 1200-gate, 28-makrocellás, 40-lead CHMOS EPLD, teljesen kompatibilis az EP1210-zel. Az EP1200 részletes datasheet-adatát ebben a körben nem találtam, de a fizikai termék és a gyártói programozó támogatása igazolt.
+
+**ep1800** – a CUPL4 Guide: Altera EP1800 (316), EP1810 (317), Intel 5C180 (318), TI EP1810 (319). Az Altera EP1800 az EP1810 pin-compatible változata; mindkettő 48-makrocellás, 68-pin EPLD. Az Intel 5C180 100%-ban kompatibilis EP1800-zal, 68-pin J-lead/PGA csomagokkal. A TI EP1810 külön fizikai, 48-makrocellás, 68-pin EPLD.
+
+A három belső cél gyártói nevei és a gyártói kompatibilitási állítások frissültek. Az EP1200 részletes gyártói adatlapja továbbra is hiányzó bizonyíték, de Altera saját programozó-kézikönyve közvetlen EP1200 támogatást dokumentál. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- Altera 1988 User-Configurable Logic Data Book, EP900/EP910 and EP1800/EP1810: https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=24
+- Intel 1989 Microcomputer Programmable Logic Handbook, 5C090/5C121/5C180: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=72
+- Intel PLD910/85C090 compatibility datasheet: https://lb-pub.se.aws.datasheetarchive.com/?q=npld
+- TI 1990 Programmable Logic Data Book, EP910/EP1810: https://bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=42
