@@ -466,3 +466,11 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - A négy feloldás bekerült a főlistába és a részletes munkatáblába; a megfelelő négy jelöltsor kikerült a nyitott jelöltállományból. Az alternatív család-/gyártói változatok jelöltként megmaradtak.
 - Új állapot: 326 fizikai célból 198 megnevezett és 128 üres. A tokozásjelölés nélküli 212 célból 193 megnevezett és 19 üres. A fennmaradó üres mezők közül 10-hez van külön típusnév-jelölt: 9 a tokozásjelölés nélküli csoportban, egy pedig a v2500lcc csomagváltozat.
 - A PLD9000 korábbi virtuális célként való kizárása változatlanul érvényes; a 326-os főlista csak fizikai PLD-célokat tartalmaz.
+
+## 2026-12-15 – Atmel ATV2500 PLCC / V2500LCC közvetlen megfeleltetés
+
+- Az Atmel alkalmazási jegyzet „Using the ATV2500 and ATV2500B” dokumentumának 1. táblázata közvetlenül megadja a CUPL-eszközneveket: ATV2500 DIP → V2500; ATV2500 PLCC → V2500LCC; ATV2500B DIP → V2500B; ATV2500B PLCC → V2500BLCC.
+- Az Atmel 1990/91 adatkönyv a fizikai ATV2500 EPLD DIP és LCC tokozásváltozatait is felsorolja. A CUPL4 0DEV.LST belső v2500lcc azonosítója pontosan egyezik az alkalmazási jegyzet V2500LCC nevével.
+- A v2500lcc főlista- és munkatáblamezője V2500LCC értéket kapott; a korábbi jelöltsor kikerült. A MCUPL Guide Atmel ATV2500 sora közvetlen névkapcsolatként lett besorolva.
+- Új főlista-állapot: 326 fizikai cél, 199 megnevezett és 127 üres. A fennmaradó 9 névjelöltes belső azonosító mind a tokozásjelölés nélküli csoportban van.
+- Ez közvetlen típusnév-megfeleltetés, nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyíték.
