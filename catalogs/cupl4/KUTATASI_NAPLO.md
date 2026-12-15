@@ -1045,3 +1045,8 @@ A TI 1988-as Standard TTL Logic Data Book funkcionális indexe felsorolja a TIBP
 ## 2026-12-15 – Aktuális jelöltstatisztika a TI PAL16H8/HD8/LD8 után
 
 Az aktuális 516 rekordos jelölttábla: 407 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 54 külső forrásalapú jelölt. A családcsoportos 407 rekord 160 ID-t érint; a másik 109 rekord 65 ID-t, 40 ID átfedéssel és 25 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID; a külső bizonyítéktábla 93 tételes.
+
+
+## 2026-12-15 – TI TIBPAL20SP8 adatlap-bizonyíték
+
+A TI 1988-as Programmable Logic Data Book TIBPAL20SP8-20C/-30M adatlapja 14 dedikált bemenetet, 8 kimenetet, 6 I/O portot, termékterm-megosztást, 24 lábú JT és 28 lábú FK/FN tokokat dokumentál. A CUPL4 MCUPL Guide a típust p20sp8 alatt sorolja fel. A jelölt külső forrásalapú státuszt kapott; nincs közvetlen CUPL4 mnemonic/JED bizonyíték.
