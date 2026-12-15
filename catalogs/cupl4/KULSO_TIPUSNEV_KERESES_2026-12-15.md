@@ -2138,3 +2138,25 @@ Források:
 - Intel 1989 Microcomputer Programmable Logic Handbook, 5C090/5C121/5C180: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=72
 - Intel PLD910/85C090 compatibility datasheet: https://lb-pub.se.aws.datasheetarchive.com/?q=npld
 - TI 1990 Programmable Logic Data Book, EP910/EP1810: https://bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=42
+
+## Századik harmadik keresési kör – GAL16V8/GAL20V8/GAL22V10/GAL6001 és LCC célok
+
+**g16v8 (20 pin)** – a Lattice 1991 GAL Data Book a GAL16V8-at kifejezetten CUPL G16V8-hoz rendeli; az Atmel 1996 WinCUPL cross-reference az ATF16V8B/L DIP/PLCC eszközöket G16V8-hoz, 4.0a ajánlott verzióval köti. A National 1993 adatkönyv fizikai GAL16V8/A eszközöket dokumentál. A VLSI 1986 termékprofil a 20-pin VP16V8E GAL-t nevezi meg. Az AMD PALCE16V8 fizikai, GAL16V8-architektúrájú alternatíva. Az SGS 1992 adatkönyv a fizikai GAL16V8AS típust igazolja; a CUPL4 Guide suffix nélküli GAL16V8/GAL16V8A alakját nem írom át automatikusan AS-re.
+
+**g20v8 (24 pin)** – a Lattice GAL Data Book CUPL G20V8 megfeleltetést ad; az Atmel ATF20V8B/L eszközökre a WinCUPL cross-reference 4.0a ajánlott verziót ad G20V8-hoz. A National 1993 adatkönyv GAL20V8/A/QS eszközöket, az SGS 1992 adatkönyv GAL20V8AS-t, a VLSI 1986 profil VP20V8E-t dokumentál. Az AMD PALCE20V8 külön fizikai, alternatív 20V8 családtípus.
+
+**g20v8lcc (28 pin)** – ez a PLD28SMT.DL package-specifikus belső cél a g20v8 szülőhöz. Az Atmel cross-reference az ATF20V8B/L PLCC változatot kifejezetten G20V8LCC-ként, 28 lábbal és 4.0a ajánlott verzióval sorolja fel. A Lattice, National és SGS gyártói adatkönyvek 28-lead PLCC GAL20V8 családtagokat is dokumentálnak.
+
+**g22v10 (24 pin) és g22v10lcc (28 pin)** – a Lattice 1991 és National 1993 adatkönyvek fizikai GAL22V10 eszközöket és DIP/PLCC csomagokat dokumentálnak. Az Atmel cross-reference ATF22V10B/L DIP/PLCC eszközöket G22V10/G22V10LCC mnemonicokhoz rendeli, de a javasolt compiler-verzió 2.11a, nem 4.0a. Ezért az Atmel alkatrész fizikai és cross-reference bizonyítéka megvan, de CUPL4 4.0a támogatást nem állítok.
+
+**g6001 (24 pin)** – a Lattice 1991 compiler support matrix GAL6001 CUPL-támogatást sorol fel; a National 1993 adatkönyv fizikai GAL6001-et dokumentál; az SGS 1992 adatkönyv a GAL6001S suffixes fizikai változatot mutatja 24-pin PDIP és 28-pin PLCC csomagokkal. A CUPL4 Guide suffix nélküli SGS GAL6001 neve külön jelölt marad.
+
+A csomag-specifikus `g20v8lcc` és `g22v10lcc` célokat nem olvasztottam vissza a DIP-alapazonosítóba. A gyártói cross-reference verzióajánlását külön kezeltem: az ATF16V8B/L és ATF20V8B/L 4.0a ajánlású, az ATF22V10B/L viszont csak 2.11a ajánlású. Egyiknél sem bizonyított a repo CUPL4 4.0a bináris közvetlen JED-futtatása.
+
+Források:
+- Lattice 1991 GAL Data Book: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf
+- National 1993 Programmable Logic Devices Data Book: https://bitsavers.trailing-edge.com/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf
+- SGS-Thomson 1992 GAL Data Book: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf
+- VLSI 1986 product profile: https://archive.computerhistory.org/resources/access/text/2013/04/102723181-05-01-acc.pdf#page=407
+- AMD 1993 PAL Device Handbook: https://bitsavers.org/components/amd/_dataBooks/1993_AMD_PAL_Device_Handbook.pdf
+- Atmel WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference: https://vthoroe.dk/Elektronik/GAL/wincupl%20devices.pdf
