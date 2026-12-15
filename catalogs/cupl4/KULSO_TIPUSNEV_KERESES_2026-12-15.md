@@ -1608,4 +1608,46 @@ A 456-os jelölés nem jelenti automatikusan, hogy mindegyik sor teljes gyártó
 
 A Harris adatkönyvek továbbra is a 16R4/16R6/16R8 HPL családot igazolják, nem a 20R4/20R6/20R8 alakokat. Az AMD 1988/1990 termékadatkönyvek a PAL22V10/AmPAL22V10 és PALCE22V10 típusokat dokumentálják, de AMPAL22CV10 alakot nem. A névkeveredés lehetőségét nem tekintem bizonyítéknak; mind a négy jelölt nyitott marad.
 
+## Hetvenötödik keresési kör – RAL és Cypress generic architektúrák gyártói pontosítása
 
+**RAL:** A Lattice Semiconductor 2002. februári alkalmazási jegyzete egyértelműen kimondja, hogy a RAL „mythical device”: nem külön fizikai alkatrész, hanem GAL16V8/GAL20V8 PAL-emulációs konfiguráció. Példa: RAL16L8 = GAL16V8 PAL16L8-ként konfigurálva. A 38 különböző RAL-jelölésnél ezért a RAL-t nem gyártói típusnévként, hanem emulációs architektúrakódként kell kezelni. A fizikai cél a GAL16V8 vagy GAL20V8; a konkrét CUPL4 belső alias és JED-kimenet külön kérdés.
+
+**Cypress:** A PLDC20G10/PLDC20G10B gyártói adatlapja felsorolja a következő PAL-architektúrákat, amelyeket a 24 lábú generic eszköz megvalósíthat: 12L10, 14L8, 16L6, 18L4, 20L2, 20L8, 20L10, 20R4, 20R6, 20R8 (és 20V8). Ez a tíz CUPL4 jelöltsor nem tíz külön Cypress alkatrész; a PLDC20G10 által megvalósítható PAL-architektúrák. A p20g10 belső célhoz tartozó C20G10 jelölést nem keverem ezek közé: a fizikai eszköz neve PLDC20G10/PLDC20G10B.
+
+Források:
+- Lattice 2002, Copying PAL, EPLD and PEEL Patterns into GAL Devices: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
+- Cypress PLDC20G10B/PLDC20G10 datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf
+
+## Hetvenhatodik keresési kör – Signetics 82S168/82S179 átnevezési lánc pontosítása
+
+A két típusnév külső státuszát pontosítottam:
+
+- 82S168 → PLS168; 12 × 48 × 8 FPLS.
+- 82S179 → PLS179; 12 × 42 × 12 FPLS.
+
+A Mullard/Signetics katalógus indexe a 82S168 és 82S179 alakot „Renumbered See PLS168/PLS179” megjegyzéssel látja el, a terméktáblázat pedig a PLS168 (82S168) és PLS179 (82S179) típusokat tényleges PLD-termékként sorolja fel. A külön /BLA katonai alakokat is felsorolja, de ezeknél a † jelölés „planned for introduction” státuszt jelent. Ezért a 82S/PLS típusnév-lánc igazolt; a korai 1986-os N82S168/N82S179 előtagos változat forgalomba kerülését továbbra sem állítom.
+
+Forrás:
+- Mullard/Signetics catalogue, Section Index and PLD Series 24: https://www.tvsat.com.pl/PDF/K/kat_mullard.pdf#page=83
+
+## Hetvenhetedik keresési kör – Harris HPL20R4/R6/R8 negatív ellenőrzés
+
+A Harris 1984 Bipolar Data Book HPL Product Line táblázata közvetlenül felsorolja:
+- HPL-77210 / 16R4
+- HPL-77211 / 16R6
+- HPL-77212 / 16R8
+
+A gyártói táblázatban HPL20R4, HPL20R6 vagy HPL20R8 nem szerepel. Ez megerősíti a korábbi negatív eredményt, de nem abszolút nemlétezési bizonyíték; a három jelöltet továbbra sem javítom találgatással.
+
+Forrás:
+- Harris 1984 Bipolar Data Book, HPL Product Line: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=171
+
+## Aktuális besorolási állapot
+
+- A RAL-csoport: emulációs architektúrakód, nem fizikai alkatrész.
+- A Cypress tíz PAL-architektúra-jelölése: a PLDC20G10 által megvalósítható funkciók, nem tíz külön fizikai Cypress OPN.
+- A Signetics 82S168/82S179: a 82S/PLS névkapcsolat és a fizikai FPLS termékcsalád katalógusforrással igazolt; a korai N82S változat piaci státusza nem.
+- A Harris HPL20R4/R6/R8: továbbra sem igazolt gyártói típusnév.
+- Az AMD/MMI AMPAL22CV10: továbbra is nyitott névütközés; az AmPAL22V10 és Cypress PALC22V10 létezése nem bizonyítja ezt az alakot.
+
+A fizikai CUPL4 főlista változatlanul **326 soros**. A külső típusnév-jelöltek táblájában továbbra is megkülönböztetem a fizikai rendelési nevet, a rövidített családnevet és az emulációs architektúrakódot.
