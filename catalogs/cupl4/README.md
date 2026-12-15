@@ -192,3 +192,10 @@ A 1996-os WinCUPL 4.7b gyártói kereszthivatkozása az Atmel AT22V10/L DIP-vál
 Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel `ATF22V10B/L` típust DIP esetén `G22V10`, PLCC esetén `G22V10lcc` mnemonicra rendeli (ajánlott verziószint: 2.11a). Ez a gyártói név új, külső forrásalapú jelöltként bekerült a `g22v10` főlistasorhoz. A megfeleltetés későbbi WinCUPL-verzióból származik, ezért nem bizonyít CUPL4 4.0a alias-támogatást vagy JED-kimenetet; a jelölt státusza változatlan.
 
 A jelölttábla frissített állapota 508 rekord: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 13 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 41 tételes.
+
+
+## TI proLogic 1.97 – 15 további PAL-család keresztmegfeleltetése (2026-12-15)
+
+A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában már szereplő TI-típust rendel a megfelelő P-mnemonicokhoz: P16N8, P18N8, P16L8, P16R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10 és P22VP10. A CUPL4 MCUPL Guide ezeket a TI-típusokat a megfelelő belső célcsoportok környezetében sorolja fel. A két, egymástól független fejlesztőkörnyezetből származó egyezés erős külső keresztellenőrzés, de a TI proLogic nem CUPL4: a jelöltek státusza változatlan, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 meglévő jelöltrekord forrásleírását és a főlista aggregált sorait pontosítottam; új jelöltet nem vettem fel.
+
+A külső gyártói bizonyítéktábla 56 tételes lett. A jelölttábla 508 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
