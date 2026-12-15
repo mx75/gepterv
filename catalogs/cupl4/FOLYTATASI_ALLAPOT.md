@@ -544,3 +544,8 @@ Kapcsolódó külső források:
 
 
 A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 58 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 43 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
+
+
+## 2026-12-15 – GAL16V8/GAL20V8 bizonyítékmező pontosítása
+
+A Lattice 1991-es GAL Data Book 16V8/20V8 fejezete az alap G16V8/G20V8 mnemonicot is Auto Mode Select módként sorolja fel a G16V8MA/MS/AS, illetve G20V8MA/MS/AS mellett. A külső bizonyítéktábla belsőazonosító-mezőjét ennek megfelelően javítottam. Ez külső család-/módmegfeleltetés, nem CUPL4 4.0a JED-bizonyíték; a GAL16V8/GAL20V8 jelöltek státusza változatlan. A 448/171 családcsoportos jelöltkészletből ez a korrekció nem emel át rekordot igazolt aliasnak.
