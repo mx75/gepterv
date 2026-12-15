@@ -559,3 +559,22 @@ Források:
 - Még nyitott sor: **242**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonötödik keresési kör – National ECL PAL regiszteres/latch változatok
+
+A National 1986 Programmable Logic Design Guide ECL PAL termékválasztója alapján **6 további jelöltsor** kapott megerősítést:
+
+- `p1016ld4` – PAL1016LD4 és PAL10016LD4
+- `p1016ld8` – PAL1016LD8 és PAL10016LD8
+- `p1016rd4` – PAL1016RD4 és PAL10016RD4
+
+A gyártói táblázat ezeket a 10/10016 ECL PAL-család regiszteres/latch-es változataiként, 24 lábú eszközcsaládban és 6 ns-os sebességosztállyal sorolja fel. A PAL1016RM4/PAL10016RM4 jelöléseket nem vettem ide, mert a megtalált táblázat csak RM4A változatot tartalmaz.
+
+Forrás:
+- https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=7
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **280 / 516**.
+- Még nyitott sor: **236**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
