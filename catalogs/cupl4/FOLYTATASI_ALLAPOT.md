@@ -629,3 +629,8 @@ Az 1994-es Cypress adatkönyv a PALC22V10, PALC22V10B és PAL22V10C típusokat k
 ## 2026-12-15 – Cypress PALCE22V10/PALC22V10 kapcsolat
 
 A Cypress adatlap szerint a PALCE22V10 a PALC22V10, PALC22V10B és PALC22V10D helyettesítő eszköze. A CUPL4 MCUPL Guide a PALC22V10-et p22v10 családcsoportban sorolja fel, a Tektronix P22V10-tervpélda pedig a PALCE22V10-et engedélyezett alternatívaként nevezi meg. Ez család-/helyettesítési korroboráció, nem explicit CUPL4 4.0a alias vagy JED-bizonyíték. A külső bizonyítéktábla 80 tételes.
+
+
+## 2026-12-15 – F153 Signetics/Harris/ICT keresztellenőrzés
+
+A Signetics 82S153/PLS153/PLHS153 eszközök 18×42×10 FPLA-családkörnyezetben szerepelnek; Harris közös HPL-77153/82S153 adatlapot adott ki; ICT PEEL153 pedig pin- és JEDEC-fájl-kompatibilis drop-in replacement a PLS153-hoz. A PLS153A nem került a jelöltek közé, mert saját adatlapja szerint a PLS153 algoritmussal nem programozható. Ezek gyártói/fizikai kapcsolatok, nem CUPL4 4.0a alias- vagy JED-futtatási bizonyítékok. A külső bizonyítéktábla 83 tételes.
