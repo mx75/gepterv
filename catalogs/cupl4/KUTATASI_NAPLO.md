@@ -387,3 +387,17 @@ Források:
 - További, CUPL 4.0a verzióra szűkített keresések a `p16p8`, `p20x8`, `g20v8` és `p22v10` belső célnevekkel nem adtak találatot JED/JEDEC fájlra.
 - Ezek a negatív találatok nem bizonyítják a célok támogatásának hiányát; csak azt, hogy ebben a keresési körben nem került elő hozzájuk verzióazonos, nyilvánosan indexelt JED-példa.
 - A státusz ezért változatlan: 1 igazolt cél (`g16v8s`), 326 nyitott PLD-jelölt.
+
+## 2026-12-15 – a CUPLB 0015cb hibakód dokumentációs jelentése azonosítva
+
+- Megtaláltam a Logical Devices, Inc. CUPL Users Guide (Copyright 1983–1998) teljes, 252 oldalas kézikönyvének nyilvánosan olvasható példányát. A 221–222. nyomtatott oldalon (PDF 222. oldal) a CUPLB Module Error Messages rész szó szerint felsorolja: `0015cb device not yet fully supported: “device”`; a magyarázat: a device library-ben van bejegyzés az eszközhöz, de a CUPL aktuális verziója nem támogatja teljesen.
+- Ez a jelentés megegyezik a CUPLB.EXE-ben megtalált `device not yet fully supported:` szöveggel, ezért a hibaüzenet jelentése most már dokumentációval alátámasztott. A `0015cb` számjegyes azonosító továbbra sem szerepel a bináris nyomtatható karakterláncai között; a hibaüzenet szövege és a kézikönyv alapján kapcsolható hozzá.
+- A kézikönyv későbbi, 1998-as kiadás; nem a CUPL 4.0a csomaghoz mellékelt 1990-es kézikönyv. Ezért a szemantikai egyezés erős, de a 4.0a konkrét célonkénti korlátozásait nem lehet belőle visszakövetkeztetni.
+- A kézikönyv a CUPLB-t a cél-eszköz modellhez kapcsoló / egyenletleképező szakaszként írja le (a fejezetben „Design to Target Device Linker”, az error appendix moduljegyzékében „equation fitter”); a CUPLC a végső Design Fitter / fusemap-generáló szakasz. Ez pontosítja a korábbi rövid megfogalmazást: a 0015cb nem a JEDEC-fájl végső generálásának hibája, hanem korábbi eszközmodell-leképezési támogatási korlát.
+- A hiba alapján a könyvtári tagság önmagában még kevésbé használható a JED-kimenet igazolására. Ugyanakkor a hiba nem jelenti automatikusan, hogy az adott cél egyáltalán nem használható: csak a teljes támogatás hiányát mondja ki, a részleges képesség és a konkrét korlátozás nincs megadva.
+- A CUPL4 1990.10.19-i README külön említi a verzióban újonnan hozzáadott architektúrákat/eszközöket és néhány architektúra-korlátozást, de nem kapcsolja ezeket a 0015cb hibához; ezért nem rendeltem hozzá célazonosítókat.
+
+Források:
+- LDI, CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, nyomtatott 221–222. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
+- Ugyanott, System Overview, CUPL modulfolyamat és CUPLB/CUPLC leírás, nyomtatott 13–14. oldal.
+- A pontosan vizsgált CUPL 4.0a forrás saját README-je: `apps_extracted/CUPL4/README` (1990.10.19.).
