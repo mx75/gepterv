@@ -1024,3 +1024,23 @@ Források:
 - Még nyitott sor: **115**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvennegyedik keresési kör – Cypress architektúrakódok és RAL-emulációs jelölések elkülönítése
+
+Ez a kör **nem növelte** a gyártói típusnévvel megerősített sorok számát; viszont 86 jelöltsor értelmezését pontosította:
+
+- **10 Cypress sor:** a Cypress 1994/1996 adatkönyvek a PLDC20G10-et egyetlen fizikai 24 lábú generic PLD-ként írják le, amely több PAL-architektúrát emulál. A C12L10/C14L8/C16L6/C18L4/C20L2/C20L10/C20R4/R6/R8 jelöltek ezért architektúra-kódnak tűnnek, nem külön Cypress order code-nak. A PALC20L8 jelölt is gyanús: a család PALC20, a konkrét funkcionális eszköznév PALC16L8.
+- **76 RAL sor:** az SGS-Thomson 1988 GAL Programming Manual a RALxx kódokat GAL16V8/GAL20V8 programozóoldali PAL-emulációs architektúra-/pin-kódként magyarázza. Ezek nem önálló fizikai PLD alkatrésznevek; a fizikai eszköz a megfelelő GAL.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=49
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1996_Cypress_Programmable_Logic_Data_Book.pdf#page=62
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=174
+
+Ezeket a sorokat nem számoltam gyártói fizikai típusnévként megerősítettnek, ezért a 401/516 számláló változatlan.
+
+## Aktuális állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **401 / 516**.
+- Még nyitott sor: **115**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
