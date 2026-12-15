@@ -883,3 +883,15 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 README a PAL22V10C típust közvetlenül a P22V10 célhoz rendeli; a MCUPL Guide a PALC22V10-et külön jelöltként tartalmazza a p22v10 családcsoportban.
 - A PAL22V10C közvetlen megfeleltetése nem örökíthető át automatikusan a PALC22V10-re. A jelölt rekord bizonyítékleírása és a p22v10 főlistasor frissült; státuszváltozás nem történt.
 - A külső bizonyítéktábla 79 tételes lett; a jelölttábla 511 rekordos maradt.
+
+
+## 2026-12-15 – Jelölt-azonosító átfedés újraszámolása
+
+A 511 rekordos jelölttábla pontos újraszámolása:
+- családcsoport/prefix kategória: 447 rekord, 171 külön belső ID;
+- minden más kategória együtt: 64 rekord, 46 külön belső ID;
+- a két ID-halmaz átfedése: 32 ID;
+- kizárólag a nem-családcsoportos kategóriákban szereplő ID: 14;
+- teljes unió: 171 + 14 = 185 belső ID.
+
+A README korábbi „44 további ID” megfogalmazása hibás volt, mert nem vette figyelembe az átfedést. A szöveg javítva: a 64 másik rekord 46 ID-t érint, ezek közül 32 átfed a családcsoportos ID-kkel, 14 pedig csak a többi kategóriában szerepel. A rekord- és célazonosító-darabszám nem változott.
