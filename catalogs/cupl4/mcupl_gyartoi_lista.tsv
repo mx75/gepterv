@@ -1,5 +1,5 @@
 mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjegyzes
-289	Altera	EP300	ep300	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+289	Altera	EP300	ep300	PLD_MNEMONIC_EGYEZES	CUPL4 MCUPL Guide Altera EP300 entry exactly matches 0DEV.LST internal ID ep300; external Altera databook confirms EP300 is a physical EPLD.
 290	Altera	EP310	ep300	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; EP300/310 családcsoport; a belső ID-jelölt ep300, de a Guide nem ad explicit soronkénti alias-kulcsot.
 291	Intel	5C031	ep300	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 292	Altera	EP512	ep312	PLD_alias_jelolt	MCUPL Device Selection Guide EP512/5AC312 szomszédos bejegyzései + a CUPL4 README az EP512 és 5AC312 automatikus pterm-allokációs támogatását együtt említi; a belső ID-jelölt ep312. Családszintű jelölt, nem explicit alias-kulcs.
@@ -23,9 +23,9 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 310	Intel	5C090	ep900	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 311	Intel	85C090	ep900	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 312	Texas Instr.	EP910	ep900	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-313	Altera	EP1200	ep1200	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+313	Altera	EP1200	ep1200	PLD_MNEMONIC_EGYEZES	CUPL4 MCUPL Guide Altera EP1200 entry exactly matches 0DEV.LST internal ID ep1200; external Altera databook confirms EP1200 is an EPLD.
 314	Altera	EP1210	ep1200	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-315	Altera	EP1800	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+315	Altera	EP1800	ep1800	PLD_MNEMONIC_EGYEZES	CUPL4 MCUPL Guide Altera EP1800 entry exactly matches 0DEV.LST internal ID ep1800; external Altera databook confirms EP1800 is an EPLD.
 316	Altera	EP1810	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 317	Intel	5C180	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 318	Texas Instr.	EP1810	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
@@ -43,7 +43,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 332	Texas Instr.	TIBFPGA529	f529	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 336	Fairchild	93Z458	f100	PLD_alias_jelolt	MCUPL Device Selection Guide: a Fairchild 93Z458 a Signetics 82S100/82S101 és PLS100/PLS101 bejegyzésekkel közös F100/101 családkörnyezetben áll; 0DEV.LST belső ID-jelölt f100. Családszintű jelölt.
 337	Fairchild	93Z459	f100	PLD_alias_jelolt	MCUPL Device Selection Guide: a Fairchild 93Z459 a Signetics 82S100/82S101 és PLS100/PLS101 bejegyzésekkel közös F100/101 családkörnyezetben áll; 0DEV.LST belső ID-jelölt f100. Családszintű jelölt.
-338	Signetics	82S100	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+338	Signetics	82S100	f100	KULSO_MNEMONIC_MEGEROSITVE	CUPL4 MCUPL Guide places Signetics 82S100 in F100/101 family context; Advanced PLD3 User Guide explicitly states 82S100 device mnemonic is F100. Later-version mnemonic corroboration; not CUPL4 4.0a JED proof.
 339	Signetics	PLS100	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 340	Signetics	82S101	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; F100/101 családcsoport; a belső ID-jelölt f100, de a Guide nem ad explicit soronkénti alias-kulcsot.
 341	Signetics	PLS101	f100	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide hierarchikus családcsoportja + 0DEV.LST; F100/101 családcsoport; a belső ID-jelölt f100, de a Guide nem ad explicit soronkénti alias-kulcsot.
