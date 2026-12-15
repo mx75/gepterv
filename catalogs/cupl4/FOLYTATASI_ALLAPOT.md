@@ -1,7 +1,5 @@
 # CUPL4 – folytatási állapotlap
 
-# CUPL4 – folytatási állapotlap
-
 ## 2026-12-15 – Fizikai célkészlet korrekciója: PLD9000 kizárása
 
 - A CUPL4 device-library nyers leltárában korábban 327 fizikai PLD-ként kezelt azonosító szerepelt. A PLD9000 felülvizsgálata alapján ez a szám eggyel csökken: a PLD9000 a korai CUPL virtuális célja, nem fizikai IC.
@@ -16,7 +14,7 @@
 
 - A tamogatott_eszközök.tsv aktuális állapota: 326 célból 198-nak van kitöltött mnemonicja/típusneve, 128 mező üres.
 - A 212, explicit LCC/MLCC/PGA jelölés nélküli sorból 193-nak van megnevezése, 19 maradt üres. A 212-es alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
-- A 23 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 9 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 19. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
+- A 19 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 9 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 19. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
 - A 9 névjelölt sem jelent 9 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
 - PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
 - A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
@@ -27,7 +25,7 @@
 
 - A Lattice 1991 GAL Data Book compiler-support táblái közvetlenül megadják a GAL16V8A/B CUPL módneveit (G16V8MS, G16V8MA, G16V8AS), valamint a GAL20V8A/B módneveit (G20V8MS, G20V8MA, G20V8AS). A megfelelő CUPL4 belső azonosítók a 0DEV.LST-ben szerepelnek; a főlista mnemonic mezője kitöltve.
 - A SGS 1988 CUPL 2.11b JEDEC-példa a g16v8s Device mnemonicot, a Praktyczny Elektronik 6/99 példaprogramja a g20v8s Device mnemonicot támasztja alá. Ezek külső, verziójukban eltérő példák; nem CUPL4 4.0a JED-futtatási igazolások.
-- A nyolc új érték: G16V8MA, G16V8MS, G16V8AS, G20V8MA, G20V8MS, G20V8AS, G16V8S, G20V8S. A főlista aktuális állapota 194/327 kitöltött megnevezés, 133/327 üres mező. A 213 tokozásjelölés nélküli célból 189 megnevezett és 24 név nélküli.
+- A nyolc új érték: G16V8MA, G16V8MS, G16V8AS, G20V8MA, G20V8MS, G20V8AS, G16V8S, G20V8S. A főlista korábbi állapota 194/327 kitöltött megnevezés volt; ezt a későbbi PLD9000-kizárás és négy névfeloldás felülírta. Aktuális: 198/326 megnevezett, 128/326 üres. A 212 tokozásjelölés nélküli célból 193 megnevezett és 19 név nélküli.
 - A gyártói GAL16V8A/B és GAL20V8A/B típusnév-kapcsolatok továbbra is külön jelöltként szerepelnek; a módnevek nem rendelési kódok.
 
 ## Az egyetlen eszközlista mezőinek aktuális állapota
@@ -122,10 +120,10 @@ A következő kiegészítő munka kizárólag a hiányzó típusmegnevezések é
 - Saját CUPL4 `.PLD` példák: 35; 31 fizikai PLD-cél, 3 PROM-cél, 1 cél nélkül.
 
 - Fizikai PLD-jelöltek: 326.
-- Eszközsorok kitöltött mnemonic/típusnévvel: 194; feloldatlan megnevezés: 133. A 132 üres sorból 14-hez van külön típusnév-jelölt, 118-hoz nincs.
+- Eszközsorok kitöltött mnemonic/típusnévvel: 198; feloldatlan megnevezés: 128. A 128 üres sorból 10-hez van külön típusnév-jelölt, 118-hoz nincs.
 - Közvetlen CUPL4 README alapján rögzített gyártói típusnevek: 25.
 - Külön típusnév-jelöltek: 493 (a MCUPL Device Selection Guide családszintű megfeleltetései is külön jelöltként szerepelnek).
-- A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 327 sorral. A `g16v8s`-hez külső JED-példák is ismertek; a lista többi eleménél nem követelmény külön külső JED-példa.
+- A `tamogatott_eszközök.tsv` az egyetlen fizikai PLD-eszközlista, 326 sorral. A `g16v8s`-hez külső JED-példák is ismertek; a lista többi eleménél nem követelmény külön külső JED-példa.
 
 ## MCUPL menüegyeztetés
 
@@ -151,7 +149,7 @@ A gyártói típusnév-külső bizonyíték táblában jelenleg 17 tétel van: N
 
 ## Device-library aliasvizsgálat
 
-A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 133 üres típusnév-mezőből 15-höz van legalább egy gyártói típusnév-jelölt, 118-hoz nincs.
+A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 128 üres típusnév-mezőből 10-hez van legalább egy gyártói típusnév-jelölt, 118-hoz nincs.
 
 ## Saját példafájlok ellenőrzése
 
@@ -162,7 +160,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 ## Támogatási státusz – fontos korlátozás
 
-A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, és mind a 327 szerepel az egyetlen eszközlistában. A CUPLB hibaüzenet-táblájában megtalálható a `device not yet fully supported` szöveg; az LDI kézikönyv ezt a könyvtári bejegyzéshez képest részleges eszköztámogatásként magyarázza. A konkrét érintett belső célazonosítók nem ismertek, ezért a figyelmeztetés nem eredményez külön kizárási vagy jelöltlistát. A `g16v8s`-hez két független külső JED-példa ismert.
+A 326 fizikai PLD-azonosító könyvtári jelenléte igazolt, és mind a 326 szerepel az egyetlen eszközlistában. A CUPLB hibaüzenet-táblájában megtalálható a `device not yet fully supported` szöveg; az LDI kézikönyv ezt a könyvtári bejegyzéshez képest részleges eszköztámogatásként magyarázza. A konkrét érintett belső célazonosítók nem ismertek, ezért a figyelmeztetés nem eredményez külön kizárási vagy jelöltlistát. A `g16v8s`-hez két független külső JED-példa ismert.
 
 ## JEDPROBE – opcionális, nem kötelező segédeszköz
 
@@ -212,8 +210,8 @@ A 326 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 - Az LDI 1998-as Users Guide későbbi kiadása a `0015cb` jelentését tisztázza: van bejegyzés az eszközhöz a device library-ben, de az adott CUPL-verzió nem támogatja teljesen. A hiba konkrét célazonosítóhoz rendelése és a hiányzó képesség továbbra sem ismert. A 327 cél egyikét sem zárom ki és egyikét sem emelem támogatottá pusztán e hiba alapján.
 
 **2. Feloldatlan típusnevek**
-- A 327 fizikai PLD-célból 194 sorban van mnemonic/típusnév és 133 sor maradt üres.
-- A 133 üres sorból 15 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
+- A 326 fizikai PLD-célból 198 sorban van mnemonic/típusnév és 128 sor maradt üres.
+- A 128 üres sorból 10 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
 - A 24 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`, `g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`, `p16p8v`, `g20v8s`.
 - Ez a 24-es szám felülírja a korábbi 23-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
 
@@ -234,7 +232,7 @@ A 326 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 
 1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
 2. A 118 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 10 nem csomagvégződésű családváltozat. Hat családváltozathoz külső Lattice adatkönyv ad mód/família jelöltet, egyhez National PAL16P8V, egyhez pedig a Praktyczny Elektronik cikke GAL20V8 családjelöltet ad; automatikus névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
-3. A CUPLB `0015cb` dokumentációs jelentése tisztázott (device library-bejegyzés létezik, de a jelenlegi CUPL-verzió nem támogatja teljesen az eszközt). Nyitott kérdés már nem a hibaszöveg jelentése, hanem az, hogy a CUPL 4.0a 327 PLD-célja közül mely belső azonosítók érintettek, és pontosan mely eszközmodell-képesség hiányzik. A hiba a CUPLB cél-eszköz modellhez kapcsoló/egyenletleképező szakaszában keletkezik; a végső fusemap/JED-generáló modul a CUPLC. További 16 bites disassembly csak a célonkénti feltétel megismeréséhez lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
+3. A CUPLB `0015cb` dokumentációs jelentése tisztázott (device library-bejegyzés létezik, de a jelenlegi CUPL-verzió nem támogatja teljesen az eszközt). Nyitott kérdés már nem a hibaszöveg jelentése, hanem az, hogy a CUPL 4.0a 326 fizikai PLD-célja közül mely belső azonosítók érintettek, és pontosan mely eszközmodell-képesség hiányzik. A hiba a CUPLB cél-eszköz modellhez kapcsoló/egyenletleképező szakaszában keletkezik; a végső fusemap/JED-generáló modul a CUPLC. További 16 bites disassembly csak a célonkénti feltétel megismeréséhez lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával.
 
 **Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
@@ -242,8 +240,8 @@ A 326 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 
 ### A típusnév nélküli sorok csomagváltozat szerinti bontása
 
-- A 133 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 24 belső azonosítón nincs ilyen végződés.
-- Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 327 soros listájában.
+- A 128 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 19 belső azonosítón nincs ilyen végződés.
+- Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 326 soros fizikai listájában.
 - A 109 alapazonosítóból 98-nak már van típusneve; 11 alapazonosító maga is név nélküli: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
 - A 24 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 23 család-/alapazonosító; a 118 jelölt nélküli sorból 108 csomagváltozat és 10 további családváltozat.
 - Az alapazonosító-kapcsolat nem bizonyít gyártói alias-egyezést; a névátörökítés nem történt meg.
@@ -275,9 +273,9 @@ A CUPLB.EXE-ben 27 far-pointeres hibaüzenet-tábla található. A `device not y
 
 ### Aktuális döntés
 - A `tamogatott_eszközök.tsv` egyetlen, 327 fizikai PLD-célt tartalmazó lista; a `g16v8s` külső JED-példája kiegészítő bizonyíték, nem külön státuszkategória.
-- A 327 fizikai PLD-cél egyetlen listában szerepel a CUPL4 device-library tagsága alapján; a célonkénti JED-futtatási vizsgálat nem a lista tagsági feltétele.
+- A 326 fizikai PLD-cél egyetlen listában szerepel a CUPL4 device-library tagsága alapján; a célonkénti JED-futtatási vizsgálat nem a lista tagsági feltétele.
 - JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden. Pterm/fuse/fusemap/OLMC és rendelési kód kutatása továbbra is későbbi fázis.
-- A típusnév-jelölt állomány aktuális összesítése: 511 jelöltsor, 17 külső bizonyítéksor; a 133 üres típusnévmezőből 14-hez van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
+- A típusnév-jelölt állomány aktuális összesítése: 507 jelöltsor, 22 külső bizonyítéksor; a 128 üres típusnévmezőből 10-hez van jelölt, 118-hoz nincs (108 csomagváltozat + 10 családváltozat).
 
 A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` legutolsó, 2026-12-15-i bejegyzésében szerepelnek.
 
@@ -289,9 +287,9 @@ A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` 
 ### 0015cb – dokumentációs jelentés tisztázva
 - A Logical Devices, Inc. CUPL Users Guide (©1983, 1998) CUPLB hibatáblázata szerint: `0015cb device not yet fully supported` = van bejegyzés az eszközhöz a device library-ben, de az aktuális CUPL-verzió nem támogatja teljesen.
 - A CUPLB a leírás szerint a cél-eszköz modellhez kapcsoló / egyenletleképező lépés; a CUPLC a végső Design Fitter, amely fusemapet és JEDEC-fájlt készít. A 0015cb ezért korai eszközmodell-támogatási korlát, nem közvetlenül a JED-fájl generálási hibája.
-- A hivatkozott kézikönyv 1998-as, nem a csomag 1990-es mellékelt dokumentációja. A hibaszöveg egyezése erős bizonyíték a jelentésre, de nem azonosítja, hogy a CUPL 4.0a 327 PLD-célja közül melyek érintettek, és pontosan mely funkciók hiányoznak.
+- A hivatkozott kézikönyv 1998-as, nem a csomag 1990-es mellékelt dokumentációja. A hibaszöveg egyezése erős bizonyíték a jelentésre, de nem azonosítja, hogy a CUPL 4.0a 326 fizikai PLD-célja közül melyek érintettek, és pontosan mely funkciók hiányoznak.
 - A `0015cb` számjegyes kód nem szerepel a CUPLB.EXE karakterláncaiban; a hiba jelentését a kézikönyv szöveges dokumentációja oldotta fel. További bináris visszafejtés ennek a jelentésnek a megállapításához már nem szükséges.
-- A főlista 327 fizikai PLD-célt tartalmaz; a külső JED-példával rendelkező `g16v8s` nem különül el a listában, és a többi célra nem állítunk eszközönkénti JED-futtatási igazolást.
+- A főlista 326 fizikai PLD-célt tartalmaz; a külső JED-példával rendelkező `g16v8s` nem különül el a listában, és a többi célra nem állítunk eszközönkénti JED-futtatási igazolást.
 - JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden.
 
 Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221–222. oldal; modulfolyamat, 13–14. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
