@@ -307,3 +307,8 @@ A Lattice 1991 GAL Data Book nemcsak azt mondja ki, hogy a Logical Devices CUPL 
 ## További Lattice GAL családok – CUPL compiler-support megerősítés (2026-12-15)
 
 A Lattice 1991-es GAL Data Book 7-1. oldali compiler-support mátrixa a Logical Devices CUPL támogatását jelöli a GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001 családokra is. A CUPL4 MCUPL Guide ezeket a Lattice típusokat a g18v10, g22v10, g26cv12, g20ra10 és g6001 belső családkörnyezetében sorolja fel. E jelöltek státusza külső forrásalapú lett; a pontos CUPL mnemonic és a repo 4.0a JED-kimenete továbbra sincs külön igazolva.
+
+
+## ispGAL16Z8 – G16V8S és GAL16V8 JEDEC-kompatibilitás (2026-12-15)
+
+A Lattice 1991-es GAL Data Book az ispGAL16Z8 eszköz Simple módjához a CUPL `G16V8S` device type-ot rendeli, és külön kimondja, hogy az ispGAL16Z8 GAL16V8-ként kezelhető, illetve GAL16V8 JEDEC-fájlokkal programozható. Mivel a CUPL4 0DEV.LST-ben szerepel a `g16v8s` cél, a Lattice ispGAL16Z8 új, külső forrásalapú jelöltként bekerült ehhez az ID-hez. A forrás 1991-es, tehát későbbi a repo 4.0a csomagjánál; ez gyártói mnemonic/JED-kompatibilitási kapcsolat, nem a repo binárisainak runtime-próbája.
