@@ -733,3 +733,22 @@ A `gyartoi_tipusnevek_jeloltek.tsv` és a `tamogatott_eszközök.tsv` teljes, be
 **Fontos korlátozás:** az összerendelés adatmegjelenítési és nyomkövetési művelet. Nem teszi a jelölteket megerősített gyártói aliasokká. A 448 MCUPL-jelölt között a gyártói név és a belső mnemonic gyakran csak családcsoportból/prefixből következtethető; a PTOC 15 sora pedig nem CUPL4 fitter-támogatási bizonyíték. Minden rekord eredeti `kapcsolat_alapja` és `megoldatlan_kerdes` mezője változatlanul bekerült a főlista összesített bizonyítéki mezőjébe. A közvetlen README-megfeleltetések, a CUPL4 belső mnemonicok és a 326 fizikai célazonosító változatlanok maradtak.
 
 Nem történt DOS-os próbafordítás, JEDPROBE-futtatás, rendelési kód-kutatás vagy pterm/fusemap/OLMC-feldolgozás.
+
+
+## 2026-12-15 – Jelöltkapcsolatok bizonyossági szintjének pontosítása
+
+A korábbi `cupl4_belso_azonosito` mezőnév a `gyartoi_tipusnevek_jeloltek.tsv` táblában túl könnyen úgy volt olvasható, mintha a gyártói típusnév és a CUPL4 belső azonosító kapcsolata igazolt lenne. A mezőt `cupl4_belso_azonosito_jelolt` névre változtattam, és külön `kapcsolat_szintje` oszlopot adtam hozzá. A főlista összesített bizonyítéki mezője is átveszi a besorolást.
+
+| Besorolás | Rekord |
+|---|---:|
+| `CSALADCSOPORT_PREFIX_ALAPU_JELOT` | 448 |
+| `PTOC_KULSO_SEGEDPROGRAM_LISTA` | 15 |
+| `README_TOBBES_NEV_NEM_EGYERTELMU` | 12 |
+| `MCUPL_CELCSOPORT_VAGY_MENU_KONTEXTUS` | 11 |
+| `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT` | 9 |
+| `KULSO_FORRAS_ALAPU_JELOT` | 11 |
+| **Összesen** | **506** |
+
+A legfontosabb korrekció: a 448 MCUPL-bejegyzés családcsoport/prefix alapján társított jelölt. A Device Selection Guide menü- és családkörnyezete önmagában nem bizonyít egyedi gyártói alias-kulcsot. Például az `ep600` környezetében felsorolt EP600, EP610, EP630, PALCE630 és más gyártói megnevezések nem kezelhetők automatikusan az `ep600` belső célazonosító pontos aliasaként. Ezért a főlista jelöltként mutatja őket, nem igazolt névkapcsolatként.
+
+A főlista 326 sora, a 185 érintett belső azonosító, a 141 jelölt nélküli sor és a közvetlen CUPL4 README-megfeleltetések változatlanok. Nem történt JED-futtatás vagy új eszköztámogatási állítás.
