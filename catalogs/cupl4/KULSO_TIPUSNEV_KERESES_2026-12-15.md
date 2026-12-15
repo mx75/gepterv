@@ -1541,4 +1541,16 @@ A célzott keresések után a még nem gyártói típusszámmal megerősített *
 
 A Protel/EDA- és programozói listákból származó másodlagos megerősítéseket külön jelöltem; ezek nem azonos súlyúak a gyártói adatlapokkal. A fő fizikai eszközlista továbbra is 326 soros és változatlan.
 
+## Végső ellenőrzés – 2026-12-15
+
+A TSV friss fetch és újraszámlálás alapján:
+
+- Összes jelöltsor: **516**
+- Külső ellenőrzési megjegyzéssel ellátott sor: **456**
+- Külső kutatási/negatív megjegyzéssel ellátott sor: **108** (átfedhet a 456-tal)
+- Külső megjegyzés nélküli sor: **0**
+- A még nem megerősített **60 sor** besorolása a 71. körben szerepel.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
+A 456-os szám nem jelenti azt, hogy mind a 456 sor teljes gyártói order code vagy CUPL4 4.0a JED-támogatás szintjén bizonyított. A forrás erősségét, a névcsalád/OPN különbséget és az architektúra-mnemonika státuszt a TSV soronként rögzíti.
 
