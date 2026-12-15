@@ -198,7 +198,7 @@ A jelölttábla frissített állapota 514 rekord: 444 családcsoport/prefix, 15 
 
 A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában már szereplő TI-típust rendel a megfelelő P-mnemonicokhoz: P16N8, P18N8, P16L8, P16R4/R6/R8, P20L8/R4/R6/R8/L10/X4/X8/X10 és P22VP10. A CUPL4 MCUPL Guide ezeket a TI-típusokat a megfelelő belső célcsoportok környezetében sorolja fel. A két, egymástól független fejlesztőkörnyezetből származó egyezés erős külső keresztellenőrzés, de a TI proLogic nem CUPL4: a jelöltek státusza változatlan, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet. A 15 meglévő jelöltrekord forrásleírását és a főlista aggregált sorait pontosítottam; új jelöltet nem vettem fel.
 
-A külső gyártói bizonyítéktábla 89 tételes lett. A jelölttábla 514 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 88 tételes lett. A jelölttábla 514 rekordos maradt; a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## P22V10 – AMD AmPAL22V10 külső keresztmegfeleltetés (2026-12-15)
@@ -275,7 +275,7 @@ A CUPL Programmer's Reference Guide SAMPLE.PLD/SAMPLE.JED példája `Device p16r
 
 Ugyanez a CUPL útmutató a COUNT10.PLD példában `Device p16rp4` fejlécet és `PAL16RP4` megengedett céltípust ad meg; JED-fájlt ehhez a példához nem mutat. A repo saját WAITGEN.PLD és WGTTL.PLD példái `Device f155` fejléc mellett PAL16R4/82S155 alternatívákat neveznek meg, ezért az f155/82S155 jelölt közvetlen CUPL4-példa kategóriába került. A p16rp4/PAL16RP4 jelöltje szintén CUPL-példa kategóriát kapott.
 
-A jelölttábla 514 rekordos: 444 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 89 tételes.
+A jelölttábla 514 rekordos: 444 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A külső bizonyítéktábla 88 tételes.
 
 
 ## PAL16R4 – két CUPL-cél és a PAL16R4/82S155 alternatívák (2026-12-15)
