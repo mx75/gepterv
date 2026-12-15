@@ -574,3 +574,8 @@ Az 1989-es Intel Microcomputer Programmable Logic Handbook szerint az Intel 5C12
 ## 2026-12-15 – P22V10 Atmel/TI keresztmegfeleltetések
 
 Az 1996-os WinCUPL 4.7b kézikönyv az Atmel AT22V10/L DIP-változatát P22V10, PLCC-változatát P22V10lcc néven sorolja fel; a TI 1989-es proLogic 1.97 kézikönyve a TIBPAL22V10 típust explicit módon P22V10 névhez rendeli. Ezek a CUPL4 MCUPL Guide családcsoportos jelöltjeit erősítik, de nem CUPL4 4.0a alias-bizonyítékok. A jelöltek státusza változatlan. A külső bizonyítéktábla 40 tételes; a jelölttábla 507 rekordos maradt.
+
+
+## 2026-12-15 – Atmel ATF22V10B/L jelölt a G22V10 célhoz
+
+Az 1996-os WinCUPL 4.7b kereszthivatkozás az Atmel ATF22V10B/L DIP változatát G22V10, PLCC változatát G22V10lcc mnemonicra rendeli. Ez külső, későbbi compiler-forrásból származó jelölt, nem CUPL4 4.0a alias- vagy JED-bizonyíték. A jelölttábla 508 rekordos, a 185 érintett belső ID és a 326 fizikai cél változatlan; a külső bizonyítéktábla 41 tételes.
