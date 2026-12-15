@@ -1586,4 +1586,14 @@ Források:
 - https://resources.ampheo.com/static/datasheets/advanced-micro-lites/pal16p8acnl.pdf#page=1
 - https://www.datasheetarchive.com/?q=pal16rp
 
+## Aktuális állapot – utolsó fetch alapján
+
+- Összes jelöltsor: **516**
+- Külső ellenőrzési megjegyzéssel ellátott sor: **456**
+- Külső kutatási/negatív megjegyzéssel ellátott sor: **108** (átfedhet a 456-tal)
+- Külső megjegyzés nélküli sor: **0**
+- Még nem megerősített sor: **60**; ezek besorolása a 71. keresési körben szerepel.
+- A CUPL4 fizikai főlista továbbra is **326** soros; változatlan.
+
+A 456-os jelölés nem jelenti automatikusan, hogy mindegyik sor teljes gyártói order code vagy CUPL4 4.0a JED-támogatás szintjén bizonyított. A TSV külön kezeli a gyártói adatlapot, gyártói keresztazonosítást, másodlagos EDA/programozói listát, rövidített családnevet és architektúra-mnemonikát.
 
