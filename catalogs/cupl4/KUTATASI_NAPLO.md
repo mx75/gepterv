@@ -799,3 +799,12 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A kapcsolat nem explicit CUPL4 alias-kulcs: a forrás csak az Intel 5C121 és az Altera EP1210 teljes kompatibilitását mondja ki. A 5C121 ezért jelölt marad, nem igazolt alias, és nem JED-futtatási bizonyíték.
 - A jelölttábla 507 rekordos lett; besorolás: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat, 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan.
 - A külső gyártói bizonyítéktábla 38 tételes lett.
+
+
+## 2026-12-15 – P22V10 Atmel/TI külső keresztmegfeleltetés
+
+- Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel AT22V10/L DIP változatot `P22V10`, PLCC változatát `P22V10lcc` néven sorolja fel (ajánlott verziószint: 2.11a).
+- A TI 1989-es proLogic Compiler User's Guide B függeléke a `TIBPAL22V10` típust explicit módon `P22V10` proLogic névhez rendeli.
+- Ezek a megfeleltetések a WinCUPL 4.7b, illetve a TI proLogic 1.97 fejlesztőkörnyezetből származnak. A CUPL4 MCUPL Guide az Atmel AT22V10 és TI TIBPAL22V10 neveket már korábban a `p22v10` családcsoport környezetében sorolta fel; az új külső források megerősítik a jelölteket, de nem bizonyítanak CUPL4 4.0a alias-támogatást vagy JED-kimenetet.
+- A két meglévő jelölt sor kapcsolat-alapja és korlátozása pontosítva lett; a főlista `p22v10` sorának aggregált jelöltleírása frissült. A jelöltek státusza változatlan.
+- A külső gyártói bizonyítéktábla 40 tételes lett. A jelölttábla továbbra is 507 rekordos, a 185 érintett belső ID, a 326 fizikai cél és a korábbi kategóriaszámok változatlanok.
