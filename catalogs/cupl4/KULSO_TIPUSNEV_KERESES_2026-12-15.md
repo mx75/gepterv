@@ -68,3 +68,18 @@ Források:
 ## Folytatás
 
 A következő körben a még nem ellenőrzött jelölt típusnevekre kell célzottan keresni. A találat nélküli jelöltek nyitottak maradnak; gyártói név nem öröklődik át puszta prefixhasonlóságból.
+
+
+## Második keresési kör – további PAL-jelöltek
+
+A jelölttáblában további 12 sor kapott külső ellenőrzési megjegyzést:
+
+- Egy 2002-es egyetemi műszaki jegyzet név szerint felsorolja a PAL10P8, PAL12P6, PAL14P4, PAL16P2, PAL18P4, PAL20P2, PAL20P8, PAL20RP4, PAL20RP6 és PAL20RP8 típusokat. Ez másodlagos műszaki forrás, nem gyártói adatlap; a gyártót és a CUPL4 belső kulcsot nem igazolja.
+- A PADS Libraries Reference Guide 9.4 AMD Library táblázata felsorolja a PAL16HD8 és PAL16LD8 típusokat; az ICT PEEL Products Data Book szintén említi őket konverziós/kompatibilitási listában. Ez CAD- és konverziós dokumentációs megerősítés, nem közvetlen gyártói adatlap.
+
+Források:
+- https://cd.dgb.uanl.mx/bitstream/handle/201504211/4433/18052.pdf?isAllowed=y&sequence=1#page=43
+- https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=46
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=171
+
+Az új körrel a megjelölt jelöltsorok száma **59 / 515**. A külső típusnév létezését továbbra is elkülönítjük a CUPL4 belső azonosítóhoz való pontos kapcsolattól és a CUPL4 4.0a JED-kimenet bizonyítékától.
