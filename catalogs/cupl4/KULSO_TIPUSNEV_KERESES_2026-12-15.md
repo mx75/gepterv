@@ -101,3 +101,18 @@ A gyártói adatkönyvi típusnév-létezés nem azonos a CUPL4 belső azonosít
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **76 / 515** (korábban 59 / 515).
 - A megjelölés összesen **73 különböző belsőazonosító/típusnév párt** érint.
 - A fizikai főlista továbbra is **326** soros; ebben a körben nem változott.
+
+
+## Negyedik keresési kör – Lattice RAL és PAL-emulációs architektúrák
+
+Az 1990-es Lattice GAL Data Book „Copying PAL Patterns into GAL Devices” fejezete szerint a GAL16V8A és GAL20V8A PAL-architektúrákat emulál; a táblázatok felsorolják az emulálható PAL-architektúrákat, és a PAL-minta átviteléhez a megfelelő RAL család/pinout-kód kiválasztását írják elő. Ennek alapján további **36 Lattice RAL jelöltsor** kapott külső ellenőrzési megjegyzést.
+
+Forrás:
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/latticeSemiconductor/_dataBooks/1990_Lattice_GAL_Data_Book.pdf#page=157
+
+Ez a forrás a RAL architektúra és PAL-emulációs funkció gyártói hátterét igazolja. Nem bizonyítja önmagában a CUPL4 4.0a binárisainak konkrét belső alias-kulcsát vagy JED-kimenetét.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **112 / 515**.
+- A fizikai főlista továbbra is **326** soros; ebben a körben nem változott.
