@@ -191,7 +191,7 @@ A 1996-os WinCUPL 4.7b gyártói kereszthivatkozása az Atmel AT22V10/L DIP-vál
 
 Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel `ATF22V10B/L` típust DIP esetén `G22V10`, PLCC esetén `G22V10lcc` mnemonicra rendeli (ajánlott verziószint: 2.11a). Ez a gyártói név új, külső forrásalapú jelöltként bekerült a `g22v10` főlistasorhoz. A megfeleltetés későbbi WinCUPL-verzióból származik, ezért nem bizonyít CUPL4 4.0a alias-támogatást vagy JED-kimenetet; a jelölt státusza változatlan.
 
-A jelölttábla frissített állapota 511 rekord: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 83 tételes.
+A jelölttábla frissített állapota 511 rekord: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 87 tételes.
 
 
 ## TI proLogic 1.97 – 15 további PAL-család keresztmegfeleltetése (2026-12-15)
@@ -260,3 +260,10 @@ A Signetics 82S153, PLS153 és PLHS153 dokumentációja ugyanazt az 18×42×10, 
 Fontos negatívum: a Signetics PLS153A adatlapja külön figyelmeztet, hogy a PLS153A a PLS153 programozói algoritmusával nem programozható az extra tesztoszlopok miatt. Ezért a PLS153A nem került be a CUPL4 f153 jelöltjei közé.
 
 A külső gyártói bizonyítéktábla 83 tételes lett; a jelölttábla 511 rekordos maradt.
+
+
+## F105 és F173 – Signetics/TI/ICT gyártói keresztellenőrzés (2026-12-15)
+
+Az 1991-es Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezést kifejezetten rögzíti. A Signetics termékadatok a PLS105 családot 16×48×8 FPLS-ként, a PLS173 családot 22×42×10, 24 tűs FPLA-ként írják le; a PLUS105-45, illetve PLUS173B/D külön sebességváltozatok. Az ICT PEEL173 adatlap a PEEL173-at a PLS173 drop-in helyettesítőjeként, pin- és JEDEC-fájl-kompatibilis eszközként nevezi meg. A TI proLogic kézikönyv ezzel szemben a TIB82S105B-t A105B mnemonicra rendeli, nem F105-re; ez másik compiler eltérő belső neve, ezért nem használható CUPL4 F105 alias bizonyítására.
+
+A külső gyártói bizonyítéktábla 87 tételes lett; a jelölttábla 511 rekordos maradt.
