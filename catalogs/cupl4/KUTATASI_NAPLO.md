@@ -447,3 +447,12 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - A Praktyczny Elektronik 6/99 példaprogramjának fejlécében Device=g20v8s szerepel, a cikk kapcsolási rajza és alkatrészlistája pedig GAL20V8 fizikai IC-t nevez meg. A főlista mnemonic mezőjébe G20V8S került; a forrás nem nevezi meg a CUPL-verziót és a gyártót.
 - E nyolc kitöltés compiler-mnemonic vagy eszköznév azonosítás, nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyíték. A hat Lattice módnév továbbra sem külön gyártói rendelési kód; a gyártói típusnév-jelöltek külön táblában maradnak.
 - Új főlista-állapot: 327 célból 194 megnevezett, 133 megnevezés nélküli. A 213 tokozásjelölés nélküli célból 189 megnevezett, 24 megnevezés nélküli maradt. A 24 üres sor közül 14-hez van külön névjelölt, 18-hoz szerkezeti családváltozat-kapcsolat; a két halmaz uniója 24. A 10 kizárólag változatkapcsolattal rendelkező azonosító változatlanul: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h.
+
+## 2026-12-15 – PLD9000 virtuális célként való kizárása
+
+- A MCUPL Guide 832-es string-indexű sora Logical Dev. / PLD9000 névvel szerepel, és korábban a pld9000 belső azonosítóhoz rendeltük jelöltként.
+- Az Advanced PLD3 User Guide eszköz-mnemonic fejezete (28. oldal) a PLD előtag jelentését Pseudo Logical Device-ként adja meg; a virtuális eszköz fejezet (29. oldal) kimondja, hogy a virtual device nem eszköz, hanem korlátlan logikai erőforrású tervezési cél. A 1997. március 27-i CUPL-felhasználói beszélgetésben egy korai felhasználó a PLD9000-et a későbbi VIRTUAL cél korábbi neveként azonosítja.
+- Ez későbbi kézikönyv és felhasználói beszámoló, nem a CUPL4 4.0a saját dokumentációja. A két forrás együtt erős bizonyíték arra, hogy a PLD9000 nem fizikai PLD-IC, hanem virtuális/pseudo target. A fizikai katalógusból ezért kizártam.
+- A pld9000 sor a tamogatott_eszközök.tsv, eszközjelöltek.tsv és gyartoi_tipusnevek_jeloltek.tsv állományból törölve; a nyers MCUPL Guide kivonatban megmaradt VIRTUAL_CEL_KIZARVA státusszal.
+- A fizikai lista 327-ről 326-ra változott. A főlista 194 megnevezett és 132 üres mezőt tartalmaz; a tokozásjelölés nélküli csoport 212 soros, ebből 23 név nélküli.
+- A nyers 0DEV.LST továbbra is 342 bejegyzést tartalmaz: 14 PROM/memória + 2 nem fizikai cél (virtual, pld9000) kizárása után 326 fizikai PLD marad.
