@@ -752,3 +752,6 @@ A korábbi `cupl4_belso_azonosito` mezőnév a `gyartoi_tipusnevek_jeloltek.tsv`
 A legfontosabb korrekció: a 448 MCUPL-bejegyzés családcsoport/prefix alapján társított jelölt. A Device Selection Guide menü- és családkörnyezete önmagában nem bizonyít egyedi gyártói alias-kulcsot. Például az `ep600` környezetében felsorolt EP600, EP610, EP630, PALCE630 és más gyártói megnevezések nem kezelhetők automatikusan az `ep600` belső célazonosító pontos aliasaként. Ezért a főlista jelöltként mutatja őket, nem igazolt névkapcsolatként.
 
 A főlista 326 sora, a 185 érintett belső azonosító, a 141 jelölt nélküli sor és a közvetlen CUPL4 README-megfeleltetések változatlanok. Nem történt JED-futtatás vagy új eszköztámogatási állítás.
+
+
+A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 35 rekord 14 további belső azonosítóhoz kapcsolódik, de más típusú bizonyítéki alapokon (PTOC, README többes név, MCUPL célcsoport/menükörnyezet, példa/kézikönyv vagy külső forrás).
