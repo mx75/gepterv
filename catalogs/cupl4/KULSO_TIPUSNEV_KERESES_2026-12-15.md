@@ -1679,3 +1679,26 @@ A Harris gyártói terméklistában a HPL-77210/16R4, HPL-77211/16R6 és HPL-772
 - Fizikai CUPL4 céllista: **326 sor**, változatlan.
 
 A 508-as külső ellenőrzési szám nem 508 fizikai, teljes rendelési kódot jelent: az emulációs architektúra- és családneveket is tartalmazza. A fizikai típus, a családnév, a RAL/emulációs kód és a CUPL4 JED-támogatás külön státusz.
+
+## Hetvenkilencedik keresési kör – AMPAL22CV10 névütközés pontosítása
+
+A Cypress 1997 Programmable Logic Data Book gyártói kereszthivatkozó táblázata közvetlenül párosítja az AMD PAL22V10 változatokat a Cypress PALC22V10 változatokkal. A Cypress saját PALC22V10 adatlapja megerősíti, hogy a PALC22V10 valós fizikai CMOS PAL-eszköz, 24 lábú DIP/cerDIP és 28 lábú LCC/PLCC kivitelekkel.
+
+Ez alátámasztja, hogy az AMPAL22CV10 jelölt valószínűleg két létező gyártói név összecsúszásából keletkezett:
+- AMD: AmPAL22V10 / PAL22V10
+- Cypress: PALC22V10
+
+Az **AMPAL22CV10 pontos alakot** egyik gyártói forrás sem használja, ezért nem vettem fel igazolt fizikai típusnévként és nem javítottam automatikusan sem AmPAL22V10-re, sem PALC22V10-re. A CUPL4 `p22cv10` belső azonosító pontos célját külön kell megállapítani.
+
+Források:
+- Cypress 1997 Programmable Logic Data Book, AMD/Cypress product cross-reference: https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1997_Cypress_Programmable_Logic_Data_Book.pdf#page=46
+- Cypress PALC22V10 manufacturer datasheet: https://www.elektronik.ropla.eu/pdf/stock/cyp/palc22v10_all.pdf
+
+## Nyitott fizikai típusnév-kérdések – frissítve
+
+- Harris HPL20R4
+- Harris HPL20R6
+- Harris HPL20R8
+- AMD/MMI AMPAL22CV10 (valószínű összefűzött név, pontos alak nem igazolt)
+
+A névkeveredés forrását sikerült azonosítani, de a CUPL4 p22cv10 tokenhez tartozó helyes gyártói eszköznév még nincs bizonyítva.
