@@ -719,3 +719,8 @@ A Signetics/Mullard 1991-es katalógus a 82S163 típust PLS163 névre átnevezet
 ## 2026-12-15 – Aktuális jelöltstatisztika az F163 átnevezés után
 
 A jelölttábla 515 rekordos: 419 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 41 külső forrásalapú jelölt. A családcsoportos 419 rekord 162 ID-t érint; a másik 96 rekord 61 ID-t, ebből 38 átfedés és 23 kizárólag nem-családcsoportos ID. A teljes unió 185 ID; a külső bizonyítéktábla 91 tételes.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a f105/f153/f173/f179 bővítés után
+
+A jelölttábla 515 rekordos: 411 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 49 külső forrásalapú jelölt. A családcsoportos 411 rekord 161 ID-t érint; a másik 104 rekord 65 ID-t, ebből 41 átfedés és 24 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID; a külső bizonyítéktábla 92 tételes.
