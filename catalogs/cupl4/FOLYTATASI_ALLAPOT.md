@@ -654,3 +654,8 @@ A CUPL Programmer's Reference Guide p16r4 SAMPLE.JED példája tényleges CUPL 4
 ## 2026-12-15 – PAL16R4 alternatíva f155 és p16r4 alatt
 
 A repo WAITGEN.PLD/WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alternatívákat neveznek meg; a National PAL16R4 új CUPL4-példa jelölt lett az f155 célhoz. A külső CUPL 4.XX SAMPLE.PLD/SAMPLE.JED példa `Device p16r4` mellett ugyanezt a PAL16R4/82S155 párt sorolja fel, és p16r4 JED-fájlt mutat; a National PAL16R4 p16r4 jelöltje is CUPL-példa kategóriába került. Ezek tervszintű alternatívák, nem általános CUPL4 4.0a aliasok. A jelölttábla 514 rekordos, 444 családcsoport/prefix és 17 CUPL-példa kategóriájú rekorddal.
+
+
+## 2026-12-15 – Jelölt-azonosító átfedés a PAL16R4 bővítés után
+
+Újraszámolva: 514 rekord; 444 családcsoport/prefix rekord 171 ID-n; a másik 70 rekord 49 ID-t érint. Az ID-halmazok 35 elemben átfednek, 14 ID csak a nem-családcsoportos kategóriákban szerepel; teljes unió 185 ID. A 70 nem-családcsoportos rekord 15 PTOC és 55 egyéb rekord.
