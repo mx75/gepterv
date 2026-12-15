@@ -1,5 +1,15 @@
 # CUPL4 – folytatási állapotlap
 
+## 2026-12-15 – A 118 üres főlista-mező értelmezésének korrekciója
+
+- A 118-as számláló a `tamogatott_eszközök.tsv` `cupl4_mnemonic_vagy_tipusnev` oszlopának üres celláit számolja; nem a gyártói típusnév nélkül maradt fizikai alkatrészek számát.
+- A 118 üres cella bontása: 108 csomagváltozat és 10 belső családváltozat.
+- A 108 csomagváltozat közül 97-nek a `valtozat_kapcsolatok.tsv` táblában kitöltött alap-mnemonicja/típusneve van; 11-nél az alapnévmező is üres. A korábbi csomagkutatás eredménye változatlan: 101 konkrét típus-/csomagjelölt, 4 családszintű csomagbizonyíték, 3 bizonyíték nélküli.
+- A 10 családváltozat közül 8 alapcsaládhoz van külső gyártói típusjelölt, de a változatsaját alias nem bizonyított; 2 (`f18v8zd`, `f18v8zs`) alapcsaládjához sincs közvetlen gyártói típusforrás.
+- Következésképpen a „118 üres típusmező” megfogalmazás félrevezető. Pontos megnevezés: „118 üres CUPL4 mnemonic/típusnév mező”. Ez nem jelenti 118 ismeretlen gyártói típusszám meglétét.
+- A `g22v10lcc` példa jól mutatja a három külön szintet: CUPL4 belső azonosító/csomagváltozat (`g22v10lcc`), gyártói típus (`GAL22V10`), fizikai tokozás (PLCC). A felhasználó saját, feliratozott alkatrészzacskója ezt a GAL22V10 PLCC-változatot közvetlenül alátámasztja; ez felhasználói tárgyi bizonyíték, nem a CUPL4 csomag saját dokumentációja.
+- A TSV-k automatikus átírását nem végeztük el: az alapnév vagy gyártói alias nem öröklődik át pusztán névhasonlóság alapján. A következő adatjavításnál a CUPL4 mnemonic, gyártói típus és tokozás külön mezőben kezelendő.
+
 ## 2026-12-15 – Aktuális fázisállapot: CUPL4 eszközlista és névfeloldási audit lezárva
 
 - Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; 208 megnevezett, 118 üres gyártói típusnév-mező.
