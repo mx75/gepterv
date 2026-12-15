@@ -1450,4 +1450,16 @@ Források:
 - https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
 - Stag Quasar Plus programozói támogatási lista (korábban rögzített kutatási forrás)
 
+## Hatvanötödik keresési kör – National PAL12P10 fizikai alkatrész igazolása
+
+**2 jelöltsor** kapott közvetlen gyártói megerősítést, és mindkét korábbi gyártójelöltet Nationalra javítottam:
+
+- `p12p10` – PAL12P10 (korábbi jelöltek: gyártó nem megadott / AMD-MM)
+- National Semiconductor PAL12P10: **Programmable Array Logic Series 24**, 24 lábú, külön gyártói adatlap.
+
+Ez fontos pontosítás: a PAL12P10 általános architektúra-mnemonikaként is használható, de a National Semiconductor konkrét fizikai PAL12P10 alkatrésze is létezik. A CUPL4 tokenhez tartozó gyártói változatot és a JEDEC-kimenetet ettől még külön kell bizonyítani.
+
+Forrás:
+- https://www.alldatasheet.es/view_datasheet.jsp?Searchword=PAL12P10
+
 
