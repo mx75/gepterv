@@ -969,3 +969,8 @@ A 514 rekordos jelölttábla pontos számai: 444 családcsoport/prefix rekord 17
 - A Lattice 1991 GAL Data Book compiler device-type táblája GAL16V8A/B esetén explicit módon megadja: G16V8 (Auto), G16V8MS (Registered), G16V8MA (Complex), G16V8AS (Simple). GAL20V8A/B esetén a megfelelő G20V8/G20V8MS/G20V8MA/G20V8AS neveket adja.
 - A CUPL4 0DEV.LST tartalmazza mind a nyolc belső ID-t. A Lattice GAL16V8 és GAL20V8 alapjelöltek státusza külső forrásalapú jelöltre változott; a módváltozatok már korábban ilyen besorolásúak voltak.
 - A gyártói táblázat explicit mnemonic-kapcsolatot ad, de nem igazolja a repo pontos CUPL4 4.0a JED-futtatását.
+
+
+## 2026-12-15 – Jelöltstatisztika frissítése a Lattice mód-mnemonicok után
+
+A Lattice GAL16V8/GAL20V8 alapjelöltek családcsoportos státuszból külső forrásalapú jelölt státuszba kerültek. Az újraszámolt 514 rekordos jelölttábla: 442 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 17 külső forrásalapú jelölt. A családcsoportos 442 rekord 171 ID-t érint; a másik 72 rekord 49 ID-t érint, 35 ID átfedéssel és 14 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID.
