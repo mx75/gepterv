@@ -729,3 +729,8 @@ A jelölttábla 515 rekordos: 411 családcsoport/prefix, 15 PTOC, 12 README-töb
 ## 2026-12-15 – F100: 82S100/PLS100
 
 Az Advanced PLD3 User Guide a 82S100 típust F100 CUPL mnemonic alá rendeli; a Signetics/Mullard 1991-es katalógus 82S100→PLS100 átnevezést és PLS100 (82S100), 16×48×8 FPLA termékadatot ad. A 82S100 bekerült az f100 jelöltek közé, a PLS100 külső forrásalapú státuszt kapott. A 82S101/PLS101 külön típuscsaládi név marad, nem lett PLS100-zal összevonva.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika az F100/82S100 bővítés után
+
+A jelölttábla 516 rekordos: 410 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 51 külső forrásalapú jelölt. A családcsoportos 410 rekord 160 ID-t érint; a másik 106 rekord 65 ID-t, ebből 40 átfedés és 25 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID; a külső bizonyítéktábla 92 tételes.
