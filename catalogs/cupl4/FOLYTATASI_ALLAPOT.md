@@ -624,3 +624,8 @@ Az 1994-es Cypress adatkönyv a PALC22V10, PALC22V10B és PAL22V10C típusokat k
 ## 2026-12-15 – Jelölt-azonosító átfedés pontosítása
 
 Újraszámolva: a családcsoport/prefix kategória 447 rekordot és 171 belső ID-t tartalmaz; a többi kategória 64 rekordja 46 ID-t érint. A két ID-halmaz 32 elemben átfed; csak 14 ID szerepel kizárólag a családcsoporton kívüli kategóriákban. Így a teljes unió 185 belső ID. A README korábbi „44 további ID” száma hibás volt, javítva.
+
+
+## 2026-12-15 – Cypress PALCE22V10/PALC22V10 kapcsolat
+
+A Cypress adatlap szerint a PALCE22V10 a PALC22V10, PALC22V10B és PALC22V10D helyettesítő eszköze. A CUPL4 MCUPL Guide a PALC22V10-et p22v10 családcsoportban sorolja fel, a Tektronix P22V10-tervpélda pedig a PALCE22V10-et engedélyezett alternatívaként nevezi meg. Ez család-/helyettesítési korroboráció, nem explicit CUPL4 4.0a alias vagy JED-bizonyíték. A külső bizonyítéktábla 80 tételes.
