@@ -669,3 +669,8 @@ Az ICT 1989-es kézikönyve szerint a PAL22V10 JEDEC-fájlja kompatibilis a PEEL
 ## 2026-12-15 – Lattice GAL/CUPL compiler-support mátrix
 
 A Lattice 1991 GAL Data Book 7-1. oldali, 1991. májusi Logic Compiler Support táblázata a Logical Devices CUPL támogatását jelöli GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001 családokra. A CUPL4 MCUPL Guide a megfelelő Lattice típusokat a g16v8/g20v8/g18v10/g22v10/g26cv12/g20ra10/g6001 családkörnyezetben sorolja fel. Ez gyártói compiler-support korroboráció, nem pontos CUPL4 alias vagy JED-bizonyíték; a jelöltstátuszok változatlanok. A külső bizonyítéktábla 90 tételes.
+
+
+## 2026-12-15 – Lattice GAL16V8/GAL20V8 CUPL-mód-mnemonic megfeleltetés
+
+A Lattice 1991 GAL Data Book explicit CUPL neveket ad meg: GAL16V8A/B → G16V8 (Auto), G16V8MS (Registered), G16V8MA (Complex), G16V8AS (Simple); GAL20V8A/B → G20V8/G20V8MS/G20V8MA/G20V8AS. A CUPL4 0DEV.LST tartalmazza ezeket a célazonosítókat. A két alap Lattice jelölt külső forrásalapú státuszt kapott; a módváltozatok már ilyenek voltak. Ez explicit gyártói compiler-mnemonic kapcsolat, nem CUPL4 4.0a JED-futtatási bizonyíték.
