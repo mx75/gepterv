@@ -2022,3 +2022,18 @@ Források:
 - TI 1985 TTL Data Book, TIBPAL12H10/L10/P10: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=71
 - MMI 1981 Bipolar LSI Data Book PAL Series 24 (PAL12P10 exact-name search: no hit): https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
 - AMD 1983 PAL Family table: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1983_AMD_Programmable_Array_Logic_Handbook.pdf#page=46
+
+## Kilencvenhatodik keresési kör – p20p8 és a csak-RAL P-célok tisztázása
+
+**p20p8** – a CUPL4 MCUPL Guide közvetlen bejegyzései: Fairchild F20P8 (714), Lattice RAL20P8 (715), SGS-Thompson RAL20P8 (716). A Fairchild F20P8 Guide-hozzárendelése explicit, de külső Fairchild gyártói adatlapot vagy elsődleges termékkatalógust nem találtam; fizikai alkatrészként ezért még nem igazolt. A Lattice/SGS RAL20P8 emulációs konfigurációs kód, nem fizikai alkatrész.
+
+A National PAL20P8B ezzel szemben elsődleges National gyártói adatkönyvben dokumentált, 24 lábú Polarity PAL Series-B eszköz. Az architektúrája a p20p8 célhoz illeszkedik, de a CUPL4 MCUPL Guide nem ad külön National PAL20P8B sort; ezért alternatív architektúra-jelölt, nem explicit Guide-alias.
+
+**p14p8, p16p6, p18p4 és p20p2** – a kinyert CUPL4 MCUPL Guide mindegyikhez csak Lattice/National/SGS RAL jelöléseket tartalmaz. Ezek a RAL-kódok PAL-emulációs konfigurációk GAL16V8/GAL20V8 eszközökhöz, nem önálló fizikai alkatrészek. A külön PTOC.EXE listában szereplő PAL14P8/PAL16P6/PAL18P4/PAL20P2 nevek nem CUPL4 MCUPL gyártói aliasok. E négy CUPL4 belső célhoz jelenleg nincs igazolt fizikai gyártói típusnév.
+
+A p14p8/p16p6/p18p4/p20p2 csoportok összesen 12 RAL jelöltje, valamint a p20p8 két RAL jelöltje elvetett fizikai alias státuszt kapott. A p20p8 sorban a National PAL20P8B alternatív architektúra-jelöltként szerepel, a Fairchild F20P8 pedig explicit Guide-jelöltként maradt, külső fizikai megerősítés nélkül.
+
+Források:
+- National Semiconductor 1990 Programmable Logic Devices Data Book, PAL20P8B: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=135
+- National Semiconductor 1986 Programmable Logic Design Guide, PAL20P8B selection table: https://www.bitsavers.org/components/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=6
+- Lattice RAL PAL-emulation application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
