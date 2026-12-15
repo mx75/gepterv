@@ -113,7 +113,7 @@ A következő kiegészítő munka kizárólag a hiányzó típusmegnevezések é
 - MCUPL.EXE belső Device List menüelemek: 180.
 - 0DEV.LST-vel egyező belső mnemonicok: 177.
 - Nem egyező elemek: két MISC kategória és P23SV8 (utóbbi nincs a CUPL4 device library-ben).
-- A 327 fizikai PLD-jelöltből 177 sorhoz került közvetlen MCUPL menü-mnemonic; ezek közül 117 korábban üres `tipusnev` mezőt töltött ki. A MCUPL gyártói útmutató javított kivonata 533 soros, 486 PLD-aliasjelölt kapcsolatot tartalmaz. A 177 menü-mnemonic közül a 0DEV.LST-vel egyezőket külön `mcupl_belso_menulista.tsv` tárolja.
+- A 327 fizikai PLD-célból 177 sorhoz került közvetlen MCUPL menü-mnemonic; ezek közül 117 korábban üres `tipusnev` mezőt töltött ki. A MCUPL gyártói útmutató javított kivonata 533 soros, 486 PLD-aliasjelölt kapcsolatot tartalmaz. A 177 menü-mnemonic közül a 0DEV.LST-vel egyezőket külön `mcupl_belso_menulista.tsv` tárolja.
 
 ## Végső könyvtár-egyeztetés
 
@@ -179,7 +179,7 @@ A hét forráskönyvtár mindegyikében offset 199-től 24 bájtos fix rekordind
 
 ## Explicit tokozásjelölések a belső azonosítókban
 
-A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `PGA` jelöléssel. A jelöltek TSV-jében a 19 MLCC-sor külön javítva lett: `MLCC` végződésként szerepel, nem lett LCC-re normalizálva. Ezek a nyers CUPL4 belső azonosítókban explicit jelölések; a jelentésüket nem bővítjük találgatással. A lábszám és a jelölés külön információ.
+A 327 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `PGA` jelöléssel. A jelöltek TSV-jében a 19 MLCC-sor külön javítva lett: `MLCC` végződésként szerepel, nem lett LCC-re normalizálva. Ezek a nyers CUPL4 belső azonosítókban explicit jelölések; a jelentésüket nem bővítjük találgatással. A lábszám és a jelölés külön információ.
 
 
 ## 2026-12-15 – frissített folytatási állapot
