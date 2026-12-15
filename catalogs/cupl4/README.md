@@ -4,7 +4,7 @@
 
 ## Adatállományok
 
-- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 326 fizikai PLD-célazonosító. Külön oszlopban szerepel a CUPL/MCUPL mnemonic vagy típusnév, a lábszám, a CUPL4 belső azonosítójában explicit LCC/MLCC/PGA jelölés (ha van), valamint a CUPL4 README által közvetlenül megadott gyártó–típusnév páros (ha van). A `NINCS_KÖZÖLVE` azt jelenti, hogy a CUPL4-forrás nem ad meg tokozásjelölést; a lábszám nem tokozás.
+- `tamogatott_eszközök.tsv` – az egyetlen CUPL4-eszközlista: mind a 326 fizikai PLD-célazonosító. A CUPL4 belső mnemonic/típusnév, a lábszám, az explicit CUPL4 tokozásjelölés és a README-ben közvetlenül megadott gyártói típusnév külön mezőben szerepel. A változatoknál három további mező mutatja az alap belső azonosítót, a külső gyártói típusnév-/csomagjelöltet és a kapcsolat bizonyosságát; ezek nem keverendők a CUPL4 saját mnemonicjával vagy a README közvetlen megfeleltetéseivel. A `NINCS_KÖZÖLVE` azt jelenti, hogy a CUPL4-forrás nem ad meg tokozásjelölést; a lábszám nem tokozás.
 - `eszközjelöltek.tsv` – részletes kutatási munkatábla ugyanennek a 326 eszköznek a forrás- és megjegyzésadataival; nem külön eszközlista, a katalógus egyetlen listája a `tamogatott_eszközök.tsv`.
 - `gyartoi_tipusnevek.tsv` – a CUPL4 README-ben közvetlenül megadott gyártó–mnemonic–típusnév kapcsolatok.
 - `cuplc_pds2xnf_nevtabla.tsv` – a CUPLC.EXE PDS2XNF-exporthoz kötődő 45 belső mnemonic–PAL/PMS névpárja; nem általános JED-alias lista.
@@ -120,3 +120,12 @@ A `tamogatott_eszközök.tsv` 118 üres cellája a `cupl4_mnemonic_vagy_tipusnev
 - 10 belső családváltozat. Ezek közül 8 alapcsaládhoz van külső gyártói típusjelölt, de a változatsaját megfeleltetés nincs igazolva; 2 (`f18v8zd`, `f18v8zs`) alapcsaládjához sincs közvetlen gyártói típusforrás.
 
 A CUPL4 belső mnemonic, a gyártói típusnév és a tokozás három külön adat. Például a `g22v10lcc` CUPL4 belső célazonosító/csomagváltozat; a `GAL22V10` gyártói típusnév, a PLCC pedig a fizikai tokozás. A változatkapcsolat és a külső package-bizonyíték nem teszi automatikusan a gyártói aliasokat a CUPL4 saját megfeleltetésévé. A 118-as számot ezért üres főlista-cellák számaként, nem megoldatlan gyártói típusok számaként kell értelmezni.
+
+
+## A változatnevek és gyártói típusnevek külön mezői
+
+A `tamogatott_eszközök.tsv` három új oszloppal bővült: `valtozat_alap_belso_azonosito`, `kulso_valtozat_tipusnev_jeloltek_es_bizonyitek`, `valtozat_nevkapcsolat_bizonyossag`. Ezek a `valtozat_kapcsolatok.tsv` megfelelő adatait viszik közvetlenül az egyetlen főlistába. Így a CUPL4 belső célazonosító/mnemonic, a gyártói típusnév és a tokozás külön kezelhető. A külső jelölt mező bizonyítéki megjegyzés, nem automatikusan elfogadott vagy CUPL4 által deklarált alias.
+
+Példa: `g22v10lcc` alapazonosítója `g22v10`, külső gyártói típusjelöltje `Lattice:GAL22V10`, a CUPL4 belső tokozásjelölése `LCC` (PLCC-kivitelre vonatkozó külső forrásokkal). A felhasználó saját, feliratozott alkatrészzacskóban tárolt GAL22V10 PLCC példányokról számolt be; ez további tárgyi tapasztalat, de a katalógus külső forrásmezőjét nem helyettesíti.
+
+A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt használt `g22v10` célként, és a teszt sikeres volt. Ez a GAL22V10 célmodell és a TI PAL22V10 közötti gyakorlati kompatibilitási tapasztalat; önmagában nem bizonyítja, hogy a CUPL4 `p22v10` célazonosító kizárólag TIBPAL22V10-et jelent. A `p22v10` külső jelöltjei között a TI típus továbbra is szerepel, más gyártói lehetőségekkel együtt.
