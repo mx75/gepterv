@@ -910,3 +910,28 @@ Források:
 - Még nyitott sor: **145**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harminckilencedik keresési kör – AMD PAL16H és CMOS PALCE/29M
+
+További **6 jelöltsor** kapott gyártói megerősítést:
+
+- `p16h8` – AMPAL16H8
+- `p16hd8` – AMPAL16HD8
+- `p16ld8` – AMPAL16LD8
+- `p20ra10` – PALCE20RA10
+- `p29m16` – AMPALC29M16
+- `p29ma16` – AMPALC29MA16
+
+A Harris 1984 Bipolar Data Book AMD-part cross-reference táblázata közvetlenül felsorolja az AmPAL16H8/HD8/LD8 típusokat, és a megfelelő HPL-77215/77318/77317 eszközökkel rendeli össze őket. Ez másik gyártó elsődleges dokumentumában szereplő keresztazonosítás. Az AMD 1988 PAL Device Data Book indexe az AmPALC29M16 és AmPALC29MA16 24 lábú E² CMOS eszközöket külön adatlapoldallal sorolja fel. A PALCE20RA10-hez a Lattice/Vantis gyártói adatlap 24 lábú aszinkron EE CMOS PAL-t és DIP/PLCC változatokat közöl.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=17
+- https://archive.decromancer.ca/bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=13
+- https://www.latticesemi.com/en/Support/MatureAndDiscontinuedDevices/PALPALCE
+- https://dtsheet.com/doc/1281413/palce20ra10-family-data-sheet
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **377 / 516**.
+- Még nyitott sor: **139**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
