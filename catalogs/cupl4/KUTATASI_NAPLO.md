@@ -875,3 +875,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A PALCE22V10 meglévő p22v10 jelöltjének bizonyítéki besorolása `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT` szintre változott; a Lattice GAL22V10 új jelöltként bekerült a p22v10 célhoz. A GAL22V10 továbbra is szerepel a g22v10 cél jelöltjei között is.
 - A szervizkézikönyv nem nevezi meg a compiler verzióját, és nem tartalmaz CUPL4 4.0a JED-kimenetet; a megjegyzés a terv alternatív eszközeit dokumentálja, nem futtatási tesztet.
 - A jelölttábla 511 rekordos: 447 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 11 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 78 tételes.
+
+
+## 2026-12-15 – Cypress PALC22V10 és PAL22V10C különválasztása
+
+- Az 1994-es Cypress Programmable Logic Data Book termékválasztója külön termékként sorolja fel a PALC22V10, PALC22V10B és PAL22V10C típusokat.
+- A CUPL4 README a PAL22V10C típust közvetlenül a P22V10 célhoz rendeli; a MCUPL Guide a PALC22V10-et külön jelöltként tartalmazza a p22v10 családcsoportban.
+- A PAL22V10C közvetlen megfeleltetése nem örökíthető át automatikusan a PALC22V10-re. A jelölt rekord bizonyítékleírása és a p22v10 főlistasor frissült; státuszváltozás nem történt.
+- A külső bizonyítéktábla 79 tételes lett; a jelölttábla 511 rekordos maradt.
