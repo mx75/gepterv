@@ -759,3 +759,8 @@ A jelölttábla 516 rekordos: 406 családcsoport/prefix, 15 PTOC, 12 README-töb
 ## 2026-12-15 – TI PAL20L10/20X4/20X8/20X10
 
 A TI 1988-as Programmable Logic Data Book a TIBPAL20L10, TIBPAL20X4, TIBPAL20X8 és TIBPAL20X10 típusokat High-Performance Exclusive-OR IMPACT PAL eszközként sorolja fel; 24 lábú JT és 28 lábú FK/FN tokozási rajzokat ad. A CUPL4 MCUPL Guide a neveket a p20l10/p20x4/p20x8/p20x10 csoportokban sorolja fel. A négy jelölt külső forrásalapú státuszt kapott; ez fizikai típus-/tokozásbizonyíték, nem CUPL4 JED-bizonyíték.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a TI PAL20L10/X4/X8/X10 után
+
+A jelölttábla 516 rekordos: 402 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 59 külső forrásalapú jelölt. A családcsoportos 402 rekord 159 ID-t érint; a másik 114 rekord 70 ID-t, ebből 44 átfedés és 26 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID; a külső bizonyítéktábla 95 tételes.
