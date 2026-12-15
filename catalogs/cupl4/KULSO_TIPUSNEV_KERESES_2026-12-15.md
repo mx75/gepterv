@@ -2006,3 +2006,19 @@ Források:
 - Ricoh 1990 Super-EX programmer device list: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=36
 - IC Master 1989 VLSI Technology product index: https://manuals.plus/m/704d2034a34dd74d5be447def70a35de433b9583d1d6c9cc8e59732a0b06d406.pdf#page=176
 - Data I/O Unisite Model 60A device list: https://bitsavers.org/test_equipment/dataIO/unisite/Device_lists/MOD60A.pdf#page=24
+
+## Kilencvenötödik keresési kör – p12p10 gyártói típusnév és attribúció audit
+
+A CUPL4 MCUPL Guide 515. sora **AMD/MMI PAL12P10** nevet rendel a p12p10 célhoz. Ezt a gyártói attribúciót nem sikerült megerősíteni: az MMI 1981 Bipolar LSI Data Book PAL Series 24 listájában nincs PAL12P10 találat, és az AMD 1983 PAL Family táblája sem sorolja fel ezt a típust. A Guide-bejegyzést ezért megőriztem, de a fizikai AMD/MMI alkatrésznév nincs igazolva.
+
+Két másik gyártó fizikai, azonos architektúrájú típusa előkerült:
+- **National PAL12P10** – a National saját Series 24 adatlapjegyzéke PAL12P10 és több csomag-/rendelési változat nevét sorolja fel. A fizikai National típus igazolt, de a CUPL4 MCUPL Guide nem tartalmaz külön National PAL12P10 sort; alternatív architektúra-jelöltként szerepel.
+- **Texas Instruments TIBPAL12P10** – a TI 1985 TTL Data Book 12 bemenetű, 10 kimenetű, polaritásválasztható IMPACT PAL-ként dokumentálja, 24-pin DIP és 28-pin chip-carrier csomagrajzzal. A dokumentum PRODUCT PREVIEW státuszú, ezért a tényleges gyártási/forgalmazási státusz kevésbé bizonyos. A CUPL4 Guide-ban nincs külön TI sor; alternatív architektúra-jelölt.
+
+A `tamogatott_eszközök.tsv` p12p10 sora különválasztja a két alternatív fizikai gyártói típust az ellenőrizetlen AMD/MMI Guide-attribúciótól. A belső cél 24 lábú. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- National Semiconductor PAL12P10 Series 24 datasheet index: https://www.alldatasheet.es/view_datasheet.jsp?Searchword=AL12P&sField=1
+- TI 1985 TTL Data Book, TIBPAL12H10/L10/P10: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=71
+- MMI 1981 Bipolar LSI Data Book PAL Series 24 (PAL12P10 exact-name search: no hit): https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
+- AMD 1983 PAL Family table: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1983_AMD_Programmable_Array_Logic_Handbook.pdf#page=46
