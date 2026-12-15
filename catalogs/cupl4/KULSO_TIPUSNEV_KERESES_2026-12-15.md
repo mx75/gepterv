@@ -835,3 +835,28 @@ Források:
 - Még nyitott sor: **163**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harminchatodik keresési kör – Signetics PLUS153, PHD16 és PLC család
+
+További **6 jelöltsor** kapott gyártói megerősítést:
+
+- `f153` – PLUS153B/D: 18×42×10 FPLA, 20 lábú.
+- `p16n8` – PHD16N8: a gyártói adatlap pontos típusa PHD16N8-5; 16×16×8 programmable high-speed decoder, 20 lábú.
+- `f415` – PLC415: Philips Components-Signetics 1990 adatlap, 17×68×8 CMOS programmable logic sequencer.
+- `f42va12` – PLC42VA12: Philips 1993 adatlap, 42×105×12 CMOS multi-function PLD; 24 lábú DIP és 28 lábú PLCC.
+- `f16v8` – PLC16V8: Signetics 1989 Series 20 erasable/OTP PAL adatlap, 20 lábú.
+- `f20v8` – PLC20V8: Signetics 1989 Series 24 erasable/OTP PAL adatlap, 24 lábú DIP/PLCC és kerámia ablakos kivitel.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=143
+- https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=72
+- https://www.bitsavers.org/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=62
+- https://www.bitsavers.org/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=102
+- https://lb-pub.se.aws.datasheetarchive.com/?q=plc415
+- https://dtsheet.com/doc/208211/philips-plc42va12
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **359 / 516**.
+- Még nyitott sor: **157**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
