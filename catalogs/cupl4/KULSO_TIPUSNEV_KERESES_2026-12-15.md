@@ -2087,3 +2087,20 @@ Források:
 - Intel PLD610/85C060 compatibility datasheet: https://www.datasheetarchive.com/?q=85c060
 - TI 1990 Programmable Logic Data Book, EP610/EP630: https://www.bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=54
 - AMD PALCE610 family datasheet: https://datasheet.octopart.com/PALCE610H-25JC-AMD-datasheet-182223508.pdf#page=1
+
+## Századik keresési kör – ep300/ep310/5C031 20-pin EPLD-csoport
+
+A CUPL4 MCUPL Guide három közvetlen bejegyzése: Altera EP300 (289), Altera EP310 (290), Intel 5C031 (291), mind az ep300 belső célcsoportban.
+
+- **Altera EP300** – az eredeti 300 kapus Altera EPLD; az 1986-os Altera termékprofil fizikai 20-pin eszközként sorolja fel. A CUPL4 Guide 289. sora közvetlen hozzárendelés.
+- **Altera EP310** – az Altera 1988 gyártói adatkönyve 8-makrocellás, 20-pin EPLD-ként dokumentálja, legfeljebb 18 bemenettel és 8 kimenettel. A Guide 290. sora közvetlen hozzárendelés.
+- **Intel 5C031** – az Intel 1989 gyártói kézikönyv 300 kapus, 8-makrocellás, 20-pin H-EPLD-ként dokumentálja, és kifejezetten 100%-os kompatibilitást állít az Altera EP310-zel. A Guide 291. sora közvetlen hozzárendelés.
+
+Fontos különbség: az Intel 5C031 és az Altera EP310 kompatibilitása gyártói állítással igazolt. Az Altera EP300 korábbi eszköz; nem következtetek automatikusan EP300↔EP310 JEDEC-azonosságra pusztán a közös CUPL4 belső célcsoportból.
+
+A `tamogatott_eszközök.tsv` ep300 sora mindhárom nevet tartalmazza, a kompatibilitási korlátozással együtt. Közvetlen CUPL4 4.0a JED-próba nincs dokumentálva.
+
+Források:
+- Altera 1988 Data Book, EP310: https://www.rsp-italy.it/Electronics/Databooks/Altera/_contents/Altera%20Data%20Book%201988.pdf#page=81
+- Altera 1986 product profile / EP300 listing: https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf#page=90
+- Intel 1988/1989 Programmable Logic Handbook, 5C031: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1988_Intel_Programmable_Logic_Handbook.pdf#page=29
