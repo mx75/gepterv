@@ -578,3 +578,33 @@ Forrás:
 - Még nyitott sor: **236**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonhatodik keresési kör – Atmel és SEEQ
+
+További **3 jelöltsor** kapott gyártói megerősítést vagy pontosító megjegyzést:
+
+- Atmel `g16v8` – ATF16V8B/L: az ATF16V8B fizikai PLD-típust a Microchip/Atmel gyártói termékoldala és adatlapja igazolja. A „B/L” összevont jelölés azonban nem pontos rendelési kód; a gyártói adatlap B, BQ és BQL változatokat sorol.
+- SEEQ `p20ra10` – 20RA10Z: a SEEQ 1988 Data Book 24 lábú aszinkron EEPLD-ként sorolja fel.
+- SEEQ `p26v12` – 26V12H: a SEEQ 1988 Data Book 28 lábú versatile EEPLD-ként sorolja fel.
+
+Források:
+- https://www.microchip.com/en-us/product/atf16v8b
+- https://media.digikey.com/pdf/Data%20Sheets/Atmel%20PDFs/ATF16V8B%2C%20BQ%2C%20BQL.pdf#page=1
+- https://bitsavers.computerhistory.org/components/seeq/_dataBooks/1988_SEEQ_Data_Book.pdf#page=13
+
+## Kiegészítő megfigyelés – Cypress architektúrakódok és SGS RAL
+
+A Cypress 1994/1996 adatkönyvek szerint a PLDC20G10 egyetlen fizikai 24 lábú generic PLD, amely többek között 12L10, 14L8, 16L6, 18L4, 20L2, 20R4/R6/R8 és 20L8/20L10 logikai konfigurációkat helyettesíthet. Ezért a nyitott Cypress `C12L10`, `C14L8`, `C16L6`, `C18L4`, `C20L2`, `C20L10`, `C20R4/R6/R8` jelölteket nem szabad automatikusan külön fizikai gyártói rendelési kódnak tekinteni. Ezeknél a CUPL4 token és a Cypress fizikai eszköznév közötti kapcsolatot külön kell tisztázni.
+
+Az SGS-Thomson 1988 GAL kézikönyv a RAL kódokat nem önálló fizikai eszközként, hanem a GAL16V8/GAL20V8 programozóoldali architektúra-/pin-kódjaként magyarázza: PAL-minta GAL-ba másolásakor a RAL-kód választja ki az OLMC konfigurációt. Emiatt a nyitott RAL jelöltek fizikai alkatrésznévként való értelmezése nem igazolt; a kódok architektúra-emulációs szerepét külön kell kezelni.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=49
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1996_Cypress_Programmable_Logic_Data_Book.pdf#page=62
+- https://ftpmirror.your.org/pub/misc/bitsavers/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=174
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **283 / 516**.
+- Még nyitott sor: **233**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
