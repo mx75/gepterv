@@ -643,7 +643,7 @@ A Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezés
 
 ## 2026-12-15 – P16R4/P16RP4 CUPL-példák és JED-bizonyíték
 
-A CUPL Programmer's Reference Guide p16r4 SAMPLE.JED példája tényleges CUPL 4.XX JED-fejlécet és fuse-map sorokat mutat, `Device p16r4`, DLIB-d-26-11, Allowable Target Types PAL16R4/82S155 mellett. Ez külső CUPL 4.XX példa, nem a repo pontos 4.0a/DLIB-h futtatása. A 82S155→PLS155 gyártói átnevezés alapján mindkettő p16r4 jelölt lett. A COUNT10.PLD `Device p16rp4` és PAL16RP4 allowable target példát ad, de JED-et nem. A repo WAITGEN/WGTTL példái f155 alatt PAL16R4/82S155 alternatívát neveznek meg; a jelölt besorolása frissült. A jelölttábla 513 rekordos, a külső bizonyítéktábla 89 tételes.
+A CUPL Programmer's Reference Guide p16r4 SAMPLE.JED példája tényleges CUPL 4.XX JED-fejlécet és fuse-map sorokat mutat, `Device p16r4`, DLIB-d-26-11, Allowable Target Types PAL16R4/82S155 mellett. Ez külső CUPL 4.XX példa, nem a repo pontos 4.0a/DLIB-h futtatása. A 82S155→PLS155 gyártói átnevezés alapján mindkettő p16r4 jelölt lett. A COUNT10.PLD `Device p16rp4` és PAL16RP4 allowable target példát ad, de JED-et nem. A repo WAITGEN/WGTTL példái f155 alatt PAL16R4/82S155 alternatívát neveznek meg; a jelölt besorolása frissült. A jelölttábla 513 rekordos, a külső bizonyítéktábla 88 tételes.
 
 
 ## 2026-12-15 – Jelölt-azonosító átfedés a P16R4/P16RP4 bővítés után
