@@ -841,3 +841,12 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A forrás AMD PLPL V2.1 dokumentáció, nem CUPL4 4.0a aliaslista. A jelöltek státusza változatlan; JED-kimenetet nem bizonyít.
 - A 13 érintett jelölt rekord kapcsolat-alapja/korlátozása és a főlista aggregált sora frissült. Új jelölt nem keletkezett.
 - A külső bizonyítéktábla 70 tételes lett; a jelölttábla 508 rekordos, a 185 érintett ID és a 326 fizikai cél változatlan.
+
+
+## 2026-12-15 – Atmel 16V8/20V8/V750/V2500 verziószintű keresztellenőrzés
+
+- Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az ATF16V8B/L→G16V8 és ATF20V8B/L→G20V8 megfeleltetéseknél ajánlott verziószintként 4.0a-t ad meg.
+- Ugyanez a táblázat ATV750→V750 és ATV2500→V2500 kapcsolatot is közöl 4.0a ajánlott verziószinttel. Az ATV2500 korábbi Atmel alkalmazási jegyzetes megfeleltetése változatlanul megmarad, a külső bizonyíték leírása kiegészült.
+- Az ATF16V8B/L és ATF20V8B/L új, külső forrásalapú jelöltként bekerült a `gyartoi_tipusnevek_jeloltek.tsv` és a főlista megfelelő `g16v8` / `g20v8` sorába. Az ATV750 és ATV2500 jelölt rekordjainak forrásleírása frissült.
+- A WinCUPL 4.7b táblázat nem a repo eredeti CUPL4 4.0a binárisainak futtatási/JED-példája; a 4.0a verziószint erős külső korroboráció, de nem futtatási bizonyíték.
+- A jelölttábla 510 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 73 tételes.
