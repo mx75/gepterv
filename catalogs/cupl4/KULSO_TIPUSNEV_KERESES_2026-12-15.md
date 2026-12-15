@@ -641,3 +641,33 @@ Források:
 - Még nyitott sor: **221**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonnyolcadik keresési kör – TI sequencer, CMOS PAL és ECL PAL típusok
+
+További **11 jelöltsor** kapott gyártói megerősítést vagy névalak-pontosítást:
+
+- `f105` – TIB82S105
+- `f167` – TIB82S167
+- `f507` – TIBPSG507
+- `f839` – TIFPLA840
+- `p18v8` – TICPAL18V8
+- `p1016p8` – TIEPAL10H16P8 és TIEPAL10016P8
+- `p1016et6` – PAL10H16ET6, PAL10016ET6, PAL10H16TE6 és PAL10016TE6
+
+A TI 1988 Programmable Logic Data Book külön adatlapokat közöl a TIB82S105B/167B sequencerekhez és a TIBPSG507C/M programozható szekvenciagenerátorhoz. A TIFPLA840 a 14×32×6 FPLA család nyitott kollektoros kimenetű tagja. A TICPAL18V8 Advanced EPIC CMOS Generic PAL, 20 lábú, 8 macrocellás eszköz. A TIEPAL ECL családnál a TI adatkönyv teljes, TIE prefixű típusneveket sorol fel; a CUPL4 jelölttábla négy rövid alakjából hiányzik a prefix, ezért ezt külön rögzítettem, nem kezeltem külön rendelési kódként.
+
+Források:
+- https://device.report/m/58f94626777034986ddfb15e213ec154fcaef06b6657a2ceea9b949709dbe61e
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=193
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=11
+- https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=91
+- https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=147
+- https://www.datasheetarchive.com/?q=TICPAL18V8
+
+A TIBFPLS506 jelölt továbbra is nyitott: a TI dokumentáció a típust TIBPLS506 alakban írja, tehát a CUPL4 jelöltben szereplő F betűt nem tekintem bizonyítottnak. A TICPAL16RSP4/6/8 és TICPAL16SP8 jelöltekhez ebben a körben nem találtam pontos gyártói adatlapot.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **306 / 516**.
+- Még nyitott sor: **210**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
