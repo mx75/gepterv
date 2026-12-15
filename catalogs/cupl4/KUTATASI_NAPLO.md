@@ -974,3 +974,8 @@ A 514 rekordos jelölttábla pontos számai: 444 családcsoport/prefix rekord 17
 ## 2026-12-15 – Jelöltstatisztika frissítése a Lattice mód-mnemonicok után
 
 A Lattice GAL16V8/GAL20V8 alapjelöltek családcsoportos státuszból külső forrásalapú jelölt státuszba kerültek. Az újraszámolt 514 rekordos jelölttábla: 442 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 17 külső forrásalapú jelölt. A családcsoportos 442 rekord 171 ID-t érint; a másik 72 rekord 49 ID-t érint, 35 ID átfedéssel és 14 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID.
+
+
+## 2026-12-15 – Lattice compiler-support mátrix további GAL-családokra
+
+A Lattice 1991 GAL Data Book 7-1. oldali Logic Compiler Support táblázata a Logical Devices CUPL támogatását jelöli GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001 családokra. A CUPL4 MCUPL Guide a megfelelő Lattice típusokat g18v10, g22v10, g26cv12, g20ra10 és g6001 családkörnyezetben sorolja fel. Az öt Lattice jelölt külső forrásalapú státuszt kapott; a pontos belső mnemonic és JED-kimenet nincs igazolva.
