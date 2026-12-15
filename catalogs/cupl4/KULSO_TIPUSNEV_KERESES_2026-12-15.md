@@ -1951,3 +1951,18 @@ Források:
 - MMI 1981 Bipolar LSI Data Book, 4th ed.: https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
 - National Semiconductor 1990 Programmable Logic Devices Data Book and Design Guide: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=20
 - Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
+
+## Kilencvenkettedik keresési kör – p20c1 és p20l2 fizikai gyártói típusnevek feloldása
+
+**p20c1** – a CUPL4 MCUPL Guide két közvetlen gyártói hozzárendelést tartalmaz: AMD/MMI PAL20C1 (690) és National PAL20C1 (691). Az MMI 1981 gyártói adatkönyv mindkét típust a 24 lábú PAL Series 24 családban dokumentálja; a National 1990 adatkönyv a PAL20C1/PAL20C1A típusokat a 24-Pin Small PAL családba sorolja.
+
+**p20l2** – a CUPL4 MCUPL Guide sorai: AMD/MMI PAL20L2 (694), Cypress C20L2 (695), Lattice RAL20L2 (696), National PAL20L2 (697), SGS-Thompson RAL20L2 (698). Fizikai eszközként az AMD/MMI PAL20L2 és a National PAL20L2 igazolt. Az MMI 1981 adatkönyv a PAL20L2-t a 24 lábú PAL Series 24 listában és logikadiagrammal dokumentálja; a National 1990 adatkönyv a PAL20L2/PAL20L2A változatokat a 24-Pin Small PAL családba sorolja.
+
+**Elvetett fizikai alias-jelöltek p20l2-nél:** Cypress C20L2 – a 20L2 architektúrát a PLDC20G10/PLDC20G10B generic PLD valósítja meg, a C20L2 nem külön Cypress part number. Lattice RAL20L2 és SGS-Thompson RAL20L2 – PAL-emulációs konfigurációs kódok GAL16V8/GAL20V8 eszközökhöz, nem fizikai alkatrészek.
+
+A két belső cél 24 lábú. A `tamogatott_eszközök.tsv` mindkét sorában csak az AMD/MMI és National fizikai PAL-nevek maradtak. A közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva; teljes order-code variánsok most nem kerültek kibontásra.
+
+Források:
+- MMI 1981 Bipolar LSI Data Book, 4th ed., PAL Series 24: https://bitsavers.trailing-edge.com/components/mmi/_dataBooks/1981_MMI_Biploar_LSI_Databook_4ed.pdf#page=129
+- National Semiconductor 1990 Programmable Logic Devices Data Book and Design Guide: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=20
+- Cypress PLDC20G10B/PLDC20G10 manufacturer datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=2
