@@ -2215,3 +2215,22 @@ A f839 cél gyártói típusnév-jelölt mezőjében jelenleg csak a fizikai TI 
 Források:
 - TI 1985 TTL Data Book, TIFPLA839: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=147
 - Protel 98 secondary catalogue listing for 87X839: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Százhétedik keresési kör – f105/f155/f167/f168 Signetics FPLS célok
+
+**f105 (28 pin)** – a Signetics 1991 katalógus a 82S105 típust PLS105-ra renumberelt névként dokumentálja. A Signetics 1989/1990 gyártói adatkönyvek a PLS105/A és PLUS105-45 16×48×8 FPLS/programmable logic sequencer eszközöket sorolják fel. A CUPL4 Guide PLUS105 alakja családjelölés; a fizikailag dokumentált PLUS-változat PLUS105-45. Az AMD/MMI PLS105, N82S105 és TIB82S105 jelölésekhez nem találtam egyező gyártói adatlapot; nem kezelem őket megerősített alias-ként.
+
+**f155 (20 pin)** – a CUPL4 WAITGEN.PLD és WGTTL.PLD példák az f155 tervhez megengedett célként nevezik meg a Signetics 82S155 és a National PAL16R4 típusokat. A Signetics 1991 katalógus a 82S155 típust PLS155-ra renumbereli. A National 1990 adatkönyv a PAL16R4-et fizikai 20-pin Medium PAL-ként dokumentálja. Ez tervpélda-alapú, közvetlen CUPL4 target bizonyíték, nem külön JED-fájl próba.
+
+**f167 (24 pin)** – a Signetics 1991 katalógus 82S167 → PLS167 renumberinget dokumentál, a Signetics 1989 adatkönyv a PLS167 fizikai FPLS-típust sorolja fel. Az AMD/MMI PLS167, N82S167 és TIB82S167 jelölésekhez nem találtam egyező gyártói adatlapot; ezek továbbra is csak jelöltek.
+
+**f168 (24 pin)** – a Signetics 1991 katalógus 82S168 → PLS168 renumberinget dokumentál, a Signetics 1989 adatkönyv a PLS168 fizikai FPLS-eszközt sorolja fel. Az AMD/MMI PLS168 jelöléshez nincs külön MMI/AMD gyártói adatlap ebben a körben.
+
+A négy cél gyártói alias mezője a gyártói forrással vagy közvetlen CUPL4 példával alátámasztott típusokra szűkült. A hiányzó AMD/MMI, National-prefix és TI-prefix jelölések az auditnyomban megmaradnak, de nem számítanak megerősített fizikai aliasnak. Közvetlen CUPL4 4.0a JED-próba nincs dokumentálva.
+
+Források:
+- Signetics/Mullard 1991 renumbering catalogue: https://tvsat.com.pl/PDF/K/kat_mullard.pdf#page=83
+- Signetics 1989 PLD Data Book: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf
+- Signetics 1990 PLD Data Handbook, PLUS105-45: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=57
+- National 1990 PLD Data Book, PAL16R4: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=64
+- TI proLogic 1.97 cross-reference, TIB82S105B → A105B: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=90
