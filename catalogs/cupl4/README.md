@@ -327,3 +327,8 @@ Az 1991-es Signetics/Mullard katalógus a 82S163 típust kifejezetten PLS163 né
 ## F105/F153/F173/F179 – 82S/PLS névkapcsolatok (2026-12-15)
 
 A Signetics/Mullard 1991-es katalógusa és a Signetics terméktáblák további közvetlen névkapcsolatokat igazolnak: 82S105→PLS105, 82S153→PLS153, 82S173→PLS173, 82S179→PLS179. A PLS153 (82S153), PLS173 (82S173), PLS179 (82S179) terméktáblás sorok a logikai szervezést is megadják. A megfelelő CUPL4 MCUPL-családkörnyezetek f105/f153/f173/f179; a nyolc 82S/PLS jelölt külső forrásalapú státuszt kapott, de az internal ID kapcsolat továbbra sem explicit CUPL4 alias-tábla.
+
+
+## F100 – 82S100 és PLS100 pontosítása (2026-12-15)
+
+Az Advanced PLD3 User Guide kifejezetten a `F100` CUPL-családmnemonicot rendeli a Signetics `82S100` típushoz. A Signetics/Mullard 1991-es katalógus a 82S100-at PLS100 névre átnevezettként sorolja fel, a terméktáblázat pedig `PLS100 (82S100)` alakban, 16×48×8 FPLA-ként adja meg. Ezért a `82S100` új jelöltként bekerült az f100 célhoz, a `PLS100` jelölt pedig külső forrásalapú státuszt kapott. Fontos különbség: a katalógus a 82S100→PLS100 kapcsolatot igazolja; a `82S101` és `PLS101` külön név marad, nem vontuk össze a PLS100-zal.
