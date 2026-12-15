@@ -2203,3 +2203,15 @@ Források:
 - Signetics 1989 PLD Data Book, PLC473-60: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=194
 - Signetics 1990 PLD Data Handbook, PLHS473: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=178
 - Protel 98 TI PLD list (secondary TIBFPGA529 hit): https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Százhatodik keresési kör – f839 / TIFPLA839 gyártói ellenőrzés
+
+A CUPL4 belső `f839` cél a `0DEV.LST` és `PLD24.DL` alapján 24 lábú, külön MCUPL menübejegyzés nélkül. A TI 1985 TTL Data Book gyártói adatlapja fizikai **TIFPLA839** típust dokumentál 14×32×6 FPLA-architektúrával. A Guide a TIFPLA839-et az F839/840 családkörnyezetben sorolja fel, ezért a típus fizikai létezése igazolt, de a pontos CUPL4 alias-kulcs nem explicit.
+
+A **National 87X839** alakot csak a Protel 98 másodlagos PLD-katalógusban találtam; National elsődleges adatlapot vagy termékadatkönyvi bejegyzést nem. Nem minősítem igazolt fizikai eszköznek. A **87X840/TIFPLA840** Guide-sorok F839/840 családkontextusok, nem külön f839 aliasok.
+
+A f839 cél gyártói típusnév-jelölt mezőjében jelenleg csak a fizikai TI TIFPLA839 marad; a National 87X839 ellenőrizetlen jelöltként külön megőrzött auditnyom.
+
+Források:
+- TI 1985 TTL Data Book, TIFPLA839: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=147
+- Protel 98 secondary catalogue listing for 87X839: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
