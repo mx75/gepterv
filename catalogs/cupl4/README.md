@@ -105,3 +105,8 @@ Az 1985-ös MMI LSI Data Book 19 `MLCC` végű CUPL4 csomagváltozathoz ad PAL-c
 ## A 108 csomagváltozat vizsgálatának lezárása
 
 A 108 korábban név nélküli csomagváltozatból 101 kapott konkrét gyártói típus-/csomagjelöltet, 4 csak családszintű csomagbizonyítékot, 3 pedig külső csomagbizonyíték nélkül maradt (`p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`). A főlista nem változott: 326 fizikai cél, 208 megnevezett és 118 üres gyártói típusnév-mező.
+
+
+## A 10 belső családváltozat vizsgálatának lezárása
+
+A 10 fennmaradó családváltozatot is célzottan ellenőriztük. A `f16v8d/s`, `f20v8d/s`, `g16z8ma/ms/s` és `p16p8h` esetében az alapcsalád fizikai gyártói típusa ismert (PLC16V8, PLC20V8, GAL16Z8, HPL16P8), de a változatsaját megfeleltetés nem bizonyított. Az `f18v8zd/zs` esetében közvetlen gyártói típusforrás sincs. Alapcsaládnév egyik változatnál sem öröklődik automatikusan. A 118 korábbi üres főlista-mező mindegyikét célzottan megvizsgáltuk; a főlista továbbra is 326 cél, 208 megnevezett és 118 üres.
