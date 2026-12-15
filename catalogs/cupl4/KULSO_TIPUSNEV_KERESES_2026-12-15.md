@@ -438,3 +438,30 @@ A típusnév és a gyártói PLD-család megerősítése nem igazolja automatiku
 - Még nyitott sor: **273**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszadik keresési kör – National Semiconductor PAL gyártói kézikönyvek
+
+A National Semiconductor 1986-os Programmable Logic Design Guide és 1990-es Programmable Logic Devices Data Book alapján **10 további jelöltsor** kapott megerősítést:
+
+- `p10h8` – DMPAL10H8
+- `p10l8` – DMPAL10L8
+- `p12h6` – DMPAL12H6
+- `p12l6` – DMPAL12L6
+- `p14h4` – DMPAL14H4
+- `p14l4` – DMPAL14L4
+- `p1016p8` – PAL1016P8 és PAL10016P8
+- `p1016rd8` – PAL1016RD8 és PAL10016RD8
+
+A 1986-os National guide a DMPAL típusokat név szerint sorolja fel, a 10H8-hoz logikai jelképet és leírást is közöl. Az 1990-es gyártói adatkönyv a PAL1016P8/PAL10016P8 és PAL1016RD8/PAL10016RD8 típusokat a termékválasztóban szerepelteti, adatlapoldal-hivatkozással.
+
+Források:
+- https://ftpmirror.your.org/pub/misc/bitsavers/pdf/national/_dataBooks/1986_National_Programmable_Logic_Design_Guide.pdf#page=15
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=22
+
+Nem jelöltem meg a hasonló, de nem pontos PAL1016LD/PAL1016LM és más variánsokat: ezekhez a most megnyitott elsődleges forrásokban nem volt elég közvetlen, típusonkénti bizonyíték. A gyártói típusnév megerősítése továbbra sem bizonyítja a CUPL4 belső alias-kulcsát vagy a 4.0a JED-kimenetet.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **253 / 516**.
+- Még nyitott sor: **263**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
