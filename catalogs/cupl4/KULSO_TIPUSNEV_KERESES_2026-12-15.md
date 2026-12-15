@@ -1423,3 +1423,18 @@ Források:
 - A fennmaradó **74 sor** között vannak olyan jelölések, amelyek csak régi/előzetes order code-ként, architektúra-mnemonikaként vagy nem megerősített gyártó-hozzárendelésként szerepelnek.
 - A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
 
+## Hatvanharmadik keresési kör – SGS GAL16V8AS/GAL20V8AS pontosítás
+
+**2 jelöltsor** pontos gyártói típusszámra javítva:
+
+- SGS-Thomson `GAL16V8A` → **GAL16V8AS**
+- SGS-Thomson `GAL20V8A` → **GAL20V8AS**
+
+A SGS-Thomson 1992 GAL Data Book külön adatlapot ad mindkét AS eszközhöz. A GAL16V8AS 20 lábú PDIP/PLCC, a GAL20V8AS 24 lábú PDIP/28 lábú PLCC; a dokumentum a 10 ns high-speed változatokat és a rendelési suffixeket is közli. Az A suffix tehát nem önmagában a teljes SGS típusnév: a gyártói jelölés végén S is szerepel.
+
+Források:
+- https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=30
+- https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=43
+- https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=44
+
+
