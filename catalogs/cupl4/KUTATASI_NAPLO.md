@@ -942,3 +942,8 @@ A 513 rekordos jelölttábla pontos számai: 445 családcsoport/prefix rekord 17
 - A repo saját WAITGEN.PLD és WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alternatívákat neveznek meg; ezért National PAL16R4 új, CUPL4-példa kategóriájú jelöltként bekerült az f155 célhoz.
 - A külső CUPL 4.XX SAMPLE.PLD/SAMPLE.JED példa `Device p16r4` mellett ugyanazt a PAL16R4/82S155 alternatívapárt sorolja fel, és tényleges p16r4 JED-fájlt közöl. A National PAL16R4 p16r4 jelöltje CUPL-példa kategóriába került.
 - A két kapcsolat tervszintű alternatívaként dokumentált, nem általános CUPL4 4.0a alias. A jelölttábla 514 rekordos: 444 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt.
+
+
+## 2026-12-15 – Jelölt-azonosító átfedés újraszámolása a PAL16R4 bővítés után
+
+A 514 rekordos jelölttábla pontos számai: 444 családcsoport/prefix rekord 171 belső ID-n; a másik 70 rekord 49 belső ID-t érint; az ID-halmazok 35 elemben átfednek, 14 ID csak a nem-családcsoportos kategóriákban szerepel. A teljes unió 185 belső ID. A 70 másik rekord 15 PTOC és 55 egyéb rekord.
