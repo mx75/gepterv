@@ -1597,3 +1597,15 @@ Források:
 
 A 456-os jelölés nem jelenti automatikusan, hogy mindegyik sor teljes gyártói order code vagy CUPL4 4.0a JED-támogatás szintjén bizonyított. A TSV külön kezeli a gyártói adatlapot, gyártói keresztazonosítást, másodlagos EDA/programozói listát, rövidített családnevet és architektúra-mnemonikát.
 
+## Hetvennegyedik keresési kör – Harris HPL20R* és AMD AMPAL22CV10 újrakeresése
+
+Újabb célzott kereséssel sem került elő gyártói adatlap vagy megbízható típusforrás az alábbi négy jelölthöz:
+
+- Harris HPL20R4
+- Harris HPL20R6
+- Harris HPL20R8
+- AMD/MMI AMPAL22CV10
+
+A Harris adatkönyvek továbbra is a 16R4/16R6/16R8 HPL családot igazolják, nem a 20R4/20R6/20R8 alakokat. Az AMD 1988/1990 termékadatkönyvek a PAL22V10/AmPAL22V10 és PALCE22V10 típusokat dokumentálják, de AMPAL22CV10 alakot nem. A névkeveredés lehetőségét nem tekintem bizonyítéknak; mind a négy jelölt nyitott marad.
+
+
