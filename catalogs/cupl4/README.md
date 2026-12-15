@@ -49,7 +49,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 ## Jelenlegi leltár
 
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
-- 208 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 118 belső azonosító megnevezése még feloldatlan.
+- 208 eszközsorban van kitöltve a `cupl4_mnemonic_vagy_tipusnev` mező; 118 sorban üres. Ez nem 118 ismeretlen gyártói típust jelent: a 118 üres cella 108 csomagváltozatra és 10 belső családváltozatra esik. A változatok alapkapcsolatait és külső névjelöltjeit a `valtozat_kapcsolatok.tsv` külön kezeli.
 - 25 közvetlen README-alapú gyártói típusnév.
 - 506 külön, még fel nem oldott gyártói típusnév-jelölt; ezek alternatív aliasai a már megnevezett architektúráknak. A 118 üres főlista-mezőhöz nincs közvetlen névjelölt. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
@@ -110,3 +110,13 @@ A 108 korábban név nélküli csomagváltozatból 101 kapott konkrét gyártói
 ## A 10 belső családváltozat vizsgálatának lezárása
 
 A 10 fennmaradó családváltozatot is célzottan ellenőriztük. A `f16v8d/s`, `f20v8d/s`, `g16z8ma/ms/s` és `p16p8h` esetében az alapcsalád fizikai gyártói típusa ismert (PLC16V8, PLC20V8, GAL16Z8, HPL16P8), de a változatsaját megfeleltetés nem bizonyított. Az `f18v8zd/zs` esetében közvetlen gyártói típusforrás sincs. Alapcsaládnév egyik változatnál sem öröklődik automatikusan. A 118 korábbi üres főlista-mező mindegyikét célzottan megvizsgáltuk; a főlista továbbra is 326 cél, 208 megnevezett és 118 üres.
+
+
+## A 118 üres mnemonic/típusnév-mező értelmezésének pontosítása (2026-12-15)
+
+A `tamogatott_eszközök.tsv` 118 üres cellája a `cupl4_mnemonic_vagy_tipusnev` oszlopban van; nem 118 ismeretlen gyártói típust vagy 118 új PLD-családot jelent. A sorok szerkezeti bontása:
+
+- 108 csomagváltozat. A `valtozat_kapcsolatok.tsv` alapján 97 esetben az alapazonosító mnemonicja/típusneve kitöltött, 11 esetben az alapnévmező is üres. A 108-ból 101-hez konkrét külső típus-/csomagjelölt, 4-hez csak családszintű csomagbizonyíték, 3-hoz nem találtunk csomagbizonyítékot.
+- 10 belső családváltozat. Ezek közül 8 alapcsaládhoz van külső gyártói típusjelölt, de a változatsaját megfeleltetés nincs igazolva; 2 (`f18v8zd`, `f18v8zs`) alapcsaládjához sincs közvetlen gyártói típusforrás.
+
+A CUPL4 belső mnemonic, a gyártói típusnév és a tokozás három külön adat. Például a `g22v10lcc` CUPL4 belső célazonosító/csomagváltozat; a `GAL22V10` gyártói típusnév, a PLCC pedig a fizikai tokozás. A változatkapcsolat és a külső package-bizonyíték nem teszi automatikusan a gyártói aliasokat a CUPL4 saját megfeleltetésévé. A 118-as számot ezért üres főlista-cellák számaként, nem megoldatlan gyártói típusok számaként kell értelmezni.
