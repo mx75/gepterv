@@ -530,3 +530,14 @@ Kapcsolódó külső források:
 - A 506 jelölt forrásmegoszlása: 448 MCUPL Device Selection Guide családcsoport-/prefix-illesztés; 15 PTOC 3.2a PALASM→CUPL típusnév-lista; 43 egyéb README-, példafájl-, kézikönyv- vagy külső adatkönyvi kapcsolat. Az eredeti bizonytalansági megjegyzések minden jelöltnél megmaradtak.
 - A `gyartoi_tipusnevek_jeloltek.tsv` marad a részletes, rekord-szintű munkatábla; a főlista új mezői ennek az azonosító szerinti összesítését adják.
 - JED-futtatás, rendelési kód-bontás, pterm/fusemap/OLMC-kutatás nem történt.
+
+
+## 2026-12-15 – A gyártói típusnév-jelöltek bizonyossági szintjének szétválasztása
+
+- A `gyartoi_tipusnevek_jeloltek.tsv` mezőneve `cupl4_belso_azonosito_jelolt` lett, mert a korábbi név túl erős, igazolt kapcsolat látszatát kelthette.
+- Új `kapcsolat_szintje` oszlop rögzíti a jelölt forrásának típusát. A főlista `jeloltek_forras_es_korlatozas` mezője ezt a besorolást is tartalmazza.
+- 506 rekord besorolása: 448 családcsoport/prefix-alapú MCUPL-jelölt; 15 PTOC külső segédprogram-lista; 12 többes README-név, nem egyértelmű párosítással; 11 MCUPL célcsoport/menükörnyezet; 9 példa-/kézikönyv-kapcsolat; 11 külső forrásalapú jelölt.
+- A 448 MCUPL-jelölt nem 448 bizonyított gyártói alias. A `cupl4_belso_azonosito_jelolt` a kutatásban használt célazonosító-jelöltet jelenti; a konkrét egyedi alias-kapcsolat nincs igazolva.
+- Példa: az `ep600` családcsoporthoz társított EP600/EP610/EP630 és más gyártói nevek nem tekinthetők automatikusan az `ep600` pontos CUPL4-aliasainak. A forrás csak csoport-/prefix-környezetet ad.
+- A 326 főlistasor, a 185 érintett azonosító és a 141 jelölt nélküli sor változatlan. A jelöltek státuszát nem emeltük igazolt aliasra.
+- JEDPROBE, DOS-futtatás, rendelési kód-kutatás és pterm/fusemap/OLMC-feldolgozás nem történt.
