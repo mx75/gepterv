@@ -962,3 +962,10 @@ A 514 rekordos jelölttábla pontos számai: 444 családcsoport/prefix rekord 17
 - A CUPL4 MCUPL Guide a megfelelő Lattice típusokat a g16v8, g20v8, g18v10, g22v10, g26cv12, g20ra10 és g6001 családkörnyezetében sorolja fel. A hét jelölt rekord és főlistasor bizonyítékleírása frissült.
 - A májusi 1991-es táblázat nem ad pontos CUPL-verziót vagy belső mnemonicot; ez compiler-support korroboráció, nem CUPL4 4.0a alias- vagy JED-bizonyíték. A jelöltek státusza változatlan.
 - A külső bizonyítéktábla 90 tételes lett.
+
+
+## 2026-12-15 – Lattice GAL16V8/GAL20V8 pontos CUPL-mnemonicok
+
+- A Lattice 1991 GAL Data Book compiler device-type táblája GAL16V8A/B esetén explicit módon megadja: G16V8 (Auto), G16V8MS (Registered), G16V8MA (Complex), G16V8AS (Simple). GAL20V8A/B esetén a megfelelő G20V8/G20V8MS/G20V8MA/G20V8AS neveket adja.
+- A CUPL4 0DEV.LST tartalmazza mind a nyolc belső ID-t. A Lattice GAL16V8 és GAL20V8 alapjelöltek státusza külső forrásalapú jelöltre változott; a módváltozatok már korábban ilyen besorolásúak voltak.
+- A gyártói táblázat explicit mnemonic-kapcsolatot ad, de nem igazolja a repo pontos CUPL4 4.0a JED-futtatását.
