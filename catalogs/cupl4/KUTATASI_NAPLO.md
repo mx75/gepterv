@@ -850,3 +850,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - Az ATF16V8B/L és ATF20V8B/L új, külső forrásalapú jelöltként bekerült a `gyartoi_tipusnevek_jeloltek.tsv` és a főlista megfelelő `g16v8` / `g20v8` sorába. Az ATV750 és ATV2500 jelölt rekordjainak forrásleírása frissült.
 - A WinCUPL 4.7b táblázat nem a repo eredeti CUPL4 4.0a binárisainak futtatási/JED-példája; a 4.0a verziószint erős külső korroboráció, de nem futtatási bizonyíték.
 - A jelölttábla 510 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 15 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 73 tételes.
+
+
+## 2026-12-15 – Intel 5C060/5C090/5C180 explicit Altera-kompatibilitás
+
+- Az Intel 1989-es Microcomputer Programmable Logic Handbook kifejezetten kimondja: 5C060 = 100% compatible with EP600; 5C090 = 100% compatible with EP900; 5C180 = 100% compatible with EP1800.
+- A CUPL4 MCUPL Device Selection Guide ezeket az Intel-típusokat a megfelelő `ep600`, `ep900` és `ep1800` célcsoportokban sorolja fel. Ez explicit hardver-kompatibilitási bizonyíték, erősebb a puszta makrocellaszám-egyezésnél.
+- A 5C060 és 5C090 új külső bizonyítéksort kapott; a korábbi EP1800/5C180 bizonyítéksor kiegészült az explicit 100%-os kompatibilitási állítással. A jelöltek státusza változatlan, mert a forrás nem CUPL4 aliaslista és nem JED-futtatás.
+- A külső bizonyítéktábla 75 tételes lett; a jelölttábla 510 rekordos, a 185 belső ID és 326 fizikai cél változatlan.
