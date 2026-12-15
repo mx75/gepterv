@@ -456,3 +456,13 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - A pld9000 sor a tamogatott_eszközök.tsv, eszközjelöltek.tsv és gyartoi_tipusnevek_jeloltek.tsv állományból törölve; a nyers MCUPL Guide kivonatban megmaradt VIRTUAL_CEL_KIZARVA státusszal.
 - A fizikai lista 327-ről 326-ra változott. A főlista 194 megnevezett és 132 üres mezőt tartalmaz; a tokozásjelölés nélküli csoport 212 soros, ebből 23 név nélküli.
 - A nyers 0DEV.LST továbbra is 342 bejegyzést tartalmaz: 14 PROM/memória + 2 nem fizikai cél (virtual, pld9000) kizárása után 326 fizikai PLD marad.
+
+## 2026-12-15 – Négy típusnév/mnemonic közvetlenebb feloldása
+
+- ep300 → EP300: a CUPL4 MCUPL Device Selection Guide Altera EP300 bejegyzése karakterre egyezik a 0DEV.LST belső ep300 célazonosítójával. Az Altera adatkönyv és korabeli termékprofil megerősíti, hogy az EP300 fizikai EPLD.
+- ep1200 → EP1200: a CUPL4 MCUPL Guide Altera EP1200 bejegyzése karakterre egyezik a 0DEV.LST ep1200 azonosítójával; Altera külső adatkönyv megerősíti az EPLD terméket.
+- ep1800 → EP1800: a CUPL4 MCUPL Guide Altera EP1800 bejegyzése karakterre egyezik a 0DEV.LST ep1800 azonosítójával; az Altera adatkönyv a fizikai 48-macrocellás EPLD-t igazolja.
+- f100 → F100: az Advanced PLD3 kézikönyv explicit módon azt írja, hogy a 82S100 device mnemonicja F100. A Signetics adatlap a 82S100/82S101 fizikai, bipoláris PLA-kat igazolja; a CUPL4 MCUPL Guide a Signetics 82S100-at az F100/101 családkörnyezetben sorolja. Ez erős, de későbbi verzióból származó mnemonic-megerősítés, nem CUPL4 4.0a JED-bizonyíték.
+- A négy feloldás bekerült a főlistába és a részletes munkatáblába; a megfelelő négy jelöltsor kikerült a nyitott jelöltállományból. Az alternatív család-/gyártói változatok jelöltként megmaradtak.
+- Új állapot: 326 fizikai célból 198 megnevezett és 128 üres. A tokozásjelölés nélküli 212 célból 193 megnevezett és 19 üres. A fennmaradó üres mezők közül 10-hez van külön típusnév-jelölt: 9 a tokozásjelölés nélküli csoportban, egy pedig a v2500lcc csomagváltozat.
+- A PLD9000 korábbi virtuális célként való kizárása változatlanul érvényes; a 326-os főlista csak fizikai PLD-célokat tartalmaz.
