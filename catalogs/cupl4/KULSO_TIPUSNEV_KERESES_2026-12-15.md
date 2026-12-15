@@ -1748,3 +1748,15 @@ Források:
 - CUPL4 eredeti MCUPL gyártói lista: catalogs/cupl4/mcupl_gyartoi_lista.tsv
 
 A név szerinti nyitott jelöltek száma ezzel 4-ről 3-ra csökken. A három Harris HPL20R4/R6/R8 továbbra is nyitott/igazolatlan; a korábbi AMPAL22CV10 jelöltet nem tartom fenn fizikai alkatrészként. Ez nem jelenti azt, hogy a CUPL4 közvetlen JED-kimeneti támogatását már kipróbáltuk.
+
+
+## Nyolcvankettedik keresési kör – Harris HPL20R4/R6/R8 pontos alakok újabb keresése
+
+Újabb, külön-külön pontos kifejezéses keresés történt a HPL-77210 és HPL20R4, HPL20R6, HPL20R8 alakokra. Nem került elő új gyártói adatlap, katalógus vagy korabeli programozói dokumentum. A találat nélküli keresés önmagában nem bizonyít nemlétezést; a korábban feltárt 1984 Harris terméklista és az 1991 Data I/O keresztellenőrzés továbbra is az érdemi bizonyíték.
+
+A három Harris jelöltet ezért továbbra is:
+- nem igazolt fizikai gyártói típusnévként,
+- nem javítva 16RC4/16RC6/16RC8-ra,
+- nyitott, de jelenlegi bizonyíték alapján valószínűleg téves gyártói hozzárendelésként
+
+tartom nyilván. A következő kutatási lépés csak új, elsődleges Harris vagy korabeli programozói forrás esetén indokolt; a már vizsgált 1984-es terméklista és 1991-es wall chart ismétlése nem hozna új bizonyítékot.
