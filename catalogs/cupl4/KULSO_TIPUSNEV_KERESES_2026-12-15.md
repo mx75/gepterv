@@ -294,3 +294,34 @@ Ez elsődleges gyártói bizonyíték a típusnév és a PAL/FPLA család létez
 - Még nyitott sor: **314**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Tizenötödik keresési kör – Intel H-EPLD típusjegyzék
+
+Az Intel 1989 Literature Order Guide külön gyártói adatlap-azonosítót rendel **8 nyitott jelöltsor** típusához:
+
+- `ep300` – 5C031 — adatlap: 290154-001
+- `ep312` – 5AC312 — adatlap: 290156-001
+- `ep320` – 5C032 — adatlap: 290155-002
+- `ep324` – 5AC324 — adatlap: 290160-001
+- `ep600` – 5C060 — adatlap: 290104-005
+- `ep900` – 5C090 — adatlap: 290104-005
+- `ep1200` – 5C121 — adatlap: 290098-004
+- `ep1800` – 5C180 — adatlap: 290111-004
+
+Forrás: https://www.scribd.com/document/802320281/210621-032-Intel-Literature-Guide-Q1-89
+
+A forrás az Intel saját irodalmi/kiadványjegyzéke, tehát a típusneveket és az önálló gyártói adatlapok létezését igazolja. Mivel ez nem maga a műszaki adatlap, a részletes architektúra- és tokadatokat, valamint a CUPL4 belső alias-kulcsát nem tekintem bizonyítottnak. A 85C508 jelöltet nem vettem ide: az nem szerepel ebben a felsorolásban.
+
+## Cypress – fontos névhasználati különbség
+
+A Cypress 1994 Programmable Logic Data Book közvetlenül megkülönbözteti a **PAL20** (PAL16L8/16R8/16R6/16R4, BiCMOS/fuse) és a **PALC20** (PALC16L8/16R8/16R6/16R4, CMOS EPROM) termékcsaládot. A „20” a családjelölés része, miközben a konkrét funkcionális eszköznév 16L8/16R8 stb.; ezért a nyitott `PALC20L8` jelöltet nem erősítettem meg automatikusan külön rendelési típusnévként. A Cypress belső család-/eszköznév összemosását el kell kerülni.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=39
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1994_Cypress_Programmable_Logic_Data_Book.pdf#page=49
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **210 / 516**.
+- Még nyitott sor: **306**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
