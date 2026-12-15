@@ -1183,3 +1183,24 @@ Források:
 - Még nyitott sor: **90**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenkettedik keresési kör – hiányzó gyártó-hozzárendelések pótlása
+
+**4 jelöltsor** kapott megerősítést, és a hiányzó gyártójelöltet javítottam:
+
+- `f330` – CY7C330 → Cypress: 28 lábú CMOS programmable synchronous state machine, 12 I/O macrocell, 256 product term.
+- `ep600` – EP600 → Altera: 1988 Altera Data Book külön EPLD-típusként dokumentálja.
+- `p20ra10` – PAL20RA10 → AMD/MMI: 24 lábú aszinkron PAL.
+- `p20rs8` – PAL20RS8 → AMD/MMI: shared-product-terms PAL20 család.
+
+Források:
+- https://deramp.com/downloads/mfe_archive/050-Component%20Specifications/Cypress%20Semiconductor/1988_Cypress_CMOS_Data_Book.pdf#page=19
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1996_Cypress_Programmable_Logic_Data_Book.pdf#page=143
+- https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=14
+- https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=101
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **430 / 516**.
+- Még nyitott sor: **86**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
