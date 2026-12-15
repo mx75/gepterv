@@ -244,3 +244,13 @@ A részletes binárisvizsgálat és a keresési források a `KUTATASI_NAPLO.md` 
 - A SGS 1992 GAL adatkönyvében talált CUPL 4.0a / ST-CUPL példák (`g16v8s`, DLIB-h-200-9) dokumentációs/Expanded Product Terms fájlok, nem JED-fájlok; új támogatott célazonosítót nem adnak.
 - A DLIB-h-200-9 eltér a csomag saját DLIB-h revíziójától. A CUPL 2.11b példák verzióeltérés miatt kizártak.
 - Ez a negatív ellenőrzés sem változtat a főlistán: egyetlen igazolt JED-cél marad `g16v8s`.
+
+### 0015cb – dokumentációs jelentés tisztázva
+- A Logical Devices, Inc. CUPL Users Guide (©1983, 1998) CUPLB hibatáblázata szerint: `0015cb device not yet fully supported` = van bejegyzés az eszközhöz a device library-ben, de az aktuális CUPL-verzió nem támogatja teljesen.
+- A CUPLB a leírás szerint a cél-eszköz modellhez kapcsoló / egyenletleképező lépés; a CUPLC a végső Design Fitter, amely fusemapet és JEDEC-fájlt készít. A 0015cb ezért korai eszközmodell-támogatási korlát, nem közvetlenül a JED-fájl generálási hibája.
+- A hivatkozott kézikönyv 1998-as, nem a csomag 1990-es mellékelt dokumentációja. A hibaszöveg egyezése erős bizonyíték a jelentésre, de nem azonosítja, hogy a CUPL 4.0a 327 PLD-célja közül melyek érintettek, és pontosan mely funkciók hiányoznak.
+- A `0015cb` számjegyes kód nem szerepel a CUPLB.EXE karakterláncaiban; a hiba jelentését a kézikönyv szöveges dokumentációja oldotta fel. További bináris visszafejtés ennek a jelentésnek a megállapításához már nem szükséges.
+- A támogatott JED-célok száma nem változik: továbbra is 1 igazolt belső azonosító (`g16v8s`), 326 nyitott PLD-jelölt.
+- JEDPROBE és kötelező DOS-futtatás továbbra sincs napirenden.
+
+Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221–222. oldal; modulfolyamat, 13–14. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
