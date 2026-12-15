@@ -734,3 +734,8 @@ Az Advanced PLD3 User Guide a 82S100 típust F100 CUPL mnemonic alá rendeli; a 
 ## 2026-12-15 – Aktuális jelöltstatisztika az F100/82S100 bővítés után
 
 A jelölttábla 516 rekordos: 410 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 51 külső forrásalapú jelölt. A családcsoportos 410 rekord 160 ID-t érint; a másik 106 rekord 65 ID-t, ebből 40 átfedés és 25 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID; a külső bizonyítéktábla 92 tételes.
+
+
+## 2026-12-15 – TI PAL16H8/HD8/LD8 adatkönyv
+
+A TI 1988-as adatkönyve igazolja a TIBPAL16H8, TIBPAL16HD8 és TIBPAL16LD8 típuscsaládokat, 16 bemenet/8 kimenet/20 láb és FK/FN/J/N tokozáskódok mellett. A CUPL4 MCUPL Guide a megfelelő neveket a p16h8/p16hd8/p16ld8 családkörnyezetekben sorolja fel. A három jelölt külső forrásalapú státuszt kapott; ez fizikai típus-/tokozásbizonyíték, nem közvetlen CUPL4 alias vagy JED-bizonyíték.
