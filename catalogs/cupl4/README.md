@@ -317,3 +317,8 @@ A Lattice 1991-es GAL Data Book az ispGAL16Z8 eszköz Simple módjához a CUPL `
 ## Signetics 82S→PLS átnevezések – F103/F151/F157/F159/F161/F162/F167/F168 (2026-12-15)
 
 Az 1991-es Signetics/Mullard katalógus névmutatója kifejezetten rögzíti a 82S103→PLS103, 82S151→PLS151, 82S157→PLS157, 82S159→PLS159, 82S161→PLS161, 82S162→PLS162, 82S167/82S167A→PLS167/PLS167A és 82S168/82S168A→PLS168/PLS168A átnevezéseket. A CUPL4 MCUPL Guide ezeket a Signetics neveket a megfelelő f103/f151/f157/f159/f161/f162/f167/f168 belső családcsoportokban sorolja fel. A nyolc ID 16 Signetics jelöltje külső forrásalapú státuszt kapott; ez gyártói átnevezési bizonyíték, nem explicit CUPL4 4.0a alias- vagy JED-futtatási bizonyíték.
+
+
+## F163 – Signetics 82S163→PLS163 átnevezés (2026-12-15)
+
+Az 1991-es Signetics/Mullard katalógus a 82S163 típust kifejezetten PLS163 névre átnevezettként sorolja fel. A CUPL4 MCUPL Guide mindkét Signetics nevet az f163 családcsoportban tartalmazza; a két jelölt külső forrásalapú státuszt kapott. Ez gyártói átnevezési kapcsolat, nem explicit CUPL4 4.0a alias- vagy JED-futtatási bizonyíték.
