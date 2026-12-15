@@ -325,3 +325,34 @@ Források:
 - Még nyitott sor: **306**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Tizenhatodik keresési kör – TI PAL16/PAL20 gyártói adatkönyvek
+
+További **10 nyitott jelöltsor** kapott közvetlen gyártói forrásból típusnév-megerősítést:
+
+- `p16h8` – TIBPAL16H8 (TI 1988 választóútmutató; a dokumentumszám mező TBA, ezért a típus létezése igazolt, de a teljes adatlap-hivatkozás még hiányzik)
+- `p20l8` – TIBPAL20L8
+- `p20l10` – TIBPAL20L10
+- `p20sp8` – TIBPAL20SP8
+- `p20x4` – TIBPAL20X4
+- `p20x8` – TIBPAL20X8
+- `p20x10` – TIBPAL20X10
+- `p20r4` – TIBPAL20R4
+- `p20r6` – TIBPAL20R6
+- `p20r8` – TIBPAL20R8
+
+Források:
+- TI 1988 Programmable Logic Data Book, 02920: https://bitsavers.org/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=108
+- TI 1988 Programmable Logic Data Book, 03088: https://bitsavers.computerhistory.org/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=160
+- TI 1985/1987 D2920 adatlap: https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=95
+- TI 1988 Semiconductor Products Circuit Design Tools and Support Master Selection Guide: https://www.bitsavers.org/components/ti/_dataBooks/1988_SSYC005A_TI_Semiconductor_Products_Circuit_Design_Tools_and_Support_Master_Selection_Guide.pdf#page=211
+
+A 20L8/R4/R6/R8 adatlap a 24/28 lábú kiviteleket is mutatja; a 20SP8 adatlap a termékterm-megosztó architektúrát és több tokozási lehetőséget dokumentálja. A 20L10/X4/X8/X10 családhoz a TI D2920 dokumentum konkrét típusneveket sorol fel. A 16H8 esetében a TI választóútmutató a típusnevet és 20 lábú kivitelt közli, de a hozzá rendelt dokumentumszám még TBA.
+
+Ezek gyártói típusnév-bizonyítékok; nem jelentenek CUPL4 belső alias- vagy 4.0a JED-bizonyítékot.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **220 / 516**.
+- Még nyitott sor: **296**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
