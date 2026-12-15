@@ -763,3 +763,13 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A `gyartoi_tipusnevek_kulso_bizonyitek.tsv` két Lattice-sorának belsőazonosító-mezője korábban csak a három módváltozatot tartalmazta, noha a leírás az alap mnemonicot is említette. A mezőket kiegészítettem `g16v8`, illetve `g20v8` azonosítóval.
 - Ez külső gyártói család-/módmegfeleltetés. Nem bizonyítja, hogy a CUPL4 4.0a valamennyi ilyen változathoz JEDEC-kimenetet ad, és nem azonos a CUPL4 README közvetlen gyártói aliaslistájával.
 - A jelölttábla 506 rekordja, 448 családcsoport/prefix rekordja és 171 érintett belső azonosítója változatlan. Nem történt státuszemelés, új alias felvétele vagy célkészlet-módosítás.
+
+
+## 2026-12-15 – Intel 5AC312 / Altera EP512 családszintű keresztellenőrzés
+
+- A CUPL4 README az Intel 5AC312 és az Altera EP512 eszközöket egyaránt az automatikus product-term allokációt támogató eszközök között nevezi meg.
+- A MCUPL Device Selection Guide az `ep312` célcsoport környezetében sorolja fel a 5AC312 és EP512 típusokat; a jelölttábla mindkét nevet az `ep312` célhoz kapcsolja, de eltérő bizonyítéki alapokon.
+- Az Intel 1988-as adatlapja 12-makrocellás, programozható product-term allokációt használó EPLD-ként írja le az 5AC312-t. Az Altera 1988-as adatkönyve ugyanezeket a lényegi architekturális jellemzőket adja meg az EP512-re.
+- A két adatlap megerősíti, hogy a két gyártói eszköz azonos makrocellaszámú, product-term-allokációs architekturális környezetbe tartozik. Ez családszintű korroboráció, nem egyedi CUPL4 alias-bizonyíték; a `5AC312` és `EP512` nevek jelöltek maradnak.
+- Az 1995-ös Altera EP312/EP324 adatlap későbbi CUPL-támogatást említ, és 12/24 makrocellás változatként azonosítja őket. A későbbi verziójú forrás nem igazolja önmagában a CUPL4 4.0a támogatást.
+- A külső bizonyítéktáblába új `EXT-INTEL-5AC312-ALTERA-EP512` sor került. A 506 jelölt rekord, a 448 családcsoport/prefix rekord, a 171 érintett belső ID és a 326 fizikai cél változatlan.
