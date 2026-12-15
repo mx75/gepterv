@@ -12,9 +12,10 @@
 
 ## 2026-12-15 – Aktuális fázisállapot: CUPL4 eszközlista és névfeloldási audit lezárva
 
-- Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; 208 megnevezett, 118 üres gyártói típusnév-mező.
-- A 118 üres mező mindegyikét célzottan ellenőriztük: 108 csomagváltozat (101 konkrét külső típus-/csomagjelölt, 4 családszintű csomagadat, 3 csomagbizonyíték nélkül) és 10 belső családváltozat (változatsaját alias egyikhez sem bizonyított).
-- A 10 családváltozat és a 108 csomagváltozat vizsgálata lezárt; új bizonyíték nélkül nem kell újranyitni őket, és az alapcsaládneveket nem szabad automatikusan örökíteni.
+- Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; a `cupl4_mnemonic_vagy_tipusnev` mező 208 sorban kitöltött, 118 sorban üres.
+- A 118 üres mező nem 118 ismeretlen gyártói típus: 108 csomagváltozat (101 konkrét külső típus-/csomagjelölt, 4 családszintű csomagadat, 3 csomagbizonyíték nélkül) és 10 belső családváltozat.
+- A 108 csomagváltozatból 97-nek a változatkapcsolati táblában kitöltött alap-mnemonicja/típusneve van; 11-nél az alapnévmező is üres. A 10 családváltozat közül 8 alapcsaládhoz van külső típusjelölt, 2-höz nincs közvetlen gyártói típusforrás.
+- A változatsaját gyártói aliasok csak akkor vezethetők át, ha a pontos kapcsolat bizonyított; az alapnév puszta hasonlósága nem elegendő. A 108 csomagváltozat és a 10 családváltozat célzott vizsgálata lezárt.
 - A 506 aliasjelölt külön kutatási állomány, nem része a 326 soros fizikai célkészlet tagsági feltételének. A gyártói aliasok teljes körű összeegyeztetése a későbbi, összes fejlesztőkörnyezetet együtt kezelő szakaszra marad; most nem indítok belőle újabb kutatási irányt.
 - JEDPROBE/DOS-próbafordítás, pterm/fusemap/OLMC és rendelési kód-kutatás nem része ennek a lezárt CUPL4-listafázisnak.
 
@@ -24,7 +25,7 @@
 - A CUPL4 device-library nyers leltárában korábban 327 fizikai PLD-ként kezelt azonosító szerepelt. A PLD9000 felülvizsgálata alapján ez a szám eggyel csökken: a PLD9000 a korai CUPL virtuális célja, nem fizikai IC.
 - A későbbi Advanced PLD kézikönyv a PLD mnemonic-előtagot Pseudo Logical Device-ként definiálja, és kimondja, hogy a virtuális eszköz nem fizikai eszköz; egy 1997-es CUPL-felhasználói beszámoló a PLD9000-et a VIRTUAL cél korábbi nevének nevezi. Ez későbbi/külső bizonyíték, nem a CUPL4 4.0a saját kézikönyve, ezért a kizárás indoklását bizonyítéki korláttal rögzítettem.
 - A pld9000 sor kikerült a tamogatott_eszközök.tsv, eszközjelöltek.tsv és gyartoi_tipusnevek_jeloltek.tsv fájlokból. A nyers mcupl_gyartoi_lista.tsv kivonatban megmaradt, de VIRTUAL_CEL_KIZARVA besorolást kapott.
-- Aktuális fizikai főlista: 326 cél, 208 kitöltött mnemonic/típusnév, 118 üres mező.
+- Aktuális fizikai főlista: 326 cél, 208 kitöltött CUPL4 mnemonic/típusnév mező, 118 üres mező; a 118-as szám nem a gyártói típusnév nélkül maradt eszközök száma.
 - Az explicit LCC/MLCC/PGA jelölés nélküli csoport 212 sor: 202 megnevezett, 10 üres. A fennmaradó 10 név nélküli célhoz nincs külön gyártói típusnév-jelölt; 108 további üres mező csomagváltozatokhoz tartozik, ahol az alapnév nem öröklődik automatikusan.
 - A 0DEV.LST 342 bejegyzéséből 14 PROM/memória, valamint két nem fizikai cél (virtual, pld9000) marad kizárva; így 326 fizikai PLD-cél marad.
 - A korábbi 118 üres főlista-mező célzott vizsgálata lezárult: a 108 csomagváltozatból 101 kapott konkrét külső típus-/csomagjelöltet, 4 csak családszintű csomagbizonyítékot, 3 csomagbizonyíték nélkül maradt; a 10 családváltozat egyikéhez sincs változatsaját gyártói alias. Külső gyártói név létezése önmagában nem bizonyítja a CUPL4 belső azonosítóval való pontos megfeleltetést.
