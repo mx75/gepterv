@@ -2,13 +2,13 @@
 
 ## 2026-12-15 – A tokozásjelölés nélküli hiányzó nevek célzott felülvizsgálata
 
-- A tamogatott_eszközök.tsv aktuális állapota: 327 célból 186-nak van kitöltött mnemonicja/típusneve, 141 mező üres.
-- A 213, explicit LCC/MLCC/PGA jelölés nélküli sorból 181-nek van megnevezése, 32 maradt üres. A 213-as alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
-- A 32 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 22 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 32. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
-- A 22 névjelölt sem jelent 22 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
+- A tamogatott_eszközök.tsv aktuális állapota: 327 célból 194-nek van kitöltött mnemonicja/típusneve, 133 mező üres.
+- A 213, explicit LCC/MLCC/PGA jelölés nélküli sorból 189-nek van megnevezése, 24 maradt üres. A 213-as alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
+- A 32 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 14 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 24. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
+- A 14 névjelölt sem jelent 14 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
 - PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
 - A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
-- Az aktuális főlista: 327 fizikai PLD-cél, 186 kitöltött megnevezés, 141 üres megnevezés. A 213-as tokozásjelölés nélküli csoportból 32 maradt név nélkül.
+- Az aktuális főlista: 327 fizikai PLD-cél, 194 kitöltött megnevezés, 133 üres megnevezés. A 213-as tokozásjelölés nélküli csoportból 24 maradt név nélkül.
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
 ## Az egyetlen eszközlista mezőinek aktuális állapota
@@ -17,7 +17,7 @@ A `catalogs/cupl4/tamogatott_eszközök.tsv` az egyetlen, 327 soros fizikai PLD-
 
 - **Belső CUPL4-azonosító:** 327/327 kitöltve.
 - **Lábszám:** 327/327 kitöltve a `0DEV.LST` Pins mezője alapján.
-- **CUPL/MCUPL mnemonic vagy belső típusnév:** 186/327 sorban van érték; ez nem minden esetben gyártói típusnév.
+- **CUPL/MCUPL mnemonic vagy belső típusnév:** 194/327 sorban van érték; ez nem minden esetben gyártói típusnév.
 - **Közvetlen gyártó–típusnév páros:** a CUPL4 `README` 25 kapcsolatot közöl; ezek külön oszlopban szerepelnek.
 - **Explicit tokozásjelölés a belső azonosítóban:** 94 `LCC`, 19 `MLCC`, 1 `PGA`; összesen 114 sor. A többi 213 sorban a CUPL4-forrás nem közöl explicit tokozásjelölést.
 - A `LCC`, `MLCC`, `PGA` végződéseket változtatás nélkül őrizzük meg; nem következtetünk belőlük automatikusan PLCC/DIP vagy más konkrét tokozásra. A lábszám nem tokozás.
@@ -132,7 +132,7 @@ A gyártói típusnév-külső bizonyíték táblában jelenleg 17 tétel van: N
 
 ## Device-library aliasvizsgálat
 
-A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 141 üres típusnév-mezőből 23-hoz van legalább egy gyártói típusnév-jelölt, 118-hoz nincs.
+A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 133 üres típusnév-mezőből 15-höz van legalább egy gyártói típusnév-jelölt, 118-hoz nincs.
 
 ## Saját példafájlok ellenőrzése
 
@@ -194,7 +194,7 @@ A 327 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 
 **2. Feloldatlan típusnevek**
 - A 327 fizikai PLD-célból 186 sorban van mnemonic/típusnév és 141 sor maradt üres.
-- A 141 üres sorból 23 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
+- A 133 üres sorból 15 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
 - A 24 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`, `g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`, `p16p8v`, `g20v8s`.
 - Ez a 24-es szám felülírja a korábbi 23-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
 
@@ -223,7 +223,7 @@ A 327 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 
 ### A típusnév nélküli sorok csomagváltozat szerinti bontása
 
-- A 141 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 32 belső azonosítón nincs ilyen végződés.
+- A 141 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 24 belső azonosítón nincs ilyen végződés.
 - Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 327 soros listájában.
 - A 109 alapazonosítóból 98-nak már van típusneve; 11 alapazonosító maga is név nélküli: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
 - A 24 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 23 család-/alapazonosító; a 118 jelölt nélküli sorból 108 csomagváltozat és 10 további családváltozat.
