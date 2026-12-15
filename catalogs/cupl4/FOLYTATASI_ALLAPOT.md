@@ -301,3 +301,11 @@ Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221�
 - Ezek a külső források az alapcsalád fizikai gyártói típusát igazolják, nem a CUPL4 belső változatok pontos megfeleltetését. A Guide a PLC16V8, PLC20V8, GAL16Z8 és HPL16P8 neveket csak az alap f16v8/f20v8/g16z8/p16p8 azonosítókhoz kapcsolja. Ezért a f16v8d/s, f20v8d/s, g16z8s/ma/ms és p16p8h sorokban nem örökítettem át automatikusan a neveket.
 - Az f18v8zd és f18v8zs családváltozatokhoz ebben a körben sem gyártói típusnevet, sem közvetlen aliasforrást nem találtam.
 - A főlista változatlanul 326 fizikai célt, 208 megnevezett és 118 üres sort tartalmaz. A 10 családváltozatból egyikhez sem áll rendelkezésre közvetlen, belső variánsra szóló névmegfeleltetés; 108 további üres sor csomagváltozat.
+
+
+## 2026-12-15 – A 108 üres csomagváltozat első adatkönyvi köre
+
+- A GitHub-visszaolvasás alapján a `valtozat_kapcsolatok.tsv` 114 csomagváltozatot tartalmaz; közülük 108-nak üres a főlista típusnév-mezője, 6 már megnevezett.
+- Külső adatkönyvek alapján konkrét PLCC/LCC opciót dokumentáltam 17 külön belső változathoz: Altera EP600/EP900 (2), Lattice GAL20V8/GAL22V10/GAL6001 (3), National PAL12L10/PAL14L8/PAL16L6/PAL18L4/PAL20L2/PAL20C1/PAL20L8/PAL20R4/PAL20R6/PAL20R8/PAL20RA10 (11), valamint AMD/TI PAL20L8/R4/R6/R8 (ugyanaz a 4 belső cél, két gyártói családjelölttel).
+- A gyártói típusnevek csomagváltozat-specifikus jelöltként kerültek a `valtozat_kapcsolatok.tsv` utolsó oszlopába. A főlista nem változott; nincs automatikus alapnév-örökítés, rendelésikód-kutatás vagy JED-támogatási állítás.
+- A további 91 üres csomagváltozat és a 10 családváltozat kutatása nyitott.
