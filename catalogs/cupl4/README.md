@@ -133,7 +133,7 @@ A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt h
 
 ## Gyártói típusnév-jelöltek összekapcsolása a főlistával (2026-12-15)
 
-A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 511 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 448 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 511 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
+A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 511 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 447 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 511 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
 
 
 ## A gyártói típusnév-jelöltek kapcsolatának bizonyossági szintje (2026-12-15)
@@ -149,10 +149,10 @@ A 511 rekord besorolása:
 - 11 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
 - 15 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
-Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 447-es csoport különösen családszintű kutatási irány, nem 448 egyedi igazolt megfeleltetés.
+Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 447-es csoport különösen családszintű kutatási irány, nem 447 egyedi igazolt megfeleltetés.
 
 
-A 447 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 64 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
+A 447 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 64 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
 
 
 ## Külső gyártói kézikönyv: GAL16V8/GAL20V8 CUPL-módok (2026-12-15)
@@ -210,7 +210,7 @@ Az AMD 1988-as PAL Device Data Bookjának PLPL V2.1 leírása explicit módon ki
 
 Az AMD 1988-as PAL Device Data Bookja a PLPL V2.1 által támogatott AmPAL-eszközök között felsorolja a 18P8, 23S8, 20L10, 20RP10/8/6/4, 22XP10, 20XRP10/8/6/4, 29M16 és 29MA16 családokat. Ugyanez a leírás kimondja, hogy minden támogatott eszköz adatbázisfájl-neve a P betűből és a numerikus típusjelölésből áll. A CUPL4 MCUPL Guide-ban szereplő megfelelő AMD/MMI jelöltek ezért külső P-mnemonic keresztellenőrzést kaptak. A dokumentum az AMD PLPL compileréhez tartozik, nem CUPL4-hez; a jelöltek státusza változatlan. 13 meglévő rekord forrásleírása és főlista-összesítése frissült.
 
-A külső gyártói bizonyítéktábla 78 tételes lett; a jelölttábla továbbra is 508 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
+A külső gyártói bizonyítéktábla 78 tételes lett; a jelölttábla továbbra is 511 rekordos, a 326 fizikai cél és a 185 érintett belső azonosító változatlan.
 
 
 ## Atmel 16V8/20V8 és V750/V2500 – 4.0a verziószintű keresztellenőrzés (2026-12-15)
