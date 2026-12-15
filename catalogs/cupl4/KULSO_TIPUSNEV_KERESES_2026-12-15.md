@@ -512,3 +512,29 @@ Ezek a dokumentumok a típusneveket és a PLD/GAL jelleget erősítik meg; nem b
 - Még nyitott sor: **251**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonharmadik keresési kör – TI EP sorozat
+
+A Texas Instruments 1990 Programmable Logic Data Book alapján **5 további jelöltsor** kapott közvetlen gyártói megerősítést:
+
+- `ep320` – EP330
+- `ep600` – EP610
+- `ep600` – EP630
+- `ep900` – EP910
+- `ep1800` – EP1810
+
+A TI adatkönyv külön adatlapokat közöl az EP610 és EP630 16-macrocellás, az EP910 24-macrocellás és az EP1810 48-macrocellás EPLD-khez. Az EP610/EP630 esetében 24 lábú DIP és 28 lábú chip-carrier tokozást, az EP1810 esetében 68 lábú tokcsaládot is dokumentál. Az EP330 külön TI adatlapja szintén előkerült.
+
+Források:
+- https://www.bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=37
+- https://www.bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=55
+- https://www.bitsavers.org/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=102
+- https://device.report/m/7eccfd4f8a63177bc9aa8510ee8f21030c0d3c38b7971bc0430a5d81120a6368
+
+**Gyártói névmegjegyzés:** az Altera 1991-es adatkönyve szintén a Classic EP családba sorolja az EP330/610/630/910/1810 neveket. A TI saját 1990-es adatkönyve azonban közvetlenül bizonyítja, hogy ezek a típusok TI termékdokumentációban is szerepelnek. A TSV gyártójelölt mezőjét ezért nem módosítottam; a két gyártói dokumentációs nyomot a napló együtt őrzi.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **270 / 516**.
+- Még nyitott sor: **246**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
