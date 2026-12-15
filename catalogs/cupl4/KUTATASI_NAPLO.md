@@ -337,3 +337,10 @@
 - A `p16p8v`→National `PAL16P8V` kapcsolat bekerült a jelölttáblába és a változatkapcsolati tábla változatsaját jelölt oszlopába. Ez csak család-/suffix-alapú jelölt: a gyártói adatlap nem nevezi meg a CUPL4 belső mnemonicját, ezért nem került át a végleges típusnév-táblába.
 - Az üres típusnévmezők száma továbbra is 142; a jelöltet kapott sorok száma 22-ről 23-ra nőtt, a jelölt nélkül maradtaké 120-ról 119-re csökkent. A 119 sor 108 csomagváltozatból és 11 családváltozatból áll.
 - A 18 családváltozatból 7-hez van külső típusnév-jelölt (6 Lattice mód/família, 1 National PAL16P8V), 11 továbbra is jelölt nélkül maradt. A külső gyártói bizonyítéktábla 16-ról 17 sorra bővült.
+
+## 2026-12-15 – g20v8s ↔ GAL20V8 családjelölt
+
+- A Praktyczny Elektronik 6/99 cikk egy PLD-forrás fejlécében `Device g20v8s` azonosítót használ. Ugyanennek a konstrukciónak a kapcsolási rajza és alkatrészlistája a fizikai US13 áramkört `GAL20V8`-ként jelöli.
+- A `g20v8s`→`GAL20V8` kapcsolat ezért közvetlen, generic családjelöltként bekerült a `gyartoi_tipusnevek_jeloltek.tsv` fájlba és a külső bizonyítéktáblába. A cikk CUPL-verziót nem nevez meg, és a gyártót sem azonosítja; nem bizonyít CUPL4 4.0a JED-kimenetet.
+- Az üres típusnévmezők száma továbbra is 142; a jelöltet kapott sorok száma 23-ról 24-re nőtt, a jelölt nélkül maradtaké 119-ről 118-ra csökkent. A 118 sor 108 csomagváltozatból és 10 családváltozatból áll.
+- A 18 családváltozatból 8-hoz van jelölt (6 Lattice mód/família, National PAL16P8V, generic GAL20V8), 10 továbbra is feloldatlan. A jelölttábla 514 soros, a külső típusnév-bizonyítéktábla 17 soros.
