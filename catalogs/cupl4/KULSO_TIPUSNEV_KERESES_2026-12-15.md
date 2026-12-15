@@ -1702,3 +1702,18 @@ Források:
 - AMD/MMI AMPAL22CV10 (valószínű összefűzött név, pontos alak nem igazolt)
 
 A névkeveredés forrását sikerült azonosítani, de a CUPL4 p22cv10 tokenhez tartozó helyes gyártói eszköznév még nincs bizonyítva.
+
+## Nyolcvanadik keresési kör – Harris 16RC és HPL20R jelöltek független keresztellenőrzése
+
+Az 1991 Data I/O PLD Wall Chart Harris gyártó alatt a következő fizikai HPL eszközöket sorolja:
+- 16LC8L
+- 16RC4L
+- 16RC6L
+- 16RC8
+
+Mindegyik 20 lábú DIP eszközként jelenik meg a programozói támogatási táblázatban. HPL20R4/HPL20R6/HPL20R8 nincs felsorolva. Ez független programozói keresztellenőrzés a Harris 16-os RC/LC családra; a gyártói 1984 terméklista mellett tovább erősíti, hogy a 20R jelöltek nem megalapozottak. Abszolút nemlétezési állítást továbbra sem teszek.
+
+Forrás:
+- Data I/O 1991 PLD Wall Chart, CMOS PLDs: https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=18
+
+A három HPL20R jelöltet nem javítottam automatikusan 16RC-re: az eltérő architektúra miatt ez nem bizonyítható névazonosság.
