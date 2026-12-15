@@ -90,3 +90,8 @@ Atmel ATV750 PLCC (`v750lcc`), Signetics PLHS502 PLCC (`f502lcc`), AMD/MMI PAL32
 ## Hatodik csomagváltozat-ellenőrzési kör
 
 Újabb 14 változat kapott külső csomagolási adatot: Lattice RAL14P8/RAL16P6/RAL18P4/RAL20P2/RAL20P8 (másodlagos programmer-lista), TI TIBPAL20L10, valamint a TI TIBPALR19/TIBPALT19 család nyolc variánsa. A hat kör együtt 64 üres csomagváltozatot érint; 44 marad bizonyíték nélkül.
+
+
+## MLCC csomagváltozatok
+
+Az 1985-ös MMI LSI Data Book 19 `MLCC` végű CUPL4 csomagváltozathoz ad PAL-családonkénti L/NL chip-carrier opciót. A könyv szerint L = leadless chip carrier, NL = plastic leadless chip carrier, M = military temperature grade. Ez erős, de külső alapú megfeleltetés; a CUPL4 MLCC rövidítés explicit feloldása továbbra sem található. A hat kutatási körrel együtt 83/108 csomagváltozathoz van külső csomagolási adat, 25 marad bizonyíték nélkül.
