@@ -12,7 +12,7 @@
 
 ## 2026-12-15 – Aktuális fázisállapot: CUPL4 eszközlista és névfeloldási audit lezárva
 
-- Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; a `cupl4_mnemonic_vagy_tipusnev` mező 208 sorban kitöltött, 118 sorban üres.
+- Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; a `cupl4_mnemonic_vagy_tipusnev` mező 208 sorban kitöltött, 118 sorban üres. A főlista három új változatkapcsolati oszlopot kapott, így az alapazonosító, a külső gyártói típusnév-/csomagjelölt és a bizonyosság a főlistában is látható.
 - A 118 üres mező nem 118 ismeretlen gyártói típus: 108 csomagváltozat (101 konkrét külső típus-/csomagjelölt, 4 családszintű csomagadat, 3 csomagbizonyíték nélkül) és 10 belső családváltozat.
 - A 108 csomagváltozatból 97-nek a változatkapcsolati táblában kitöltött alap-mnemonicja/típusneve van; 11-nél az alapnévmező is üres. A 10 családváltozat közül 8 alapcsaládhoz van külső típusjelölt, 2-höz nincs közvetlen gyártói típusforrás.
 - A változatsaját gyártói aliasok csak akkor vezethetők át, ha a pontos kapcsolat bizonyított; az alapnév puszta hasonlósága nem elegendő. A 108 csomagváltozat és a 10 családváltozat célzott vizsgálata lezárt.
@@ -509,3 +509,13 @@ Kapcsolódó külső források:
 - Signetics 1989 PLD Data Manual, PLC20V8: https://bitsavers.org/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=99
 - SGS-Thomson 1988 GAL Products Manual, GAL16Z8: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
 - Protel 98 PLD device catalog, HPL16P8: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+
+## 2026-12-15 – A változatkapcsolatok megjelenítése a főlistában
+
+- A `tamogatott_eszközök.tsv` 326 sora változatlanul egyetlen fizikai célkészletet alkot; három új oszloppal bővült: alap belső azonosító, külső változat-típusnévjelölt és bizonyítéki/bizonyossági megjegyzés.
+- A 118 üres CUPL4 mnemonic/típusnév mező ettől nem változott, mert ezek a cellák a CUPL4 belső mnemonic/típusnév mezői, nem a gyártói aliasok. A külső típusnév-jelöltek most külön oszlopban láthatók.
+- `g22v10lcc`: alap `g22v10`; külső típusjelölt `Lattice:GAL22V10`; a PLCC csomagkapcsolat külső adatkönyvi forrásokkal és a felhasználó saját feliratozott GAL22V10 PLCC alkatrészeivel is összhangban van.
+- A felhasználó TIBPAL22V10-es korábbi tesztje `g22v10` célként sikeres volt. Ez gyakorlati kompatibilitási tapasztalat, nem bizonyíték arra, hogy a `p22v10` kizárólag TI-típus lenne.
+- A `p22v10` többgyártós jelöltkapcsolatait nem szűkítettük le: a TI TIBPAL22V10 mellett AMD/Atmel/Cypress és más PAL22V10-változatok is külön forrásadatok.
+
