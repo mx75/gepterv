@@ -2248,3 +2248,16 @@ Források:
 - TI 1988 Programmable Logic Data Book, TIBPSG507: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=200
 - TI proLogic 1.97 Device Cross Reference: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=91
 - CUPL4 REFRESH.PLD PSG507 example: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=80
+
+## Százkilencedik keresési kör – f405/f415 Signetics Series 28 sequencerek
+
+**f405 (28 pin)** – a Signetics 1990 PLD Data Handbook a PLUS405-37/-45 és PLUS405-55 eszközöket 16×64×8 programmable logic sequencerként dokumentálja a Series 28 családban. A Guide suffix nélküli PLUS405 nevet használ; a fizikai speed-változatok suffixeit nem bontom tovább a mostani típusnév-fázisban.
+
+**f415 (28 pin)** – a Signetics 1990 adatkönyv a PLC415-16 eszközt 17×68×8 CMOS programmable logic sequencerként, 16 MHz-es változatként dokumentálja. A katonai termékkatalógus PLC415/BXA és PLC415/BXAOT alakokat is felsorol. A CUPL4 Guide suffix nélküli PLC415 családnevet használ.
+
+Mindkét típus fizikai Signetics Series 28 sequencer, 28-pin csomagcsaláddal. A teljes speed- és package-suffixek az order-code fázisra maradnak. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- Signetics 1990 PLD Data Handbook, PLUS405-37/-45/-55: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=329
+- Signetics 1990 PLD Data Handbook, PLC415-16: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=275
+- Signetics 1991 Military Products Volume 2, PLC415/BXA/BXAOT: https://archive.decromancer.ca/bitsavers.org/components/signetics/_dataBooks/1990_Signetics_Military_Products_Volume_2.pdf#page=14
