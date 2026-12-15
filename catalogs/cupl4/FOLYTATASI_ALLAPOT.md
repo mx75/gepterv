@@ -103,14 +103,14 @@ Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, kon
 
 - A `g16v8s` belső azonosítóhoz két független CUPL 4.0a / DLIB-h-26-9 JED-példa került elő: az Oakland-anyag explicit fuse-map JEDEC-fájlt, az Elektronika Praktika cikke pedig CSIM által készített, tesztvektorokat is tartalmazó JED-fájlt közöl. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
 
-A gyártói típusnév-külső bizonyíték táblában jelenleg 17 tétel van: National, Cypress, Signetics, Altera, Intel, Exel, SGS és Lattice források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú; a Lattice 1991-es GAL-adatkönyve közvetlenül megfelelteti a G16V8MS/MA/AS és G20V8MS/MA/AS CUPL módneveket a GAL16V8A/B és GAL20V8A/B családoknak.
+A gyártói típusnév-külső bizonyíték táblában jelenleg 17 tétel van: National, Cypress, Signetics, Altera, Intel, Exel, SGS, Lattice és Praktyczny Elektronik források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú; a Lattice 1991-es GAL-adatkönyve közvetlenül megfelelteti a G16V8MS/MA/AS és G20V8MS/MA/AS CUPL módneveket a GAL16V8A/B és GAL20V8A/B családoknak.
 
 - A `p16r4` belső célhoz találtam egy 1990-es CUPL 4.XX mintát, amely JED fájlt készít. A mintakönyvtár DLIB-d-26-11, míg a CUPL4 4.0a DLIB-h, ezért ez nem tekinthető azonos verziójú bizonyítéknak.
 - A National 1990 databook külsőleg megerősíti a README PAL1016C4 és PAL1016PE8 típuscsalád-neveit; a PAL1020RP4-re nem adott találatot.
 
 ## Device-library aliasvizsgálat
 
-A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 142 üres típusnév-mezőből 23-hoz van legalább egy gyártói típusnév-jelölt, 119-hez nincs.
+A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gyártói alias-táblát; ezek belső azonosítókat tartalmaznak. A 142 üres típusnév-mezőből 24-hez van legalább egy gyártói típusnév-jelölt, 118-hoz nincs.
 
 ## Saját példafájlok ellenőrzése
 
@@ -133,7 +133,7 @@ A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában 
 
 1. A CUPL4 saját 106 fájlos forráskészletének szöveges és könyvtári leltára lezárult; a 327 fizikai PLD-cél, az 533 soros MCUPL Guide-kivonat, a 142 üres típusnévmező és a 132 változatkapcsolat külön állományokban rögzített.
 2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
-3. A 119 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 11 családváltozatra. Hét családváltozathoz Lattice mód/família, illetve National PAL16P8V típusjelölt került; ezek nem rendelési kódok és nem JED-támogatási bizonyítékok.
+3. A 118 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 10 családváltozatra. Nyolc családváltozathoz Lattice mód/família, National PAL16P8V, illetve általános GAL20V8 típusjelölt került; ezek nem rendelési kódok és nem JED-támogatási bizonyítékok.
 4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
 5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt célazonosító van: `g16v8s`; ehhez egy explicit fuse-map JEDEC-példa és egy CSIM-tesztvektoros JED-példa áll rendelkezésre, mindkettő CUPL 4.0a / DLIB-h-26-9.
 
@@ -172,9 +172,9 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 **2. Feloldatlan típusnevek**
 - A 327 fizikai PLD-jelöltből 185 sorban van típusnév és 142 sor maradt üres.
-- A 142 üres sorból 23 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 119-hez jelenleg nincs.
-- A 23 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`, `g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`, `p16p8v`.
-- Ez a 23-as szám felülírja a korábbi 22-es összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
+- A 142 üres sorból 24 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
+- A 24 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`, `g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`, `p16p8v`, `g20v8s`.
+- Ez a 24-es szám felülírja a korábbi 23-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
 
 **3. MCUPL Guide és belső Device List**
 - A Device Selection Guide javított nyers listája 533 gyártó–típusnév bejegyzést tartalmaz.
@@ -192,7 +192,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 ### Következő munka – ugyanebben a CUPL4-körben
 
 1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
-2. A 119 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 11 nem csomagvégződésű családváltozat. Hat családváltozathoz külső Lattice adatkönyv ad mód/família jelöltet, egyhez National PAL16P8V jelölt tartozik; automatikus névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
+2. A 118 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 10 nem csomagvégződésű családváltozat. Hat családváltozathoz külső Lattice adatkönyv ad mód/família jelöltet, egyhez National PAL16P8V, egyhez pedig a Praktyczny Elektronik cikke GAL20V8 családjelöltet ad; automatikus névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
 3. A CUPLB `0015cb` hiba pontos kiváltó feltétele a jelenlegi statikus string- és hibaüzenet-tábla-vizsgálatból nem állapítható meg. További mélyebb 16 bites disassembly csak külön eszközös kódelemzéssel lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával.
 
@@ -204,17 +204,17 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 - A 142 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 33 belső azonosítón nincs ilyen végződés.
 - Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 327 soros listájában.
 - A 109 alapazonosítóból 98-nak már van típusneve; 11 alapazonosító maga is név nélküli: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
-- A 23 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 22 család-/alapazonosító; a 119 jelölt nélküli sorból 108 csomagváltozat és 11 további családváltozat.
+- A 24 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 23 család-/alapazonosító; a 118 jelölt nélküli sorból 108 csomagváltozat és 10 további családváltozat.
 - Az alapazonosító-kapcsolat nem bizonyít gyártói alias-egyezést; a névátörökítés nem történt meg.
 
 A CUPLB.EXE DOS MZ fejlécének statikus leltára: 86 412 bájt, 1192 relokáció, 5120 bájtos fejléc, CS:IP = 0000:0000. Ez nem oldotta fel a `0015cb` hiba feltételét; a következő mélyebb bináris lépés 16 bites DOS disassembly lenne, de nem kötelező runtime/JEDPROBE-feladat.
 
 
-### A megmaradt 119 név nélküli sor pontosabb bontása
+### A megmaradt 118 név nélküli sor pontosabb bontása
 
 - 108 sor csomagváltozat (LCC/MLCC/PGA); mindegyikhez létezik alapazonosító, de a típusnév öröklése nem bizonyított.
-- A 18 családváltozatból 7-hez van külső típusnév-jelölt: 6 Lattice mód/família jelölt (`g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`) és egy National `PAL16P8V` jelölt (`p16p8v`). A további 11 jelölt nélküli: `f16v8s`, `f16v8d`, `f18v8zd`, `f18v8zs`, `p16p8h`, `f20v8s`, `f20v8d`, `g16z8s`, `g16z8ma`, `g16z8ms`, `g20v8s`.
-- A 6 Lattice-jelölt közvetlenül a gyártói GAL-adatkönyv CUPL módválasztó táblájából származik; a National `p16p8v` kapcsolatot az exact PAL16P8V gyártói adatlap és a belső ID suffixe együtt csak jelöltként támasztja alá. A többi 11 családváltozathoz nincs közvetlen gyártói alias-bizonyíték. A típusneveket egyik esetben sem örökítettem át automatikusan.
+- A 18 családváltozatból 8-hoz van külső típusnév-jelölt: 6 Lattice mód/família jelölt (`g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`), egy National `PAL16P8V` jelölt (`p16p8v`) és egy általános `GAL20V8` jelölt (`g20v8s`). A további 10 jelölt nélküli: `f16v8s`, `f16v8d`, `f18v8zd`, `f18v8zs`, `p16p8h`, `f20v8s`, `f20v8d`, `g16z8s`, `g16z8ma`, `g16z8ms`.
+- A 6 Lattice-jelölt közvetlenül a gyártói GAL-adatkönyv CUPL módválasztó táblájából származik; a National `p16p8v` kapcsolatot az exact PAL16P8V gyártói adatlap és a belső ID suffixe együtt csak jelöltként támasztja alá; a `g20v8s`→GAL20V8 kapcsolatot egy 1999-es CUPL-példa Device sora és az ugyanott megnevezett fizikai GAL20V8 alkatrész támasztja alá. A többi 10 családváltozathoz nincs közvetlen gyártói alias-bizonyíték. A típusneveket egyik esetben sem örökítettem át automatikusan.
 
 ### CUPLB hibaüzenet-tábla
 
