@@ -614,3 +614,8 @@ Az Intel PLD610/85C060 adatlap function/pin/JEDEC kompatibilitást sorol fel EP6
 ## 2026-12-15 – Tektronix P22V10 CUPL-tervpélda
 
 A Tektronix 1990/1991-es szervizkézikönyvében szerepel Device p22v10 fejlécű .PLD terv, amely a GAL22V10 és PALCE22V10 típusokat engedélyezett alternatívaként sorolja fel. A PALCE22V10 p22v10 jelöltje közvetlen CUPL-tervpélda kategóriába került; a Lattice GAL22V10 új p22v10 jelöltként bekerült (a g22v10 jelöltje mellett). A compiler verziója és CUPL4 4.0a JED-kimenet nincs megadva, ezért egyik kapcsolat sem igazolt alias. A jelölttábla 511 rekordos, a 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 78 tételes.
+
+
+## 2026-12-15 – Cypress PALC22V10 és PAL22V10C különválasztása
+
+Az 1994-es Cypress adatkönyv a PALC22V10, PALC22V10B és PAL22V10C típusokat külön termékként sorolja fel. A CUPL4 README csak a PAL22V10C→P22V10 kapcsolatot mondja ki; a PALC22V10 külön jelölt marad, nem örökli automatikusan a másik típus megfeleltetését. A külső bizonyítéktábla 79 tételes, a jelölttábla 511 rekordos.
