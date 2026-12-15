@@ -816,3 +816,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 MCUPL Device Selection Guide a Lattice/National GAL22V10 jelölteket a `g22v10` családcsoportban tartalmazza; az Atmel keresztmegfeleltetés ezért külső forrásalapú jelöltként került be a `g22v10` célhoz.
 - Ez későbbi WinCUPL 4.7b dokumentáció, nem CUPL4 4.0a alias-bizonyíték és nem JED-futtatási bizonyíték. A státusz jelölt maradt.
 - A jelölttábla 508 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 13 külső forrásalapú jelölt. A 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 41 tételes.
+
+
+## 2026-12-15 – TI proLogic kereszthivatkozás: további 15 célcsalád
+
+- A TI 1989-es proLogic Compiler User's Guide B függelékének Device Cross Reference táblája további 15, a CUPL4 jelölttáblában szereplő TI-típust rendeli a megfelelő P-mnemonicokhoz: TIBPAD16N8-7→P16N8, TIBPAD18N8-6→P18N8, TIBPAL16L8→P16L8, TIBPAL16R4/R6/R8→P16R4/R6/R8, TIBPAL20L8/R4/R6/R8/L10/X4/X8/X10→P20L8/R4/R6/R8/L10/X4/X8/X10, TIBPAL22VP10→P22VP10.
+- A CUPL4 MCUPL Device Selection Guide ugyanazokat a TI típuscsaládokat a megfelelő belső célcsoportok környezetében sorolja fel. Ez erős, két külön fejlesztőkörnyezetből származó keresztellenőrzés, de nem CUPL4 aliaslista: a 15 jelölt státusza változatlan, nincs CUPL4 4.0a JED-bizonyíték.
+- A 15 jelölt rekord kapcsolat-alapja/korlátozása pontosítva lett, a `tamogatott_eszközök.tsv` megfelelő sorainak összesített leírása frissült. Új jelöltrekord nem keletkezett.
+- A külső bizonyítéktábla 56 tételes lett; a jelölttábla 508 rekordos, a 185 érintett belső ID és a 326 fizikai cél változatlan.
