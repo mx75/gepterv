@@ -1,5 +1,14 @@
 # CUPL4 – folytatási állapotlap
 
+## 2026-12-15 – Aktuális fázisállapot: CUPL4 eszközlista és névfeloldási audit lezárva
+
+- Az egyetlen fizikai eszközlista: 326 CUPL4 célazonosító; 208 megnevezett, 118 üres gyártói típusnév-mező.
+- A 118 üres mező mindegyikét célzottan ellenőriztük: 108 csomagváltozat (101 konkrét külső típus-/csomagjelölt, 4 családszintű csomagadat, 3 csomagbizonyíték nélkül) és 10 belső családváltozat (változatsaját alias egyikhez sem bizonyított).
+- A 10 családváltozat és a 108 csomagváltozat vizsgálata lezárt; új bizonyíték nélkül nem kell újranyitni őket, és az alapcsaládneveket nem szabad automatikusan örökíteni.
+- A 506 aliasjelölt külön kutatási állomány, nem része a 326 soros fizikai célkészlet tagsági feltételének. A gyártói aliasok teljes körű összeegyeztetése a későbbi, összes fejlesztőkörnyezetet együtt kezelő szakaszra marad; most nem indítok belőle újabb kutatási irányt.
+- JEDPROBE/DOS-próbafordítás, pterm/fusemap/OLMC és rendelési kód-kutatás nem része ennek a lezárt CUPL4-listafázisnak.
+
+
 ## 2026-12-15 – Fizikai célkészlet korrekciója: PLD9000 kizárása
 
 - A CUPL4 device-library nyers leltárában korábban 327 fizikai PLD-ként kezelt azonosító szerepelt. A PLD9000 felülvizsgálata alapján ez a szám eggyel csökken: a PLD9000 a korai CUPL virtuális célja, nem fizikai IC.
@@ -8,7 +17,7 @@
 - Aktuális fizikai főlista: 326 cél, 208 kitöltött mnemonic/típusnév, 118 üres mező.
 - Az explicit LCC/MLCC/PGA jelölés nélküli csoport 212 sor: 202 megnevezett, 10 üres. A fennmaradó 10 név nélküli célhoz nincs külön gyártói típusnév-jelölt; 108 további üres mező csomagváltozatokhoz tartozik, ahol az alapnév nem öröklődik automatikusan.
 - A 0DEV.LST 342 bejegyzéséből 14 PROM/memória, valamint két nem fizikai cél (virtual, pld9000) marad kizárva; így 326 fizikai PLD-cél marad.
-- A fennmaradó 118 üres mező további vizsgálata folytatandó, de a külső gyártói név létezése önmagában nem bizonyítja a CUPL4 belső azonosítóval való pontos megfeleltetést.
+- A korábbi 118 üres főlista-mező célzott vizsgálata lezárult: a 108 csomagváltozatból 101 kapott konkrét külső típus-/csomagjelöltet, 4 csak családszintű csomagbizonyítékot, 3 csomagbizonyíték nélkül maradt; a 10 családváltozat egyikéhez sincs változatsaját gyártói alias. Külső gyártói név létezése önmagában nem bizonyítja a CUPL4 belső azonosítóval való pontos megfeleltetést.
 
 ## 2026-12-15 – A tokozásjelölés nélküli hiányzó nevek célzott felülvizsgálata
 
