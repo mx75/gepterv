@@ -381,3 +381,9 @@ Források:
 - SGS-Thomson, 1992 GAL Programmable Logic Devices Databook, „Gates” documentation file: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=151
 - SGS-Thomson, 1992 GAL Programmable Logic Devices Databook, „Hexdisp” documentation file: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=178
 - SGS-Thomson, 1988 Programmable Logic Manual, GAL Products: CUPL 2.11b példa, nem CUPL4.0a.
+
+### Kiegészítő exact-device keresés
+
+- További, CUPL 4.0a verzióra szűkített keresések a `p16p8`, `p20x8`, `g20v8` és `p22v10` belső célnevekkel nem adtak találatot JED/JEDEC fájlra.
+- Ezek a negatív találatok nem bizonyítják a célok támogatásának hiányát; csak azt, hogy ebben a keresési körben nem került elő hozzájuk verzióazonos, nyilvánosan indexelt JED-példa.
+- A státusz ezért változatlan: 1 igazolt cél (`g16v8s`), 326 nyitott PLD-jelölt.
