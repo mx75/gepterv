@@ -604,3 +604,8 @@ Az 1996-os WinCUPL 4.7b kereszthivatkozás az ATF16V8B/L→G16V8 és ATF20V8B/L�
 ## 2026-12-15 – Intel 5C060/5C090/5C180 explicit Altera-kompatibilitás
 
 Az Intel 1989-es adatkönyve explicit módon 100%-os hardverkompatibilitást állít: 5C060↔EP600, 5C090↔EP900, 5C180↔EP1800. A CUPL4 MCUPL Guide mindhárom Intel-típust a megfelelő célcsoportban sorolja fel. Ez erős hardver-kompatibilitási bizonyíték, de nem CUPL4 alias- vagy JED-futtatási bizonyíték; a jelöltek státusza változatlan. A külső bizonyítéktábla 75 tételes, a jelölttábla 510 rekordos maradt.
+
+
+## 2026-12-15 – Intel 85C060/85C090 JEDEC-kompatibilitás
+
+Az Intel PLD610/85C060 adatlap function/pin/JEDEC kompatibilitást sorol fel EP600/EP610/EP610A/EP630/PALCE610/85C060/5C060 eszközökre; a PLD910/85C090 adatlap ugyanezt EP900/EP910/EP910A/85C090/5C090 eszközökre. Ez összhangban van a CUPL4 README 85C060→EP600 és 85C090→EP900 megfeleltetésével, de nem CUPL4 4.0a futtatási/JED-példa. A külső bizonyítéktábla 77 tételes.
