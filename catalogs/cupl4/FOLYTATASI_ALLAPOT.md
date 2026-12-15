@@ -559,3 +559,8 @@ Az Intel 5AC312 és az Altera EP512 egyaránt 12-makrocellás, programozható pr
 ## 2026-12-15 – EP600/EP610 családszintű bizonyíték
 
 Az 1990-es Altera Data Book az EP610A, EP630 és EP610 típusokat az EP600 sorozat tagjaiként nevezi meg. A CUPL4 README az EP630-at közvetlenül az EP600 belső mnemonichoz rendeli; ez az EP610-re családszintű kapcsolatot támogat, de nem bizonyít egyedi CUPL4 alias-kulcsot vagy JED-kimenetet. Az EP610 ezért jelölt marad.
+
+
+## 2026-12-15 – EP900/EP1800 családtagok keresztellenőrzése
+
+Az 1990-es Altera Data Book az EP910-et az EP900 sorozat, az EP1810-et az EP1800 sorozat tagjaként nevezi meg. A MCUPL Guide ezekhez az `ep900`, illetve `ep1800` célcsoportot társítja. Az Intel 5C180 48-makrocellás EPLD-ként dokumentált, összhangban az Altera EP1810 48 makrocellás architektúrájával. Ezek családszintű kapcsolatok; az EP910, EP1810 és 5C180 nem vált igazolt CUPL4 alias-szá.
