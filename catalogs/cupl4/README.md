@@ -95,3 +95,8 @@ Atmel ATV750 PLCC (`v750lcc`), Signetics PLHS502 PLCC (`f502lcc`), AMD/MMI PAL32
 ## MLCC csomagváltozatok
 
 Az 1985-ös MMI LSI Data Book 19 `MLCC` végű CUPL4 csomagváltozathoz ad PAL-családonkénti L/NL chip-carrier opciót. A könyv szerint L = leadless chip carrier, NL = plastic leadless chip carrier, M = military temperature grade. Ez erős, de külső alapú megfeleltetés; a CUPL4 MLCC rövidítés explicit feloldása továbbra sem található. A hat kutatási körrel együtt 83/108 csomagváltozathoz van külső csomagolási adat, 25 marad bizonyíték nélkül.
+
+
+## Hetedik csomagváltozat-ellenőrzési kör
+
+Újabb 16 belső változathoz került konkrét típus-/csomagjelölt (Lattice GAL20V8 variánsok, National PAL1016, AMD/MMI PAL10H20EG8, Enhanced AmPAL20RP10 család, PALC22V10H, PAL22RX8A, PALC29M16/MA16), további 4-hez csak családszintű package adat. Összesen 99/108 sorhoz van típus-/csomagjelölt, 4-hez csak családszintű adat; 5 marad külső bizonyíték nélkül.
