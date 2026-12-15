@@ -790,3 +790,12 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - Az Intel 1988-as adatlapja a 5C180-at 1800-gate, 48-makrocellás EPLD-ként írja le; az Altera EP1810 adatlapja 48 makrocellát közöl. Ez architekturális családszintű korroboráció, nem pontos CUPL4 aliasbizonyíték.
 - Új külső bizonyítéksorok: `EXT-ALTERA-EP900-SERIES-EP910` és `EXT-ALTERA-EP1800-SERIES-EP1810-INTEL-5C180`. Az EP910, EP1810 és 5C180 jelölt marad; nem emeltük őket igazolt aliasra.
 - A CUPL4 326 fizikai célazonosítója és a 506 jelölt 448/171 családcsoportos bontása változatlan.
+
+
+## 2026-12-15 – Intel 5C121 kompatibilitási jelölt az EP1210 célhoz
+
+- Az 1989-es Intel Microcomputer Programmable Logic Handbook 5C121 adatlapja kifejezetten teljes kompatibilitást állít az Altera EP1210-zel.
+- A CUPL4 MCUPL Device Selection Guide az Altera EP1210-et az `ep1200` célcsoportban sorolja fel. A kompatibilitási lánc alapján az Intel 5C121 új, külső forrásalapú jelöltként bekerült a `gyartoi_tipusnevek_jeloltek.tsv` táblába, és az `ep1200` főlistasor összesített jelöltjei közé.
+- A kapcsolat nem explicit CUPL4 alias-kulcs: a forrás csak az Intel 5C121 és az Altera EP1210 teljes kompatibilitását mondja ki. A 5C121 ezért jelölt marad, nem igazolt alias, és nem JED-futtatási bizonyíték.
+- A jelölttábla 507 rekordos lett; besorolás: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat, 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan.
+- A külső gyártói bizonyítéktábla 38 tételes lett.
