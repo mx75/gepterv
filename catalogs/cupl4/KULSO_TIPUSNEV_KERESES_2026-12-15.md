@@ -1163,3 +1163,23 @@ Források:
 - Még nyitott sor: **93**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenegyedik keresési kör – TI PAL rövidített jelöltek hozzárendelése
+
+**3 további jelöltsor** kapott megerősítést, a gyártójelöltet Texas Instrumentsre javítottam:
+
+- `p16h8` – PAL16H8 → TIBPAL16H8
+- `p19l8r` – PAL19L8R → TIBPALR19L8
+- `p19r6t` – PALT19R6 → TIBPALT19R6
+
+A TI 1986/1988 adatkönyvek a teljes TIB-prefixes PAL16H8, PALR19L8 és PALT19R6 típusokat dokumentálják. A CUPL4 jelöltek rövidített/átírt családnevek, nem teljes gyártói rendelési kódok.
+
+Források:
+- https://www.ti.com/lit/ug/szza050/szza050.pdf#page=1
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1986_TI_The_TTL_Data_Book_Vol_4.pdf#page=150
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **426 / 516**.
+- Még nyitott sor: **90**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
