@@ -485,7 +485,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 829	Intel	85C508	pc508	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 830	PLX	PLX448	plx448	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide: explicit PLX / PLX448 sor; azonos nevű belső cél a 0DEV.LST-ben.
 831	PLX	PLX464		nincs_egyezo_0DEV_PLD_ID	MCUPL.EXE Device Selection Guide: a PLX gyártói blokkban a PLX448 folytatósora; a 0DEV.LST-ben nincs PLX464 belső cél.
-832	Logical Dev.	PLD9000	pld9000	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide: explicit Logical Dev. / PLD9000 sor; azonos nevű belső cél a 0DEV.LST-ben.
+832	Logical Dev.	PLD9000	pld9000	VIRTUAL_CEL_KIZARVA	MCUPL Guide explicit Logical Dev. / PLD9000 entry, but later Advanced PLD nomenclature defines PLD as Pseudo Logical Device; a 1997 CUPL user report identifies the earlier PLD9000 target as the predecessor of VIRTUAL. Not a physical PLD IC; retained only in raw Guide extraction, excluded from the physical-device catalog.
 842	Harris	HM7602/03		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
 844	National	74S188/288		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
 845	Signetics	82S23/123		kizart_bipolar_PROM	MCUPL.EXE Device Selection Guide: a Bipolar PROM szakasz bejegyzése; a fizikai PLD-célkatalógus hatókörén kívül.
