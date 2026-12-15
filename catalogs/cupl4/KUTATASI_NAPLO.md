@@ -344,3 +344,28 @@
 - A `g20v8s`→`GAL20V8` kapcsolat ezért közvetlen, generic családjelöltként bekerült a `gyartoi_tipusnevek_jeloltek.tsv` fájlba és a külső bizonyítéktáblába. A cikk CUPL-verziót nem nevez meg, és a gyártót sem azonosítja; nem bizonyít CUPL4 4.0a JED-kimenetet.
 - Az üres típusnévmezők száma továbbra is 142; a jelöltet kapott sorok száma 23-ról 24-re nőtt, a jelölt nélkül maradtaké 119-ről 118-ra csökkent. A 118 sor 108 csomagváltozatból és 10 családváltozatból áll.
 - A 18 családváltozatból 8-hoz van jelölt (6 Lattice mód/família, National PAL16P8V, generic GAL20V8), 10 továbbra is feloldatlan. A jelölttábla 514 soros, a külső típusnév-bizonyítéktábla 17 soros.
+
+
+## 2026-12-15 – CUPLB.EXE binárisleltár pontosítása és új JED-keresési kör
+
+### CUPLB.EXE – közvetlen bájtszintű ellenőrzés
+
+- A GitHub-repozitóriumból a teljes `apps_extracted/CUPL4/CUPLB.EXE` állomány base64-tartalma lekérhető és dekódolható volt; a tényleges tárolt állományhossz 87 852 bájt.
+- Az MZ fejléc által deklarált DOS EXE-hossz 86 412 bájt; a fájl végén további 1 440 bájt található, és mind az 1 440 bájt nulla. Ezt a különbséget külön kell kezelni: a 86 412 bájt az MZ fejléc szerinti kép, a 87 852 bájt a repozitóriumban tárolt teljes fájl.
+- Az MZ fejléc 1 192 relokációt és 5 120 bájtos fejlécet jelez; CS:IP = 0000:0000. Ezek a fejlécadatok önmagukban nem adnak választ a fitter hibafeltételére.
+- A `device not yet fully supported:` karakterlánc a fájl 0x14AEE offsetjén kezdődik. Közvetlenül egy nullával lezárt hibaüzenet-sorozat része (`invalid input`, `no expression assigned to`, `out of memory` stb.). A szó szerinti `0015cb` továbbra sem található meg a binárisban.
+- A korábban azonosított 27 far-pointeres üzenettábla 16. bejegyzése a `132B:043E` mutatót használja; ez az üzenetszöveg helyét azonosítja, nem a kiváltó kódágat. Teljes 16 bites disassembly és vezérlésifolyamat-visszafejtés nem készült, ezért a `0015cb` jelentése és a hiba pontos hatóköre továbbra is nyitott.
+- Következtetés változatlan: a hibaüzenet alapján egyetlen PLD-cél sem zárható ki és nem minősíthető támogatottnak.
+
+### Újabb célzott JED-példakeresés – nincs új célazonosító
+
+- A CUPL 4.0a / DLIB-h-26-9 változatra és további belső célokra célzott keresések (`p16r4`, `p20l8`, `g20v8s`, `p16l8`, `p22v10`) nem adtak új, verzióazonos JED-példát.
+- A keresés ismét felszínre hozta az Elektronika Praktyczna 2/94 CSIM-cikkét: a közölt JED fejléc CUPL 4.0a / MD-40A-8209, Device `g16v8s`, Library DLIB-h-26-9; a fájl fuse-adatokat és tesztvektorokat is tartalmaz. Ez a már nyilvántartott második, független `g16v8s`-példa, nem új cél.
+- Az Oakland University oktatási anyagában szereplő explicit fuse-map JEDEC-fájl szintén `g16v8s`, CUPL 4.0a / DLIB-h-26-9. A két külön forrás továbbra is ugyanazt az egy belső azonosítót igazolja.
+- A keresési találatok között megjelent WinCUPL 4.7a / DLIB-h-36-11, 4.9a / DLIB-h-39-8 és CUPL 5.0a / DLIB-h-40-2 példákat kizártam: eltérő verziók és könyvtárrevíziók, ezért nem igazolják a CUPL4 4.0a célkészletét.
+- Új támogatott sor nem került a főlistába. A `tamogatott_eszközök.tsv` továbbra is 1 eszközazonosítót (`g16v8s`) tartalmaz; 326 további fizikai PLD-cél marad jelölt.
+
+Források:
+- Oakland University WinCUPL-anyag, JEDEC File rész: https://slideum.com/doc/3372762/wincupl---computer-science-and-engineering-at-oakland
+- Elektronika Praktyczna 2/94, „Układy PLD, część 4 – Symulator CSIM”: https://ep.com.pl/files/7251.pdf
+- Eltérő verzióként kizárt kontrollpéldák: Atmel WinCUPL 4.7a kézikönyv (DLIB-h-36-11), valamint CUPL 4.9a / 5.0a minták.
