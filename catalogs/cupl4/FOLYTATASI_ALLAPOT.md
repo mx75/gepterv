@@ -609,3 +609,8 @@ Az Intel 1989-es adatkönyve explicit módon 100%-os hardverkompatibilitást ál
 ## 2026-12-15 – Intel 85C060/85C090 JEDEC-kompatibilitás
 
 Az Intel PLD610/85C060 adatlap function/pin/JEDEC kompatibilitást sorol fel EP600/EP610/EP610A/EP630/PALCE610/85C060/5C060 eszközökre; a PLD910/85C090 adatlap ugyanezt EP900/EP910/EP910A/85C090/5C090 eszközökre. Ez összhangban van a CUPL4 README 85C060→EP600 és 85C090→EP900 megfeleltetésével, de nem CUPL4 4.0a futtatási/JED-példa. A külső bizonyítéktábla 77 tételes.
+
+
+## 2026-12-15 – Tektronix P22V10 CUPL-tervpélda
+
+A Tektronix 1990/1991-es szervizkézikönyvében szerepel Device p22v10 fejlécű .PLD terv, amely a GAL22V10 és PALCE22V10 típusokat engedélyezett alternatívaként sorolja fel. A PALCE22V10 p22v10 jelöltje közvetlen CUPL-tervpélda kategóriába került; a Lattice GAL22V10 új p22v10 jelöltként bekerült (a g22v10 jelöltje mellett). A compiler verziója és CUPL4 4.0a JED-kimenet nincs megadva, ezért egyik kapcsolat sem igazolt alias. A jelölttábla 511 rekordos, a 185 belső ID és 326 fizikai cél változatlan; a külső bizonyítéktábla 78 tételes.
