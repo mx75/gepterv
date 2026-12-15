@@ -2,6 +2,19 @@
 
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
+## Az egyetlen eszközlista mezőinek aktuális állapota
+
+A `catalogs/cupl4/tamogatott_eszközök.tsv` az egyetlen, 327 soros fizikai PLD-lista.
+
+- **Belső CUPL4-azonosító:** 327/327 kitöltve.
+- **Lábszám:** 327/327 kitöltve a `0DEV.LST` Pins mezője alapján.
+- **CUPL/MCUPL mnemonic vagy belső típusnév:** 185/327 sorban van érték; ez nem minden esetben gyártói típusnév.
+- **Közvetlen gyártó–típusnév páros:** a CUPL4 `README` 25 kapcsolatot közöl; ezek külön oszlopban szerepelnek.
+- **Explicit tokozásjelölés a belső azonosítóban:** 94 `LCC`, 19 `MLCC`, 1 `PGA`; összesen 114 sor. A többi 213 sorban a CUPL4-forrás nem közöl explicit tokozásjelölést.
+- A `LCC`, `MLCC`, `PGA` végződéseket változtatás nélkül őrizzük meg; nem következtetünk belőlük automatikusan PLCC/DIP vagy más konkrét tokozásra. A lábszám nem tokozás.
+
+A következő kiegészítő munka kizárólag a hiányzó típusmegnevezések és a konkrét tokozások bizonyíték-alapú feloldása lehet. Rendelési kódok és pterm/fusemap/OLMC-adatok továbbra sem tartoznak ebbe a fázisba.
+
 ## Rögzített forrásazonosítás
 
 | Elem | Érték |
