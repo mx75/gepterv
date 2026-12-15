@@ -80,3 +80,8 @@ A Signetics PLS167/PLS173/PLC473, valamint az AMD/MMI PAL20RP és PAL20XRP csal�
 ## Negyedik csomagváltozat-ellenőrzési kör
 
 Atmel ATV750 PLCC (`v750lcc`), Signetics PLHS502 PLCC (`f502lcc`), AMD/MMI PAL32R16 LCC/PLCC (`p32r16lcc`), PAL64R32 PGA (`p64r32pga`) és PAL32VX10 PLCC (`p32vx10lcc`) csomagolási bizonyíték került a változatkapcsolati táblába. A négy kör összesen 38 üres csomagváltozatot fed le; 70 marad külső csomagbizonyíték nélkül.
+
+
+## Ötödik csomagváltozat-ellenőrzési kör
+
+Újabb 12 csomagváltozat kapott külső adatot: TI TIBFPLS506/TIBPSG507 (másodlagos), MMI PAL20S10/RS10/RS8/RS4, TI TIBPAL20SP8, Cypress PLDC20G10, AMD/TI/Atmel 22V10, TI 22VP10, AMD 22P10A és 22XP10. A teljesen és részlegesen bizonyított tételek külön megjegyzéssel szerepelnek a változatkapcsolati táblában. Az öt kör együtt 50 üres csomagváltozatot érint; 58 marad külső csomagbizonyíték nélkül.
