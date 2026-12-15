@@ -1204,3 +1204,21 @@ Források:
 - Még nyitott sor: **86**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenharmadik keresési kör – általános PAL22V10 gyártó-hozzárendelése
+
+**1 további jelöltsor** kapott gyártói megerősítést:
+
+- `p22v10` – PAL22V10 → AMD/MMI: az AMD gyártói PAL22V10 Family adatlapja a PAL22V10/A típust 24 lábú TTL versatile PAL-ként dokumentálja, 10 programozható macrocellel és 8–16 product term/kimenet szervezéssel. DIP, flatpack, PLCC és LCC kivitelek szerepelnek.
+
+Források:
+- https://www.tautec-electronics.de/Datenblaetter/Schaltkreise/PAL22V10.pdf#page=1
+- https://datasheet.octopart.com/PAL22V10-7PC-AMD-datasheet-18512095.pdf#page=4
+
+A PAL22V10 általános AMD/MMI családnévként került megjelölésre; a többi gyártó saját előtagos változatai külön jelöltsorok maradnak.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **431 / 516**.
+- Még nyitott sor: **85**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
