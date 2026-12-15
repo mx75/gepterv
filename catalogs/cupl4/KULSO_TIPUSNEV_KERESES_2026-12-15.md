@@ -1328,3 +1328,25 @@ Forrás:
 - Még nyitott sor: **74**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenkilencedik keresési kör – Protel 98 National/AMD nyitott típusok
+
+**6 jelöltsor** kapott másodlagos EDA-könyvtárbeli megerősítést:
+
+- National `87X839`
+- National `87X840`
+- National `PAL1016LM4`
+- National `PAL10016LM4`
+- National `PAL10020RP4`
+- AMD/MMI `PLS30K12`
+
+A Protel 98 PLD-könyvtára a fenti típusokat a megfelelő gyártói PLD-csoport alatt, pontos típusszámmal sorolja fel. Ez a kereskedelmi EDA könyvtárban való előfordulást igazolja, de az eredeti gyártói adatlapok még hiányoznak; a TSV ezt másodlagos bizonyítékként kezeli.
+
+Forrás:
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **441 / 516**.
+- Még nyitott sor: **75**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
