@@ -30,7 +30,7 @@ mcupl_string_index	gyarto	tipusnev	cupl4_belso_azonosito_jelolt	besorolas	megjeg
 317	Intel	5C180	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 318	Texas Instr.	EP1810	ep1800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 319	Atmel	ATV750	v750	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
-320	Atmel	ATV2500	v2500	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
+320	Atmel	ATV2500	v2500	PLD_MNEMONIC_EGYEZES	Atmel alkalmazási jegyzet Table 1 közvetlen megfeleltetései: ATV2500 DIP → CUPL V2500; ATV2500 PLCC → CUPL V2500LCC. A CUPL4 0DEV.LST v2500 és v2500lcc azonosítóihoz illeszkedik.
 321	Exel	XL78C800	xl78c800	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 324	Signetics	82S103	f103	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
 325	Signetics	PLS103	f103	PLD_alias_jelolt	MCUPL.EXE Device Selection Guide nyers bejegyzés; a hiányzó belső ID nem bizonyít támogatást; lehet más termékverzió vagy PROM/EPROM/memória.
