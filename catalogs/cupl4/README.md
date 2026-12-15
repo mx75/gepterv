@@ -12,7 +12,7 @@
 - `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (473 PLD-aliasjelölt, 12 feloldott mnemonic/típusnév-kapcsolat, 46 kizárt Bipolar PROM, 1 virtuális célként kizárt PLD9000-bejegyzés, 1 egyeztetés nélkül maradt bejegyzés).
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `valtozat_kapcsolatok.tsv` – 132 belső változat szerkezeti alapkapcsolata: 114 LCC/MLCC/PGA csomagváltozat és 18 nem csomagvégződésű családváltozat. Külön oszlopban mutatja a változatsaját aliasjelölteket is; az alapnév/alias nem öröklődik automatikusan.
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (33 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (38 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
 - `pelda_celazonositok.tsv` – mind a 35 eredeti CUPL4 `.PLD` példa Device fejlécének és a belső könyvtárnak az egyeztetése; az `Allowable Target Device Types` kommentek külön mezőben, aliasnak nem tekintve.
 - A `SMALL.BLD`, `TRANSFER.BAT` és `PALASM.OPR` segédfájlokat is ellenőriztem; ezek nem bővítik a CUPL4 fizikai PLD-célkészletét.
@@ -140,14 +140,14 @@ A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_g
 
 A `gyartoi_tipusnevek_jeloltek.tsv` első mezője most `cupl4_belso_azonosito_jelolt`: ez kifejezetten jelzi, hogy a gyártói név és a belső célazonosító kapcsolata nem minden esetben bizonyított. Új `kapcsolat_szintje` oszlop került a táblába, és a főlista `jeloltek_forras_es_korlatozas` mezője is tartalmazza ezt a besorolást.
 
-A 506 rekord besorolása:
+A 507 rekord besorolása:
 
 - 448 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
 - 15 `PTOC_KULSO_SEGEDPROGRAM_LISTA`: a PALASM→CUPL segédprogram típusnév-listájából származik; ez önmagában nem CUPL4 alias- vagy JED-támogatási bizonyíték.
 - 12 `README_TOBBES_NEV_NEM_EGYERTELMU`: a README több nevet/mnemonicot közöl, de az egyedi párosítás nem egyértelmű.
 - 11 `MCUPL_CELCSOPORT_VAGY_MENU_KONTEXTUS`: MCUPL-célcsoport vagy menükörnyezet adja a kapcsolatot; az egyedi alias-kulcs nincs igazolva.
 - 9 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
-- 11 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
+- 12 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
 Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 448-as csoport különösen családszintű kutatási irány, nem 448 egyedi igazolt megfeleltetés.
 
@@ -173,3 +173,10 @@ Az 1990-es Altera Data Book kifejezetten azt írja, hogy az EP600 sorozat tagjai
 ## EP900 és EP1800 családtagok (2026-12-15)
 
 Az 1990-es Altera Data Book az EP900 család tagjaként sorolja fel az EP910-et; az EP1800 család tagjaként pedig az EP1810-et (és EP1830-at). A CUPL4 MCUPL Guide az EP910-et az `ep900`, az EP1810-et az `ep1800` belső célcsoporttal kapcsolja össze. Az Intel 5C180 adatlapja 48 makrocellás, 1800-gate EPLD-t ír le, ami architekturálisan összhangban van az Altera EP1810 48 makrocellás családjával. Ezek a források a családszintű kapcsolatot erősítik, de nem adnak egyedi CUPL4 alias-kulcsot; az EP910, EP1810 és 5C180 jelöltek maradnak.
+
+
+## Intel 5C121 – EP1210 kompatibilitási jelölt (2026-12-15)
+
+Az 1989-es Intel Microcomputer Programmable Logic Handbook a 5C121 adatlapján kifejezetten azt állítja, hogy az Intel 5C121 teljesen kompatibilis az Altera EP1210-zel. A CUPL4 MCUPL Device Selection Guide az EP1210-et az `ep1200` célcsoporthoz társítja. Ezért a `Intel:5C121` külső kompatibilitási jelöltként bekerült a jelölttáblába és az `ep1200` főlistasor összesítésébe. A forrás nem mondja ki, hogy a CUPL4 4.0a `ep1200` belső célazonosító explicit aliasa a 5C121; ezért a kapcsolat jelölt marad, és nem bizonyít JED-kimenetet.
+
+A frissítés után a jelölttábla 507 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
