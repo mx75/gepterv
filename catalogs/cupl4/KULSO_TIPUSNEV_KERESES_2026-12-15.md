@@ -888,3 +888,25 @@ A 82S162/163, 82S161 és 82S168 jelöltek továbbra is nyitottak: a most talált
 - Még nyitott sor: **150**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harmincnyolcadik keresési kör – TI PAL16 és PSG507 rövid névalak
+
+További **5 jelöltsor** kapott megerősítést/pontosítást:
+
+- `p16l8` – TIBPAL16L8
+- `p16r4` – TIBPAL16R4
+- `p16r6` – TIBPAL16R6
+- `p16r8` – TIBPAL16R8
+- `f507` – PSG507: a TI gyártói dokumentumok teljes alakja TIBPSG507C/M; a CUPL4 jelölt a TIB prefixet és a rendelési suffixet elhagyja.
+
+A TI programozási útmutató a PAL16L8/R4/R6/R8 típusokat név szerint, a 20 lábú PAL16 családban sorolja fel. A TIBPSG507 a 13×80×8 programmable sequence generator család része.
+
+Források:
+- https://www.ti.com/lit/ug/szza050/szza050.pdf#page=1
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=193
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **371 / 516**.
+- Még nyitott sor: **145**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
