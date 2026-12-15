@@ -935,3 +935,24 @@ Források:
 - Még nyitott sor: **139**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenedik keresési kör – National ECL PAL suffix nélküli családnevek
+
+**6 jelöltsor** kapott pontosító külső megjegyzést:
+
+- `p1016p4` – PAL1016P4 és PAL10016P4
+- `p1016c4` – PAL1016C4 és PAL10016C4
+- `p1016pe8` – PAL10016PE8
+- `p1016rm4` – PAL1016RM4 és PAL10016RM4
+
+A National 1993 Programmable Logic Devices Data Book nem a suffix nélküli alakokat adja meg teljes rendelési kódként, hanem PAL1016P4A/PAL10016P4A, P4-2, C4-2, PE8-3 és RM4A változatokat sorol fel. A jelölt alakokat ezért csak család-/architektúra-rövidítésként tekintem megerősítettnek, nem teljes order code-ként.
+
+Források:
+- https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=11
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=14
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **383 / 516**.
+- Még nyitott sor: **133**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
