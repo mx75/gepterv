@@ -2353,3 +2353,16 @@ Források:
 - National 1990 Small PAL family pin diagrams: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=44
 - Super-EX 1990 programmer list, DMPAL12H6/L6: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=34
 - Lattice 2002 RAL emulation application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
+
+## Száztizenhatodik keresési kör – p12l10/p14l8 PAL és Cypress-jelöltek
+
+**p12l10 (24 pin)** – az AMD 1988 és National 1990 gyártói adatkönyvek fizikai PAL12L10 eszközöket dokumentálnak. A CUPL4 Guide National DMPAL12L10 alakját használja, de a DMPAL prefix nem került elő National gyártói terméktáblában vagy korabeli programozói listában; külön, nem igazolt jelölt marad. A Protel 98 harmadik féltől származó PLD-katalógus Cypress PALC12L10 típust is felsorol, de Cypress elsődleges adatlapot nem találtam.
+
+**p14l8 (24 pin)** – az AMD 1988 és National 1990 adatkönyvek fizikai PAL14L8 eszközöket dokumentálnak. A CUPL4 Guide National DMPAL14L8 alakját használja, de a DMPAL prefix gyártói megerősítése hiányzik. A Protel 98 katalógus Cypress PALC14L8 típust is felsorol; elsődleges Cypress adatlap nélkül ez csak másodlagos jelölt. A RAL14L8 továbbra is PAL-emulációs jelölés, nem fizikai alkatrész.
+
+A két belső cél fizikai AMD/National PAL-alias mezője frissült; a Cypress típusok és a National DMPAL prefixek külön bizonytalansági megjegyzéssel maradnak.
+
+Források:
+- AMD 1988 PAL Device Data Book: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf
+- National 1990 Programmable Logic Devices Data Book: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf
+- Protel 98 third-party device catalogue, Cypress PALC12L10/PALC14L8: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
