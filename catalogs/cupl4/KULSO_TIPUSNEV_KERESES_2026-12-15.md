@@ -2335,3 +2335,21 @@ Források:
 - National 1985 Programmable Logic Design Guide: https://archive.decromancer.ca/bitsavers.org/components/national/_dataBooks/1985_National_Programmable_Logic_Design_Guide.pdf#page=68
 - Super-EX 1990 programmer device list, National DMPAL10H8/L8: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=34
 - Lattice 2002 RAL mythical-device application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
+
+## Száztizenötödik keresési kör – p12/p14/p16 Small PAL és RAL emulációk
+
+A következő hét belső cél mind 20-pin Small PAL architektúra:
+- **p12h6 / p12l6** – AMD PAL12H6/PAL12L6 és National DMPAL12H6/DMPAL12L6. A National 1990 adatkönyv a PAL12H6/L6 fizikai eszközöket dokumentálja; a DMPAL12H6/A/A2 és DMPAL12L6/A/A2 pontos névcsaládot a korabeli Super-EX programozói lista is felsorolja.
+- **p14h4 / p14l4** – AMD PAL14H4/PAL14L4 és National PAL14H4/PAL14L4 fizikai eszközök. A CUPL4 Guide DMPAL14H4/DMPAL14L4 alakját nem igazolja külön National gyártói forrás; a DMPAL prefix nyitott marad, nem normalizáltam PAL-ra.
+- **p16h2 / p16l2 / p16c1** – AMD és National PAL16H2/PAL16L2/PAL16C1 fizikai, 20-pin Small PAL eszközök.
+
+A Lattice/SGS RAL12H6/L6, RAL14H4/L4 és RAL16H2/L2/C1 alakok nem fizikai alkatrészek: a Lattice 2002-es alkalmazási jegyzete szerint a RAL jelölések mítikus PAL-emulációs konfigurációk, amelyeket GAL16V8-on valósítanak meg. Ezeket a fizikai alias-listából kivettem, de az auditnyom megmarad.
+
+A hét belső cél fizikai PAL-alias mezője frissült; a DMPAL14H4/L4 prefix továbbra is nyitott névvariáns, nem igazolt pontos gyártói alak. Közvetlen CUPL4 4.0a JED-próba nincs dokumentálva.
+
+Források:
+- AMD 1988 PAL Device Data Book: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=114
+- National 1990 Programmable Logic Devices Data Book, product selection guide: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=19
+- National 1990 Small PAL family pin diagrams: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=44
+- Super-EX 1990 programmer list, DMPAL12H6/L6: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=34
+- Lattice 2002 RAL emulation application note: https://www.latticesemi.com/-/media/LatticeSemi/Documents/ApplicationNotes/AD/CopyingPALEPLDandPEELPatternsintoGALDevices.ashx?la=ja-JP
