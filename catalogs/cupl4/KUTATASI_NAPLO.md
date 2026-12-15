@@ -832,3 +832,12 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 MCUPL Device Selection Guide az AmPAL22V10 típust a `p22v10` családcsoport környezetében sorolja fel. Ez külső, gyártói/compiler-keresztellenőrzés, nem CUPL4 alias-bizonyíték.
 - Az AMD jelölt rekordjának forrásleírása és korlátozása, valamint a `p22v10` főlistasor összesítése frissült; a jelölt státusza változatlan.
 - A külső bizonyítéktábla 57 tételes lett; a jelölttábla 508 rekordos maradt.
+
+
+## 2026-12-15 – AMD PLPL V2.1: további 13 AmPAL-család
+
+- Az AMD 1988-as PAL Device Data Book PLPL V2.1 leírása a támogatott AmPAL eszközök között felsorolja a 18P8, 23S8, 20L10, 20RP10/8/6/4, 22XP10, 20XRP10/8/6/4, 29M16 és 29MA16 családokat.
+- Ugyanez a leírás rögzíti, hogy a támogatott eszközök adatbázisfájl-neve P betű + numerikus típusjelölés. Ez 13, már meglévő CUPL4 jelöltre ad külső P-mnemonic keresztellenőrzést.
+- A forrás AMD PLPL V2.1 dokumentáció, nem CUPL4 4.0a aliaslista. A jelöltek státusza változatlan; JED-kimenetet nem bizonyít.
+- A 13 érintett jelölt rekord kapcsolat-alapja/korlátozása és a főlista aggregált sora frissült. Új jelölt nem keletkezett.
+- A külső bizonyítéktábla 70 tételes lett; a jelölttábla 508 rekordos, a 185 érintett ID és a 326 fizikai cél változatlan.
