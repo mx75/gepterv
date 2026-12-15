@@ -401,3 +401,16 @@ Források:
 - LDI, CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, nyomtatott 221–222. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
 - Ugyanott, System Overview, CUPL modulfolyamat és CUPLB/CUPLC leírás, nyomtatott 13–14. oldal.
 - A pontosan vizsgált CUPL 4.0a forrás saját README-je: `apps_extracted/CUPL4/README` (1990.10.19.).
+
+
+## 2026-12-15 – Kiegészítő keresés: eltérő CUPL-könyvtárrevíziók és verziókontrollok
+
+- A SGS-Thomson 1992 GAL adatkönyv további CUPL 4.0a / ST-CUPL példáit is ellenőriztem. A példák g16v8s, DLIB-h-200-9 kombinációt használnak; ez nem azonos a repo CUPL4 csomagjának DLIB-h könyvtárával, és a közölt kimenet dokumentációs/expanded-product-terms lista, nem JEDEC fusemap.
+- Ugyanebben az adatkönyvben megjelenik g20v8bas és g6001 cél is, de a talált oldalak nem közölnek ezekhez JED-fusemapet. A puszta CUPL 4.0a fejléc vagy dokumentációs listing nem elég a JED-támogatás bizonyításához.
+- Egy másik keresési találat CUPL 2.15b / DLIB-h-24-9 verziójú g16v8s JED-fusemapet tartalmazott; verzióeltérés miatt nem használható a CUPL4 4.0a célkészletének bizonyítékaként.
+- A keresési körben nem került elő új, a repo 4.0a / DLIB-h könyvtárához köthető, más belső célazonosítót igazoló JED-példa. A támogatott eszközök főlistája változatlan: 1 igazolt cél (g16v8s), 326 nyitott PLD-jelölt.
+
+Források:
+- SGS-Thomson 1992 GAL Databook, g16v8s / DLIB-h-200-9 dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=151
+- SGS-Thomson 1992 GAL Databook, g20v8bas dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=187
+- SGS-Thomson 1992 GAL Databook, g6001 dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=127
