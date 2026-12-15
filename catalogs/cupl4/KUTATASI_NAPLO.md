@@ -515,3 +515,19 @@ Források:
 - National 1990 PLD Data Book: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf
 - AMD 1990 PAL Device Data Book: https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=147
 - TI TIBPAL20L8/R4 product pages: https://www.ti.com/product/TIBPAL20L8-20M ; https://www.ti.com/product/TIBPAL20R4-20M
+
+
+## 2026-12-15 – Csomagváltozatok második külső ellenőrzési köre
+
+Újabb 10 üres csomagváltozathoz találtam konkrét külső csomagolási adatot:
+
+- Signetics: `f167lcc` → PLS167 (24-pin DIP és 28-pin PLCC); `f173lcc` → PLS173 (24-pin DIP és 28-pin PLCC); `f473lcc` → PLC473 (24-pin DIP és 28-pin PLCC). Ezekhez az 1987/1989 Signetics PLD Data Book közvetlen ordering-information táblákat tartalmaz.
+- AMD/MMI: `p20rp4lcc`, `p20rp6lcc`, `p20rp8lcc`, `p20xrp4lcc`, `p20xrp6lcc`, `p20xrp8lcc`, `p20xrp10lcc`. A PADS Libraries Reference Guide AMD CAD-könyvtára a PAL20RP4L/6L/8L és PAL20XRP4L/6L/8L/10L változatokat LCC28SQ csomaghoz rendeli. Ez másodlagos CAD-könyvtári bizonyíték, nem gyártói adatlap; ezért csak csomagváltozat-jelöltként rögzítettem.
+
+A két kör együtt 26 külön, korábban üres CUPL4 csomagváltozathoz ad külső csomagolási bizonyítékot. A 108 üres csomagváltozatból így 82 marad külső csomagbizonyíték nélkül. A főlista továbbra is 326 fizikai célból 208 megnevezett és 118 üres sort tartalmaz; a főlista mezőit nem töltöttem ki automatikusan. Rendelési kód- és JED-kutatás nem történt.
+
+Források:
+- Signetics 1987 PLD Data Book, PLS167: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=192
+- Signetics 1989 PLD Data Book, PLS173: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=177
+- Signetics 1989 PLD Data Book, PLC473: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=195
+- PADS Libraries Reference Guide, AMD library, PAL20RP/PAL20XRP: https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=47
