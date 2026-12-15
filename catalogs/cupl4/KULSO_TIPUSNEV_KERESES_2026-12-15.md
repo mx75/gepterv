@@ -741,3 +741,26 @@ Forrás:
 - Még nyitott sor: **190**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Harminckettedik keresési kör – Lattice GAL és ispGAL termékindex
+
+A Lattice 1991 GAL Data Book saját termékindexe alapján **11 további jelöltsor** kapott megerősítést:
+
+- `g18v10` – GAL18V10
+- `g20ra10` – GAL20RA10
+- `g26cv12` – GAL26CV12
+- `g6001` – GAL6001
+- `g16v8s` – ispGAL16Z8
+- `g16v8ma/ms/as` – GAL16V8A/B
+- `g20v8ma/ms/as` – GAL20V8A/B
+
+A termékindex a GAL18V10, GAL20RA10, GAL26CV12, GAL6001 és ispGAL16Z8 eszközöknél pinszámot, sebességet, áramfelvételt és funkcionális besorolást is közöl. Az A/B suffix-családokat a termékindex külön GAL16V8 és GAL20V8 termékcsaládként sorolja fel. Ez elsődleges Lattice gyártói dokumentum.
+
+Forrás:
+- https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=2
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **337 / 516**.
+- Még nyitott sor: **179**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
