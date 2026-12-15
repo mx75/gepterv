@@ -342,3 +342,8 @@ A Texas Instruments 1988-as Standard TTL Logic Data Book funkcionális indexe fe
 ## TI TIBPAL20SP8 – 1988 termékadatlap (2026-12-15)
 
 A TI 1988-as Programmable Logic Data Book TIBPAL20SP8-20C/-30M adatlapja termékterm-megosztásos PAL-ként írja le a típust: 14 dedikált bemenet, 8 kimenet és 6 I/O port; 24 lábú JT, illetve 28 lábú FK/FN tokozási rajzokkal. A CUPL4 MCUPL Guide a TIBPAL20SP8 típust a p20sp8 családcsoportban sorolja fel. A jelölt külső forrásalapú státuszt kapott; a TI adatlap fizikai eszköz-/tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
+
+
+## TI PAL20L10/20X4/20X8/20X10 – 1988 XOR-IMPACt adatlapcsalád (2026-12-15)
+
+A TI 1988-as Programmable Logic Data Book külön adatlapcsaládban sorolja fel a TIBPAL20L10, TIBPAL20X4, TIBPAL20X8 és TIBPAL20X10 eszközöket, High-Performance Exclusive-OR IMPACT PAL-ként. A dokumentum 24 lábú JT és 28 lábú FK/FN tokozási rajzokat ad. A CUPL4 MCUPL Guide a megfelelő TI alapneveket a p20l10/p20x4/p20x8/p20x10 belső csoportokban sorolja fel. A négy jelölt külső forrásalapú státuszt kapott; a gyártói adatkönyv fizikai típus-/tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
