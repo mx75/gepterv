@@ -387,3 +387,20 @@ Források:
 - TI TIBPAL22VP10 datasheet: https://img.quarktwin.com/product/pdf/bf44e30829342d25a588036f6c8d8140.pdf#page=17
 - PADS 9.4 AMD library: https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=47
 - Másodlagos adapter/programozói listák: https://support.elmark.com.pl/programatory/hilo/archiwum/All-11P2/devlist/Converter.pdf#page=4 ; https://device-search.up.railway.app/sa?adapter=ASM28P
+
+
+## 2026-12-15 – Csomagváltozatok hatodik ellenőrzési köre
+
+Újabb 14 belső változathoz került külső csomagolási adat:
+
+- Lattice RAL: `p14p8lcc` → RAL14P8, `p16p6lcc` → RAL16P6, `p18p4lcc` → RAL18P4, `p20p2lcc` → RAL20P2, `p20p8lcc` → RAL20P8. Másodlagos Elnec programozói listák PLCC28 változatokat sorolnak fel; gyártói ordering táblát még nem találtam.
+- TI `p20l10lcc` → TIBPAL20L10: az 1988 TI Data Book FN (28-pin PLCC) és FK (28-pin ceramic leadless chip carrier) csomagváltozatot dokumentál. A National PAL20L10 PLCC opciója ugyanabban a National könyvben csak sales-office egyeztetéssel érhető el, ezért azt nem tekintettem megerősítettnek.
+- TI 19-input PAL család: `p19l8rlcc`, `p19r4rlcc`, `p19r6rlcc`, `p19r8rlcc` → TIBPALR19L8/R4/R6/R8; valamint `p19l8tlcc`, `p19r4tlcc`, `p19r6tlcc`, `p19r8tlcc` → TIBPALT19L8/R4/R6/R8. A TI 1988 Master Selection Guide FK/FN/JT/NT csomagokat sorol a 24-pin R19/T19 családhoz; az 1987 AMP socket katalógus a PLCC28 változatokat is egyenként felsorolja.
+
+A hat kutatási kör összesen 64 külön, eredetileg név nélküli CUPL4 csomagváltozathoz ad külső csomagolási adatot. A 108 üres csomagváltozatból 44 marad bizonyíték nélkül. A Lattice RAL tételek másodlagos programmer-lista adatai, a TI R19/T19 tételekhez gyártói package-family adat és külön socket-katalógus is rendelkezésre áll. A főlista továbbra is változatlan.
+
+Források:
+- TI 1988 Master Selection Guide: https://www.bitsavers.org/components/ti/_dataBooks/1988_SSYC005A_TI_Semiconductor_Products_Circuit_Design_Tools_and_Support_Master_Selection_Guide.pdf#page=212
+- AMP 1987 IC Socket Catalog: https://www.bitsavers.org/components/amp/catalogs/1987_87-798_AMP_IC_Sockets.pdf#page=127
+- TI TIBPAL20L10 Data Book: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=148
+- Lattice RAL package listing (secondary): https://www.elnec.com/sw/dev_html/lattice_dev.htm
