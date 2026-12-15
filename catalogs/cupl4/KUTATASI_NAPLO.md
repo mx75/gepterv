@@ -492,3 +492,26 @@ A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazol
 - Az SGS-Thomson 1988 GAL Products Manual igazolja a fizikai 24-pin GAL16Z8-at; a CUPL4 MCUPL Guide a GAL16Z8-at a base g16z8 célhoz kapcsolja. A g16z8s/ma/ms variánsok pontos leképezése nem ismert.
 - A Protel PLD katalógus és a CUPL4 MCUPL Guide igazolja a Harris HPL16P8 létezését és a p16p8 alapcsalád-környezetet; a p16p8h belső variánshoz való pontos hozzárendelés nem bizonyított.
 - Az f18v8zd/f18v8zs célokhoz nem került elő közvetlen gyártói névforrás. A tíz családváltozat közül egyik sem kapott automatikusan örökölt típusnevet.
+
+
+## 2026-12-15 – Csomagváltozatok első külső PLCC/LCC ellenőrzése
+
+A 118 név nélküli főlista-sor bontásánál 108 csomagváltozatot különítettünk el. A változatkapcsolati tábla összesen 114 csomagváltozatot tartalmaz; ebből 6 már rendelkezik kitöltött mnemonic/típusnév-mezővel, ezért nem része a 108-as üres alcsoportnak.
+
+Az első gyártói adatkönyvi ellenőrzés konkrét csomagopciót talált az alábbi CUPL4 belső változatokhoz:
+
+- Altera: `ep600lcc` → EP600 PLCC; `ep900lcc` → EP900 PLCC.
+- Lattice: `g20v8lcc` → GAL20V8A/B; `g22v10lcc` → GAL22V10; `g6001lcc` → GAL6001.
+- National: `p12l10lcc`, `p14l8lcc`, `p16l6lcc`, `p18l4lcc`, `p20l2lcc`, `p20c1lcc`, `p20l8lcc`, `p20r4lcc`, `p20r6lcc`, `p20r8lcc`, `p20ra10lcc`.
+- AMD: `p20l8lcc`, `p20r4lcc`, `p20r6lcc`, `p20r8lcc`.
+- Texas Instruments: ugyanezekhez a négy PAL20 belső változathoz a TIBPAL20L8/R4/R6/R8 chip-carrier csomagolása dokumentált.
+
+**Értelmezési korlát:** ezek külső gyártói adatkönyvi csomagolási bizonyítékok. Nem bizonyítják önmagukban, hogy a CUPL4 adott belső LCC-változata minden felsorolt gyártói alkatrészváltozattal egyenértékű, és nem bizonyítanak JEDEC-kimenetet. A gyártói típusneveket ezért a `valtozat_kapcsolatok.tsv` utolsó oszlopában külön, csomagváltozat-specifikus jelöltként rögzítettem; a főlista 118 üres mezőjét nem töltöttem ki automatikusan. Rendelési kódokat, sebesség- és hőmérséklet-suffixeket nem dolgoztam fel.
+
+Források:
+- Altera 1988 Data Book: https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=14
+- Lattice 1990 GAL Data Book: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1990_Lattice_GAL_Data_Book.pdf#page=164
+- Lattice 1991 GAL Data Book: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=2
+- National 1990 PLD Data Book: https://www.bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf
+- AMD 1990 PAL Device Data Book: https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=147
+- TI TIBPAL20L8/R4 product pages: https://www.ti.com/product/TIBPAL20L8-20M ; https://www.ti.com/product/TIBPAL20R4-20M
