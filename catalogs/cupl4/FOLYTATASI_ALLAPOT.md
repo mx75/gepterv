@@ -664,3 +664,8 @@ A repo WAITGEN.PLD/WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alter
 ## 2026-12-15 – P22CV10: PEEL22CV10/PAL22V10 JEDEC-kompatibilitás
 
 Az ICT 1989-es kézikönyve szerint a PAL22V10 JEDEC-fájlja kompatibilis a PEEL22CV10 eszközzel, fordítás nélkül használható. A CUPL4 MCUPL Guide az ICT PEEL22CV10 típust p22cv10 családkörnyezetben sorolja fel. Ez fizikai JEDEC-kompatibilitás, nem CUPL4 4.0a fitter/JED-futtatási bizonyíték. A külső bizonyítéktábla 89 tételes.
+
+
+## 2026-12-15 – Lattice GAL/CUPL compiler-support mátrix
+
+A Lattice 1991 GAL Data Book 7-1. oldali, 1991. májusi Logic Compiler Support táblázata a Logical Devices CUPL támogatását jelöli GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001 családokra. A CUPL4 MCUPL Guide a megfelelő Lattice típusokat a g16v8/g20v8/g18v10/g22v10/g26cv12/g20ra10/g6001 családkörnyezetben sorolja fel. Ez gyártói compiler-support korroboráció, nem pontos CUPL4 alias vagy JED-bizonyíték; a jelöltstátuszok változatlanok. A külső bizonyítéktábla 90 tételes.
