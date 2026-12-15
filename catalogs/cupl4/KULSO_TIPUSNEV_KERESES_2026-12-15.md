@@ -1395,9 +1395,11 @@ Források:
 - https://www.bitsavers.org/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=14
 - https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
 
-## Aktuális állapot
+## Aktuális állapot – utóellenőrzött számlálás
 
-- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **442 / 516**.
-- A fennmaradó **74 sor** nem mind egyszerűen kutatatlan: több közöttük negatív vagy nem fizikai architektúrakód-megjegyzést kapott (például RAL és Cypress generic architektúrák).
+- Külső ellenőrzési megjegyzéssel ellátott sor: **444 / 516**.
+- Külső kutatási/negatív megjegyzéssel ellátott sor: **108** (ez átfedhet az előző számmal).
+- Olyan sor, amelyen még semmilyen külső kutatási megjegyzés nincs: **0**.
+- A **72** nem megerősített sor között vannak negatív, architektúra-mnemonika, gyártói névütközés vagy elégtelen forrású jelöltek is; nem mind egyszerűen kutatatlan.
 - A fő fizikai eszközlista továbbra is **326** soros; nem módosult.
 
