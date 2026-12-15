@@ -236,3 +236,32 @@ Ez gyártói típusnév- és PLD-család-megerősítés, nem CUPL4 belső alias-
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **184 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Tizenkettedik keresési kör – Altera EP-sorozat
+
+Az Altera 1988 User-Configurable Logic Data Book közvetlen gyártói indexe külön adatlapoldalt rendel az EP310, EP320, EP512, EP600, EP610, EP900, EP910 és EP1810 EPLD-típusokhoz. A Device Selector Guide több változatnál tokcsaládot és lábszámot is közöl. További **8 jelöltsor** kapott gyártói ellenőrzési megjegyzést.
+
+Források:
+- https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=14
+- https://bitsavers.org/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=15
+
+## Tizenharmadik keresési kör – TI TIBPAL16 és Signetics 82S
+
+- A Texas Instruments PAL Programming Reference Guide a TIBPAL16L8, TIBPAL16R4, TIBPAL16R6 és TIBPAL16R8 típusokat sebesség-, hőmérséklet-, tokozási és programozói pinout-adatokkal sorolja fel. Négy további sor kapott megjegyzést.
+- A Signetics 1981 Integrated Fuse Logic adatkönyv közvetlenül leírja a 82S103, 82S151 és 82S153 eszközöket, logikai szervezéssel, kimeneti változattal és tokozással. Három további sor kapott megjegyzést.
+
+Források:
+- https://www.ti.com/lit/ug/szza050/szza050.pdf#page=1
+- https://www.ti.com/product/TIBPAL16R8-7M
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=16
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=58
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=64
+
+Ezek a források a gyártói típusnév és a fizikai PLD-létezés megerősítésére alkalmasak. Nem bizonyítják a CUPL4 belső azonosító pontos alias-kulcsát vagy a repo 4.0a binárisainak JED-kimenetét; a kapcsolatstátuszokat nem minősítettem át.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **198 / 516**.
+- Még nyitott sor: **318**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
