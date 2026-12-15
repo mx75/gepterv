@@ -309,3 +309,19 @@ Forrás: LDI CUPL Users Guide (©1983, 1998), CUPLB Module Error Messages, 221�
 - Külső adatkönyvek alapján konkrét PLCC/LCC opciót dokumentáltam 16 külön belső változathoz: Altera EP600/EP900 (2), Lattice GAL20V8/GAL22V10/GAL6001 (3), National PAL12L10/PAL14L8/PAL16L6/PAL18L4/PAL20L2/PAL20C1/PAL20L8/PAL20R4/PAL20R6/PAL20R8/PAL20RA10 (11), valamint AMD/TI PAL20L8/R4/R6/R8 (ugyanaz a 4 belső cél, két gyártói családjelölttel).
 - A gyártói típusnevek csomagváltozat-specifikus jelöltként kerültek a `valtozat_kapcsolatok.tsv` utolsó oszlopába. A főlista nem változott; nincs automatikus alapnév-örökítés, rendelésikód-kutatás vagy JED-támogatási állítás.
 - A további 92 üres csomagváltozat és a 10 családváltozat kutatása nyitott.
+
+
+## 2026-12-15 – Csomagváltozatok második külső ellenőrzési köre
+
+Újabb 10 üres csomagváltozathoz találtam konkrét külső csomagolási adatot:
+
+- Signetics: `f167lcc` → PLS167 (24-pin DIP és 28-pin PLCC); `f173lcc` → PLS173 (24-pin DIP és 28-pin PLCC); `f473lcc` → PLC473 (24-pin DIP és 28-pin PLCC). Ezekhez az 1987/1989 Signetics PLD Data Book közvetlen ordering-information táblákat tartalmaz.
+- AMD/MMI: `p20rp4lcc`, `p20rp6lcc`, `p20rp8lcc`, `p20xrp4lcc`, `p20xrp6lcc`, `p20xrp8lcc`, `p20xrp10lcc`. A PADS Libraries Reference Guide AMD CAD-könyvtára a PAL20RP4L/6L/8L és PAL20XRP4L/6L/8L/10L változatokat LCC28SQ csomaghoz rendeli. Ez másodlagos CAD-könyvtári bizonyíték, nem gyártói adatlap; ezért csak csomagváltozat-jelöltként rögzítettem.
+
+A két kör együtt 26 külön, korábban üres CUPL4 csomagváltozathoz ad külső csomagolási bizonyítékot. A 108 üres csomagváltozatból így 82 marad külső csomagbizonyíték nélkül. A főlista továbbra is 326 fizikai célból 208 megnevezett és 118 üres sort tartalmaz; a főlista mezőit nem töltöttem ki automatikusan. Rendelési kód- és JED-kutatás nem történt.
+
+Források:
+- Signetics 1987 PLD Data Book, PLS167: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1987_Signetics_pldData.pdf#page=192
+- Signetics 1989 PLD Data Book, PLS173: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=177
+- Signetics 1989 PLD Data Book, PLC473: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf#page=195
+- PADS Libraries Reference Guide, AMD library, PAL20RP/PAL20XRP: https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=47
