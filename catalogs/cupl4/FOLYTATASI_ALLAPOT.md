@@ -689,3 +689,8 @@ A Lattice 1991 GAL Data Book compiler-support mátrixa a Logical Devices CUPL t�
 ## 2026-12-15 – Aktuális jelöltstatisztika a Lattice GAL-bővítés után
 
 Az 514 rekordos jelölttábla jelenlegi kategóriái: 437 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 22 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 77 rekord 52 ID-t, ebből 36 ID átfedés és 16 csak a nem-családcsoportos kategóriákban szerepel. A teljes unió 185 ID; a főlista 326 fizikai célazonosítója változatlan.
+
+
+## 2026-12-15 – ispGAL16Z8 / G16V8S
+
+A Lattice 1991 GAL Data Book az ispGAL16Z8 Simple módjához CUPL G16V8S device type-ot rendel, és azt írja, hogy GAL16V8-ként kezelhető, GAL16V8 JEDEC-fájlokkal programozható. A CUPL4 0DEV.LST-ben szerepel g16v8s, ezért a Lattice ispGAL16Z8 külső forrásalapú jelöltként bekerült. A forrás későbbi a repo 4.0a csomagjánál; runtime-próba nincs.
