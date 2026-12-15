@@ -121,7 +121,7 @@ A hét `.DL` forrás és a végső `CUPL.DL` ASCII szövegében nem találtam gy
 
 ## Támogatási státusz – fontos korlátozás
 
-A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott eszköz. A CUPLB programban létezik a `0015cb device not yet fully supported` végzetes hibakód; ezért a device-library jelenlét és a közös JEDEC-kódútvonal nem bizonyítja minden egyes cél teljes támogatását. A főlista ezért jelenleg egyetlen, külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi jelölt az `eszközjelöltek.tsv` fájlban marad.
+A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában csak az a cél szerepelhet támogatottként, amelyhez célazonosító-szintű JED-bizonyíték van. A CUPLB hibaüzenet-táblájában megtalálható a `device not yet fully supported` szöveg, de a `0015cb` jelölés és a szöveg közötti kapcsolat, valamint a kiváltó feltétel nem azonosított. A főlista jelenleg egyetlen, külső JED-példával igazolt sort tartalmaz (`g16v8s`); a többi 326 cél jelölt marad.
 
 ## JEDPROBE – opcionális, nem kötelező segédeszköz
 
@@ -131,12 +131,11 @@ A 327 fizikai PLD-azonosító jelenleg **jelölt**, nem véglegesen támogatott 
 
 ## Következő konkrét lépések
 
-1. A hét eredeti `.DL` forrás és a végső `CUPL.DL` struktúrájának további statikus vizsgálata: rekordhatárok, belső azonosítók, könyvtári metaadatok és a CBLD által használt struktúra.
-2. A `0015cb device not yet fully supported` hibakód előfeltételeinek vizsgálata a CUPL4 saját fitter/compiler nyomaiból; az általános hibaüzenetet nem szabad automatikusan minden célra érvényesnek tekinteni.
-3. A típusnév nélküli fizikai PLD-azonosítók feloldása kizárólag CUPL4 saját binárisokból, README-ből és dokumentációból. A PTOC és külső források csak elkülönített jelöltek maradnak.
-4. A MCUPL Device Selection Guide és a belső mnemoniclista közötti, jelenleg csak jelölt kapcsolatokat tovább bontani; a több gyártói nevet/mnemonicot tartalmazó eseteket nem szabad sorrend alapján párosítani.
-5. Az explicit LCC/PGA jelölések és egyéb, CUPL4-forrásban ténylegesen megadott tokozási információk ellenőrzése; a lábszámból továbbra sem következtetünk tokozásra.
-6. A statikus bizonyítékok alapján a főlista státuszainak felülvizsgálata. JEDPROBE csak konkrétan indokolt, feloldatlan cél esetén használható opcionális kiegészítésként.
+1. A CUPL4 saját 106 fájlos forráskészletének szöveges és könyvtári leltára lezárult; a 327 fizikai PLD-cél, a 533 soros MCUPL Guide-kivonat, a 142 üres típusnévmező és a 132 változatkapcsolat külön állományokban rögzített.
+2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
+3. A 126 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 18 családváltozatra. A CUPL4 saját forrásaiban nincs további közvetlen gyártói alias-bizonyíték; névátörökítés nem történt.
+4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
+5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt sor van: `g16v8s`.
 
 ## Korlátok és tiltások
 
