@@ -380,3 +380,27 @@ Források:
 - Még nyitott sor: **294**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Tizennyolcadik keresési kör – Cypress ECL 16P8/16P4
+
+A Cypress 1990 BiCMOS/CMOS Data Book termékválasztója és eszközindexe alapján **6 további jelöltsor** kapott külső gyártói megjegyzést:
+
+- `p16p8c` – 10E301 (a gyártói teljes alak: CY10E301)
+- `p16p8clcc` – 10E301 (a gyártói teljes alak: CY10E301)
+- `p16p4c` – 10E302 (a gyártói teljes alak: CY10E302)
+- `p16p4clcc` – CY10E302
+- `p16p4clcc` – 10E302 (a gyártói teljes alak: CY10E302)
+- `p16p4clcc` – CY100E302
+
+A gyártói adatkönyv a CY10E301/CY100E301 (16P8) és CY10E302/CY100E302 (16P4) eszközöket 24 lábú ECL PLD-ként sorolja fel. A „10E301/10E302” előtag nélküli rövid alak nem külön gyártói rendelési kód; ezt a TSV megjegyzése külön rögzíti.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf#page=29
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1990_Cypress_BiCMOS_CMOS_Data_Book.pdf#page=11
+- https://bitsavers.trailing-edge.com/components/cypress/_dataBooks/1989_CMOS_BiCMOS_Data_Book.pdf#page=21
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **228 / 516**.
+- Még nyitott sor: **288**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
