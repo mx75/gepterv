@@ -659,3 +659,8 @@ A repo WAITGEN.PLD/WGTTL.PLD példái `Device f155` mellett PAL16R4/82S155 alter
 ## 2026-12-15 – Jelölt-azonosító átfedés a PAL16R4 bővítés után
 
 Újraszámolva: 514 rekord; 444 családcsoport/prefix rekord 171 ID-n; a másik 70 rekord 49 ID-t érint. Az ID-halmazok 35 elemben átfednek, 14 ID csak a nem-családcsoportos kategóriákban szerepel; teljes unió 185 ID. A 70 nem-családcsoportos rekord 15 PTOC és 55 egyéb rekord.
+
+
+## 2026-12-15 – P22CV10: PEEL22CV10/PAL22V10 JEDEC-kompatibilitás
+
+Az ICT 1989-es kézikönyve szerint a PAL22V10 JEDEC-fájlja kompatibilis a PEEL22CV10 eszközzel, fordítás nélkül használható. A CUPL4 MCUPL Guide az ICT PEEL22CV10 típust p22cv10 családkörnyezetben sorolja fel. Ez fizikai JEDEC-kompatibilitás, nem CUPL4 4.0a fitter/JED-futtatási bizonyíték. A külső bizonyítéktábla 89 tételes.
