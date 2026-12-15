@@ -1717,3 +1717,34 @@ Forrás:
 - Data I/O 1991 PLD Wall Chart, CMOS PLDs: https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=18
 
 A három HPL20R jelöltet nem javítottam automatikusan 16RC-re: az eltérő architektúra miatt ez nem bizonyítható névazonosság.
+
+
+## Nyolcvanegyedik keresési kör – p22cv10 gyártói típusnév feloldása
+
+A CUPL4 saját fájljai alapján a korábbi AMD/MMI AMPAL22CV10 jelöltet nem lehetett gyártói típusnévként elfogadni. A belső 0DEV.LST a következő külön célokat tartalmazza:
+- p22cv10 – 24 láb, belső device ID 5838, 132
+- p22cv10z – 24 láb, belső device ID 5873, 132
+- p22cv10lcc – 28 láb, belső device ID 5838, 132
+
+A CUPL4 saját MCUPL.EXE Device Selection Guide listájában a p22cv10 család alatt ezek a gyártói sorok állnak:
+- Gould PEEL22CV10
+- ICT PEEL22CV10
+- Gould PEEL22CV10Z
+- ICT PEEL22CV10Z
+- AMD/MMI AMPAL22CV10 (ezt a pontos alakot külső gyártói forrás nem támasztja alá)
+
+Az ICT 1989-es PEEL Software and Applications Handbook 2-7. oldala a PEEL22CV10 és PEEL22CV10Z eszközöket célként sorolja fel, és kifejezetten kimondja, hogy a PAL22V10 JEDEC-fájlja kompatibilis a PEEL22CV10 eszközzel, ezért nem igényel fordítást. Ez erős külső bizonyíték a PEEL22CV10 fizikai eszközre és a PAL22V10 JEDEC-fájl kompatibilitására. A Z változat külön célként szerepel, ezért nem vonom össze automatikusan a két belső CUPL4 ID-t.
+
+Következtetés:
+- p22cv10 → PEEL22CV10 (Gould/ICT listázás; ICT gyártói JEDEC-kompatibilitási bizonyítékkal)
+- p22cv10z → PEEL22CV10Z (Gould/ICT listázás; ICT kézikönyvben célként szerepel)
+- AMPAL22CV10 → nem igazolt pontos gyártói típusnév; a CUPL4 nyers gyártói listájának hibás/összecsúszott bejegyzéseként kezelendő, nem önálló fizikai alkatrészként.
+- A p22cv10lcc külön 28 lábú belső cél; a jelenlegi külső bizonyíték önmagában nem igazolja, hogy ez a PEEL22CV10 valamely konkrét LCC rendelési kódja.
+
+Források:
+- ICT 1989 PEEL Software and Applications Handbook, JEDEC File Translator 2.0: https://bitsavers.trailing-edge.com/components/ict/apeel/1989_ICT_PEEL_Software_and_Applications_Handbook.pdf#page=14
+- ICT 1989 PEEL Software and Applications Handbook, Translate a PLD File to a PEEL Device: https://bitsavers.org/components/ict/apeel/1989_ICT_PEEL_Software_and_Applications_Handbook.pdf#page=30
+- CUPL4 eredeti belső lista: apps_extracted/CUPL4/0DEV.LST
+- CUPL4 eredeti MCUPL gyártói lista: catalogs/cupl4/mcupl_gyartoi_lista.tsv
+
+A név szerinti nyitott jelöltek száma ezzel 4-ről 3-ra csökken. A három Harris HPL20R4/R6/R8 továbbra is nyitott/igazolatlan; a korábbi AMPAL22CV10 jelöltet nem tartom fenn fizikai alkatrészként. Ez nem jelenti azt, hogy a CUPL4 közvetlen JED-kimeneti támogatását már kipróbáltuk.
