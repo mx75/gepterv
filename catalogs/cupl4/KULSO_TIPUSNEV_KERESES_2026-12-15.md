@@ -982,3 +982,22 @@ Források:
 - Még nyitott sor: **124**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenkettedik keresési kör – Fairchild 16P8B és 16RPxB
+
+**3 további jelöltsor** kapott gyártói megerősítést:
+
+- `p16p8` – F16P8
+- `p16rp4` – F16RP4
+- `p16rp6` – F16RP6
+
+A Fairchild 1986 Memory Data Book TTL Programmable Logic fejezete a 16P8B, 16RP4B és 16RP6B típusokat név szerint felsorolja, 20 lábú DIP/ceramic és flat-pack kivitelekkel. A CUPL4 jelölttábla F-prefixe architektúra-mnemonikának tűnik; a gyártói alkatrészjelölés a 16P8B/16RPxB alak.
+
+Forrás:
+- https://www.rsp-italy.it/Electronics/Databooks/Fairchild/_contents/Fairchild%20Memory%20Data%20Book%201986.pdf#page=8
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **395 / 516**.
+- Még nyitott sor: **121**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
