@@ -51,7 +51,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
 - 208 eszközsorban van kitöltve a `cupl4_mnemonic_vagy_tipusnev` mező; 118 sorban üres. Ez nem 118 ismeretlen gyártói típust jelent: a 118 üres cella 108 csomagváltozatra és 10 belső családváltozatra esik. A változatok alapkapcsolatait és külső névjelöltjeit a `valtozat_kapcsolatok.tsv` külön kezeli.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 507 külön gyártói típusnév-jelölt 185 belső CUPL4-azonosítóhoz rendelve; a 326 soros főlistában 185 sorhoz kapcsoltuk őket, 141 sorhoz nincs ilyen jelölt. A jelöltek nem elfogadott aliasok: a 448 MCUPL-sor családcsoport-/prefix-illesztésen alapul, 15 a PTOC PALASM→CUPL segédprogramból származik, a fennmaradó 44 különféle README-, példa-, kézikönyv- vagy külső bizonyítékot használ. A forrás és a feloldatlan kérdés a főlista új mezőiben és a `gyartoi_tipusnevek_jeloltek.tsv` fájlban is látható. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat.
+- 508 külön gyártói típusnév-jelölt 185 belső CUPL4-azonosítóhoz rendelve; a 326 soros főlistában 185 sorhoz kapcsoltuk őket, 141 sorhoz nincs ilyen jelölt. A jelöltek nem elfogadott aliasok: a 448 MCUPL-sor családcsoport-/prefix-illesztésen alapul, 15 a PTOC PALASM→CUPL segédprogramból származik, a fennmaradó 45 különféle README-, példa-, kézikönyv- vagy külső bizonyítékot használ. A forrás és a feloldatlan kérdés a főlista új mezőiben és a `gyartoi_tipusnevek_jeloltek.tsv` fájlban is látható. A 118 üres főlista-mezőt nem szabad 118 gyártói név nélküli eszközként értelmezni: 108 csomagváltozat és 10 belső családváltozat.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
@@ -133,21 +133,21 @@ A felhasználó azt is jelezte, hogy korábbi tesztben TIBPAL22V10 alkatrészt h
 
 ## Gyártói típusnév-jelöltek összekapcsolása a főlistával (2026-12-15)
 
-A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 507 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 448 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 507 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
+A `tamogatott_eszközök.tsv` 14 oszlopos lett. Az utolsó két oszlop (`kulso_gyartoi_tipusnev_jeloltek_osszesitve`, `jeloltek_forras_es_korlatozas`) a `gyartoi_tipusnevek_jeloltek.tsv` 508 rekordját belső CUPL4-azonosító szerint összerendeli a 326 soros főlistával. 185 célazonosítóhoz tartozik legalább egy jelölt; 141-hez nincs ilyen jelölt. Az összerendelés nem változtatta meg a 326 célkészletet, a belső mnemonicokat vagy a közvetlen README-alapú gyártói megfeleltetéseket. A jelöltek nem lettek automatikusan elfogadott aliasok: minden jelölt mellett megmaradt az eredeti kapcsolat-alap és a megoldatlan kérdés. Különösen a 448 MCUPL családcsoport-/prefix-illesztésen alapuló és a 15 PTOC-listából származó tétel csak jelöltként kezelendő. A 508 rekord 185 azonosítóhoz történő aggregálása csak megjelenítési/összerendelési művelet; nem jelent új bizonyítékot vagy támogatási állítást.
 
 
 ## A gyártói típusnév-jelöltek kapcsolatának bizonyossági szintje (2026-12-15)
 
 A `gyartoi_tipusnevek_jeloltek.tsv` első mezője most `cupl4_belso_azonosito_jelolt`: ez kifejezetten jelzi, hogy a gyártói név és a belső célazonosító kapcsolata nem minden esetben bizonyított. Új `kapcsolat_szintje` oszlop került a táblába, és a főlista `jeloltek_forras_es_korlatozas` mezője is tartalmazza ezt a besorolást.
 
-A 507 rekord besorolása:
+A 508 rekord besorolása:
 
 - 448 `CSALADCSOPORT_PREFIX_ALAPU_JELOT`: MCUPL Device Selection Guide családcsoport/prefix szerinti jelölt; nem bizonyított, hogy a csoportban felsorolt minden gyártói típus az adott CUPL4 belső azonosító pontos aliasa.
 - 15 `PTOC_KULSO_SEGEDPROGRAM_LISTA`: a PALASM→CUPL segédprogram típusnév-listájából származik; ez önmagában nem CUPL4 alias- vagy JED-támogatási bizonyíték.
 - 12 `README_TOBBES_NEV_NEM_EGYERTELMU`: a README több nevet/mnemonicot közöl, de az egyedi párosítás nem egyértelmű.
 - 11 `MCUPL_CELCSOPORT_VAGY_MENU_KONTEXTUS`: MCUPL-célcsoport vagy menükörnyezet adja a kapcsolatot; az egyedi alias-kulcs nincs igazolva.
 - 9 `CUPL_PELDA_VAGY_KEZIKONYV_KAPCSOLAT`: példa- vagy kézikönyvi előfordulás kapcsolódik a CUPL4 belső célhoz; a példában szereplő név nem feltétlen gyártói alias.
-- 12 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
+- 13 `KULSO_FORRAS_ALAPU_JELOT`: külső dokumentum vagy adatkönyv által támogatott jelöltkapcsolat, a rekordban megőrzött korlátozással.
 
 Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 448-as csoport különösen családszintű kutatási irány, nem 448 egyedi igazolt megfeleltetés.
 
@@ -179,9 +179,16 @@ Az 1990-es Altera Data Book az EP900 család tagjaként sorolja fel az EP910-et;
 
 Az 1989-es Intel Microcomputer Programmable Logic Handbook a 5C121 adatlapján kifejezetten azt állítja, hogy az Intel 5C121 teljesen kompatibilis az Altera EP1210-zel. A CUPL4 MCUPL Device Selection Guide az EP1210-et az `ep1200` célcsoporthoz társítja. Ezért a `Intel:5C121` külső kompatibilitási jelöltként bekerült a jelölttáblába és az `ep1200` főlistasor összesítésébe. A forrás nem mondja ki, hogy a CUPL4 4.0a `ep1200` belső célazonosító explicit aliasa a 5C121; ezért a kapcsolat jelölt marad, és nem bizonyít JED-kimenetet.
 
-A frissítés után a jelölttábla 507 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
+A frissítés után a jelölttábla 508 rekordos: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 12 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 soros fizikai főlista változatlan.
 
 
 ## P22V10 – Atmel és TI külső keresztmegfeleltetések (2026-12-15)
 
 A 1996-os WinCUPL 4.7b gyártói kereszthivatkozása az Atmel AT22V10/L DIP-változatot `P22V10`, a PLCC-változatot `P22V10lcc` néven sorolja fel (ajánlott verziószint: 2.11a). A TI 1989-es proLogic 1.97 kézikönyvének B függeléke a `TIBPAL22V10` típust explicit módon `P22V10` névhez rendeli. Mindkettő erősíti a `p22v10` családhoz kapcsolt Atmel és TI jelölteket. Ezek azonban másik/későbbi fejlesztőkörnyezetek keresztmegfeleltetései, nem a CUPL4 4.0a saját aliaslistája; a két jelölt státusza ezért változatlan.
+
+
+## G22V10 – Atmel ATF22V10B/L külső keresztmegfeleltetés (2026-12-15)
+
+Az 1996-os WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference az Atmel `ATF22V10B/L` típust DIP esetén `G22V10`, PLCC esetén `G22V10lcc` mnemonicra rendeli (ajánlott verziószint: 2.11a). Ez a gyártói név új, külső forrásalapú jelöltként bekerült a `g22v10` főlistasorhoz. A megfeleltetés későbbi WinCUPL-verzióból származik, ezért nem bizonyít CUPL4 4.0a alias-támogatást vagy JED-kimenetet; a jelölt státusza változatlan.
+
+A jelölttábla frissített állapota 508 rekord: 448 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 9 példa-/kézikönyv-kapcsolat és 13 külső forrásalapú jelölt. A 185 érintett belső azonosító és a 326 fizikai célazonosító változatlan; a külső bizonyítéktábla 41 tételes.
