@@ -356,3 +356,27 @@ Ezek gyártói típusnév-bizonyítékok; nem jelentenek CUPL4 belső alias- vag
 - Még nyitott sor: **296**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Tizenhetedik keresési kör – TI PAL16HD8/LD8 és Altera Classic névütközés
+
+További **2 jelöltsor** kapott gyártói megerősítést:
+
+- `p16hd8` – TIBPAL16HD8
+- `p16ld8` – TIBPAL16LD8
+
+A TI 1988 Standard TTL Logic Data Book funkcionális indexe mindkét típust külön sorban felsorolja, 20 lábú, 16 bemenetű eszközként; a HD8 aktív magas, az LD8 aktív alacsony kimenetű változat. A dokumentumszám mindkét sorban TBA, ezért a típusnév és a kivitel igazolt, de a teljes adatlap-hivatkozás még hiányzik.
+
+Forrás: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Standard_TTL_Logic_Data_Book.pdf#page=43
+
+**EP-sorozat gyártói névütközés:** az Altera 1991 Data Book Classic EPLD családként sorolja az EP330, EP610, EP630, EP910 és EP1810 típusokat; ezzel párhuzamosan a TI saját 1989-es EP330 termék-előnézete is előkerült. Emiatt az EP-jelöltek gyártómezőjét nem írtam át automatikusan: a párhuzamos gyártói/forgalmazói névhasználatot külön kell tisztázni. Az Altera dokumentum a család létezését és az Altera-kapcsolatot igazolja, de a CUPL4 belső alias-kulcsát nem.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1991_Altera_Data_Book.pdf#page=13
+- https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1991_Altera_Data_Book.pdf#page=7
+- TI EP330 termék-előnézet: https://device.report/m/7eccfd4f8a63177bc9aa8510ee8f21030c0d3c38b7971bc0430a5d81120a6368
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **222 / 516**.
+- Még nyitott sor: **294**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
