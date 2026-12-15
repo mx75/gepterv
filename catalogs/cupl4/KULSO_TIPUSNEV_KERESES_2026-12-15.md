@@ -1808,3 +1808,16 @@ Források:
 - Signetics 1991 Programmable Logic Devices Data Handbook, PL020R/PLUS20R sorozat: https://www.bitsavers.org/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf#page=143
 
 A három Harris névjelöltet a továbbiakban nem tartom nyitott kutatási tételnek. A CUPL4 MCUPL nyers listájában szereplő sorok megmaradnak, de az értékelésük elvetett gyártói típusnév-hozzárendelés.
+
+
+## Nyolcvanötödik keresési kör – nyitott gyártói típusnév-jelöltek állapotának ellenőrzése
+
+A három Harris HPL20R jelölt elvetett alias-kapcsolatként került vissza a jelölttáblába, hogy a CUPL4 eredeti MCUPL-listájából származó nyers adat és az elvetés indoka később is visszakövethető legyen.
+
+Ellenőrzött állapot:
+- Típusnév-jelöltek: 516 adat sor.
+- Harris HPL20R4/R6/R8: 3 sor, mindhárom ELVETETT_GYARTOI_ALIAS_JELOT státuszban.
+- A korábban névütközéses AMPAL22CV10: továbbra is nem igazolt, hibás/összecsúszott listaelem; nem fizikai alkatrészként kezelve.
+- A korábban nyitott, pontos fizikai gyártói típusnév-jelöltek közül jelenleg nincs olyan, amelyet továbbra is nyitottként tartok fenn.
+
+Fontos határ: a jelölttáblában maradó 391 CSALADCSOPORT_PREFIX_ALAPU_JELOT sor nem 391 igazolt fizikai alkatrész és nem 391 új, nyitott rendelési kód. Ezek család-/architektúra-prefix alapján képzett gyártói névjelöltek; a konkrét gyártói eszközazonosság és a CUPL4 JED-kimeneti támogatás ettől külön kérdés. A jelenlegi kör a három Harris HPL20R téves gyártói hozzárendelését zárta le, nem minősítette át a teljes 516 soros jelölttáblát.
