@@ -619,3 +619,8 @@ A Tektronix 1990/1991-es szervizkézikönyvében szerepel Device p22v10 fejléc�
 ## 2026-12-15 – Cypress PALC22V10 és PAL22V10C különválasztása
 
 Az 1994-es Cypress adatkönyv a PALC22V10, PALC22V10B és PAL22V10C típusokat külön termékként sorolja fel. A CUPL4 README csak a PAL22V10C→P22V10 kapcsolatot mondja ki; a PALC22V10 külön jelölt marad, nem örökli automatikusan a másik típus megfeleltetését. A külső bizonyítéktábla 79 tételes, a jelölttábla 511 rekordos.
+
+
+## 2026-12-15 – Jelölt-azonosító átfedés pontosítása
+
+Újraszámolva: a családcsoport/prefix kategória 447 rekordot és 171 belső ID-t tartalmaz; a többi kategória 64 rekordja 46 ID-t érint. A két ID-halmaz 32 elemben átfed; csak 14 ID szerepel kizárólag a családcsoporton kívüli kategóriákban. Így a teljes unió 185 belső ID. A README korábbi „44 további ID” száma hibás volt, javítva.
