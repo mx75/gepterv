@@ -1000,3 +1000,8 @@ A Lattice ispGAL16Z8 új g16v8s jelöltként bekerült. Az aktuális jelölttáb
 ## 2026-12-15 – Signetics 82S→PLS átnevezések nyolc F-családban
 
 Az 1991-es Signetics/Mullard katalógus explicit átnevezési adatokat ad: 82S103→PLS103, 82S151→PLS151, 82S157→PLS157, 82S159→PLS159, 82S161→PLS161, 82S162→PLS162, 82S167/82S167A→PLS167/PLS167A, 82S168/82S168A→PLS168/PLS168A. A CUPL4 MCUPL Guide a megfelelő Signetics neveket a f103/f151/f157/f159/f161/f162/f167/f168 csoportokban sorolja fel. A 16 jelölt külső forrásalapú státuszt kapott; az internal ID kapcsolat továbbra is MCUPL családkörnyezetből származik, nem közvetlen alias-táblából.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika a Signetics 82S/PLS átnevezések után
+
+A nyolc F-család 16 Signetics 82S/PLS jelöltje külső forrásalapú státuszt kapott. Az aktuális 515 rekordos jelölttábla: 421 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 39 külső forrásalapú jelölt. A családcsoportos 421 rekord 163 ID-t érint; a másik 94 rekord 60 ID-t, 38 ID átfedéssel és 22 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID. A külső bizonyítéktábla 91 tételes.
