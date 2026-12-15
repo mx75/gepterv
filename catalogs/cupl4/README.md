@@ -168,3 +168,8 @@ A CUPL4 README az Intel 5AC312-t és az Altera EP512-t is az automatikus product
 ## EP600 család – EP610/EP630 (2026-12-15)
 
 Az 1990-es Altera Data Book kifejezetten azt írja, hogy az EP600 sorozat tagjai az EP610A, EP630 és EP610. A CUPL4 README közvetlenül az EP630-at rendeli az EP600 belső mnemonichoz, ezért az EP610 a gyártói családtagság alapján erős családszintű jelölt ugyanahhoz a célhoz. Ez azonban nem egyedi CUPL4 alias-kulcs: az EP610 nem került át az igazolt gyártói megfeleltetések közé, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet.
+
+
+## EP900 és EP1800 családtagok (2026-12-15)
+
+Az 1990-es Altera Data Book az EP900 család tagjaként sorolja fel az EP910-et; az EP1800 család tagjaként pedig az EP1810-et (és EP1830-at). A CUPL4 MCUPL Guide az EP910-et az `ep900`, az EP1810-et az `ep1800` belső célcsoporttal kapcsolja össze. Az Intel 5C180 adatlapja 48 makrocellás, 1800-gate EPLD-t ír le, ami architekturálisan összhangban van az Altera EP1810 48 makrocellás családjával. Ezek a források a családszintű kapcsolatot erősítik, de nem adnak egyedi CUPL4 alias-kulcsot; az EP910, EP1810 és 5C180 jelöltek maradnak.
