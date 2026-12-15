@@ -49,9 +49,9 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 ## Jelenlegi leltár
 
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
-- 199 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 127 belső azonosító megnevezése még feloldatlan.
+- 208 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 118 belső azonosító megnevezése még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 506 külön, még fel nem oldott típusnév-jelölt; ezek közül 9 üres típusnévmezőjű belső azonosítóhoz van legalább egy névjelölt, 118-hoz nincs. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
+- 506 külön, még fel nem oldott gyártói típusnév-jelölt; ezek alternatív aliasai a már megnevezett architektúráknak. A 118 üres főlista-mezőhöz nincs közvetlen névjelölt. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
