@@ -1760,3 +1760,19 @@ A három Harris jelöltet ezért továbbra is:
 - nyitott, de jelenlegi bizonyíték alapján valószínűleg téves gyártói hozzárendelésként
 
 tartom nyilván. A következő kutatási lépés csak új, elsődleges Harris vagy korabeli programozói forrás esetén indokolt; a már vizsgált 1984-es terméklista és 1991-es wall chart ismétlése nem hozna új bizonyítékot.
+
+
+## Nyolcvanharmadik keresési kör – ICT gyártói adatkönyvvel megerősített névütközés
+
+Az ICT 1990 CMOS Programmable Products Data Book PEEL22CV10 adatlapja elsődleges gyártói bizonyítékot ad:
+- A PEEL22CV10 fizikai, CMOS EEPROM-alapú, újraprogramozható PLD.
+- Az ICT kifejezetten teljes funkcionális és JEDEC-fájl kompatibilitást állít a **bipoláris AmPAL22V10** és a **CMOS PALC22V10** eszközökkel.
+- A PEEL22CV10Z külön adatlapot kapott; az ICT leírja, hogy a kiterjesztett makrocella-konfigurációk használatához a Z eszközt kell kiválasztani.
+
+Ez egyértelművé teszi a korábbi AMPAL22CV10 névütközés eredetét: a gyártói adatlap két külön nevet használ, AmPAL22V10 és PALC22V10. Az összefűzött AMPAL22CV10 alak nem szerepel, ezért nem tekintem fizikai alkatrésznek. A CUPL4 p22cv10 családhoz tartozó igazolt fizikai jelölt a PEEL22CV10; a p22cv10z célhoz a PEEL22CV10Z külön névként marad.
+
+A p22cv10lcc belső azonosító 28 lábas változatának pontos rendelési/package megfeleltetését most sem állítom, mert ez már a későbbi tokozás-/order-code körbe tartozik.
+
+Forrás:
+- ICT 1990 CMOS Programmable Products Data Book, PEEL22CV10 adatlap: https://bitsavers.org/components/ict/1990_ICT_CMOS_Programmable_Products.pdf#page=101 (különösen a 5-22–5-26. oldalak)
+
