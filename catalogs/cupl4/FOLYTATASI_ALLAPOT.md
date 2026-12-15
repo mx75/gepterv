@@ -179,19 +179,19 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 **3. MCUPL Guide és belső Device List**
 - A Device Selection Guide javított nyers listája 533 gyártó–típusnév bejegyzést tartalmaz.
-- A korábbi 473 illesztéshez 8 családcsoport-alapú jelölt, valamint 2 közvetlen Guide-név/0DEV-ID egyezés (PLX448→plx448 és PLD9000→pld9000) társult; összesen 483 jelölt kapcsolat tartozik 180 különböző CUPL4 belső ID-hez.
-- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért kizártam. További 8 bejegyzés családcsoport-alapú ID-jelöltet kapott (EP310→ep300; 82S101/PLS101→f100; 87X840/TIFPLA840→f839; TC9801P→f9800; PALCE16V8→g16v8; PALCE20V8→g20v8), de ezek nem explicit alias-kapcsolatok. Két korábban kihagyott, közvetlen név/ID-egyezést is felvettem: PLX448→plx448 és PLD9000→pld9000. Négy Guide-bejegyzés maradt egyeztetés nélkül: EP512, 93Z458, 93Z459 és PLX464.
+- A korábbi 473 illesztéshez 11 családcsoport-alapú jelölt, valamint 2 közvetlen Guide-név/0DEV-ID egyezés (PLX448→plx448 és PLD9000→pld9000) társult; összesen 486 jelölt kapcsolat tartozik 180 különböző CUPL4 belső ID-hez.
+- 46 Guide-bejegyzés a külön Bipolar PROM szakaszhoz tartozik, ezért kizártam. További 11 bejegyzés családcsoport-alapú ID-jelöltet kapott (EP310→ep300; EP512→ep312; Fairchild 93Z458/459→f100; Signetics 82S101/PLS101→f100; National 87X840 és TI TIFPLA840→f839; TC9801P→f9800; PALCE16V8→g16v8; PALCE20V8→g20v8), de ezek nem explicit alias-kapcsolatok. Két közvetlen név/ID-egyezést is felvettem: PLX448→plx448 és PLD9000→pld9000. Egy Guide-bejegyzés maradt egyeztetés nélkül: PLX464.
 - A belső Device List 180 menüeleméből 177 egyezik a `0DEV.LST`-vel; két MISC kategória és a P23SV8 nem. A 177 menü-mnemonicból 117 korábban üres típusnévmezőt töltött ki.
 
 ### Módosított kutatási állomány
 
-- `mcupl_gyartoi_lista.tsv`: 483 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 4 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új Guide-kapcsolattal bővült (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés).
+- `mcupl_gyartoi_lista.tsv`: 486 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 1 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új Guide-kapcsolattal bővült (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés).
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
 ### Következő munka – ugyanebben a CUPL4-körben
 
-1. A 1 közvetlenül nem egyeztetett MCUPL Guide-bejegyzés további CUPL4-belső ellenőrzése: PLX464.
+1. Az egyetlen közvetlenül nem egyeztetett MCUPL Guide-bejegyzés: PLX464; a 0DEV.LST-ben nincs hozzá belső célazonosító.
 2. A 126 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
 3. A CUPLB `0015cb` hibájának statikus vezérlési útvonal-vizsgálata csak akkor folytatható, ha a bináris szerkezete további konkrét támpontot ad; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
