@@ -414,3 +414,13 @@ Források:
 - SGS-Thomson 1992 GAL Databook, g16v8s / DLIB-h-200-9 dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=151
 - SGS-Thomson 1992 GAL Databook, g20v8bas dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=187
 - SGS-Thomson 1992 GAL Databook, g6001 dokumentációs példa: https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=127
+
+
+## 2026-12-15 – CSIM/JED adatfolyam pontosítása
+
+- Az Elektronika Praktyczna 2/94 cikkének JED-példája továbbra is ugyanazt a `g16v8s` célt igazolja, tehát új belső célazonosító nem került elő.
+- A CUPL Users Guide adatfolyam-leírása alapján pontosítani kell a korábbi rövid megfogalmazást: a CUPL fordító hozza létre a letölthető JED/fusemap fájlt; a CSIM a szimuláció után a sikeresen ellenőrzött tesztvektorokat ehhez a már létező letöltési fájlhoz fűzheti hozzá. Az EP 2/94 cikkben bemutatott JED tehát nem pusztán a CSIM által a semmiből előállított fájl: a fuse-adatok a CUPL fordítási kimenetéhez tartoznak, a tesztvektoros kiegészítés a CSIM művelete.
+- A kézikönyv 1998-as, ezért az adatfolyam-értelmezés a CUPL rendszer dokumentált működését támasztja alá, nem önmagában a konkrét 1990-es 4.0a build egyedi viselkedését. Az EP cikk fejlécében CUPL 4.0a / DLIB-h-26-9 / `g16v8s` szerepel. Ez a második, független külső forrás továbbra is ugyanazt az egy célt erősíti meg.
+- A JED főlista változatlan: 1 igazolt belső cél (`g16v8s`), 326 nyitott PLD-jelölt.
+
+Forrás: LDI CUPL Users Guide (©1983, 1998), CUPL Data Flow, 5. oldal (a CUPL által létrehozott letöltési fájlhoz a CSIM hozzáfűzheti a tesztvektorokat), valamint Output Files, 156. oldal: https://www.qsl.net/bh1phl/a/cupl_for_gal16v8/CUPL_USERS_GUIDE.pdf
