@@ -1984,3 +1984,25 @@ Források:
 - AMD 1983 AmPAL16H8 logic diagram: https://ftpmirror.your.org/pub/misc/bitsavers/components/amd/programmable_logic/1983_AMD_Programmable_Array_Logic_Handbook.pdf#page=54
 - Harris 1984 Bipolar Digital Data Book, AMD/MMI cross-reference: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=17
 - TI 1988 Semiconductor Products Circuit Design Tools and Support Master Selection Guide: https://www.bitsavers.org/components/ti/_dataBooks/1988_SSYC005A_TI_Semiconductor_Products_Circuit_Design_Tools_and_Support_Master_Selection_Guide.pdf#page=211
+
+## Kilencvennegyedik keresési kör – p10p8/p12p6/p14p4/p16p2 polaritásválasztható család
+
+A CUPL4 MCUPL Guide négy csoporthoz VLSI VP és Ricoh EPL neveket rendel:
+- **p10p8**: VLSI VP10P8 (451), Ricoh EPL10P8 (452). Fizikai gyártói típus: VP10P8, illetve Ricoh EPL10P8B.
+- **p12p6**: VLSI VP12P6 (513), Ricoh EPL12P6 (514). Fizikai gyártói típus: VP12P6, illetve Ricoh EPL12P6B.
+- **p14p4**: VLSI VP14P4 (534), Ricoh EPL14P4 (535). Fizikai gyártói típus: VP14P4, illetve Ricoh EPL14P4B.
+- **p16p2**: VLSI VP16P2 (585), Ricoh EPL16P2 (586). Fizikai gyártói típus: VP16P2, illetve Ricoh EPL16P2B.
+
+A Ricoh 1988 Electronic Devices Data Book elsődleges gyártói forrásként a négy EPL20B terméket 20 lábú CMOS EPL eszközként dokumentálja, egyedi pinout- és logikadiagramokkal. Az 1990 Super-EX programmer listája az A és B variánsokat is felsorolja.
+
+A VLSI VP10P8/VP12P6/VP14P4/VP16P2 neveket az 1989 IC Master VLSI termékindexe külön termékként listázza; a Data I/O Unisite Model 60A eszközlistája VTI VP néven EPLD-ként, DIP tokozással és V05 programozó-revízióval sorolja fel. VLSI saját részletes adatlapot ebben a körben nem találtam, ezért ezt a bizonyítékszintet külön jelöltem.
+
+A csoportokban szereplő Lattice/National/SGS RAL jelölések PAL-emulációs konfigurációs kódok, nem fizikai alkatrészek; mind a 12 RAL jelölt elvetett alias-státuszt kapott. A PTOC.EXE által felsorolt PAL10P8/PAL12P6/PAL14P4/PAL16P2 típusnevek külön segédprogramból származnak, nem CUPL4 MCUPL-hozzárendelések.
+
+A négy belső cél a `tamogatott_eszközök.tsv` fájlban csak a VLSI VP és Ricoh EPL fizikai típusnevekkel szerepel. A belső eszközök 20 lábúak. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- Ricoh 1988 Electronic Devices Data Book, CMOS EPL 20B: https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=33
+- Ricoh 1990 Super-EX programmer device list: https://www.oldcomputers.es/wp-content/uploads/Super-EX-Programmer-Programming-device-list-0ct-15-1990p.pdf#page=36
+- IC Master 1989 VLSI Technology product index: https://manuals.plus/m/704d2034a34dd74d5be447def70a35de433b9583d1d6c9cc8e59732a0b06d406.pdf#page=176
+- Data I/O Unisite Model 60A device list: https://bitsavers.org/test_equipment/dataIO/unisite/Device_lists/MOD60A.pdf#page=24
