@@ -297,3 +297,8 @@ A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rek
 A Lattice 1991 GAL Data Book 7-1. oldalán lévő „Logic Compiler Support” táblázat (1991. májusi állapot) a Logical Devices CUPL fordítót hét GAL-család támogatójának jelöli: GAL16V8A/B, GAL20V8A/B, GAL18V10, GAL22V10/B, GAL26CV12, GAL20RA10 és GAL6001. A CUPL4 MCUPL Guide ezeket a Lattice típusokat a g16v8, g20v8, g18v10, g22v10, g26cv12, g20ra10 és g6001 családkörnyezetében sorolja fel. Ez erős, gyártói compiler-support korroboráció, de a táblázat nem nevezi meg a pontos CUPL-verziót vagy a belső mnemonicot; ezért a jelöltek státusza családcsoport/prefix marad, és ez nem JED-futtatási bizonyíték.
 
 A külső gyártói bizonyítéktábla 90 tételes lett; a jelölttábla 514 rekordos maradt.
+
+
+## GAL16V8/GAL20V8 – explicit CUPL mód-mnemonic megfeleltetés (2026-12-15)
+
+A Lattice 1991 GAL Data Book nemcsak azt mondja ki, hogy a Logical Devices CUPL támogatja a GAL16V8A/B és GAL20V8A/B családokat: a compiler device-type táblák a pontos CUPL mnemonicokat is megadják. GAL16V8A/B esetén `G16V8` (Auto), `G16V8MS` (Registered), `G16V8MA` (Complex), `G16V8AS` (Simple); GAL20V8A/B esetén a megfelelő `G20V8`, `G20V8MS`, `G20V8MA`, `G20V8AS` nevek szerepelnek. Ezek a belső azonosítók a CUPL4 0DEV.LST-ben is megtalálhatók. Ez explicit gyártói compiler-mnemonic megfeleltetés, de nem bizonyítja a repo 4.0a binárisainak konkrét JED-futtatását.
