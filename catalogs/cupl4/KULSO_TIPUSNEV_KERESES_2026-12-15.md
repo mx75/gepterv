@@ -1496,4 +1496,36 @@ A National 1993 Data Book GAL22V10 saját adatlapja közvetlenül közli: 24 lá
 Forrás:
 - https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=113
 
+## Hatvankilencedik keresési kör – Fairchild 16xB fizikai típusnevek
+
+**4 jelöltsor** kapott gyártói megerősítést, a F-prefixes mnemonicokat tényleges Fairchild rendelési nevekre javítottam:
+
+- `p16l8` – F16L8 → **16L8B**
+- `p16r4` – F16R4 → **16R4B**
+- `p16r6` – F16R6 → **16R6B**
+- `p16r8` – F16R8 → **16R8B**
+
+A Fairchild 1986 Memory & High Speed Logic adatlap mind a négy eszközt 20 lábú bipolar programmable logic array-ként dokumentálja; a 16L8B kombinációs, a 16R4B/R6B/R8B regiszteres változat. A CUPL4 F-prefixes alakja nem gyártói OPN.
+
+Források:
+- https://www.datasheetarchive.com/?q=16L8B
+- https://www.datasheetarchive.com/?q=16R4B
+- https://www.datasheetarchive.com/?q=16R6B
+- https://www.datasheetarchive.com/?q=16R8B
+
+## Hetvenedik keresési kör – National 20P8B és 20RPxB fizikai típusok
+
+**4 jelöltsor** kapott National gyártói megerősítést, a F-prefixes jelölteket National PAL20B típusokra javítottam:
+
+- `p20p8` – F20P8 → **PAL20P8B**
+- `p20rp4` – F20RP4 → **PAL20RP4B**
+- `p20rp6` – F20RP6 → **PAL20RP6B**
+- `p20rp8` – F20RP8 → **PAL20RP8B**
+
+A National 1990 Programmable Logic Data Book külön adatlapokat közöl a PAL20P8B és PAL20RP4B/RP6B/RP8B típusokhoz. A család 24 lábú DIP, a PAL20P8B változatoknál 28 lábú PLCC is szerepel. A korábbi F-prefixes alakokat nem tekintem Fairchild order code-nak; a gyártójelöltet Nationalra javítottam.
+
+Források:
+- https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=135
+- https://ftpmirror.your.org/pub/misc/bitsavers/test_equipment/dataIO/wall_chart/1991_DIO_Wall_Chart.pdf#page=25
+
 
