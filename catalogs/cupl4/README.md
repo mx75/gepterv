@@ -163,3 +163,8 @@ A 1991-es Lattice GAL Data Book 16V8 és 20V8 fejezete nemcsak a G16V8MA/MS/AS, 
 ## Intel 5AC312 / Altera EP512 – EP312 családcsoport (2026-12-15)
 
 A CUPL4 README az Intel 5AC312-t és az Altera EP512-t is az automatikus product-term allokációt támogató eszközök között említi. A MCUPL Device Selection Guide az `ep312` belső célcsoport környezetében hozza őket. Az 1988-as Intel adatlap a 5AC312-t, az Altera adatkönyv az EP512-t 12-makrocellás EPLD-ként írja le; mindkettőnél szerepel a programozható product-term allokáció. Ez megerősíti a közös architekturális családkörnyezetet, de nem bizonyít egyedi, egy-az-egyhez CUPL4 alias-kulcsot. A `5AC312` és `EP512` nevek ezért továbbra is jelöltek maradnak az `ep312` célhoz, nem kerültek át az igazolt aliasok közé. Az Altera későbbi EP312/EP324 adatlapja CUPL-támogatást is említ, de az 1995-ös adatlap nem bizonyítja a CUPL4 4.0a támogatását.
+
+
+## EP600 család – EP610/EP630 (2026-12-15)
+
+Az 1990-es Altera Data Book kifejezetten azt írja, hogy az EP600 sorozat tagjai az EP610A, EP630 és EP610. A CUPL4 README közvetlenül az EP630-at rendeli az EP600 belső mnemonichoz, ezért az EP610 a gyártói családtagság alapján erős családszintű jelölt ugyanahhoz a célhoz. Ez azonban nem egyedi CUPL4 alias-kulcs: az EP610 nem került át az igazolt gyártói megfeleltetések közé, és a forrás nem bizonyít CUPL4 4.0a JED-kimenetet.
