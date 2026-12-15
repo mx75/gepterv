@@ -489,3 +489,26 @@ Forrás:
 - Még nyitott sor: **255**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonkettedik keresési kör – Toshiba ZPLD és VLSI GAL
+
+További **4 jelöltsor** kapott gyártói dokumentációs megjegyzést:
+
+- `f9800` – TC9800P
+- `f9800` – TC9801P
+- `g16v8` – VP16V8E
+- `g20v8` – VP20V8E
+
+A Toshiba TC9800/01 dokumentumcsalád a két típust EEPROM-cellás CMOS PLD-ként azonosítja; a TC9800/01P csomagolási rajza 20 lábú DIP-t mutat. A VLSI Technology VP16V8E/VP20V8E GAL adatlap OCR-másolata a VP16V8E-t 20, a VP20V8E-t 24 lábú eszközként azonosítja, és a PAL-helyettesítő funkciót is leírja.
+
+Források:
+- Toshiba TC9800 sorozat adatlap- és termékdokumentumok (OCR-keresési index): https://www.datasheetarchive.com/?q=tc98
+- VLSI Technology VP16V8E/VP20V8E gyártói adatlap OCR-index: https://www.datasheetarchive.com/?q=VP16V8E
+
+Ezek a dokumentumok a típusneveket és a PLD/GAL jelleget erősítik meg; nem bizonyítják a CUPL4 belső alias-kulcsát vagy a 4.0a JED-kimenetet.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **265 / 516**.
+- Még nyitott sor: **251**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
