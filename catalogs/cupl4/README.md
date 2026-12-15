@@ -332,3 +332,8 @@ A Signetics/Mullard 1991-es katalógusa és a Signetics terméktáblák további
 ## F100 – 82S100 és PLS100 pontosítása (2026-12-15)
 
 Az Advanced PLD3 User Guide kifejezetten a `F100` CUPL-családmnemonicot rendeli a Signetics `82S100` típushoz. A Signetics/Mullard 1991-es katalógus a 82S100-at PLS100 névre átnevezettként sorolja fel, a terméktáblázat pedig `PLS100 (82S100)` alakban, 16×48×8 FPLA-ként adja meg. Ezért a `82S100` új jelöltként bekerült az f100 célhoz, a `PLS100` jelölt pedig külső forrásalapú státuszt kapott. Fontos különbség: a katalógus a 82S100→PLS100 kapcsolatot igazolja; a `82S101` és `PLS101` külön név marad, nem vontuk össze a PLS100-zal.
+
+
+## TI PAL16H8/16HD8/16LD8 – 1988 gyártói adatkönyv (2026-12-15)
+
+A Texas Instruments 1988-as Standard TTL Logic Data Book funkcionális indexe felsorolja a TIBPAL16H8-15/-25, TIBPAL16HD8-15/-25 és TIBPAL16LD8-15/-25 típusokat. Mindhárom család 16 bemenetű, 8 kimenetű, 20 lábú PAL; a táblázat FK/FN/J/N tokozáskódokat ad meg. A CUPL4 MCUPL Guide a megfelelő TI alapneveket a p16h8/p16hd8/p16ld8 belső csoportokban sorolja fel. A három jelölt külső forrásalapú státuszt kapott; a TI adatkönyv fizikai típus- és tokozásbizonyíték, nem közvetlen CUPL4 alias/JED bizonyíték.
