@@ -433,3 +433,8 @@ Forrás: LDI CUPL Users Guide (©1983, 1998), CUPL Data Flow, 5. oldal (a CUPL �
 - Az eredmény: a 213-as alcsoportban 181 kitöltött és 32 üres megnevezés maradt. A teljes 327-es főlistában 186 kitöltött és 141 üres megnevezés van.
 - A fennmaradó 32 üres sor közül 22-nek van gyártói/típusnév-jelöltje, 18-nak családváltozat-kapcsolata; a két halmaz uniója 32. Tíz sor kizárólag családváltozat-kapcsolattal rendelkezik: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h.
 - A PLX448 névazonosítás nem bizonyít eszközönkénti JEDEC-kimenetet; JEDPROBE és DOS-futtatás nem történt.
+
+
+## Aktuális döntés – a korábbi 1+326 JED-státusz felosztás felülírása
+
+A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazolt + 326 nyitott JED-jelölt” felosztás már nem érvényes katalógusszabály. A végleges CUPL4-eszközlista egyetlen listában tartalmazza mind a 327 fizikai PLD-célazonosítót a saját device-library tagság alapján. A külső JED-példák (jelenleg a g16v8s-hez) kiegészítő bizonyítékok; nem feltételei a listába kerülésnek, és nem hoznak létre külön „nyitott jelölt” csoportot. A CUPLB „device not yet fully supported” figyelmeztetés általános, az érintett konkrét célazonosítók nem ismertek; ezért nem alkalmazható a 327-es lista célonkénti kizárására. A JEDPROBE nem kötelező munkalépés, és nem futott le.
