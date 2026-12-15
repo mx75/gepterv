@@ -2160,3 +2160,26 @@ Források:
 - VLSI 1986 product profile: https://archive.computerhistory.org/resources/access/text/2013/04/102723181-05-01-acc.pdf#page=407
 - AMD 1993 PAL Device Handbook: https://bitsavers.org/components/amd/_dataBooks/1993_AMD_PAL_Device_Handbook.pdf
 - Atmel WinCUPL 4.7b PLD Mnemonic/Manufacturer Cross Reference: https://vthoroe.dk/Elektronik/GAL/wincupl%20devices.pdf
+
+## Száznegyedik keresési kör – f153/f173 FPLA gyártói típusnevek
+
+**f153 (20 pin)** – a CUPL4 MCUPL Guide 342–349 bejegyzései: Gould/ICT PEEL153, Harris HPL77153/HPL82S153, Signetics 82S153, PLS153, PLHS153 és PLUS153B/D.
+
+- **ICT/Gould PEEL153**: az ICT 1990 gyártói adatkönyve a PEEL153-at a Signetics PLS153 drop-in replacementjeként írja le, kifejezett pin- és JEDEC-file-kompatibilitással. A Gould és ICT megnevezés ugyanazon PEEL termékcsaládra utal.
+- **Signetics 82S153/PLS153**: a Signetics katalógus a 82S153 korábbi számozást PLS153-ra vezeti át; a gyártói terméktábla 18×42×10, 20-pin FPLA-ként sorolja fel.
+- **Signetics PLHS153 és PLUS153B/D**: a 1989 gyártói adatkönyv mindet a 18×42×10, 20-pin FPLA családban sorolja fel.
+- **Harris HPL-77153**: a Harris 1984 adatkönyv HPL-77153 / 82S153 közös adatlapot mutat. A Harris fizikai típus a HPL-77153; a 82S153 a kereszthivatkozott Signetics típus. A Guide HPL82S153 alakját elvetettem, mert külön Harris alkatrésznévként nincs alátámasztva.
+
+**f173 (24 pin)** – a CUPL4 MCUPL Guide 352–356 bejegyzései: Gould/ICT PEEL173, Signetics 82S173, PLS173 és PLUS173.
+
+- **ICT/Gould PEEL173**: az ICT 1990 adatkönyv a PLS173 drop-in replacementjeként, pin- és JEDEC-file-kompatibilis 24-pin eszközként dokumentálja.
+- **Signetics 82S173/PLS173**: a Signetics/Mullard katalógus a 82S173 típust PLS173-ra renumberelt névként kezeli; a Signetics 1989 terméktáblázat 22×42×10, 24-pin FPLA-ként sorolja fel.
+- **Signetics PLUS173**: a Guide suffix nélküli családnevet használ, a gyártói terméktáblázat viszont a PLUS173B és PLUS173D fizikai variánsokat nevezi meg. A két suffixes fizikai jelölt külön sorban került be; a suffix nélküli alakot nem tekintem teljes rendelési kódnak.
+
+A két belső cél főlistája frissült. A Harris HPL82S153 Guide-jelölést elvetettem; a PEEL153/173 JEDEC-kompatibilitási állítása gyártói dokumentumból származik, de ez önmagában nem repo-specifikus CUPL4 4.0a futtatási próba.
+
+Források:
+- ICT 1990 CMOS Programmable Products, PEEL153/PEEL173: https://bitsavers.org/components/ict/1990_ICT_CMOS_Programmable_Products.pdf
+- Signetics 1989 PLD Data Book: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1989_Signetics_PLD.pdf
+- Harris 1984 Bipolar Data Book, HPL-77153/82S153: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=173
+- Signetics/Mullard 1991 catalogue, renumbered 82S153/82S173: https://tvsat.com.pl/PDF/K/kat_mullard.pdf#page=83
