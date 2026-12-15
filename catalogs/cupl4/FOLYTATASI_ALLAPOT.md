@@ -694,3 +694,8 @@ Az 514 rekordos jelölttábla jelenlegi kategóriái: 437 családcsoport/prefix,
 ## 2026-12-15 – ispGAL16Z8 / G16V8S
 
 A Lattice 1991 GAL Data Book az ispGAL16Z8 Simple módjához CUPL G16V8S device type-ot rendel, és azt írja, hogy GAL16V8-ként kezelhető, GAL16V8 JEDEC-fájlokkal programozható. A CUPL4 0DEV.LST-ben szerepel g16v8s, ezért a Lattice ispGAL16Z8 külső forrásalapú jelöltként bekerült. A forrás későbbi a repo 4.0a csomagjánál; runtime-próba nincs.
+
+
+## 2026-12-15 – Aktuális jelöltstatisztika az ispGAL16Z8 után
+
+A jelölttábla 515 rekordos: 437 családcsoport/prefix, 15 PTOC, 12 README-többes név, 11 MCUPL-környezet, 17 CUPL-példa és 23 külső forrásalapú jelölt. A családcsoportos 437 rekord 169 ID-t érint; a másik 78 rekord 52 ID-t, 36 ID átfedéssel és 16 csak a nem-családcsoportos kategóriákban. A teljes unió 185 ID.
