@@ -152,7 +152,7 @@ A 511 rekord besorolása:
 Az összesített főlista megjeleníti ezeket a jelölteket, de egyik besorolás sem emeli automatikusan a nevet CUPL4 által deklarált alias rangjára. A 447-es csoport különösen családszintű kutatási irány, nem 447 egyedi igazolt megfeleltetés.
 
 
-A 447 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 64 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
+A 447 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 447-es szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A családcsoport/prefix kategórián kívüli 64 rekord 46 belső azonosítót érint; ezek közül 32 azonosító átfed a 171 családcsoportos azonosítóval, 14 pedig csak a többi kategóriában szerepel. A 64 rekord 15 PTOC-listaelemből és 49 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelöltből áll.
 
 
 ## Külső gyártói kézikönyv: GAL16V8/GAL20V8 CUPL-módok (2026-12-15)
