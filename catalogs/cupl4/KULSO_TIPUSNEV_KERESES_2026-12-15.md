@@ -2234,3 +2234,17 @@ Források:
 - Signetics 1990 PLD Data Handbook, PLUS105-45: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1990_Signetics_PLD_Data_Handbook.pdf#page=57
 - National 1990 PLD Data Book, PAL16R4: https://bitsavers.org/components/national/_dataBooks/1990_National_Programmable_Logic_Devices_Data_Book_and_Design_Guide.pdf#page=64
 - TI proLogic 1.97 cross-reference, TIB82S105B → A105B: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=90
+
+## Száznyolcadik keresési kör – f506/f507 TI sequencer eszközök
+
+**f506 (24 pin)** – a TI 1988 Programmable Logic Data Book gyártói adatlapja a TIBPLS506M/C eszközt 13×97×8 field-programmable logic sequencerként dokumentálja, 16 bites belső állapotregiszterekkel és 8 kimeneti regiszterrel. A csomagrajz JT DIP, illetve FK/FN chip-carrier változatokat mutat. A datasheet PRODUCT PREVIEW státuszú; a TI proLogic 1.97 külön compilerben A506 néven hivatkozza, ami fizikai eszközazonosítás, nem CUPL4 alias-bizonyíték.
+
+**f507 (24 pin)** – a TI 1988 adatkönyv a TIBPSG507M/C eszközt 13×80×8 programmable sequence generatorként dokumentálja, 6 bites belső bináris számlálóval és 8 bites állapotregiszterrel, JT DIP és NT/FK chip-carrier csomagokkal. A datasheet PRODUCT PREVIEW státuszú. A CUPL4 eredeti REFRESH.PLD példája közvetlenül megengedi a TI PSG507 célnevet F507 eszközhöz; a gyártói suffixes alkatrésznév TIBPSG507.
+
+A két TI eszköz fizikai PLD-létezése és fő architektúrája gyártói adatkönyvvel igazolt. Az f507 esetében közvetlen CUPL4 tervpélda is van; ez azonban nem külön JED-kimeneti teszt a repo CUPL4 4.0a binárisával.
+
+Források:
+- TI 1988 Programmable Logic Data Book, TIBPLS506: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=192
+- TI 1988 Programmable Logic Data Book, TIBPSG507: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=200
+- TI proLogic 1.97 Device Cross Reference: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=91
+- CUPL4 REFRESH.PLD PSG507 example: https://bitsavers.trailing-edge.com/components/ti/proLogic/TI_The_proLogic_Compiler_Users_Guide_V1.97_1989.pdf#page=80
