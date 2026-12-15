@@ -1776,3 +1776,35 @@ A p22cv10lcc belső azonosító 28 lábas változatának pontos rendelési/packa
 Forrás:
 - ICT 1990 CMOS Programmable Products Data Book, PEEL22CV10 adatlap: https://bitsavers.org/components/ict/1990_ICT_CMOS_Programmable_Products.pdf#page=101 (különösen a 5-22–5-26. oldalak)
 
+
+
+## Nyolcvannégyedik keresési kör – Harris HPL20R4/R6/R8 jelöltek feloldása
+
+A Harris-jelöltek vizsgálatánál kiderült, hogy a korábbi következtetés egy fontos különbséget nem választott szét: a **tok lábszámát** és a **PAL architektúra bemenetszámát**.
+
+A CUPL4 MCUPL.EXE Device Selection Guide nyers listája a p20r4/p20r6/p20r8 csoportban valóban felsorolja:
+- Harris HPL20R4
+- Harris HPL20R6
+- Harris HPL20R8
+
+Ez azonban önmagában csak a CUPL4 nyers gyártói jelöltlistáját bizonyítja.
+
+Az 1984-es Harris Bipolar Digital Data Book elsődleges gyártói dokumentációja a tényleges Harris regiszteres PLD-ket így azonosítja:
+- HPL-77210 / 16R4
+- HPL-77211 / 16R6
+- HPL-77212 / 16R8
+
+A Harris adatkönyv ezeket kifejezetten **20-pin** eszközöknek nevezi, de architektúrájuk 16R4/16R6/16R8. A termékcsaládfa, a gyártói keresztazonosító táblázat és a részletes adatlap egyaránt ezt a névformát használja. A 20 láb tehát a tok lábszáma, nem a 20R architektúra.
+
+Ezzel szemben a 20R4/20R6/20R8 architektúra valós fizikai PLD-család más gyártóknál:
+- Texas Instruments: SN54PL20R4/SN74PL20R4 stb.; az 1983-as TI adatkönyv 24 lábú fix-OR PAL-eszközként dokumentálja.
+- Signetics: PL020R4-5 és PLUS20R4D/-7 családok; az 1991-es Signetics adatkönyv a Series 24 PAL-eszközök között sorolja fel.
+
+Következtetés: a Harris HPL20R4/HPL20R6/HPL20R8 jelöltek **elvetett gyártói alias-kapcsolatok**. Nem tartom őket igazolt Harris fizikai típusnévnek, és nem javítom őket HPL-77210/16R4 stb. alakokra, mert az architektúrák nem azonosak. A tényleges Harris 20 lábú eszközök 16R architektúrájúak.
+
+Források:
+- Harris 1984 Bipolar Digital Data Book, HPL termékindex, családfa, keresztazonosító és adatlap: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=161
+- Texas Instruments 1983 Field-Programmable Logic Data Book, SN54PL20R4/SN74PL20R4: https://bitsavers.pdp-11.net/components/ti/_dataBooks/1983_TI_Field-Programmable_Logic_Data_Book.pdf#page=22
+- Signetics 1991 Programmable Logic Devices Data Handbook, PL020R/PLUS20R sorozat: https://www.bitsavers.org/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf#page=143
+
+A három Harris névjelöltet a továbbiakban nem tartom nyitott kutatási tételnek. A CUPL4 MCUPL nyers listájában szereplő sorok megmaradnak, de az értékelésük elvetett gyártói típusnév-hozzárendelés.
