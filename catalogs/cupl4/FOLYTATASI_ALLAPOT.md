@@ -101,7 +101,7 @@ Az `INFO.TXT` CUPL-386-ra vonatkozó nagy PLD/FPGA megjegyzése általános, kon
 
 ## Külső dokumentumokból származó részleges megerősítés
 
-- A `g16v8s` belső azonosítóhoz két független CUPL 4.0a / DLIB-h-26-9 környezetű teljes JED-példa került elő. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
+- A `g16v8s` belső azonosítóhoz két független CUPL 4.0a / DLIB-h-26-9 JED-példa került elő: az Oakland-anyag explicit fuse-map JEDEC-fájlt, az Elektronika Praktika cikke pedig CSIM által készített, tesztvektorokat is tartalmazó JED-fájlt közöl. A saját 0DEV.LST ugyanezt a belső azonosítót 20 pin-es eszközként tartalmazza; ezért ez az első főlistába emelt, eszközazonosító-szinten igazolt tétel. A külső cikk JED-fájlja tényleges programozási adatokat tartalmaz, nem pusztán a `-j` opció említése.
 
 A gyártói típusnév-külső bizonyíték táblában jelenleg 15 tétel van: National, Cypress, Signetics, Altera, Intel, Exel, SGS és Lattice források. Az Intel és Exel bizonyíték másodlagos/keresőindex-alapú; a Lattice 1991-es GAL-adatkönyve közvetlenül megfelelteti a G16V8MS/MA/AS és G20V8MS/MA/AS CUPL módneveket a GAL16V8A/B és GAL20V8A/B családoknak.
 
@@ -135,7 +135,7 @@ A 327 fizikai PLD-azonosító könyvtári jelenléte igazolt, de a főlistában 
 2. A PLX464 MCUPL Guide-sor egyeztetése lezárva: a PLX gyártói csoport része, de nincs hozzá CUPL4 belső célazonosító vagy saját példa. Nem kerül a fizikai PLD-célok közé.
 3. A 120 név nélküli, jelölt nélküli sor fel van bontva 108 csomagváltozatra és 12 családváltozatra. A további 6 családváltozathoz Lattice gyártói adatkönyv ad közvetlen mód/família jelöltet; ezek nem rendelési kódok és nem JED-támogatási bizonyítékok.
 4. A CUPLB `0015cb` jelölésének pontos oka statikus karakterlánc- és hibaüzenet-tábla-vizsgálattal nem oldható fel. A további érdemi lépés mélyebb 16 bites disassembly lenne, nem DOS-futtatás vagy JEDPROBE.
-5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt célazonosító van: `g16v8s`; ehhez már két egymástól független CUPL 4.0a / DLIB-h-26-9 JED-példa áll rendelkezésre.
+5. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg egyetlen igazolt célazonosító van: `g16v8s`; ehhez egy explicit fuse-map JEDEC-példa és egy CSIM-tesztvektoros JED-példa áll rendelkezésre, mindkettő CUPL 4.0a / DLIB-h-26-9.
 
 ## Korlátok és tiltások
 
@@ -194,7 +194,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
 2. A 120 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 12 nem csomagvégződésű családváltozat. Hat további családváltozathoz külső Lattice adatkönyv ad mód/família jelöltet; automatikus névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
 3. A CUPLB `0015cb` hiba pontos kiváltó feltétele a jelenlegi statikus string- és hibaüzenet-tábla-vizsgálatból nem állapítható meg. További mélyebb 16 bites disassembly csak külön eszközös kódelemzéssel lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
-4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, két független 4.0a JED-példával.
+4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával.
 
 **Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
 
