@@ -200,7 +200,7 @@ A 327 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 - Az LDI 1998-as Users Guide későbbi kiadása a `0015cb` jelentését tisztázza: van bejegyzés az eszközhöz a device library-ben, de az adott CUPL-verzió nem támogatja teljesen. A hiba konkrét célazonosítóhoz rendelése és a hiányzó képesség továbbra sem ismert. A 327 cél egyikét sem zárom ki és egyikét sem emelem támogatottá pusztán e hiba alapján.
 
 **2. Feloldatlan típusnevek**
-- A 327 fizikai PLD-célból 186 sorban van mnemonic/típusnév és 141 sor maradt üres.
+- A 327 fizikai PLD-célból 194 sorban van mnemonic/típusnév és 133 sor maradt üres.
 - A 133 üres sorból 15 belső azonosítóhoz van legalább egy külön típusnév-jelölt; 118-hoz jelenleg nincs.
 - A 24 azonosító: `v2500lcc`, `ep300`, `ep1200`, `ep1800`, `f100`, `f839`, `f9800`, `p16sp8`, `p20xrp8`, `p20xrp10`, `p20rsp6`, `p20rsp8`, `pc508`, `plx448`, `g16v8s`, `pld9000`, `g16v8ma`, `g16v8ms`, `g16v8as`, `g20v8ma`, `g20v8ms`, `g20v8as`, `p16p8v`, `g20v8s`.
 - Ez a 24-es szám felülírja a korábbi 23-as összesítést. A jelöltek továbbra sem végleges gyártói aliasok.
@@ -230,7 +230,7 @@ A 327 fizikai PLD-cél között 94 azonosító végződik `LCC`, 19 `MLCC`, 1 `P
 
 ### A típusnév nélküli sorok csomagváltozat szerinti bontása
 
-- A 141 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 24 belső azonosítón nincs ilyen végződés.
+- A 133 üres típusnévmezőből 89 `LCC`, 19 `MLCC`, 1 `PGA` végződésű; 24 belső azonosítón nincs ilyen végződés.
 - Mind a 109 csomagváltozatnak van azonosítható alapazonosítója a CUPL4 327 soros listájában.
 - A 109 alapazonosítóból 98-nak már van típusneve; 11 alapazonosító maga is név nélküli: `g16z8ma`, `g16z8ms`, `g16z8s`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`, `p20rsp6`, `p20rsp8`, `p20xrp10`, `p20xrp8`.
 - A 24 jelöltes üres sorból 1 csomagváltozat (`v2500lcc`) és 23 család-/alapazonosító; a 118 jelölt nélküli sorból 108 csomagváltozat és 10 további családváltozat.
