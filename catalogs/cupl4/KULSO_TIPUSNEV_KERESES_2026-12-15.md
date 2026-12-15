@@ -191,3 +191,18 @@ Források:
 
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **149 / 515**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+
+## Kilencedik keresési kör – Lattice GAL22V10
+
+A Lattice 1991 GAL Data Book termékindexe közvetlenül felsorolja a GAL22V10/B típust 24 lábú E²CMOS Universal PLD-ként; a részletes adatlap a DIP és 28 lábú PLCC tokozást is bemutatja. Két jelöltsor kapott megjegyzést.
+
+Forrás:
+- https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1991_Lattice_GAL_Data_Book.pdf#page=73
+
+Ez a gyártói dokumentum a fizikai GAL22V10/B típus és tokváltozatok létezését igazolja. A G22V10LCC compiler mnemonic Lattice-hez rendelését ez a konkrét adatlap nem mondja ki; a CUPL4 belső alias-kulcs és a repo 4.0a JED-kimenete továbbra sem tekinthető bizonyítottnak.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **151 / 515**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
