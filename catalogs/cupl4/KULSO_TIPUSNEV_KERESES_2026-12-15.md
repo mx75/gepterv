@@ -265,3 +265,32 @@ Ezek a források a gyártói típusnév és a fizikai PLD-létezés megerősít�
 - Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **198 / 516**.
 - Még nyitott sor: **318**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
+
+## Tizennegyedik keresési kör – Harris HPL kereszttábla
+
+A Harris 1984 Bipolar Digital Data Book „HPL Product Cross-Reference” és termékindex táblázatai további **4 jelöltsorhoz** adtak közvetlen gyártói megerősítést:
+
+- `f153` – HPL77153
+- `p16h8` – HPL16H8
+- `p16p8` – HPL77216 és HPL16P8
+
+A gyártói kereszttábla a HPL-77153 ↔ 82S153, HPL-77215 ↔ 16H8 és HPL-77216 ↔ 16P8 kapcsolatokat közli. A táblázat alternatív architektúra-nevei és a Harris saját HPL cikkszámai elkülönülnek; a hasonló, de nem pontos jelöléseket (például HPL82S153 vagy HPL16RC4) nem minősítettem automatikusan igazoltnak.
+
+Források:
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=20
+- https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=171
+
+Ez elsődleges gyártói bizonyíték a típusnév és a PAL/FPLA család létezésére. Nem bizonyítja a CUPL4 belső alias-kulcsát vagy a repo 4.0a binárisainak JED-kimenetét.
+
+## További vizsgálat és lezáratlan csoportok
+
+- **Intel 5C/5AC:** az elérhető Minato programozói eszközlista felsorolja az 5C031/032/060/090/180 és 5AC312/324 típusokat, de ez nem Intel gyártói adatkönyv és nem CUPL4-eszközkapcsolat; ezért nem került új jelölés a TSV-be.
+- **Cypress:** az 1994-es Cypress adatkönyv a PALC20 család 16L8/16R4/16R6/16R8 architektúráit igazolja, de a nyitott C12L10/C14L8/C16L6/C18L4/C20L2 és hasonló jelöltekhez nem ad elég pontos, egyedi típusnév-megfeleltetést. Ezek nyitva maradtak.
+- **TI:** a most vizsgált nyitott jelöltekhez ebben a körben nem került elő kellően pontos, elsődleges gyártói típusnév-bizonyíték; változatlanul nyitottak.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **202 / 516**.
+- Még nyitott sor: **314**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
