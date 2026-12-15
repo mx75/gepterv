@@ -519,3 +519,14 @@ Kapcsolódó külső források:
 - A felhasználó TIBPAL22V10-es korábbi tesztje `g22v10` célként sikeres volt. Ez gyakorlati kompatibilitási tapasztalat, nem bizonyíték arra, hogy a `p22v10` kizárólag TI-típus lenne.
 - A `p22v10` többgyártós jelöltkapcsolatait nem szűkítettük le: a TI TIBPAL22V10 mellett AMD/Atmel/Cypress és más PAL22V10-változatok is külön forrásadatok.
 
+
+
+## 2026-12-15 – Gyártói típusnév-jelöltek főlistához rendelése
+
+- A `gyartoi_tipusnevek_jeloltek.tsv` 506 rekordját belső CUPL4-azonosító szerint összerendeltem a `tamogatott_eszközök.tsv` főlistával.
+- A 506 rekord 185 külön belső azonosítóhoz tartozik; mind a 185 azonosító megtalálható a 326 soros főlistában. Így 185 főlistasor kapott összesített jelöltlistát és jelöltenkénti forrás-/korlátozás-leírást; 141 sorban ezek a mezők üresek maradtak.
+- A főlista 14 oszlopos. Az új mezők: `kulso_gyartoi_tipusnev_jeloltek_osszesitve` és `jeloltek_forras_es_korlatozas`.
+- A 326 célazonosító, a belső mnemonic/típusnév és a közvetlen CUPL4 README-alapú gyártói névkapcsolatok nem változtak. Egyetlen jelöltet sem emeltünk át automatikusan elfogadott aliasnak.
+- A 506 jelölt forrásmegoszlása: 448 MCUPL Device Selection Guide családcsoport-/prefix-illesztés; 15 PTOC 3.2a PALASM→CUPL típusnév-lista; 43 egyéb README-, példafájl-, kézikönyv- vagy külső adatkönyvi kapcsolat. Az eredeti bizonytalansági megjegyzések minden jelöltnél megmaradtak.
+- A `gyartoi_tipusnevek_jeloltek.tsv` marad a részletes, rekord-szintű munkatábla; a főlista új mezői ennek az azonosító szerinti összesítését adják.
+- JED-futtatás, rendelési kód-bontás, pterm/fusemap/OLMC-kutatás nem történt.
