@@ -75,3 +75,8 @@ A Signetics PLS167/PLS173/PLC473, valamint az AMD/MMI PAL20RP és PAL20XRP csal�
 ## Harmadik csomagváltozat-ellenőrzési kör
 
 Újabb 7 belső változathoz került csomagolási bizonyíték: Signetics PLS168/PLS179 (másodlagos forrás), National PAL20X4/X8/X10, AMD/MMI PAL10H20P8 és Philips PAL10H20EV8/PAL10020EV8. A három kör együtt 33 üres csomagváltozatot fed le; 75 marad külső csomagbizonyíték nélkül. A `p20l10lcc` csak feltételes, sales-office egyeztetést igénylő PLCC-opció, ezért nem számít megerősítettnek.
+
+
+## Negyedik csomagváltozat-ellenőrzési kör
+
+Atmel ATV750 PLCC (`v750lcc`), Signetics PLHS502 PLCC (`f502lcc`), AMD/MMI PAL32R16 LCC/PLCC (`p32r16lcc`), PAL64R32 PGA (`p64r32pga`) és PAL32VX10 PLCC (`p32vx10lcc`) csomagolási bizonyíték került a változatkapcsolati táblába. A négy kör összesen 38 üres csomagváltozatot fed le; 70 marad külső csomagbizonyíték nélkül.
