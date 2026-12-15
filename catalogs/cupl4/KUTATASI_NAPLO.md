@@ -912,3 +912,12 @@ A README korábbi „44 további ID” megfogalmazása hibás volt, mert nem vet
 - Az ICT 1990-es PEEL153 adatlap kifejezetten drop-in replacementnek nevezi a PEEL153-at a Signetics PLS153-hoz képest, és pin-/JEDEC-fájl-kompatibilitást állít.
 - A Signetics PLS153A adatlap figyelmeztet, hogy a PLS153A az extra tesztoszlopai miatt nem programozható a PLS153 programozói algoritmusával; ezért PLS153A nem került a CUPL4 f153 jelöltjei közé.
 - A jelöltrekordok és a f153 főlistasor bizonyítékleírása frissült; a jelöltek státusza változatlan. A külső bizonyítéktábla 83 tételes lett.
+
+
+## 2026-12-15 – F105/F173 Signetics/TI/ICT keresztellenőrzés
+
+- Az 1991-es Signetics/Mullard katalógus kifejezetten rögzíti a 82S105→PLS105 és 82S173→PLS173 átnevezést.
+- A Signetics termékadatok a PLS105 családot 16×48×8 FPLS-ként, a PLS173 családot 22×42×10, 24 tűs FPLA-ként írják le; a PLUS105-45, illetve PLUS173B/D külön sebességváltozatok.
+- Az ICT PEEL173 adatlap a PEEL173-at a PLS173 drop-in helyettesítőjeként, pin- és JEDEC-fájl-kompatibilis eszközként nevezi meg.
+- A TI proLogic 1.97 a TIB82S105B típust A105B mnemonicra rendeli, nem F105-re. Ez másik compiler eltérő belső neve; nem CUPL4 ellenbizonyíték, de nem is igazolja a TIB82S105→F105 kapcsolatot.
+- A f105/f173 jelöltek és főlistasorok forrásleírása frissült; a jelölt státuszok változatlanok. A külső bizonyítéktábla 87 tételes lett.
