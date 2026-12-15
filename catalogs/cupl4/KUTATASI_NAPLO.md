@@ -315,3 +315,9 @@
 - A hat PLD-könyvtár (`PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`) nyomtatható karakterláncai azonosítókat és belső logikai/architektúra-szövegeket tartalmaznak; további gyártói típusnév-alias táblát nem találtam bennük.
 - A CUPL4 saját README, INFO, CQRG, parancssori súgó, build-fájlok, konfiguráció és példafájlok átnézése után a 126 jelölt nélküli típusnévmezőhöz nem maradt további közvetlen szöveges alias-bizonyíték.
 - A `CUPLB.EXE` hibaüzenet-táblájában a `device not yet fully supported` üzenet megtalálható; a `0015cb` karakterlánc vagy kódtábla-kapcsolat továbbra sem azonosított. A kiváltó feltétel csak mélyebb 16 bites kód-visszafejtéssel lenne tisztázható; runtime/JEDPROBE nem szükséges.
+
+## 2026-12-15 – Második független CUPL 4.0a JED-példa
+
+- Az Oakland University WinCUPL oktatási anyagának online átirata külön „JEDEC File” részt közöl: CUPL 4.0a, Device g16v8s, Library DLIB-h-26-9, *QP20, *QF2194, tényleges *L fuse-adatblokkok és checksum (*C394C, *DB34).
+- Ez független, célazonosító-szintű JED-példa az Elektronika Praktika 2/94 cikkében közölt g16v8s állomány mellett. A forrás egy másodlagos webes átirat, nem az eredeti egyetemi kézirat; ezért kiegészítő megerősítésként, nem elsődleges dokumentumként szerepel.
+- Új belső célazonosítót nem igazol: a JED-kimeneti főlista továbbra is egyetlen eszközt tartalmaz (g16v8s), immár két független CUPL 4.0a / DLIB-h-26-9 példával.
