@@ -24,7 +24,7 @@
 - `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` könyvtárlista, `-b` build.
 - `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; a binárisok ellenőrizve, de külön célazonosító-listát nem találtam bennük.
 - `CUPLC.EXE` – fordító; JEDEC-map készítésre utaló üzenet, továbbá 45 párból álló, PDS2XNF-exporthoz kötődő PAL/PMS névtábla (`cuplc_pds2xnf_nevtabla.tsv`), amely nem általános JED-alias bizonyíték.
-- `CUPLB.EXE` – fitter; tartalmazza a `0015cb device not yet fully supported` végzetes hibát.
+- `CUPLB.EXE` – fitter; 27 far-pointeres hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg. A `0015cb` literális kód nem található a nyomtatható karakterláncok között; a kiváltó feltétel nem azonosított.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
 - `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
 - `PTOC.EXE` – 3.2a PALASM→CUPL fordító; típusnevei csak jelöltek, nem JED-támogatási bizonyíték.
@@ -185,15 +185,16 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 ### Módosított kutatási állomány
 
-- `mcupl_gyartoi_lista.tsv`: 486 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 1 egyeztetés nélkül maradt Guide-bejegyzés. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új Guide-kapcsolattal bővült (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés).
+- `mcupl_gyartoi_lista.tsv`: 486 PLD-aliasjelölt (180 belső ID), 46 kizárt Bipolar PROM-bejegyzés és 1 egyeztetés nélkül maradt Guide-bejegyzés (PLX464).
+- `valtozat_kapcsolatok.tsv`: 132 szerkezeti változatkapcsolat (114 csomagváltozat, 18 családváltozat), automatikus típusnév-örökítés nélkül. A `gyartoi_tipusnevek_jeloltek.tsv` 13 új Guide-kapcsolattal bővült (11 családcsoport-alapú, 2 közvetlen név/ID-egyezés).
 - `KUTATASI_NAPLO.md`: a 2026-12-15-i részletes vizsgálati eredmények rögzítve.
 - A `gyartoi_tipusnevek_jeloltek.tsv` és a végleges `gyartoi_tipusnevek.tsv` közötti különbség változatlan: a bizonytalan MCUPL/Guide-kapcsolatok nem kerülnek át automatikusan a végleges táblába.
 
 ### Következő munka – ugyanebben a CUPL4-körben
 
-1. Az egyetlen közvetlenül nem egyeztetett MCUPL Guide-bejegyzés: PLX464; a 0DEV.LST-ben nincs hozzá belső célazonosító.
-2. A 126 típusnév nélküli belső azonosító vizsgálata a CUPL4 saját fájljaiban; az LCC/MLCC/PGA variánsokat külön kell tartani, amíg a típusnév-öröklés nem bizonyított.
-3. A CUPLB `0015cb` hibájának statikus vezérlési útvonal-vizsgálata csak akkor folytatható, ha a bináris szerkezete további konkrét támpontot ad; kötelező DOS-futtatás és JEDPROBE nincs.
+1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
+2. A 126 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 18 nem csomagvégződésű családváltozat. A CUPL4 saját szöveges fájljai nem adnak közvetlen gyártói típust az utóbbi 18-hoz; névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
+3. A CUPLB `0015cb` hiba pontos kiváltó feltétele a jelenlegi statikus string- és hibaüzenet-tábla-vizsgálatból nem állapítható meg. További mélyebb 16 bites disassembly csak külön eszközös kódelemzéssel lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt sor van: `g16v8s`.
 
 **Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
