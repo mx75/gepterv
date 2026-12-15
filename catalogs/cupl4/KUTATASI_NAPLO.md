@@ -824,3 +824,11 @@ A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelölt
 - A CUPL4 MCUPL Device Selection Guide ugyanazokat a TI típuscsaládokat a megfelelő belső célcsoportok környezetében sorolja fel. Ez erős, két külön fejlesztőkörnyezetből származó keresztellenőrzés, de nem CUPL4 aliaslista: a 15 jelölt státusza változatlan, nincs CUPL4 4.0a JED-bizonyíték.
 - A 15 jelölt rekord kapcsolat-alapja/korlátozása pontosítva lett, a `tamogatott_eszközök.tsv` megfelelő sorainak összesített leírása frissült. Új jelöltrekord nem keletkezett.
 - A külső bizonyítéktábla 56 tételes lett; a jelölttábla 508 rekordos, a 185 érintett belső ID és a 326 fizikai cél változatlan.
+
+
+## 2026-12-15 – AMD AmPAL22V10 / P22V10 keresztellenőrzés
+
+- Az AMD 1988-as PAL Device Data Book PLPL V2.1 leírása explicit módon közli: az AmPAL22V10 adatbázisfájl neve P22V10.
+- A CUPL4 MCUPL Device Selection Guide az AmPAL22V10 típust a `p22v10` családcsoport környezetében sorolja fel. Ez külső, gyártói/compiler-keresztellenőrzés, nem CUPL4 alias-bizonyíték.
+- Az AMD jelölt rekordjának forrásleírása és korlátozása, valamint a `p22v10` főlistasor összesítése frissült; a jelölt státusza változatlan.
+- A külső bizonyítéktábla 57 tételes lett; a jelölttábla 508 rekordos maradt.
