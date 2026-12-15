@@ -1025,3 +1025,8 @@ A Signetics/Mullard 1991-es katalógus és a Signetics terméktáblák közvetle
 ## 2026-12-15 – Aktuális jelöltstatisztika a f105/f153/f173/f179 82S/PLS kapcsolatok után
 
 Az aktuális 515 rekordos jelölttábla: 411 családcsoport/prefix, 15 PTOC, 12 többes README-név, 11 MCUPL célcsoport/menükörnyezet, 17 példa-/kézikönyv-kapcsolat és 49 külső forrásalapú jelölt. A családcsoportos 411 rekord 161 ID-t érint; a másik 104 rekord 65 ID-t, 41 ID átfedéssel és 24 kizárólag nem-családcsoportos ID-vel. A teljes unió 185 ID. A külső bizonyítéktábla 92 tételes.
+
+
+## 2026-12-15 – F100: 82S100/PLS100 különválasztása
+
+Az Advanced PLD3 User Guide kifejezetten a F100 mnemonicot rendeli a Signetics 82S100 típushoz. A Signetics/Mullard 1991-es katalógus a 82S100→PLS100 átnevezést rögzíti, és PLS100 (82S100) néven 16×48×8 FPLA-ként listázza. A 82S100 új külső forrásalapú jelöltként bekerült f100 alá; a PLS100 jelölt státusza is külső forrásalapú lett. A 82S101 és PLS101 külön marad, nem lett a PLS100-zal összevonva.
