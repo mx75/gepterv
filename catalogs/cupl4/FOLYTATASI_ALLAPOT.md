@@ -634,3 +634,8 @@ A Cypress adatlap szerint a PALCE22V10 a PALC22V10, PALC22V10B és PALC22V10D he
 ## 2026-12-15 – F153 Signetics/Harris/ICT keresztellenőrzés
 
 A Signetics 82S153/PLS153/PLHS153 eszközök 18×42×10 FPLA-családkörnyezetben szerepelnek; Harris közös HPL-77153/82S153 adatlapot adott ki; ICT PEEL153 pedig pin- és JEDEC-fájl-kompatibilis drop-in replacement a PLS153-hoz. A PLS153A nem került a jelöltek közé, mert saját adatlapja szerint a PLS153 algoritmussal nem programozható. Ezek gyártói/fizikai kapcsolatok, nem CUPL4 4.0a alias- vagy JED-futtatási bizonyítékok. A külső bizonyítéktábla 83 tételes.
+
+
+## 2026-12-15 – F105/F173 Signetics/TI/ICT keresztellenőrzés
+
+A Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezést dokumentálja; a Signetics termékadatok PLS105 16×48×8 FPLS, PLS173 22×42×10 FPLA szervezést adnak. ICT PEEL173 pin- és JEDEC-fájl-kompatibilis drop-in replacement a PLS173-hoz. A TI proLogic TIB82S105B-t A105B-nek nevezi, nem F105-nek; ez nem CUPL4 ellenbizonyíték, de nem is erősíti a TIB82S105/F105 kapcsolatot. A külső bizonyítéktábla 87 tételes.
