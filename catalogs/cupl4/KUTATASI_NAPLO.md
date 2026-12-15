@@ -567,3 +567,29 @@ Források:
 - Signetics PLHS502 Data Book: https://bitsavers.trailing-edge.com/components/philips/_dataBooks/1987_IC13_Philips_Semi-Custom_PLD_Logic_Devices.pdf#page=94
 - MMI 1986 LSI Data Book: https://datasheet.datasheetarchive.com/originals/scans/Scans-107/DSASCANS15-58650.pdf#page=4
 - AMD PAL32VX10 Data Book: https://device.report/m/1ca2d08993138223d7928ad2110741a14d0f89f2414f6871ef2ec5b4af9f04bc
+
+
+## 2026-12-15 – Csomagváltozatok ötödik ellenőrzési köre
+
+Újabb 12 belső változathoz került csomagolási bizonyíték:
+
+- TI `f506lcc`/`f507lcc` → TIBFPLS506/TIBPSG507: 28-pin PLCC-ként másodlagos adapter-/programozói listák említik. A TIBPSG507 TI adatlapja a megtalált változatban JT/NT DIP-t mutat, ezért ez a két megfeleltetés alacsonyabb bizonyosságú, nem gyártói ordering proof.
+- MMI `p20s10lcc`, `p20rs10lcc`, `p20rs8lcc`, `p20rs4lcc` → PAL20S10/RS10/RS8/RS4: az 1985 MMI LSI Data Book mind a négy architektúránál 24(28) pin és L/NL chip-carrier/PLCC opciót ad.
+- TI `p20sp8lcc` → TIBPAL20SP8: a TI 1988 Data Book kifejezetten műanyag és kerámia chip-carrier csomagokat sorol fel.
+- Cypress `p20g10lcc` → PLDC20G10: gyártói adatlap külön LCC, standard PLCC és JEDEC PLCC pinoutot dokumentál.
+- AMD/TI/Atmel `p22v10lcc` → PAL22V10/TIBPAL22V10/AT22V10: AMD gyártói ordering tábla PLCC-t, TI referencia commercial PLCC és military chip-carrier csomagokat, másodlagos BPM lista Atmel PLCC-változatot igazol.
+- TI `p22vp10lcc` → TIBPAL22VP10: gyártói adatlap PLCC (FN) és LCCC (FK) 28-pin változatot sorol.
+- AMD `p22p10alcc` → AMPAL22P10A: PADS 9.4 CAD-könyvtár LCC28SQ csomagot, másodlagos BPM lista PLCC(28) változatot mutat.
+- AMD `p22xp10lcc` → AMPAL22XP10: másodlagos BPM programozói eszközlista PLCC(28) változatot sorol fel; gyártói ordering tábla még hiányzik.
+
+Az öt kör összesen 50 külön, korábban név nélküli CUPL4 csomagváltozathoz ad külső csomagolási adatot. A 108 üres csomagváltozatból 58 marad bizonyíték nélkül. A gyengébb másodlagos források külön jelölve maradnak; a főlista nem változott, és nincs JED-kimeneti állítás.
+
+Források:
+- TI TIBPAL20SP8 Data Book: https://device.report/m/58f94626777034986ddfb15e213ec154fcaef06b6657a2ceea9b949709dbe61e
+- MMI 1985 LSI Data Book: https://yibeiic-shop.oss-cn-hangzhou.aliyuncs.com/media/collection/pal20rs8cnshrpp01234-YaBJdlIn-bqVVrzL6q.pdf#page=4
+- Cypress PLDC20G10 datasheet: https://www.teledynedefenseelectronics.com/e2vhrel/Signal%20Chain%20Datasheets/Documents/CYP_20G10_10B.pdf#page=9
+- AMD PAL22V10 datasheet: https://www.silicon-ark.co.uk/datasheets/pal22v10-pal22v10a-datasheet-amd.pdf#page=3
+- TI PAL Programming Reference Guide: https://www.ti.com.cn/cn/lit/ug/szza050/szza050.pdf#page=2
+- TI TIBPAL22VP10 datasheet: https://img.quarktwin.com/product/pdf/bf44e30829342d25a588036f6c8d8140.pdf#page=17
+- PADS 9.4 AMD library: https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=47
+- Másodlagos adapter/programozói listák: https://support.elmark.com.pl/programatory/hilo/archiwum/All-11P2/devlist/Converter.pdf#page=4 ; https://device-search.up.railway.app/sa?adapter=ASM28P
