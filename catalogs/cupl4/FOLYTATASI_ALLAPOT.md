@@ -639,3 +639,8 @@ A Signetics 82S153/PLS153/PLHS153 eszközök 18×42×10 FPLA-családkörnyezetbe
 ## 2026-12-15 – F105/F173 Signetics/TI/ICT keresztellenőrzés
 
 A Signetics/Mullard katalógus a 82S105→PLS105 és 82S173→PLS173 átnevezést dokumentálja; a Signetics termékadatok PLS105 16×48×8 FPLS, PLS173 22×42×10 FPLA szervezést adnak. ICT PEEL173 pin- és JEDEC-fájl-kompatibilis drop-in replacement a PLS173-hoz. A TI proLogic TIB82S105B-t A105B-nek nevezi, nem F105-nek; ez nem CUPL4 ellenbizonyíték, de nem is erősíti a TIB82S105/F105 kapcsolatot. A külső bizonyítéktábla 87 tételes.
+
+
+## 2026-12-15 – P16R4/P16RP4 CUPL-példák és JED-bizonyíték
+
+A CUPL Programmer's Reference Guide p16r4 SAMPLE.JED példája tényleges CUPL 4.XX JED-fejlécet és fuse-map sorokat mutat, `Device p16r4`, DLIB-d-26-11, Allowable Target Types PAL16R4/82S155 mellett. Ez külső CUPL 4.XX példa, nem a repo pontos 4.0a/DLIB-h futtatása. A 82S155→PLS155 gyártói átnevezés alapján mindkettő p16r4 jelölt lett. A COUNT10.PLD `Device p16rp4` és PAL16RP4 allowable target példát ad, de JED-et nem. A repo WAITGEN/WGTTL példái f155 alatt PAL16R4/82S155 alternatívát neveznek meg; a jelölt besorolása frissült. A jelölttábla 513 rekordos, a külső bizonyítéktábla 89 tételes.
