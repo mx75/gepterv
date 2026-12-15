@@ -290,3 +290,28 @@
 - A fennmaradó 18 nem csomagvégződésű belső azonosító: `f16v8s`, `f16v8d`, `f18v8zd`, `f18v8zs`, `g16v8ma`, `g16v8ms`, `g16v8as`, `p16p8h`, `p16p8v`, `f20v8s`, `f20v8d`, `g16z8s`, `g16z8ma`, `g16z8ms`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`.
 - Mind a 18-hoz van olyan alapazonosító a CUPL4 listában, amelynek a típusnévmezője kitöltött: `f16v8s/d`→`f16v8`; `f18v8zd/zs`→`f18v8z`; `g16v8ma/ms`→`g16v8`; `g16v8as`→`g16v8a`; `p16p8h/v`→`p16p8`; `f20v8s/d`→`f20v8`; `g16z8s/ma/ms`→`g16z8`; `g20v8ma/ms/s`→`g20v8`; `g20v8as`→`g20v8a`.
 - A GitHub-repón belüli szöveges keresés ezekre a 18 belső azonosítókra nem adott további CUPL4-forrásfájlt. Az alapcsaládnév átvétele ezért csak szerkezeti jelölt marad; a 18 sor típusnévmezője üres.
+
+
+## 2026-12-15 – A változatkapcsolatok és a PLX464 sor végső CUPL4-belső ellenőrzése
+
+### Változatkapcsolati munkatábla
+
+- A `0DEV.LST` 327 fizikai PLD-azonosítója között 114 olyan belső azonosító van, amelynek vége `LCC`, `MLCC` vagy `PGA`; mindegyikhez létezik a végződés eltávolításával kapott alapazonosító.
+- Ebből 109 változatnak üres a típusnévmezője, 5-nek már van. A 109 üres csomagváltozatból 108 a 126 jelölt nélküli sor része; egy (`v2500lcc`) külön típusnév-jelöltet kapott.
+- További 18 üres, nem csomagvégződésű azonosító családváltozatként kapcsolható egy névvel rendelkező alapazonosítóhoz (pl. `f16v8s`→`f16v8`, `g16v8ma`→`g16v8`, `p16p8h`→`p16p8`). Ezeknél a kapcsolat csak az azonosító szerkezetén alapul.
+- A `valtozat_kapcsolatok.tsv` 132 sort tartalmaz: 114 csomagváltozatot és 18 családváltozatot. A tábla feltünteti az alapazonosító nevét, menü-mnemonicját és az alapazonosítóhoz tartozó gyártói típusnév-jelölteket, de egyiket sem örökíti át a változatra.
+- A 126 név nélküli, jelölt nélküli sor így teljesen két csoportba rendezhető: 108 csomagváltozat + 18 családváltozat. A CUPL4 saját szöveges forrásaiban egyik csoporthoz sem találtam további közvetlen gyártói alias-párosítást.
+
+### MCUPL Guide – PLX464
+
+- A `MCUPL.EXE` Device Selection Guide nyers karakterlánc-sorrendjében a `PLX           PLX448` sort közvetlenül követi a gyártómezőt nem ismétlő `PLX464` sor; ez a táblázatos csoportban a PLX gyártó folytatósora.
+- A `0DEV.LST` nem tartalmaz `plx464` belső azonosítót, és a 35 saját `.PLD` példában sincs `PLX464` cél.
+- Ezzel szemben a `EXAMPLES/VMESLAVE.PLD` közvetlenül `Company PLX Technology`, `Device plx448` és `Allowable Target Device Types: PLX448` mezőket tartalmaz.
+- Következtetés: a `PLX448` névkapcsolatot a saját példa megerősíti; a `PLX464` a Guide gyártói listájának PLX-csoportjához tartozik, de a CUPL4 0DEV célkészletéhez nem egyeztethető. Nem került be a 327 fizikai cél közé.
+
+### A CUPL4 szöveges forráskészlet lezáró ellenőrzése
+
+- A `apps_extracted/CUPL4/` gyökér 38 fájljának és az `EXAMPLES/` 68 fájljának listáját újra ellenőriztem; a ZIP 106 fájlútvonala és a kibontott tartalom korábban igazoltan teljes egyezést adott.
+- A hat PLD-könyvtár (`PLD20.DL`, `PLD24.DL`, `PLD28.DL`, `PLD40.DL`, `PLD28SMT.DL`, `PLD44SMT.DL`) nyomtatható karakterláncai azonosítókat és belső logikai/architektúra-szövegeket tartalmaznak; további gyártói típusnév-alias táblát nem találtam bennük.
+- A CUPL4 saját README, INFO, CQRG, parancssori súgó, build-fájlok, konfiguráció és példafájlok átnézése után a 126 jelölt nélküli típusnévmezőhöz nem maradt további közvetlen szöveges alias-bizonyíték.
+- A `CUPLB.EXE` hibaüzenet-táblájában a `device not yet fully supported` üzenet megtalálható; a `0015cb` karakterlánc vagy kódtábla-kapcsolat továbbra sem azonosított. A kiváltó feltétel csak mélyebb 16 bites kód-visszafejtéssel lenne tisztázható; runtime/JEDPROBE nem szükséges.
