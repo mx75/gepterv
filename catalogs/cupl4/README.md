@@ -26,7 +26,7 @@
 - `CBLD.EXE` – CBLD 4.0a Device Library Management Program; `-l` hosszú könyvtárlista, `-t` rövid könyvtárlista, `-b` könyvtárépítés.
 - `CUPLA.EXE`, `CUPLM.EXE` – további CUPL4 modulok; binárisuk ellenőrizve, de új célazonosító-listát nem adtak.
 - `CUPLC.EXE` – fordító; JEDEC-map készítésre utaló üzenet, valamint külön `PDS2XNF`-export névtábla (45 pár), amely nem általános JED-alias bizonyíték.
-- `CUPLB.EXE` – fitter; 27 bejegyzéses hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg. A `0015cb` literális kód nincs benne a nyomtatható karakterláncok között; a hiba pontos kiváltó feltétele statikusan még nem ismert.
+- `CUPLB.EXE` – a CUPL modulfolyamatban a cél-eszköz modellhez kapcsoló / egyenletleképező szakasz (a későbbi LDI kézikönyv „Design to Target Device Linker”, illetve az error appendix „equation fitter” megnevezést használja); nem a végső fusemap/JED-generáló modul. Hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg. A `0015cb` pontos jelentését az LDI kézikönyv tisztázza: van könyvtári bejegyzés, de az eszköz nem teljesen támogatott az adott CUPL-verzióban. A konkrét érintett célok és a hiányzó funkciók köre továbbra sem ismert.
 - `CUPLX.EXE` – kiegészítő fordítómodul; új, külön célazonosító-listát nem találtam benne.
 - `MCUPL.EXE` – menüprogram; Device Selection Guide és belső Device List, a külön kivonatok a katalógusban vannak.
 - `PTOC.EXE` – 3.2a PALASM→CUPL fordító; típusnevei csak jelöltek, nem JED-támogatási bizonyíték.
@@ -56,7 +56,7 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 
 ## Fontos határ
 
-A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB modul hibaüzenet-táblájában szerepel a `device not yet fully supported` szöveg, de a `0015cb` jelölés és a kiváltó feltétel közötti kapcsolat nem bizonyított. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
+A device-library jelenlét nem azonos a bizonyított JEDEC-kimeneti támogatással: a CUPLB cél-eszköz modellhez kapcsoló/egyenletleképező szakaszában létezik `0015cb device not yet fully supported` végzetes hiba. Az LDI kézikönyv szerint ez azt jelenti, hogy van bejegyzés az eszközhöz a könyvtárban, de a jelenlegi CUPL-verzió nem támogatja teljesen. A konkrét érintett belső célazonosítók és a hiányzó képességek nem azonosítottak. A 327 PLD-célból eddig csak a `g16v8s` rendelkezik eszközazonosító-szintű, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával; a többi 326 továbbra is jelölt. A `PROMS.DL` 14 `ra...` célja és a `virtual` cél kizárva. A 327 cél egyedi DOS-fordítása nem kötelező lépés; a kutatás elsődleges módszere a CUPL4 saját statikus forrásainak vizsgálata. A `JEDPROBE` opcionális segédeszköz marad.
 
 
 A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexének részletes egyezését a kutatási napló rögzíti. A 24 bájtos rekord első 16 bájtja az azonosító, a következő 8 bájt metaadat; utóbbi értelmezése nem része a jelenlegi listázási fázisnak.
