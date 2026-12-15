@@ -1437,4 +1437,17 @@ Források:
 - https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=43
 - https://bitsavers.org/components/sgs/_dataBooks/1992_SGS-THOMSON_GAL_Programmable_Logic_Devices_Databook_1st_Ed.pdf#page=44
 
+## Hatvannégyedik keresési kör – National PAL1012C4A suffix-ellenőrzés
+
+A külső ellenőrzési számláló nem változott. Két korábban jelölt típus rendelési suffixét pontosítottam:
+
+- `PAL1012C4A`
+- `PAL10012C4A`
+
+A Stag Quasar Plus kompatibilitási listája az A suffixes alakokat támogatja, míg a Protel 98 National PLD-katalógusa csak PAL1012C4/PAL10012C4 alapneveket sorol fel, A nélkül. A gyártói rendelési kód A suffixes alakja ezért még nincs elsődleges National dokumentummal igazolva.
+
+Források:
+- https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+- Stag Quasar Plus programozói támogatási lista (korábban rögzített kutatási forrás)
+
 
