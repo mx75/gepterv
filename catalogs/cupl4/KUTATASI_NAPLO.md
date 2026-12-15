@@ -754,4 +754,4 @@ A legfontosabb korrekció: a 448 MCUPL-bejegyzés családcsoport/prefix alapján
 A főlista 326 sora, a 185 érintett belső azonosító, a 141 jelölt nélküli sor és a közvetlen CUPL4 README-megfeleltetések változatlanok. Nem történt JED-futtatás vagy új eszköztámogatási állítás.
 
 
-A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 35 rekord 14 további belső azonosítóhoz kapcsolódik, de más típusú bizonyítéki alapokon (PTOC, README többes név, MCUPL célcsoport/menükörnyezet, példa/kézikönyv vagy külső forrás).
+A 448 családcsoport/prefix-alapú rekord 171 külön belső azonosító-jelöltet érint. Ezért a 448-as szám rekordokat, a 171-es szám érintett célazonosító-csoportokat jelent; egyik szám sem bizonyított alias-kapcsolatok száma. A fennmaradó 58 rekord 44 további belső azonosítóhoz kapcsolódik, más típusú bizonyítéki alapokon (15 PTOC-listaelem és 43 README-, MCUPL-célcsoport/menükörnyezet-, példa-/kézikönyv- vagy külső forrású jelölt).
