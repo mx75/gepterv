@@ -65,3 +65,8 @@ A hét forráskönyvtár bináris rekordindexének és a végső CUPL.DL indexé
 ## Csomagváltozatok külső ellenőrzése
 
 A 118 üres főlista-mezőből 108 csomagváltozat. Ezekhez külön külső csomagolási bizonyítékeket rögzítünk a `valtozat_kapcsolatok.tsv` utolsó oszlopában. Az első adatkönyvi kör konkrét PLCC/LCC opciót igazol Altera EP600/EP900, Lattice GAL20V8/GAL22V10/GAL6001, több National PAL-család, valamint AMD és TI PAL20L8/R4/R6/R8 esetén. Ezek külső csomagolási jelöltek, nem automatikusan végleges CUPL4-aliasok; a főlista 118 üres mezője változatlan.
+
+
+## Második csomagváltozat-ellenőrzési kör
+
+A Signetics PLS167/PLS173/PLC473, valamint az AMD/MMI PAL20RP és PAL20XRP családok több LCC-változatához külön csomagolási bizonyíték került a `valtozat_kapcsolatok.tsv` fájlba. A második körben 10 új belső változat kapott külső bizonyítékot; a két kör együtt 26 csomagváltozatot fed le a 108 üres sorból. A PADS CAD-könyvtári adatok másodlagos források, nem gyártói adatlapok.
