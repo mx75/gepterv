@@ -1554,3 +1554,22 @@ A TSV friss fetch és újraszámlálás alapján:
 
 A 456-os szám nem jelenti azt, hogy mind a 456 sor teljes gyártói order code vagy CUPL4 4.0a JED-támogatás szintjén bizonyított. A forrás erősségét, a névcsalád/OPN különbséget és az architektúra-mnemonika státuszt a TSV soronként rögzíti.
 
+## Hetvenkettedik keresési kör – Ricoh EPL 20B gyártói suffix pontosítása
+
+A megerősített számláló nem változott, de **8 Ricoh típusszámot** a teljes gyártói alakra javítottam:
+
+- EPL10P8 → **EPL10P8B**
+- EPL12P6 → **EPL12P6B**
+- EPL14P4 → **EPL14P4B**
+- EPL16P2 → **EPL16P2B**
+- EPL16P8 → **EPL16P8B**
+- EPL16RP4 → **EPL16RP4B**
+- EPL16RP6 → **EPL16RP6B**
+- EPL16RP8 → **EPL16RP8B**
+
+A Ricoh 1988 Electronic Devices Data Book EPL 20B Series táblázata mind a nyolc B suffixes típust közvetlenül felsorolja. A termékcsalád 20 lábú műanyag DIP (one-shot) és ablakos kerámia DIP (reprogrammable) kivitelekkel készült; a P változatok kombinációs, az RP változatok regiszteres architektúrák.
+
+Forrás:
+- https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=32
+
+
