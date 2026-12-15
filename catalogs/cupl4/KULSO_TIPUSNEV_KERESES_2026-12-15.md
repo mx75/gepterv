@@ -608,3 +608,36 @@ Források:
 - Még nyitott sor: **233**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonhetedik keresési kör – TI PALR/PALT, PAD, FPGA és FPLA
+
+A Texas Instruments gyártói adatkönyvei alapján **12 további jelöltsor** kapott megerősítést:
+
+- `f529` – TIBFPGA529
+- `f839` – TIFPLA839
+- `p16n8` – TIBPAD16N8
+- `p18n8` – TIBPAD18N8
+- `p19l8r` – TIBPALR19L8
+- `p19r4r` – TIBPALR19R4
+- `p19r6r` – TIBPALR19R6
+- `p19r8r` – TIBPALR19R8
+- `p19l8t` – TIBPALT19L8
+- `p19r4t` – TIBPALT19R4
+- `p19r6t` – TIBPALT19R6
+- `p19r8t` – TIBPALT19R8
+
+A TI 1986 TTL Data Book a PALR19 regiszteres bemenetű és PALT19 latch-bemenetű családok mind a négy változatát dokumentálja. A TI 1988/1990 Programmable Logic Data Book külön adatlapot ad a PAD16N8 és PAD18N8 címd dekóderekhez. A TIFPGA529 8×8×8 gate array, a TIFPLA839 pedig 14×32×6 FPLA a TI 1985-ös adatkönyvében.
+
+Források:
+- https://bitsavers.computerhistory.org/components/ti/_dataBooks/1986_TI_The_TTL_Data_Book_Vol_4.pdf#page=150
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1988_TI_Programmable_Logic_Data_Book.pdf#page=56
+- https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=120
+- https://electronicsandbooks.com/edt/manual/Electronic%20Component%20Databook%20Datasheet/Brand/Texas%20Instruments/Data%20Book/1985%20Texas%20Instruments%20The%20TTL%20Data%20Book%20for%20Design%20Engineers%20Volume%203%20European%20Edition%203880780579%20%5B350%5D.pdf#page=147
+
+**Néveltérés nyitva hagyva:** a jelölttábla `TIBFPLS506` alakot tartalmaz, miközben a TI 1988 adatkönyvben a típus `TIBPLS506` (F nélkül) alakban szerepel. Ezt nem javítottam automatikusan, mert a CUPL4 tokenhez tartozó gyártói írásmódot külön kell tisztázni.
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **295 / 516**.
+- Még nyitott sor: **221**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
