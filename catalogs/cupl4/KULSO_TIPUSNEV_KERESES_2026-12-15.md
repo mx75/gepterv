@@ -1285,3 +1285,23 @@ Források:
 - Még nyitott sor: **84**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenhetedik keresési kör – AMD ECL PAL és PAL22IP6 névkorrekció
+
+**3 jelöltsor** kapott megerősítést, és a hibás „Am” előtagot javítottam:
+
+- `p1016p8` – AMPAL10H20G8 → **PAL10H20G8**
+- `p1016p8` – AMPAL10H20P8 → **PAL10H20P8**
+- `p22ip6` – AMPAL22IP6 → **PAL22IP6**
+
+Az AMD 1988 PAL Device Handbook az ECL kombinációs és latch-es eszközöket PAL10H20P8/PAL10H20G8 néven közli; az AMD 1990 alfanumerikus indexe a PAL22IP6-hoz külön 2-212 adatlapoldalt rendel. Ezeknél az „Am” prefix nem része a gyártói típusszámnak.
+
+Források:
+- https://bitsavers.computerhistory.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf#page=37
+- https://bitsavers.trailing-edge.com/components/amd/programmable_logic/1990_AMD_PAL_Device_Data_Book_Bipolar_and_CMOS.pdf#page=14
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **435 / 516**.
+- Még nyitott sor: **81**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
