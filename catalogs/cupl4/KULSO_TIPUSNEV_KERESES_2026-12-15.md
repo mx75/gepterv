@@ -2104,3 +2104,21 @@ Források:
 - Altera 1988 Data Book, EP310: https://www.rsp-italy.it/Electronics/Databooks/Altera/_contents/Altera%20Data%20Book%201988.pdf#page=81
 - Altera 1986 product profile / EP300 listing: https://archive.computerhistory.org/resources/access/text/2013/04/102723191-05-01-acc.pdf#page=90
 - Intel 1988/1989 Programmable Logic Handbook, 5C031: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1988_Intel_Programmable_Logic_Handbook.pdf#page=29
+
+## Százegyedik keresési kör – ep312/ep320/ep324 Altera–Intel–TI EPLD-családok
+
+**ep312** – a CUPL4 MCUPL Guide Altera EP512 (292) és Intel 5AC312 (293) neveket rendel a célhoz. Az Altera EP512 12-makrocellás EPLD, 10 dedikált bemenettel, 12 I/O makrocellával, 24-pin DIP és 28-pin PLCC csomaggal. Az Intel 5AC312 szintén 12-makrocellás, 24-pin DIP/28-pin PLCC CHMOS EPLD, programozható bemeneti latch/register/flow-through szerkezetekkel és term-allokációval. A Guide közös célcsoportja és a hasonló architektúra igazolt; közvetlen EP512↔5AC312 JEDEC-egyezőségi állítást nem találtam.
+
+**ep320** – a CUPL4 Guide: Altera EP320 (294), EP330 (295), Intel 5C032 (296), Intel 85C220 (297), TI EP330 (298). Az Altera EP320/EP330 fizikai 20-pin, 8-makrocellás EPLD-k. Az Intel 5C032 100%-ban kompatibilis az EP320-zal. Az Intel 85C220 20-pin 8-makrocellás eszköz, amelyet az Intel az EP320/EP330/5C032 nagysebességű upgrade-jeként dokumentál; ezt nem nevezem 100%-os JEDEC-kompatibilitásnak. A TI EP330 20-pin 8-makrocellás, aktív magas/alacsony és kombinációs/regiszteres működésre konfigurálható EPLD.
+
+**ep324** – a CUPL4 Guide Intel 5AC324 (299) típust rendel a célhoz. Az Intel 1989 gyártói kézikönyv a 5AC324-et 24-makrocellás, 1-mikronos CHMOS EPLD-ként dokumentálja, 40-pin és 44-pin PLCC csomagvariánsokkal.
+
+A három belső cél gyártói típusnevei és a Guide-hozzárendelések frissültek. A közös belső célcsoportot nem használom automatikusan bizonyítékként minden eszköz közötti JEDEC-kompatibilitásra; ahol a gyártó konkrét kompatibilitást állít, azt külön megjelöltem. Közvetlen CUPL4 4.0a JED-kimeneti próba nincs dokumentálva.
+
+Források:
+- Altera 1988 Data Book, EP512: https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1988_Altera_Data_Book.pdf#page=56
+- Intel 1989 Microcomputer Programmable Logic Handbook, 5AC312/5AC324: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=117
+- Altera 1991 Data Book, EP330: https://bitsavers.trailing-edge.com/components/altera/_dataBooks/1991_Altera_Data_Book.pdf#page=49
+- Intel 1989 Microcomputer Programmable Logic Handbook, 5C032: https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=36
+- Intel 1993 85C220/85C224 datasheet: https://www.cpu-galaxy.at/CPU/Ram%20Rom%20Eprom/Other_Intel_chips/other_intel-Dateien/D85C224-66.pdf#page=1
+- TI 1990 Programmable Logic Data Book, EP330: https://bitsavers.trailing-edge.com/components/ti/_dataBooks/1990_TI_Programmable_Logic_Data_Book.pdf#page=24
