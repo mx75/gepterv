@@ -1044,3 +1044,23 @@ Ezeket a sorokat nem számoltam gyártói fizikai típusnévként megerősített
 - Még nyitott sor: **115**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenötödik keresési kör – Signetics 82S100/101/105
+
+**3 további jelöltsor** kapott közvetlen gyártói megerősítést:
+
+- `f100` – 82S100: 16×48×8 tri-state bipolar FPLA, 28 lábú DIP.
+- `f100` – 82S101: 16×48×8 open-collector bipolar FPLA, 28 lábú DIP.
+- `f105` – 82S105: 16×48×8 field-programmable logic sequencer.
+
+A Signetics 1981 Integrated Fuse Logic Data Book külön adatlapokat és tartalomjegyzéki hivatkozást ad mindhárom típushoz.
+
+Források:
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=3
+- https://www.bitsavers.org/components/signetics/_dataBooks/1981_Integrated_Fuse_Logic.pdf.pdf#page=23
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **404 / 516**.
+- Még nyitott sor: **112**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
