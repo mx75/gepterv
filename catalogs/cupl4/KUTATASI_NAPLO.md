@@ -438,3 +438,12 @@ Forrás: LDI CUPL Users Guide (©1983, 1998), CUPL Data Flow, 5. oldal (a CUPL �
 ## Aktuális döntés – a korábbi 1+326 JED-státusz felosztás felülírása
 
 A napló korábbi, időrendben megőrzött bejegyzéseiben szereplő „1 igazolt + 326 nyitott JED-jelölt” felosztás már nem érvényes katalógusszabály. A végleges CUPL4-eszközlista egyetlen listában tartalmazza mind a 327 fizikai PLD-célazonosítót a saját device-library tagság alapján. A külső JED-példák (jelenleg a g16v8s-hez) kiegészítő bizonyítékok; nem feltételei a listába kerülésnek, és nem hoznak létre külön „nyitott jelölt” csoportot. A CUPLB „device not yet fully supported” figyelmeztetés általános, az érintett konkrét célazonosítók nem ismertek; ezért nem alkalmazható a 327-es lista célonkénti kizárására. A JEDPROBE nem kötelező munkalépés, és nem futott le.
+
+
+## 2026-12-15 – Nyolc CUPL mnemonic feloldása külső dokumentált compiler-nevekből
+
+- A Lattice 1991 GAL Data Book GAL16V8A/B fejezetének „Compiler Support for OLMC” táblázata (2-3. oldal) kifejezetten megadja a CUPL módneveket: Registered = G16V8MS, Complex = G16V8MA, Simple = G16V8AS, Auto = G16V8. A GAL20V8A/B fejezet (2-27. oldal) ugyanezt a mintát adja: G20V8MS, G20V8MA, G20V8AS, G20V8. A CUPL4 0DEV.LST-ben szereplő hat belső ID pontosan megfelel a hat módnévnek, ezért ezek mnemonic mezőjét kitöltöttem.
+- A SGS-Thomson 1988 GAL Products Manual CUPL 2.11b JEDEC-példájának fejlécében Device=g16v8s szerepel; ez a CUPL4 0DEV.LST azonos belső céljával egyezik. A főlista mnemonic mezőjébe G16V8S került, a megjegyzés jelzi, hogy ez korábbi CUPL-verzióból származó külső bizonyíték.
+- A Praktyczny Elektronik 6/99 példaprogramjának fejlécében Device=g20v8s szerepel, a cikk kapcsolási rajza és alkatrészlistája pedig GAL20V8 fizikai IC-t nevez meg. A főlista mnemonic mezőjébe G20V8S került; a forrás nem nevezi meg a CUPL-verziót és a gyártót.
+- E nyolc kitöltés compiler-mnemonic vagy eszköznév azonosítás, nem CUPL4 4.0a eszközönkénti JED-futtatási bizonyíték. A hat Lattice módnév továbbra sem külön gyártói rendelési kód; a gyártói típusnév-jelöltek külön táblában maradnak.
+- Új főlista-állapot: 327 célból 194 megnevezett, 133 megnevezés nélküli. A 213 tokozásjelölés nélküli célból 189 megnevezett, 24 megnevezés nélküli maradt. A 24 üres sor közül 14-hez van külön névjelölt, 18-hoz szerkezeti családváltozat-kapcsolat; a két halmaz uniója 24. A 10 kizárólag változatkapcsolattal rendelkező azonosító változatlanul: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h.
