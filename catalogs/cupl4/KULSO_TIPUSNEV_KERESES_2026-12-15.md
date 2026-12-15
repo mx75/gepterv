@@ -1142,3 +1142,24 @@ A N82S168 és N82S179 ugyanebben a táblázatban csillaggal, „in preparation�
 - Még nyitott sor: **96**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Ötvenedik keresési kör – AMD PAL20S10, PAL23S8 és PALC18U8
+
+**3 további jelöltsor** kapott megerősítést, és két gyártó-hozzárendelést javítottam:
+
+- `f20s10` – PAL20S10: az AMD 1988 Programmer Reference Guide a shared-product-terms PAL20 család tagjaként sorolja fel.
+- `p23s8` – PAL23S8: az AMD 1988 PAL Device Handbook külön adatlapot közöl; 20-pin PAL-based sequencer, 14 regiszter, 4 output macrocell és 6 buried state register.
+- `p18u8` – PALC18U8: az ICT 1994 PEEL Products Data Book AMD cross-reference táblázata AMD eszközként sorolja fel, PEEL18CV8 funkcionális helyettesítéssel.
+
+A PAL20S10 és PAL23S8 korábbi „nem megadott” gyártójelöltjét AMD/MMI-re javítottam. A PALC18U8 már AMD/MMI jelölés alatt szerepelt.
+
+Források:
+- https://bitsavers.org/components/amd/_dataBooks/1988_AMD_PAL_Device_Data_Book.pdf#page=101
+- https://www.bitsavers.org/components/amd/programmable_logic/1988_AMD_PAL_Device_Handbook.pdf#page=159
+- https://archive.decromancer.ca/bitsavers.org/components/ict/1994_ICT_PEEL_Products_Data_Book.pdf#page=19
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **423 / 516**.
+- Még nyitott sor: **93**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
