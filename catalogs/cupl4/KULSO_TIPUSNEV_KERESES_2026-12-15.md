@@ -465,3 +465,27 @@ Nem jelöltem meg a hasonló, de nem pontos PAL1016LD/PAL1016LM és más varián
 - Még nyitott sor: **263**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonegyedik keresési kör – Ricoh EPL termékcsalád
+
+A Ricoh 1988 Electronic Devices Data Book gyártói EPL-táblázata **8 további jelöltsort** igazolt:
+
+- `p10p8` – EPL10P8
+- `p12p6` – EPL12P6
+- `p14p4` – EPL14P4
+- `p16p2` – EPL16P2
+- `p16p8` – EPL16P8
+- `p16rp4` – EPL16RP4
+- `p16rp6` – EPL16RP6
+- `p16rp8` – EPL16RP8
+
+A Ricoh adatkönyv a GI/GII családot, a bemeneti/kimeneti és regiszter-konfigurációkat, a 20 DIP tokozást, valamint a PAL-kompatibilis funkciókat is megadja. A dokumentum a Ricoh saját fejlesztőeszközeit és külső programozókat is felsorolja, de ez nem CUPL4-kompatibilitási bizonyíték.
+
+Forrás:
+- https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=10
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **261 / 516**.
+- Még nyitott sor: **255**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
