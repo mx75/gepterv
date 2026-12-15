@@ -100,3 +100,8 @@ Az 1985-ös MMI LSI Data Book 19 `MLCC` végű CUPL4 csomagváltozathoz ad PAL-c
 ## Hetedik csomagváltozat-ellenőrzési kör
 
 Újabb 16 belső változathoz került konkrét típus-/csomagjelölt (Lattice GAL20V8 variánsok, National PAL1016, AMD/MMI PAL10H20EG8, Enhanced AmPAL20RP10 család, PALC22V10H, PAL22RX8A, PALC29M16/MA16), további 4-hez csak családszintű package adat. Összesen 99/108 sorhoz van típus-/csomagjelölt, 4-hez csak családszintű adat; 5 marad külső bizonyíték nélkül.
+
+
+## A 108 csomagváltozat vizsgálatának lezárása
+
+A 108 korábban név nélküli csomagváltozatból 101 kapott konkrét gyártói típus-/csomagjelöltet, 4 csak családszintű csomagbizonyítékot, 3 pedig külső csomagbizonyíték nélkül maradt (`p20rsp4lcc`, `p20rsp6lcc`, `p20rsp8lcc`). A főlista nem változott: 326 fizikai cél, 208 megnevezett és 118 üres gyártói típusnév-mező.
