@@ -621,3 +621,25 @@ A könyv csomagkulcsa szerint L = Leadless Chip Carrier, NL = Plastic Leadless C
 Ez a kör 19 új belső változatot érintett; a hat korábbi körrel együtt 83 külön, korábban üres CUPL4 csomagváltozathoz van külső csomagolási adat. A 108 üres csomagváltozatból 25 marad külső bizonyíték nélkül. A főlista változatlan, és a rendelési kódokat nem bontottam ki.
 
 Forrás: 1985 MMI LSI Data Book, PAL part-number/package key és 20/24-pin PAL/HAL package tables: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+
+
+## 2026-12-15 – Csomagváltozatok hetedik ellenőrzési köre
+
+Újabb 16 belső változathoz került konkrét típus-/csomagadat, további 4-hez csak családszintű csomagbizonyíték:
+
+- Lattice GAL20V8: `g20v8malcc` → GAL20V8A/883 (28-pin LCC), `g20v8slcc` → GAL20V8S (28-lead PLCC), `g20v8aslcc` → GAL20V8AS (28-lead PLCC). A `g20v8mslcc` csak családszintű csomagbizonyítékot kapott; a pontos belső változatmegfeleltetés nincs igazolva.
+- SGS-Thomson GAL16Z8: `g16z8malcc`, `g16z8mslcc`, `g16z8slcc` esetén az 1988 GAL Products Manual C = Plastic Chip Carrier opciót dokumentál. A három CUPL belső változat pontos gyártói suffix-megfeleltetése nem ismert, ezért csak családszintű megjegyzés került be.
+- National ECL PAL: `p1016ld4lcc`, `p1016ld8lcc`, `p1016rd4lcc`, `p1016rd8lcc` → PAL1016LD4/LD8/RD4/RD8. PLCC opciót másodlagos Dataman eszközlista sorol fel; közvetlen National ordering tábla nem került elő.
+- AMD/MMI ECL PAL: `p1020eg8lcc` → PAL10H20EG8/PAL10020EG8; a PADS CAD-könyvtár LCC28SQ változatot sorol fel.
+- AMD Enhanced PAL20RP10 család: `p20rp4alcc`, `p20rp6alcc`, `p20rp8alcc`, `p20rp10alcc`. Az AMD 1988 adatkönyv közös LCC/PLCC package diagramot és 28-pin PLCC opciót ad a család RP4/RP6/RP8/RP10 tagjaihoz. A CUPL belső `a` suffix jelentését nem oldottam fel.
+- AMD `p22cv10lcc` → PALC22V10H (FN = PLCC), `p22rx8lcc` → PAL22RX8A (28-pin chip carrier/PLCC), `p29m16lcc` → PALC29M16, `p29ma16lcc` → PALC29MA16 (LCC és azonos pinoutú PLCC).
+
+A hetedik kör 16 konkrét típus-/csomagkapcsolatot és 4 családszintű csomagmegjegyzést adott. A korábbi körökkel együtt 99 csomagváltozathoz van típus-/csomagjelölt, 4 továbbihoz csak családszintű csomagadat; 5 változathoz még nincs külső csomagbizonyíték. A főlista változatlan.
+
+Források:
+- Lattice 1992 GAL Data Book, GAL20V8A/883: https://bitsavers.trailing-edge.com/components/latticeSemiconductor/_dataBooks/1992_Lattice_GAL_Data_Book.pdf#page=196
+- Lattice 1991 GAL Data Book: https://www.scribd.com/document/410718052/GAL-Databook-1991-pdf
+- SGS-Thomson 1988 GAL Products Manual: https://bitsavers.trailing-edge.com/components/sgs/_dataBooks/1988_SGS-THOMSON_Programmable_Logic_Manual_GAL_Products_1st_Ed.pdf#page=56
+- Dataman 2017 device list (National PAL1016 PLCC, secondary): https://datasheet.datasheetarchive.com/originals/crawler/dataman.com/dc7ac059faae9a053931d9b63b7081fa.pdf#page=23
+- PADS 9.4 AMD library (PAL10H20EG8 LCC): https://www.freecalypso.org/pub/CAD/PADS/pdfdocs/pads_libraries_ref.pdf#page=45
+- AMD 1988 PAL Device Data Book (AmPAL20RP10 family, PAL22RX8A, PALC29M16/MA16, PALC22V10H): https://manuals.plus/m/4aac0fca854549d518272dbd99f87a89dc713fed947bc0ee563448a9c5fda7e6
