@@ -12,7 +12,7 @@
 - `mcupl_gyartoi_lista.tsv` – a MCUPL.EXE Device Selection Guide javított, 533 soros nyers gyártó–típusnév kivonata, karakterlánc-indexszel, belső ID-jelölttel és kizárási státusszal (481 PLD-aliasjelölt, 4 közvetlen mnemonic/név-egyezés, 46 kizárt Bipolar PROM, 1 virtuális célként kizárt PLD9000-bejegyzés, 1 egyeztetés nélkül maradt bejegyzés).
 - `mcupl_belso_menulista.tsv` – a MCUPL.EXE belső Device List menüjének 177, a 0DEV.LST-ben is szereplő mnemonicja, bináris karakterlánc-indexszel.
 - `valtozat_kapcsolatok.tsv` – 132 belső változat szerkezeti alapkapcsolata: 114 LCC/MLCC/PGA csomagváltozat és 18 nem csomagvégződésű családváltozat. Külön oszlopban mutatja a változatsaját aliasjelölteket is; az alapnév/alias nem öröklődik automatikusan.
-- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (22 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
+- `gyartoi_tipusnevek_kulso_bizonyitek.tsv` – külső gyártói adatkönyvek és dokumentumok által alátámasztott vagy nyitva hagyott típusnév-kapcsolatok (23 tétel; ezek nem írják felül a CUPL4 saját megfeleltetéseit).
 - `kulso_bizonyitekok.tsv` – a CUPL támogatási és JED-kimeneti korlátaira vonatkozó külső dokumentumok.
 - `pelda_celazonositok.tsv` – mind a 35 eredeti CUPL4 `.PLD` példa Device fejlécének és a belső könyvtárnak az egyeztetése; az `Allowable Target Device Types` kommentek külön mezőben, aliasnak nem tekintve.
 - A `SMALL.BLD`, `TRANSFER.BAT` és `PALASM.OPR` segédfájlokat is ellenőriztem; ezek nem bővítik a CUPL4 fizikai PLD-célkészletét.
@@ -49,9 +49,9 @@ A 35 eredeti `.PLD` példa Device fejlécét külön feldolgoztam: 31 fizikai PL
 ## Jelenlegi leltár
 
 - 326 fizikai PLD-célazonosító a CUPL4 device library-ben; ez a katalógus egyetlen eszközlistája.
-- 198 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 128 belső azonosító megnevezése még feloldatlan.
+- 199 eszközsorban van kitöltött CUPL4 mnemonic vagy típusnév; 127 belső azonosító megnevezése még feloldatlan.
 - 25 közvetlen README-alapú gyártói típusnév.
-- 507 külön, még fel nem oldott típusnév-jelölt; ezek közül 10 üres típusnévmezőjű belső azonosítóhoz van legalább egy névjelölt, 118-hoz nincs. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
+- 506 külön, még fel nem oldott típusnév-jelölt; ezek közül 9 üres típusnévmezőjű belső azonosítóhoz van legalább egy névjelölt, 118-hoz nincs. A család- és csomagváltozat-kapcsolatok külön táblában szerepelnek. A 118 sor 108 csomagváltozatra és 10 belső családváltozatra bontható.
 - A `tamogatott_eszközök.tsv` egyetlen, 326 soros fizikai PLD-eszközlistát tartalmaz. A `g16v8s`-hez külön külső JED-példák is rendelkezésre állnak; ez bizonyítéki megjegyzés, nem külön listakategória.
 
 ## Fontos határ
