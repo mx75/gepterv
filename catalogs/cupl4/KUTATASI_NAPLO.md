@@ -274,3 +274,19 @@
 
 - A CUPLB.EXE MZ formátumú DOS végrehajtható állomány, 86 412 bájt; 1192 relokációs bejegyzés, 320×16 bájtos fejléc, belépési pont CS:IP = 0000:0000.
 - A fejléc és a nyomtatható karakterláncok vizsgálata megerősíti a bináris statikus elemzésének kereteit, de nem adja meg a `0015cb` hiba feltételét. Teljes vezérlési útvonalhoz 16 bites DOS disassembly kellene; ez a jelenlegi bizonyítékokból nem készült el.
+
+
+## 2026-12-15 – További statikus szűkítés: CUPLB hibatábla és 18 név nélküli alapváltozat
+
+### CUPLB.EXE hibaüzenet-táblája
+
+- A fitter hibaüzenetei előtt 27 darab far-pointerből álló üzenetmutató-tábla található; a mutatók a bináris adat-szegmensében lévő szövegekre mutatnak.
+- A `device not yet fully supported:` üzenet a tábla 0-alapú 15. indexű, azaz 16. bejegyzése; a mutató `132B:043E`.
+- Ez megerősíti, hogy a hiba egy általános fitter-hibaüzenet-táblában szerepel. A `0015cb` jelöléshez nem találtam olyan kódtáblát vagy közvetlen kapcsolatot, amely a kiváltó feltételt vagy az érintett eszközöket azonosítaná.
+
+### A 126 jelölt nélküli üres névmező további bontása
+
+- A 126 jelölt nélküli üres névmezőből 108 LCC/MLCC/PGA csomagváltozat; ezekhez az alapazonosító létezik, de a névátörökítés nem bizonyított.
+- A fennmaradó 18 nem csomagvégződésű belső azonosító: `f16v8s`, `f16v8d`, `f18v8zd`, `f18v8zs`, `g16v8ma`, `g16v8ms`, `g16v8as`, `p16p8h`, `p16p8v`, `f20v8s`, `f20v8d`, `g16z8s`, `g16z8ma`, `g16z8ms`, `g20v8ma`, `g20v8ms`, `g20v8s`, `g20v8as`.
+- Mind a 18-hoz van olyan alapazonosító a CUPL4 listában, amelynek a típusnévmezője kitöltött: `f16v8s/d`→`f16v8`; `f18v8zd/zs`→`f18v8z`; `g16v8ma/ms`→`g16v8`; `g16v8as`→`g16v8a`; `p16p8h/v`→`p16p8`; `f20v8s/d`→`f20v8`; `g16z8s/ma/ms`→`g16z8`; `g20v8ma/ms/s`→`g20v8`; `g20v8as`→`g20v8a`.
+- A GitHub-repón belüli szöveges keresés ezekre a 18 belső azonosítókra nem adott további CUPL4-forrásfájlt. Az alapcsaládnév átvétele ezért csak szerkezeti jelölt marad; a 18 sor típusnévmezője üres.
