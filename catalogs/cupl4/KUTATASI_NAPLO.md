@@ -321,3 +321,12 @@
 - Az Oakland University WinCUPL oktatási anyagának online átirata külön „JEDEC File” részt közöl: CUPL 4.0a, Device g16v8s, Library DLIB-h-26-9, *QP20, *QF2194, tényleges *L fuse-adatblokkok és checksum (*C394C, *DB34).
 - Ez független, célazonosító-szintű JED-példa az Elektronika Praktika 2/94 cikkében közölt g16v8s állomány mellett. A forrás egy másodlagos webes átirat, nem az eredeti egyetemi kézirat; ezért kiegészítő megerősítésként, nem elsődleges dokumentumként szerepel.
 - Új belső célazonosítót nem igazol: a JED-kimeneti főlista továbbra is egyetlen eszközt tartalmaz (g16v8s), immár két független CUPL 4.0a / DLIB-h-26-9 példával.
+
+## 2026-12-15 – Lattice GAL compiler-mode táblák: hat új családszintű típusnév-jelölt
+
+- A Lattice 1991-es GAL Data Book a GAL16V8A/B compiler-mode táblájában kifejezetten CUPL-eszköznévként sorolja a G16V8MS (Registered), G16V8MA (Complex), G16V8AS (Simple) és G16V8 (Auto) neveket.
+- Ugyanez a 1991-es adatkönyv a GAL20V8A/B táblájában G20V8MS, G20V8MA, G20V8AS és G20V8 neveket ad a CUPL-hez. Ez közvetlen gyártói bizonyíték a belső `g16v8ma/ms/as` és `g20v8ma/ms/as` változatok GAL16V8A/B, illetve GAL20V8A/B családhoz kapcsolására.
+- A hat kapcsolat bekerült a `gyartoi_tipusnevek_jeloltek.tsv` fájlba, és a `gyartoi_tipusnevek_kulso_bizonyitek.tsv` két új forrássorral bővült. Ezek család-/módmegfeleltetések, nem rendelési kódok, és nem CUPL4 4.0a JED-támogatási bizonyítékok.
+- Az üres típusnévmezők száma változatlanul 142; a jelöltet kapott üres sorok száma 16-ról 22-re nőtt, a jelölt nélkül maradt soroké 126-ról 120-ra csökkent. A 120 sor 108 csomagváltozatból és 12 családváltozatból áll.
+- A 18 nem csomagvégződésű családváltozat közül 6 kapott külső Lattice családjelöltet; 12 továbbra is feloldatlan. A `valtozat_kapcsolatok.tsv` külön változatsaját aliasjelölt-oszloppal bővült.
+- A gyártói típusnév-külső bizonyíték táblában 15 sor van. A JED-főlista változatlanul egyetlen célazonosítót tartalmaz (`g16v8s`), immár két független CUPL 4.0a / DLIB-h-26-9 JED-példával.
