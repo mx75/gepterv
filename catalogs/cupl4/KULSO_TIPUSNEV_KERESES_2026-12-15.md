@@ -671,3 +671,22 @@ A TIBFPLS506 jelölt továbbra is nyitott: a TI dokumentáció a típust TIBPLS5
 - Még nyitott sor: **210**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Huszonkilencedik keresési kör – Altera EP1210 és Intel 85C508
+
+További **2 jelöltsor** kapott gyártói dokumentációs megerősítést:
+
+- Altera `ep1200` – EP1210: a gyártói adatlap OCR-másolata 28 macrocellás, 1200+ kapus EPLD-ként azonosítja; a terméktörténeti forrás 40 lábú DIP és 44 lábú J-lead kiviteleket ad meg. Az EP1210 az EP1200 logikai funkcióinak kisebb CHMOS változata.
+- Intel `pc508` – 85C508: az Intel 1989 Microcomputer Programmable Logic Handbook külön adatlapot indexel hozzá; az Intel 486 kézikönyv gyors CHMOS EPLD address decoder/latch eszközként hivatkozik rá.
+
+Források:
+- https://www.worldradiohistory.com/Archive-Electronics/80s/86/Electronics-1986-01-27.pdf#page=36
+- https://www.datasheetarchive.com/?q=ep1210
+- https://bitsavers.trailing-edge.com/components/intel/_dataBooks/1989_Microcomputer_Programmable_Logic_Handbook.pdf#page=7
+- https://www.ardent-tool.com/CPU/docs/Intel/486/manuals/240552-001.pdf#page=174
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **308 / 516**.
+- Még nyitott sor: **208**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
