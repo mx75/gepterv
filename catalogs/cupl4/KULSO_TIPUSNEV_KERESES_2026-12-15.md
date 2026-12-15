@@ -2298,3 +2298,13 @@ Források:
 - Signetics 1991 PLC18V8Z datasheet: https://bitsavers.trailing-edge.com/components/signetics/_dataBooks/1991_Signetics_IC13_PLD.pdf#page=100
 - TI 1987 TICPAL18V8 datasheet: https://www.datasheetarchive.com/?q=TICPAL18V8
 - Protel 98 PLS30K12 secondary listing: https://www.paperzz.com/doc/5629484/protel-98-%E5%BD%93%E6%99%82%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
+
+## Száztizenkettedik keresési kör – f9800 Toshiba TC9800P
+
+A Toshiba gyártói adatlap a TC9800P/TC9800FW családot EEPROM-cellás CMOS programozható logikai eszközként dokumentálja, zero-standby működéssel és széles tápfeszültség-tartománnyal. A BPM programozói eszközadatbázis a TC9800P-t 20-pin DIP PLD-ként listázza; a CUPL4 `0DEV.LST` f9800 belső célja szintén 20 lábú.
+
+A fizikai Toshiba TC9800P típus és a 20-pin DIP csomag igazolt. A pontos fuse-architektúra méretei és a repo CUPL4 4.0a közvetlen JED-kimeneti próba nem igazolt.
+
+Források:
+- Toshiba TC9800P/TC9800FW manufacturer datasheet index: https://www.datasheetarchive.com/?q=tc9800
+- BPM programmer device database, TC9800P DIP20: https://device-search.up.railway.app/ds?device=Toshiba+TC9800P+DIP%2820%29
