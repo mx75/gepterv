@@ -1084,3 +1084,21 @@ Források:
 - Még nyitott sor: **105**.
 - A fizikai főlista továbbra is **326** soros; nem módosult.
 
+## Negyvenhetedik keresési kör – National GAL16V8A/GAL20V8A
+
+**2 további jelöltsor** kapott közvetlen gyártói megerősítést:
+
+- National `GAL16V8A`: a National 1993 adatkönyv külön GAL16V8/A adatlapot ad, 20 lábú EE CMOS GAL-ként, DIP/PLCC rendelési suffixekkel.
+- National `GAL20V8A`: a National 1993 adatkönyv külön GAL20V8A adatlapot ad, 24 lábú EE CMOS GAL-ként, 12/15 ns változatokkal és DIP/PLCC rendelési suffixekkel.
+
+Források:
+- https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=41
+- https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=60
+- https://www.bitsavers.org/components/national/_dataBooks/1993_National_Programmable_Logic_Devices_Databook_and_Design_Guide.pdf#page=61
+
+## Frissített állapot
+
+- Külső ellenőrzési megjegyzéssel ellátott jelöltsor: **413 / 516**.
+- Még nyitott sor: **103**.
+- A fizikai főlista továbbra is **326** soros; nem módosult.
+
