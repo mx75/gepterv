@@ -164,11 +164,11 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 ### A három párhuzamos vizsgálati szál eredménye
 
-**1. CUPLB fitter / 0015cb**
+**1. CUPLB cél-eszköz modellhez kapcsoló szakasz / 0015cb**
 - Az eredeti CUPLB.EXE statikus karakterlánc-vizsgálata megtörtént.
 - A `device not yet fully supported:` üzenet a binárisban megtalálható; a szó szerinti `0015cb` kód nem.
 - A CUPLB.EXE külön `p7c330` és `p7c331` azonosítókat is tartalmaz, de ezekből önmagukban nem következik teljes eszköztámogatás.
-- A hiba pontos előfeltétele statikus stringvizsgálattal nem oldható fel. A 327 cél egyikét sem zárom ki és egyikét sem emelem támogatottá pusztán e hiba alapján.
+- Az LDI 1998-as Users Guide későbbi kiadása a `0015cb` jelentését tisztázza: van bejegyzés az eszközhöz a device library-ben, de az adott CUPL-verzió nem támogatja teljesen. A hiba konkrét célazonosítóhoz rendelése és a hiányzó képesség továbbra sem ismert. A 327 cél egyikét sem zárom ki és egyikét sem emelem támogatottá pusztán e hiba alapján.
 
 **2. Feloldatlan típusnevek**
 - A 327 fizikai PLD-jelöltből 185 sorban van típusnév és 142 sor maradt üres.
@@ -193,7 +193,7 @@ A 327 fizikai PLD-jelölt között 94 azonosító végződik `LCC`, 19 `MLCC`, 1
 
 1. A PLX464 Guide-sor vizsgálata lezárva: a bináris karakterlánctáblában a PLX448 utáni, gyártómezőt öröklő sor; nincs hozzá 0DEV.LST célazonosító, és saját példa sem. PLX448 viszont a VMESLAVE.PLD-ben közvetlenül szerepel.
 2. A 118 név nélküli, jelölt nélküli sor teljes belső szerkezeti bontása elkészült: 108 csomagváltozat és 10 nem csomagvégződésű családváltozat. Hat családváltozathoz külső Lattice adatkönyv ad mód/família jelöltet, egyhez National PAL16P8V, egyhez pedig a Praktyczny Elektronik cikke GAL20V8 családjelöltet ad; automatikus névátörökítés nem történt. A részletes 132 soros változatkapcsolati munkatábla: `valtozat_kapcsolatok.tsv`.
-3. A CUPLB `0015cb` hiba pontos kiváltó feltétele a jelenlegi statikus string- és hibaüzenet-tábla-vizsgálatból nem állapítható meg. További mélyebb 16 bites disassembly csak külön eszközös kódelemzéssel lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
+3. A CUPLB `0015cb` dokumentációs jelentése tisztázott (device library-bejegyzés létezik, de a jelenlegi CUPL-verzió nem támogatja teljesen az eszközt). Nyitott kérdés már nem a hibaszöveg jelentése, hanem az, hogy a CUPL 4.0a 327 PLD-célja közül mely belső azonosítók érintettek, és pontosan mely eszközmodell-képesség hiányzik. A hiba a CUPLB cél-eszköz modellhez kapcsoló/egyenletleképező szakaszában keletkezik; a végső fusemap/JED-generáló modul a CUPLC. További 16 bites disassembly csak a célonkénti feltétel megismeréséhez lehet érdemi; kötelező DOS-futtatás és JEDPROBE nincs.
 4. A JED-kimeneti főlista csak új, célazonosítóhoz köthető JED-bizonyíték alapján bővíthető. Jelenleg továbbra is egyetlen igazolt célazonosító van: `g16v8s`, egy fuse-map JEDEC-példával és egy CSIM-tesztvektoros JED-példával.
 
 **Korlátlanul érvényes:** a jelenlegi fázis továbbra sem pterm/fuse/fusemap/OLMC- vagy rendelésikód-kutatás. Ezek későbbi fázisok.
