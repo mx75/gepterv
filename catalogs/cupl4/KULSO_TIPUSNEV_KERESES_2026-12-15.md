@@ -1839,3 +1839,26 @@ Források a repóban:
 - `catalogs/cupl4/mcupl_gyartoi_lista.tsv`: Guide 587–588 és 597–598 bejegyzések.
 - `catalogs/cupl4/tamogatott_eszközök.tsv`: `p16p4c` és `p16p8c` belső célok, 24 láb, `PLD24.DL`.
 - `catalogs/cupl4/gyartoi_tipusnevek_jeloltek.tsv`: a négy teljes típusnév kifejezett cél-hozzárendelése; a két rövid alak elvetése.
+
+## Nyolcvanhetedik keresési kör – p16p8 gyártói típusnevek feloldása
+
+A CUPL4 MCUPL Guide a p16p8 belső célhoz közvetlenül rendeli az alábbi nyers neveket: AMD/MMI PAL16P8 (592), Fairchild F16P8 (593), Lattice RAL16P8 (594), National PAL16P8 (595), SGS-Thompson RAL16P8 (596), Harris HPL77216 (599), Harris HPL16P8 (600), Ricoh EPL16P8B (601).
+
+Gyártói forrásokkal alátámasztott fizikai típusok:
+- **MMI PAL16P8**: az 1985 MMI LSI Data Book 6. kiadása a 20-pin PAL/HAL család tagjaként sorolja fel; a Ricoh 1988 kompatibilitási táblája is MMI PAL16P8-at rendel az EPL16P8B-hez.
+- **National PAL16P8**: a National 1986 PAL Series 20AP adatlapja közvetlenül dokumentálja.
+- **Harris HPL-77216 / 16P8**: a Harris 1984 adatkönyv a HPL-77216 part numbert 16P8 alternatív architektúrával párosítja. A CUPL Guide HPL77216 és HPL16P8 bejegyzése ugyanarra a fizikai Harris termékre utal; a HPL16P8-at nem számolom külön rendelhető alkatrésznek.
+- **Ricoh EPL16P8B**: a Ricoh 1988 gyártói adatkönyv külön Group II PLD-ként sorolja fel, 20 lábú DIP kivitelekkel.
+
+**Fairchild F16P8**: a CUPL4 Guide közvetlenül a p16p8 célhoz rendeli, de a Fairchild 1986 adatkönyve a fizikai eszközt **16P8B** néven dokumentálja. A Guide F16P8 rövid alakja és a 16P8B közötti pontos gyártói névazonosságot nem bizonyítottam; nem normalizálom automatikusan.
+
+A **Lattice/SGS RAL16P8** jelölések korábban igazolt PAL-emulációs konfigurációk, nem önálló fizikai alkatrészek; ezeket nem veszem fel a fizikai típusok közé.
+
+A p16p8 sorban a gyártói jelöltlista és a külső bizonyítéktábla frissült. A CUPL4 4.0a közvetlen JED-kimeneti próba egyik típusnál sincs dokumentálva.
+
+Források:
+- MMI 1985 LSI Data Book, 6th ed., p. 5-22: https://ru.scribd.com/document/436562427/1985-MMI-LSI-Databook-6ed-pdf
+- National Semiconductor 1986 PAL Series 20AP: https://www.ndr-nkc.de/download/datenbl/pal16p8.pdf#page=1
+- Harris 1984 Bipolar Digital Data Book, HPL product table: https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1984_Harris_Bipolar.pdf#page=171
+- Ricoh 1988 Electronic Devices Data Book, EPL20B and compatibility table: https://bitsavers.trailing-edge.com/components/ricoh/1988_Ricoh_Electronic_Devices_Data_Book.pdf#page=33
+- Fairchild 1986 Memory Data Book, TTL Programmable Logic index: https://www.bitsavers.org/components/fairchild/_dataBooks/1986_Fairchild_Memory_Data_Book.pdf#page=8
