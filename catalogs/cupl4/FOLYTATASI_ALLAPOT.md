@@ -1,5 +1,14 @@
 # CUPL4 – folytatási állapotlap
 
+## 2026-12-15 – A tokozásjelölés nélküli hiányzó nevek célzott felülvizsgálata
+
+- A tamogatott_eszközök.tsv aktuális állapota: 327 célból 186-nak van kitöltött mnemonicja/típusneve, 141 mező üres.
+- A 213, explicit LCC/MLCC/PGA jelölés nélküli sorból 181-nek van megnevezése, 32 maradt üres. A 213-as alcsoportban 15 sorhoz van közvetlen CUPL4 README-alapú gyártó–típusnév kapcsolat.
+- A 32 üres sor mindegyikéhez találtunk legalább egy névjelöltet vagy szerkezeti családváltozat-kapcsolatot: 22 azonosító szerepel a gyártói/típusnév-jelölt táblában, 18 a változatkapcsolati táblában; a két halmaz uniója 32. A 10 kizárólag változatkapcsolattal rendelkező azonosító: f16v8d, f16v8s, f18v8zd, f18v8zs, f20v8d, f20v8s, g16z8ma, g16z8ms, g16z8s, p16p8h. Ezeknél az alapnév továbbra sem örökíthető át automatikusan.
+- A 22 névjelölt sem jelent 22 megerősített gyártói aliast: a GAL16V8/GAL20V8 módnevek, a National PAL16P8V, a GAL20V8 általános családnév, valamint a MCUPL Guide családcsoportos megfeleltetései továbbra is jelölt státuszban maradnak.
+- PLX448 feloldva: a CUPL4 saját EXAMPLES/VMESLAVE.PLD fájlja Device=plx448 és Company=PLX Technology mezőt, valamint Allowable Target Device Types: PLX448 megjegyzést tartalmaz. Ez közvetlen CUPL4-példaalapú névkapcsolat, ezért a főlistában a cupl4_mnemonic_vagy_tipusnev mező PLX448 értéket kapott. A részletes munkatáblát is frissítettem; a megoldott PLX448-sor kikerült a nyitott névjelöltek közül.
+- A PLX448 névazonosítás nem JED-futtatási bizonyíték. A sor jed_kimenet_allapota értéke változatlanul nyitott; nem történt DOS-os futtatás vagy JEDPROBE.
+- Az aktuális főlista: 327 fizikai PLD-cél, 186 kitöltött megnevezés, 141 üres megnevezés. A 213-as tokozásjelölés nélküli csoportból 32 maradt név nélkül.
 **Állapot:** a CUPL4 fizikai PLD-eszközlistája összeállt: 327 célazonosító a saját DLIB-h device library alapján. A JEDPROBE nem kötelező munkalépés. A célonkénti JED-példák külön bizonyítéki megjegyzések, nem a lista tagsági feltételei.
 
 ## Az egyetlen eszközlista mezőinek aktuális állapota
@@ -8,7 +17,7 @@ A `catalogs/cupl4/tamogatott_eszközök.tsv` az egyetlen, 327 soros fizikai PLD-
 
 - **Belső CUPL4-azonosító:** 327/327 kitöltve.
 - **Lábszám:** 327/327 kitöltve a `0DEV.LST` Pins mezője alapján.
-- **CUPL/MCUPL mnemonic vagy belső típusnév:** 185/327 sorban van érték; ez nem minden esetben gyártói típusnév.
+- **CUPL/MCUPL mnemonic vagy belső típusnév:** 186/327 sorban van érték; ez nem minden esetben gyártói típusnév.
 - **Közvetlen gyártó–típusnév páros:** a CUPL4 `README` 25 kapcsolatot közöl; ezek külön oszlopban szerepelnek.
 - **Explicit tokozásjelölés a belső azonosítóban:** 94 `LCC`, 19 `MLCC`, 1 `PGA`; összesen 114 sor. A többi 213 sorban a CUPL4-forrás nem közöl explicit tokozásjelölést.
 - A `LCC`, `MLCC`, `PGA` végződéseket változtatás nélkül őrizzük meg; nem következtetünk belőlük automatikusan PLCC/DIP vagy más konkrét tokozásra. A lábszám nem tokozás.
